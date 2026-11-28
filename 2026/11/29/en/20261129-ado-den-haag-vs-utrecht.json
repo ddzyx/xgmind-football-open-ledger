@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552235,
+    "matchup": "ADO Den Haag vs Utrecht",
+    "home_team": "ADO Den Haag",
+    "away_team": "Utrecht",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-11-29 11:15:00",
+    "source_url": "https://xgmind.com/matches/20261129-ado-den-haag-vs-utrecht/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "ADO Den Haag vs Utrecht Prediction & Match Analysis: Can Interim Boss Otten Plug 2.85 GA/Game Leaks?",
+    "meta": {
+      "matchId": "1552235",
+      "league": "Eredivisie",
+      "matchup": "ADO Den Haag vs Utrecht",
+      "matchTime": "2026-11-29 11:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Utrecht's superior attacking output (1.46 xG/g, FW-OTI 53.5) against a Waem-less ADO defense supports Draw / Away Win alongside Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Utrecht's front-line firepower while retaining the draw against their 0.0% clean-sheet record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals anchored by a 3.23 lambda_total and 100% away Over 2.5 rate for Utrecht (Confidence: Moderate, Value: High)",
+      "BTTS: Yes supported by ADO Den Haag's 100% home scoring streak and twin zero-clean-sheet records (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552235",
+      "league": "Eredivisie",
+      "homeTeam": "ADO Den Haag",
+      "awayTeam": "Utrecht",
+      "match_time": "11:15",
+      "match_highlight": "Two zero-clean-sheet defenses meet under new coaches as Waem misses out.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552235,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Utrecht win behind Stepanov and Cathline plus a 1:1 draw, as Utrecht's 2.85 GA/game prevents trusting an outright road single."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.23 lambda_total, 62.6% model Over 2.5 probability, and 0/13 clean sheets for either side."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "ADO Den Haag have scored in 6/6 home games and Utrecht carry an 83.8% model scoring probability against a suspended-CB host."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Utrecht's xG and forward edge over 2.5 goals, while 1:1 covers the 10.7% modal Dixon-Coles stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.1%) lead the total-goal distribution across the 1:2 and 1:1 trajectories."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides post low first-half goal shares under new coaches before Utrecht either break through after half-time or split points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-28 23:41:27 UTC"
+}
