@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550215,
+    "matchup": "Udinese vs Fiorentina",
+    "home_team": "Udinese",
+    "away_team": "Fiorentina",
+    "league": "Serie A",
+    "kickoff_utc": "2026-11-29 11:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-udinese-vs-fiorentina/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Udinese vs Fiorentina Tactical Breakdown & Probabilistic Modeling: Defensive Fragility Meets Away Firepower",
+    "meta": {
+      "matchId": "1550215",
+      "league": "Serie A",
+      "matchup": "Udinese vs Fiorentina",
+      "matchTime": "2026-11-29 11:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backing Draw / Away Win with Over 2.5 and BTTS Yes captures Fiorentina's superior attacking output against a winless home side while respecting the Viola's zero-clean-sheet defensive profile.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures Fiorentina's 41.13% blended win edge alongside the 1:1 draw threat created by three sidelined Viola defenders (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 aligns with a 3.38 combined lambda, 65.6% model probability, and Fiorentina's 11-of-12 Serie A Over 2.5 trend (Confidence: Moderate, Value: High)",
+      "BTTS: Yes reflects both clubs' 0.0% venue clean-sheet records and combined 77.7% / 84.7% baseline team-to-score probabilities (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550215",
+      "league": "Serie A",
+      "homeTeam": "Udinese",
+      "awayTeam": "Fiorentina",
+      "match_time": "11:30",
+      "match_highlight": "Fiorentina's 1.62 xG attack tests winless-at-home Udinese amid mutual defensive absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550215,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Fiorentina's superior chance creation (1:2) and Udinese's realistic 1:1 scoring counter against a depleted Viola defense, avoiding a fragile single away call given Fiorentina's 0.0% clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Driven by a 3.38 lambda total, 65.6% model probability, and Fiorentina's 6-for-6 away Over 2.5 record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides hold 0.0% clean-sheet rates in tonight's venue splits, with Udinese at 77.7% and Fiorentina at 84.7% to score."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Both scores sit in the top two modeled outcomes (9.0% and 10.1%), reflecting Fiorentina's creative edge tempered by their defensive leaks."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (21.9%) lead the Poisson total distribution on 3.38 lambda, with two goals (19.9%) covering a tighter 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Udinese draw 50% of first halves while Fiorentina score ~70% of their goals after the break, making a level interval followed by a Viola winner or shared points the core timeline."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-28 23:38:11 UTC"
+}
