@@ -1,7 +1,7 @@
 # XG Mind — Open Football Forecast Ledger & Audit
 
 [![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
-[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-3,913-blue)](https://xgmind.com/performance/)
+[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,027-blue)](https://xgmind.com/performance/)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
 [![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
 
@@ -9,17 +9,17 @@
 
 This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
 
-- **Last Updated (UTC)**: 2026-11-27 22:30 UTC
-- **Total Settled Matches**: **3,913**
-- **Cumulative 1X2 Hit Rate**: **67.9%**
-- **Cumulative Over/Under 2.5 Hit Rate**: **53.4%**
+- **Last Updated (UTC)**: 2026-11-28 22:30 UTC
+- **Total Settled Matches**: **4,027**
+- **Cumulative 1X2 Hit Rate**: **68.0%**
+- **Cumulative Over/Under 2.5 Hit Rate**: **53.5%**
 - **Cumulative Exact Score Hit Rate**: **20.0%**
 
 ## Monthly Verification Breakdown
 
 | Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
 | :--- | ---: | ---: | ---: | ---: |
-| 2026-11 | 1,835 | 69.6% | 53.1% | 20.8% |
+| 2026-11 | 1,949 | 69.7% | 53.4% | 20.8% |
 | 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
 | 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
 
@@ -27,21 +27,21 @@ This repository is updated daily with XG Mind's public, non-retrospective match 
 
 | Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| 2026-11-27 | Jupiler Pro League | OH Leuven vs Kortrijk | `2-2` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261127-oh-leuven-vs-kortrijk/) |
-| 2026-11-27 | Ligue 1 | Stade Brestois 29 vs Paris FC | `1-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261127-stade-brestois-29-vs-paris-fc/) |
-| 2026-11-27 | Serie A | Venezia vs Bologna | `0-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261127-venezia-vs-bologna/) |
-| 2026-11-27 | Segunda División | Leganes vs Sabadell | `0-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261127-leganes-vs-sabadell/) |
-| 2026-11-27 | Bundesliga | Werder Bremen vs Borussia Mönchengladbach | `3-3` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261127-werder-bremen-vs-borussia-m-nchengladbach/) |
-| 2026-11-27 | Coupe de France | Le Pays du Valois vs Valenciennes | `1-2` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261127-le-pays-du-valois-vs-valenciennes/) |
-| 2026-11-27 | Coupe de France | Saint-Omer vs Caen | `1-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261127-saint-omer-vs-caen/) |
-| 2026-11-27 | Eredivisie | Groningen vs Willem II | `1-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261127-groningen-vs-willem-ii/) |
-| 2026-11-27 | Coupe de France | Cannes vs Le Puy Foot | `1-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261127-cannes-vs-le-puy-foot/) |
-| 2026-11-27 | Pro League | Al-Ittihad FC vs NEOM | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261127-al-ittihad-fc-vs-neom/) |
-| 2026-11-27 | 2. Bundesliga | 1. FC Heidenheim vs 1. FC Nürnberg | `3-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261127-1-fc-heidenheim-vs-1-fc-nurnberg/) |
-| 2026-11-27 | 2. Bundesliga | VfL Bochum vs SV Darmstadt 98 | `2-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261127-vfl-bochum-vs-sv-darmstadt-98/) |
-| 2026-11-27 | Pro League | Al-Qadisiyah FC vs Al-Fayha | `2-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261127-al-qadisiyah-fc-vs-al-fayha/) |
-| 2026-11-27 | Pro League | Al Kholood vs Al Khaleej Saihat | `2-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261127-al-kholood-vs-al-khaleej-saihat/) |
-| 2026-11-27 | A-League | Macarthur vs Melbourne City | `2-0` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261127-macarthur-vs-melbourne-city/) |
+| 2026-11-28 | CONMEBOL Libertadores | Palmeiras vs Estudiantes L.P. | `1-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261128-palmeiras-vs-estudiantes-l-p/) |
+| 2026-11-28 | Segunda División | Valladolid vs Real Sociedad II | `3-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261128-valladolid-vs-real-sociedad-ii/) |
+| 2026-11-28 | Eredivisie | Cambuur vs Sparta Rotterdam | `2-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261128-cambuur-vs-sparta-rotterdam/) |
+| 2026-11-28 | La Liga | Real Madrid vs Alaves | `1-2` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261128-real-madrid-vs-alaves/) |
+| 2026-11-28 | Jupiler Pro League | Lommel United vs Zulte Waregem | `0-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261128-lommel-united-vs-zulte-waregem/) |
+| 2026-11-28 | Jupiler Pro League | Charleroi vs SK Beveren | `0-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261128-charleroi-vs-sk-beveren/) |
+| 2026-11-28 | Ligue 1 | Paris Saint Germain vs Lorient | `2-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261128-paris-saint-germain-vs-lorient/) |
+| 2026-11-28 | Ligue 1 | Nice vs Estac Troyes | `4-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261128-nice-vs-estac-troyes/) |
+| 2026-11-28 | Ligue 1 | Le Mans vs Lille | `2-1` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261128-le-mans-vs-lille/) |
+| 2026-11-28 | Ligue 1 | Le Havre vs Strasbourg | `1-3` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261128-le-havre-vs-strasbourg/) |
+| 2026-11-28 | Serie A | Inter vs Genoa | `4-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261128-inter-vs-genoa/) |
+| 2026-11-28 | Major League Soccer | Houston Dynamo vs San Jose Earthquakes | `3-2` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261128-houston-dynamo-vs-san-jose-earthquakes/) |
+| 2026-11-28 | 2. Bundesliga | VfL Osnabrück vs Hannover 96 | `0-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261128-vfl-osnabruck-vs-hannover-96/) |
+| 2026-11-28 | Coupe de France | Vannes vs Concarneau | `1-4` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261128-vannes-vs-concarneau/) |
+| 2026-11-28 | Serie B | Palermo vs Benevento | `3-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261128-palermo-vs-benevento/) |
 
 ## Repository Files
 
