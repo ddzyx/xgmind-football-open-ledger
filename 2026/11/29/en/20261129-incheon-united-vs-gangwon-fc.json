@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647386,
+    "matchup": "Incheon United vs Gangwon FC",
+    "home_team": "Incheon United",
+    "away_team": "Gangwon FC",
+    "league": "K League 1",
+    "kickoff_utc": "2026-11-29 07:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-incheon-united-vs-gangwon-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Incheon United vs Gangwon FC Prediction & Match Analysis: Can Rested Hosts Break Gangwon? — xG Preview",
+    "meta": {
+      "matchId": "1647386",
+      "league": "K League 1",
+      "matchup": "Incheon United vs Gangwon FC",
+      "matchTime": "2026-11-29 07:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Retain Home Win / Draw alongside Under 2.5 and BTTS Yes as a rested Incheon United side meets travel-weary Gangwon FC in a tight fourth-place decider.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on 1:1 stalemate and late Incheon rest-advantage push (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 and BTTS Yes convergence around 2 total goals in a cautious Round 37 clash (Confidence: Moderate, Value: Moderate)",
+      "Late 2:1 Incheon breakthrough if Gangwon's fatigued defense fades after 60 minutes (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647386",
+      "league": "K League 1",
+      "homeTeam": "Incheon United",
+      "awayTeam": "Gangwon FC",
+      "match_time": "07:30",
+      "match_highlight": "Fresh Incheon hosts fatigued Gangwon in pivotal fourth-place K League clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647386,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the modal 1:1 draw script and Incheon's late-game 2:1 win script, as Gangwon's 70.6% away unbeaten record prevents relying solely on a single home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 53.6% Dixon-Coles Under 2.5 projection, eight of the last 10 H2H meetings finishing with two goals or fewer, and Pinnacle's 1.57 Under 2.5 price."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Incheon scores in 87.5% of home league matches while keeping just 18.8% home clean sheets, allowing Gangwon's 1.45 xG attack to trade single goals."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.4% density, while 2:1 captures the secondary branch where Incheon's +123-hour rest advantage breaks Gangwon late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.1%) and 3 goals (21.5%) represent the top two total-goal densities in the baseline distribution, matching the 1:1 and 2:1 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Both teams exhibit high half-time draw rates and recent H2H interval stalemates, pointing to a level break before either holding 1:1 or Incheon pulling ahead late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-28 19:42:55 UTC"
+}
