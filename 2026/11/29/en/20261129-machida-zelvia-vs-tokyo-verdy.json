@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556165,
+    "matchup": "Machida Zelvia vs Tokyo Verdy",
+    "home_team": "Machida Zelvia",
+    "away_team": "Tokyo Verdy",
+    "league": "J1 League",
+    "kickoff_utc": "2026-11-29 07:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-machida-zelvia-vs-tokyo-verdy/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Machida Zelvia vs Tokyo Verdy: Expected Goals, Suspension Blow & Match Intelligence",
+    "meta": {
+      "matchId": "1556165",
+      "league": "J1 League",
+      "matchup": "Machida Zelvia vs Tokyo Verdy",
+      "matchTime": "2026-11-29 07:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project a Machida Zelvia full-time Home Win driven by set-piece efficiency and defensive containment against a low-scoring Tokyo Verdy side.",
+    "possibilityAssessment": [
+      "Home Win — Machida Zelvia's 43.3% set-piece scoring dependency and 0.67 goals-conceded defense project a controlled victory over a Verdy squad missing suspended Yuta Arai (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No — Verdy's 0.76 xG per game and 50.0% failed-to-score rate meet Machida's 53.3% clean-sheet profile, compressing expected total goals below 2.5 (Confidence: Moderate, Value: High)",
+      "Draw-Draw (0:0 Stalemate Branch) — Machida's 69.2% big-chance waste rate and 66-hour turnaround from AFC Champions League Two travel create secondary risk of an unbroken stalemate (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556165",
+      "league": "J1 League",
+      "homeTeam": "Machida Zelvia",
+      "awayTeam": "Tokyo Verdy",
+      "match_time": "07:00",
+      "match_highlight": "Machida's set-piece power tests Verdy's low block after ACL2 travel.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556165,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Machida's 1.68 xG, 43.3% set-piece goal share, and Kosei Tani's 53.3% clean-sheet rate project a narrow 1:0 or 2:0 home victory over Verdy's 0.76 xG attack."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.50 expected goals, a 54.4% Under 2.5 model probability, and Verdy's 62.5% seasonal Under 2.5 rate favor a tight, low-scoring encounter."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "With Verdy generating 0.76 xG per game without suspended Yuta Arai against Machida's 1.10 xGA and 53.3% clean-sheet rate, a home shutout holds a 60.8% probability."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "2:0"
+        ],
+        "comment": "1:0 (15.0%) reflects Machida's recent home grinding and 66-hour travel turnaround, while 2:0 (14.7%) captures an added late goal once Verdy's low block opens."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "The 2-goal bucket leads the distribution at 26.1%, while 1 goal (19.6%) accounts for Machida's 69.2% big-chance waste rate and Verdy's compact defending."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs draw over 57% of first halves in their respective venue splits before Machida's set-piece pressure forces a second-half win or stalls into a goalless draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-28 19:09:00 UTC"
+}
