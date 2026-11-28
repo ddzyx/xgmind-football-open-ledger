@@ -89,5 +89,16 @@
       "specificOutcome": null
     }
   },
-  "synced_at": "2026-11-28 05:23:35 UTC"
+  "synced_at": "2026-11-28 05:23:35 UTC",
+  "result": {
+    "fulltime_score": "3-5",
+    "halftime_score": "0-3",
+    "hit_direction": false,
+    "hit_ou": true,
+    "hit_score": false,
+    "hit_goals": false,
+    "hit_htft": false,
+    "is_correct": true,
+    "settled_at": "2026-11-28 19:34:42 UTC"
+  }
 }
