@@ -1,4 +1,118 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-11-28,CONMEBOL Libertadores,Palmeiras,Estudiantes L.P.,1-0,0-0,H,1,2.5,UNDER,1,1,1,0,0,1,2026-11-28 08:45:11,https://xgmind.com/matches/20261128-palmeiras-vs-estudiantes-l-p/
+2026-11-28,Segunda División,Valladolid,Real Sociedad II,3-1,2-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-11-28 08:42:00,https://xgmind.com/matches/20261128-valladolid-vs-real-sociedad-ii/
+2026-11-28,Eredivisie,Cambuur,Sparta Rotterdam,2-2,1-0,D,1,2.5,OVER,1,1,1,1,1,1,2026-11-28 08:38:14,https://xgmind.com/matches/20261128-cambuur-vs-sparta-rotterdam/
+2026-11-28,La Liga,Real Madrid,Alaves,1-2,0-1,A,0,2.5,OVER,1,0,1,0,0,1,2026-11-28 08:24:46,https://xgmind.com/matches/20261128-real-madrid-vs-alaves/
+2026-11-28,Jupiler Pro League,Lommel United,Zulte Waregem,0-1,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 08:32:43,https://xgmind.com/matches/20261128-lommel-united-vs-zulte-waregem/
+2026-11-28,Jupiler Pro League,Charleroi,SK Beveren,0-0,0-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-11-28 08:28:47,https://xgmind.com/matches/20261128-charleroi-vs-sk-beveren/
+2026-11-28,Ligue 1,Paris Saint Germain,Lorient,2-0,1-0,H,1,2.5,UNDER,1,1,1,1,1,1,2026-11-28 08:21:24,https://xgmind.com/matches/20261128-paris-saint-germain-vs-lorient/
+2026-11-28,Ligue 1,Nice,Estac Troyes,4-1,2-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-11-28 08:18:00,https://xgmind.com/matches/20261128-nice-vs-estac-troyes/
+2026-11-28,Ligue 1,Le Mans,Lille,2-1,1-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-11-28 08:14:46,https://xgmind.com/matches/20261128-le-mans-vs-lille/
+2026-11-28,Ligue 1,Le Havre,Strasbourg,1-3,0-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-28 08:11:39,https://xgmind.com/matches/20261128-le-havre-vs-strasbourg/
+2026-11-28,Serie A,Inter,Genoa,4-0,3-0,H,1,2.5,OVER,1,0,0,1,0,0,2026-11-28 08:08:16,https://xgmind.com/matches/20261128-inter-vs-genoa/
+2026-11-28,Major League Soccer,Houston Dynamo,San Jose Earthquakes,3-2,2-0,H,1,2.5,OVER,0,0,0,0,0,1,2026-11-28 07:45:42,https://xgmind.com/matches/20261128-houston-dynamo-vs-san-jose-earthquakes/
+2026-11-28,2. Bundesliga,VfL Osnabrück,Hannover 96,0-1,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 07:42:15,https://xgmind.com/matches/20261128-vfl-osnabruck-vs-hannover-96/
+2026-11-28,Coupe de France,Vannes,Concarneau,1-4,0-3,A,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 07:38:27,https://xgmind.com/matches/20261128-vannes-vs-concarneau/
+2026-11-28,Serie B,Palermo,Benevento,3-0,3-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-28 07:32:55,https://xgmind.com/matches/20261128-palermo-vs-benevento/
+2026-11-28,Coupe de France,TA Rennes,Rouen,1-2,0-2,A,1,2.5,OVER,0,0,0,0,0,0,2026-11-28 07:29:27,https://xgmind.com/matches/20261128-ta-rennes-vs-rouen/
+2026-11-28,Coupe de France,Saint Etienne,Villefranche,5-0,2-0,H,1,2.5,OVER,0,0,0,1,0,1,2026-11-28 07:26:07,https://xgmind.com/matches/20261128-saint-etienne-vs-villefranche/
+2026-11-28,Coupe de France,Montluçon,Clermont Foot,0-2,0-0,A,1,2.5,UNDER,0,1,1,1,0,1,2026-11-28 07:19:56,https://xgmind.com/matches/20261128-montlu-on-vs-clermont-foot/
+2026-11-28,Coupe de France,Massay,Orleans,0-4,,A,1,2.5,OVER,1,0,1,0,0,1,2026-11-28 07:16:15,https://xgmind.com/matches/20261128-massay-vs-orleans/
+2026-11-28,Coupe de France,Lannion,Laval,1-1,1-0,D,1,2.5,UNDER,1,1,1,0,0,0,2026-11-28 07:12:39,https://xgmind.com/matches/20261128-lannion-vs-laval/
+2026-11-28,Coupe de France,Furiani-Agliani,Nancy,0-2,0-0,A,1,2.5,UNDER,0,0,1,1,0,0,2026-11-28 07:08:29,https://xgmind.com/matches/20261128-furiani-agliani-vs-nancy/
+2026-11-28,Primeira Liga,Academico Viseu,Alverca,1-2,0-1,A,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 06:58:45,https://xgmind.com/matches/20261128-academico-viseu-vs-alverca/
+2026-11-28,Premiership,Motherwell,Hibernian,3-0,2-0,H,0,2.5,OVER,1,0,1,0,0,0,2026-11-28 06:55:40,https://xgmind.com/matches/20261128-motherwell-vs-hibernian/
+2026-11-28,Eredivisie,PSV Eindhoven,GO Ahead Eagles,4-0,2-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-28 06:51:31,https://xgmind.com/matches/20261128-psv-eindhoven-vs-go-ahead-eagles/
+2026-11-28,Coupe de France,Castanet,PAU,0-0,0-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-11-28 06:47:54,https://xgmind.com/matches/20261128-castanet-vs-pau/
+2026-11-28,Coupe de France,Avenir Foot Lozère,Montpellier,1-2,0-1,A,1,2.5,OVER,1,0,1,1,0,0,2026-11-28 06:44:46,https://xgmind.com/matches/20261128-avenir-foot-loz-re-vs-montpellier/
+2026-11-28,Major League Soccer,Charlotte,Chicago Fire,2-1,1-0,H,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 06:41:39,https://xgmind.com/matches/20261128-charlotte-vs-chicago-fire/
+2026-11-28,Pro League,Al-Ahli Jeddah,Al Taawon,3-1,1-1,H,1,2.5,OVER,1,1,1,1,1,1,2026-11-28 06:38:01,https://xgmind.com/matches/20261128-al-ahli-jeddah-vs-al-taawon/
+2026-11-28,Segunda División,Eibar,Burgos,3-0,2-0,H,1,2.5,OVER,1,0,1,0,0,0,2026-11-28 06:33:06,https://xgmind.com/matches/20261128-eibar-vs-burgos/
+2026-11-28,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,2-2,1-1,D,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 06:15:35,https://xgmind.com/matches/20261128-vfb-stuttgart-vs-eintracht-frankfurt/
+2026-11-28,La Liga,Elche,Atletico Madrid,2-3,1-3,A,1,2.5,OVER,1,0,0,1,0,1,2026-11-28 06:12:14,https://xgmind.com/matches/20261128-elche-vs-atletico-madrid/
+2026-11-28,Premier League,Ipswich,Aston Villa,2-2,1-2,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 06:08:52,https://xgmind.com/matches/20261128-ipswich-vs-aston-villa/
+2026-11-28,Jupiler Pro League,Cercle Brugge,KV Mechelen,3-1,2-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 06:29:42,https://xgmind.com/matches/20261128-cercle-brugge-vs-kv-mechelen/
+2026-11-28,Coupe de France,US Vermelles,Thaon,0-2,0-1,A,1,2.5,UNDER,0,0,0,1,0,1,2026-11-28 06:25:59,https://xgmind.com/matches/20261128-us-vermelles-vs-thaon/
+2026-11-28,Coupe de France,St Ouen l'Aumône,RC Calais,2-1,1-1,H,1,2.5,OVER,1,1,1,1,1,1,2026-11-28 06:22:33,https://xgmind.com/matches/20261128-st-ouen-l-aum-ne-vs-rc-calais/
+2026-11-28,Coupe de France,Sottevillais,Quevilly,1-3,0-1,A,1,2.5,OVER,0,0,0,1,0,0,2026-11-28 06:19:14,https://xgmind.com/matches/20261128-sottevillais-vs-quevilly/
+2026-11-28,Coupe de France,St-Pryvé St-Hilaire,Selongey,3-0,0-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-28 05:36:18,https://xgmind.com/matches/20261128-st-pryv-st-hilaire-vs-selongey/
+2026-11-28,Coupe de France,Nimes,Grenoble,1-0,1-0,H,1,2.5,UNDER,1,0,0,0,0,0,2026-11-28 05:31:59,https://xgmind.com/matches/20261128-nimes-vs-grenoble/
+2026-11-28,Coupe de France,Saint-Pierre Milizac,Stade Pontivy,3-2,3-2,H,1,2.5,OVER,0,0,0,1,0,0,2026-11-28 05:28:04,https://xgmind.com/matches/20261128-saint-pierre-milizac-vs-stade-pontivy/
+2026-11-28,Coupe de France,Le Poiré sur Vie,Sablé,3-5,0-3,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-28 05:23:34,https://xgmind.com/matches/20261128-le-poir-sur-vie-vs-sabl/
+2026-11-28,Coupe de France,Chambly Thelle FC,Avranches,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 05:19:39,https://xgmind.com/matches/20261128-chambly-thelle-fc-vs-avranches/
+2026-11-28,Coupe de France,Bourg-en-bresse 01,Thionville Lusitanos,3-0,2-0,H,0,2.5,OVER,0,0,0,0,0,1,2026-11-28 05:15:54,https://xgmind.com/matches/20261128-bourg-en-bresse-01-vs-thionville-lusitanos/
+2026-11-28,Eliteserien,Rosenborg,Molde,2-1,1-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 05:12:07,https://xgmind.com/matches/20261128-rosenborg-vs-molde/
+2026-11-28,Serie A,Torino,Lazio,1-2,0-2,A,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 05:08:26,https://xgmind.com/matches/20261128-torino-vs-lazio/
+2026-11-28,Serie B,Vicenza Virtus,Cesena,1-1,0-1,D,1,2.5,UNDER,0,1,1,1,0,1,2026-11-28 04:57:04,https://xgmind.com/matches/20261128-lr-vicenza-vs-cesena/
+2026-11-28,Ligue 1,Angers,Lens,2-5,1-1,A,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 04:39:53,https://xgmind.com/matches/20261128-angers-vs-lens/
+2026-11-28,Coupe de France,Reipertswiller,Sundhoffen,5-1,4-0,H,1,2.5,OVER,0,0,0,0,0,0,2026-11-28 04:53:26,https://xgmind.com/matches/20261128-reipertswiller-vs-sundhoffen/
+2026-11-28,Coupe de France,Loon-Plage,Racing Colombes 92,1-4,0-3,A,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 04:49:46,https://xgmind.com/matches/20261128-loon-plage-vs-racing-colombes-92/
+2026-11-28,Coupe de France,La Roche VF,Châteaubriant,0-0,0-0,D,0,2.5,UNDER,1,0,0,0,0,1,2026-11-28 04:46:38,https://xgmind.com/matches/20261128-la-roche-vf-vs-ch-teaubriant/
+2026-11-28,Coupe de France,Feurs,Annecy,2-3,1-3,A,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 04:43:33,https://xgmind.com/matches/20261128-feurs-vs-annecy/
+2026-11-28,Coupe de France,Union Cosnoise,Sedan,3-1,2-0,H,0,2.5,OVER,1,0,0,0,0,1,2026-11-28 04:33:08,https://xgmind.com/matches/20261128-union-cosnoise-vs-sedan/
+2026-11-28,Primeira Liga,Moreirense,Santa Clara,0-2,0-1,A,1,2.5,UNDER,1,0,1,1,0,1,2026-11-28 04:25:29,https://xgmind.com/matches/20261128-moreirense-vs-santa-clara/
+2026-11-28,Primeira Liga,Arouca,Rio Ave,0-0,0-0,D,0,2.5,UNDER,1,0,0,0,0,1,2026-11-28 04:22:07,https://xgmind.com/matches/20261128-arouca-vs-rio-ave/
+2026-11-28,Eredivisie,Excelsior,Telstar,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 04:18:23,https://xgmind.com/matches/20261128-excelsior-vs-telstar/
+2026-11-28,Segunda División,Eldense,Girona,3-2,2-1,H,0,2.5,OVER,0,0,0,0,0,0,2026-11-28 04:15:26,https://xgmind.com/matches/20261128-eldense-vs-girona/
+2026-11-28,Segunda División,Albacete,Tenerife,4-0,1-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-11-28 04:11:37,https://xgmind.com/matches/20261128-albacete-vs-tenerife/
+2026-11-28,La Liga,Malaga,Athletic Club,3-4,1-4,A,1,2.5,OVER,0,0,0,1,0,0,2026-11-28 03:37:44,https://xgmind.com/matches/20261128-malaga-vs-athletic-club/
+2026-11-28,Coupe de France,Bayonne,Club Franciscain,2-0,1-0,H,1,2.5,UNDER,1,1,1,0,0,1,2026-11-28 04:08:00,https://xgmind.com/matches/20261128-bayonne-vs-club-franciscain/
+2026-11-28,Championship,Wrexham,Portsmouth,1-0,1-0,H,1,2.5,UNDER,1,1,1,0,0,1,2026-11-28 04:01:30,https://xgmind.com/matches/20261128-wrexham-vs-portsmouth/
+2026-11-28,Championship,West Ham,Stoke City,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 03:57:56,https://xgmind.com/matches/20261128-west-ham-vs-stoke-city/
+2026-11-28,Championship,West Brom,Bristol City,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 03:55:01,https://xgmind.com/matches/20261128-west-brom-vs-bristol-city/
+2026-11-28,Championship,QPR,Sheffield Utd,1-1,0-1,D,1,2.5,UNDER,0,1,1,0,0,1,2026-11-28 03:51:20,https://xgmind.com/matches/20261128-qpr-vs-sheffield-utd/
+2026-11-28,Championship,Millwall,Burnley,0-1,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 03:48:02,https://xgmind.com/matches/20261128-millwall-vs-burnley/
+2026-11-28,Championship,Derby,Watford,0-0,0-0,D,1,2.5,UNDER,1,0,0,1,0,0,2026-11-28 03:44:53,https://xgmind.com/matches/20261128-derby-vs-watford/
+2026-11-28,Championship,Birmingham,Bolton,2-4,1-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-28 03:41:10,https://xgmind.com/matches/20261128-birmingham-vs-bolton/
+2026-11-28,Jupiler Pro League,KVC Westerlo,RAAL La Louvière,0-2,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 03:33:23,https://xgmind.com/matches/20261128-kvc-westerlo-vs-raal-la-louviere/
+2026-11-28,Premiership,ST Mirren,Kilmarnock,1-4,1-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-28 03:29:48,https://xgmind.com/matches/20261128-st-mirren-vs-kilmarnock/
+2026-11-28,Premiership,Rangers,Falkirk,2-1,0-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 03:26:31,https://xgmind.com/matches/20261128-rangers-vs-falkirk/
+2026-11-28,Premiership,Dundee Utd,ST Johnstone,2-7,1-4,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-28 03:23:32,https://xgmind.com/matches/20261128-dundee-utd-vs-st-johnstone/
+2026-11-28,Premiership,Aberdeen,Dundee,2-0,1-0,H,1,2.5,UNDER,0,0,1,0,0,0,2026-11-28 03:19:57,https://xgmind.com/matches/20261128-aberdeen-vs-dundee/
+2026-11-28,Eliteserien,Bodo/Glimt,KFUM Oslo,6-0,3-0,H,1,2.5,OVER,1,0,0,1,0,0,2026-11-28 03:16:09,https://xgmind.com/matches/20261128-bodo-glimt-vs-kfum-oslo/
+2026-11-28,Premier League,Manchester United,Brentford,0-4,0-2,A,1,2.5,OVER,1,0,1,0,0,0,2026-11-28 03:11:52,https://xgmind.com/matches/20261128-manchester-united-vs-brentford/
+2026-11-28,Premier League,Leeds,Coventry,3-0,2-0,H,1,2.5,OVER,0,0,1,1,0,1,2026-11-28 03:08:19,https://xgmind.com/matches/20261128-leeds-vs-coventry/
+2026-11-28,Bundesliga,SC Paderborn 07,FC Schalke 04,8-1,3-0,H,1,2.5,OVER,0,0,0,0,0,0,2026-11-28 02:48:27,https://xgmind.com/matches/20261128-sc-paderborn-07-vs-fc-schalke-04/
+2026-11-28,Bundesliga,1. FC Köln,SV Elversberg,5-0,3-0,H,1,2.5,OVER,1,0,0,0,0,0,2026-11-28 02:45:12,https://xgmind.com/matches/20261128-1-fc-k-ln-vs-sv-elversberg/
+2026-11-28,Bundesliga,Hamburger SV,Bayern München,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 02:42:15,https://xgmind.com/matches/20261128-hamburger-sv-vs-bayern-m-nchen/
+2026-11-28,Bundesliga,FSV Mainz 05,Union Berlin,2-1,0-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 02:38:21,https://xgmind.com/matches/20261128-fsv-mainz-05-vs-union-berlin/
+2026-11-28,Pro League,Al-Ettifaq,Al-Hilal Saudi FC,1-3,1-1,A,1,2.5,OVER,1,1,1,1,1,1,2026-11-28 02:51:52,https://xgmind.com/matches/20261128-al-ettifaq-vs-al-hilal-saudi-fc/
+2026-11-28,Coupe de France,Pontarlier,Siroco Les Abymes,6-1,3-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-11-28 02:30:23,https://xgmind.com/matches/20261128-pontarlier-vs-siroco-les-abymes/
+2026-11-28,Coupe de France,Epinal,Amiens,2-0,0-0,H,0,2.5,UNDER,1,0,1,0,0,1,2026-11-28 02:27:22,https://xgmind.com/matches/20261128-epinal-vs-amiens/
+2026-11-28,Serie B,Empoli,Hellas Verona,2-2,1-1,D,1,2.5,OVER,1,0,0,1,0,1,2026-11-28 02:23:45,https://xgmind.com/matches/20261128-empoli-vs-hellas-verona/
+2026-11-28,Serie B,Carrarese,Juve Stabia,3-1,0-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-11-28 02:15:56,https://xgmind.com/matches/20261128-carrarese-vs-juve-stabia/
+2026-11-28,Serie B,Ascoli,Virtus Entella,2-0,1-0,H,1,2.5,UNDER,1,0,1,0,0,1,2026-11-28 02:12:15,https://xgmind.com/matches/20261128-ascoli-vs-virtus-entella/
+2026-11-28,Serie A,Frosinone,Parma,3-0,0-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-28 02:08:32,https://xgmind.com/matches/20261128-frosinone-vs-parma/
+2026-11-28,Coupe de France,Tremblay,RED Star FC 93,0-1,0-1,A,1,2.5,UNDER,0,0,0,1,0,1,2026-11-28 01:16:25,https://xgmind.com/matches/20261128-tremblay-vs-red-star-fc-93/
+2026-11-28,Segunda División,Las Palmas,FC Andorra,4-1,0-1,H,0,2.5,OVER,1,0,0,0,0,1,2026-11-28 01:12:47,https://xgmind.com/matches/20261128-las-palmas-vs-fc-andorra/
+2026-11-28,La Liga,Real Betis,Rayo Vallecano,0-1,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 01:08:38,https://xgmind.com/matches/20261128-real-betis-vs-rayo-vallecano/
+2026-11-28,Coupe de France,OCPAM,Reims,0-2,0-1,A,1,2.5,UNDER,1,1,1,1,1,1,2026-11-28 00:56:03,https://xgmind.com/matches/20261128-ocpam-vs-reims/
+2026-11-28,Coupe de France,FC 2 Rives 82,Versailles,0-1,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 00:52:02,https://xgmind.com/matches/20261128-fc-2-rives-82-vs-versailles/
+2026-11-28,Championship,Preston,Norwich,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-11-28 00:48:43,https://xgmind.com/matches/20261128-preston-vs-norwich/
+2026-11-28,Championship,Lincoln,Wolves,0-0,0-0,D,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 00:45:14,https://xgmind.com/matches/20261128-lincoln-vs-wolves/
+2026-11-28,Championship,Blackburn,Charlton,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 00:42:22,https://xgmind.com/matches/20261128-blackburn-vs-charlton/
+2026-11-28,Pro League,Al-Hazm,Al-Nassr,0-1,0-1,A,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 00:38:49,https://xgmind.com/matches/20261128-al-hazm-vs-al-nassr/
+2026-11-28,Allsvenskan,Varbergs BoIS FC,Ostersunds FK,4-1,1-0,H,1,2.5,OVER,0,0,0,0,0,0,2026-11-28 00:18:29,https://xgmind.com/matches/20261128-varbergs-bois-fc-vs-ostersunds-fk/
+2026-11-28,2. Bundesliga,Dynamo Dresden,FC St. Pauli,2-1,0-0,H,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 00:15:08,https://xgmind.com/matches/20261128-dynamo-dresden-vs-fc-st-pauli/
+2026-11-28,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,3-0,0-0,H,0,2.5,OVER,0,0,0,0,0,1,2026-11-28 00:12:08,https://xgmind.com/matches/20261128-holstein-kiel-vs-1-fc-kaiserslautern/
+2026-11-28,2. Bundesliga,Hertha BSC,Karlsruher SC,4-0,1-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-28 00:08:11,https://xgmind.com/matches/20261128-hertha-bsc-vs-karlsruher-sc/
+2026-11-28,A-League,Central Coast Mariners,Auckland,2-3,2-2,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-27 21:08:22,https://xgmind.com/matches/20261128-central-coast-mariners-vs-auckland/
+2026-11-28,K League 1,Pohang Steelers,Gwangju FC,2-4,2-2,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-27 19:41:51,https://xgmind.com/matches/20261128-pohang-steelers-vs-gwangju-fc/
+2026-11-28,K League 1,Bucheon FC 1995,Gimcheon Sangmu FC,1-2,0-0,A,1,2.5,OVER,1,1,1,1,1,1,2026-11-27 19:38:34,https://xgmind.com/matches/20261128-bucheon-fc-1995-vs-gimcheon-sangmu-fc/
+2026-11-28,J1 League,Kashiwa Reysol,Sanfrecce Hiroshima,3-1,2-1,H,0,2.5,OVER,1,0,0,0,0,1,2026-11-27 19:08:43,https://xgmind.com/matches/20261128-kashiwa-reysol-vs-sanfrecce-hiroshima/
+2026-11-28,J1 League,Vissel Kobe,JEF United Chiba,3-1,1-0,H,1,2.5,OVER,1,0,0,0,0,1,2026-11-27 18:11:34,https://xgmind.com/matches/20261128-vissel-kobe-vs-jef-united-chiba/
+2026-11-28,J1 League,Kashima,Fagiano Okayama,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-11-27 18:08:44,https://xgmind.com/matches/20261128-kashima-vs-fagiano-okayama/
+2026-11-28,K League 1,FC Anyang,Jeju United FC,1-0,1-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-27 17:19:24,https://xgmind.com/matches/20261128-fc-anyang-vs-jeju-united-fc/
+2026-11-28,K League 1,FC Seoul,Daejeon Citizen,4-1,2-0,H,0,2.5,OVER,1,0,0,0,0,1,2026-11-27 17:16:02,https://xgmind.com/matches/20261128-fc-seoul-vs-daejeon-citizen/
+2026-11-28,J1 League,Shimizu S-pulse,Urawa,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-27 17:12:28,https://xgmind.com/matches/20261128-shimizu-s-pulse-vs-urawa/
+2026-11-28,J1 League,Kyoto Sanga,Cerezo Osaka,4-1,2-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-11-27 17:08:47,https://xgmind.com/matches/20261128-kyoto-sanga-vs-cerezo-osaka/
+2026-11-28,Major League Soccer,Real Salt Lake,Vancouver Whitecaps,0-1,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-11-27 15:09:08,https://xgmind.com/matches/20261128-real-salt-lake-vs-vancouver-whitecaps/
+2026-11-28,Major League Soccer,Columbus Crew,Inter Miami,1-0,0-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-11-27 13:08:14,https://xgmind.com/matches/20261128-columbus-crew-vs-inter-miami/
+2026-11-27,Serie A,Fluminense,Cruzeiro,0-1,0-1,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-27 11:08:09,https://xgmind.com/matches/20261127-fluminense-vs-cruzeiro/
+2026-11-27,Primeira Liga,Maritimo,Nacional,1-2,0-1,A,0,2.5,OVER,0,0,0,0,0,1,2026-11-27 08:38:33,https://xgmind.com/matches/20261127-maritimo-vs-nacional/
+2026-11-27,Championship,Southampton,Middlesbrough,2-0,0-0,H,1,2.5,UNDER,0,0,1,1,0,0,2026-11-27 08:26:04,https://xgmind.com/matches/20261127-southampton-vs-middlesbrough/
+2026-11-27,La Liga,Levante,Racing Santander,1-3,1-0,A,0,2.5,OVER,1,0,1,0,0,1,2026-11-27 08:18:58,https://xgmind.com/matches/20261127-levante-vs-racing-santander/
+2026-11-27,Premier League,Nottingham Forest,Chelsea,3-2,1-0,H,1,2.5,OVER,1,0,0,0,0,1,2026-11-27 08:15:06,https://xgmind.com/matches/20261127-nottingham-forest-vs-chelsea/
 2026-11-27,Jupiler Pro League,OH Leuven,Kortrijk,2-2,1-0,D,0,2.5,OVER,0,0,0,0,0,0,2026-11-27 08:23:15,https://xgmind.com/matches/20261127-oh-leuven-vs-kortrijk/
 2026-11-27,Ligue 1,Stade Brestois 29,Paris FC,1-0,1-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-27 08:11:33,https://xgmind.com/matches/20261127-stade-brestois-29-vs-paris-fc/
 2026-11-27,Serie A,Venezia,Bologna,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-11-27 08:08:01,https://xgmind.com/matches/20261127-venezia-vs-bologna/
