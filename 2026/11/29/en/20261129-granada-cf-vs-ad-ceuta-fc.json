@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570041,
+    "matchup": "Granada CF vs AD Ceuta FC",
+    "home_team": "Granada CF",
+    "away_team": "AD Ceuta FC",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-11-29 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-granada-cf-vs-ad-ceuta-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Granada CF vs AD Ceuta FC Prediction & Match Analysis: Can Ceuta Exploit Right-Back Gaps? — xG Preview",
+    "meta": {
+      "matchId": "1570041",
+      "league": "Segunda División",
+      "matchup": "Granada CF vs AD Ceuta FC",
+      "matchTime": "2026-11-29 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Granada CF are projected to secure a full-time Home Win at Nuevo Los Cármenes, with superior midfield control and second-half scoring potency outweighing their right-back absences against a depleted AD Ceuta FC side.",
+    "possibilityAssessment": [
+      "Home Win driven by Granada CF's 2.39 home goal expectancy, 8.0-day rest advantage, and AD Ceuta FC's winless 0W-1D-6L road record with zero league clean sheets (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals with BTTS: No (3:0 primary, 2:0 secondary) anchored on Ceuta's 2.33 goals conceded per game and the confirmed absences of Jordi Escobar and Cedric Teguía (Confidence: Moderate, Value: Moderate)",
+      "Contingency scenario where Ceuta convert a set piece down Granada's improvised right flank under Dámaso Arcediano Monescillo's whistle to push a 2:1 home win (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570041",
+      "league": "Segunda División",
+      "homeTeam": "Granada CF",
+      "awayTeam": "AD Ceuta FC",
+      "match_time": "13:00",
+      "match_highlight": "Granada's improvised right-backs face depleted Ceuta attack at Nuevo Los Cármenes.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570041,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Granada CF's 1.57 xG attack and 80.0% second-half home scoring rate target a winless away defense conceding 2.33 goals per match without Jordi Escobar or Cedric Teguía."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.34 combined lambda and Ceuta's 71.4% away Over 2.5 rate support at least three goals, even with a controlled 2:0 home shutout as the main secondary script."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Granada CF's 42.9% clean-sheet rate and Ceuta's 40.0% failed-to-score rate—worsened by losing Jordi Escobar and Cedric Teguía—favor a home clean sheet."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "Both 3:0 and 2:0 reflect Granada CF exploiting Ceuta's 0-for-15 clean-sheet record and 6-of-7 multiple-goal road defeats while protecting their own goal."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.0%) and two goals (20.2%) represent the top two probability buckets in the 3.34-lambda total-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Win-Win tracks Ceuta trailing at half-time in 71.4% of road trips, while Draw-Win covers Granada's 50.0% home half-time draw rate before their second-half surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 01:15:01 UTC"
+}
