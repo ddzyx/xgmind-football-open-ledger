@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494351,
+    "matchup": "Malmo FF vs IF Brommapojkarna",
+    "home_team": "Malmo FF",
+    "away_team": "IF Brommapojkarna",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-malmo-ff-vs-if-brommapojkarna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Malmo FF vs IF Brommapojkarna: Expected Goals (xG), Defensive Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1494351",
+      "league": "Allsvenskan",
+      "matchup": "Malmo FF vs IF Brommapojkarna",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "With Malmo FF's central defense decimated by injury and suspension, IF Brommapojkarna are backed via Draw / Away Win in an open contest leaning toward 1:2, Over 2.5, and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win prioritizing a 1:2 away win with a 1:1 draw retained (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals driven by depleted home defense and 78.6% vs 84.6% venue Over 2.5 rates (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes backed by 21.4% home and 7.7% away clean-sheet rates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494351",
+      "league": "Allsvenskan",
+      "homeTeam": "Malmo FF",
+      "awayTeam": "IF Brommapojkarna",
+      "match_time": "14:00",
+      "match_highlight": "Malmo's depleted backline faces Mads Hansen in Allsvenskan finale.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494351,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the primary 1:2 away win against Malmo's makeshift center-back pairing alongside the 1:1 draw branch, since Brommapojkarna's 71.7% big-chance waste makes a solo away win too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.86 combined lambda, Malmo's 1.51 xGA with three missing defenders, and high venue Over 2.5 frequencies for both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Malmo's 21.4% home clean-sheet rate and Brommapojkarna's 7.7% away clean-sheet rate point toward both attacks scoring at least once."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Brommapojkarna exploiting Malmo's missing center-backs on transitions, while 1:1 captures the high-density stalemate if away finishing falters."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals leads once Malmo's defensive absences nudge the 2.86 lambda upward, with 2 goals covering the secondary 1:1 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "High half-time draw rates and Brommapojkarna's 31.8% first-half away goal share point to a level interval before second-half separation or a 1:1 deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:55:42 UTC"
+}
