@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601632,
+    "matchup": "Sudtirol vs Mantova",
+    "home_team": "Sudtirol",
+    "away_team": "Mantova",
+    "league": "Serie B",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-sudtirol-vs-mantova/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sudtirol vs Mantova: Expected Goals (xG), Trimboli's Ban & Match Analysis",
+    "meta": {
+      "matchId": "1601632",
+      "league": "Serie B",
+      "matchup": "Sudtirol vs Mantova",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and venue splits favor unbeaten home side Sudtirol to avoid defeat against Trimboli-less Mantova in a tight, two-way scoring battle.",
+    "possibilityAssessment": [
+      "Sudtirol Home Win / Draw led by 67.38% combined model probability and Stadio Druso control (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals anchored by 50.3% model probability, 25.4% two-goal peak, and Sudtirol's 7-for-7 home Under 2.5 record (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes backed by 54.6% model probability, Mantova's 6-for-6 away scoring streak, and 1.60 xGA allowed (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601632",
+      "league": "Serie B",
+      "homeTeam": "Sudtirol",
+      "awayTeam": "Mantova",
+      "match_time": "14:00",
+      "match_highlight": "Unbeaten Stadio Druso host Sudtirol test Trimboli-less Mantova's porous defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601632,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Sudtirol's leading 39.86% home-win model script and the 13.0% modal 1:1 draw, as home draw frequency and trimmed defensive depth make a single outcome riskier."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by the 50.3% Under 2.5 model edge, 25.4% two-goal density peak, and Sudtirol's 100.0% home Under 2.5 record across seven matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 54.6% BTTS model probability, Mantova scoring in all six away matches, and Mantova conceding 1.60 xGA per game without Trimboli."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "Centers on the 13.0% modal 1:1 stalemate while capturing a 2:1 late home breakthrough via Sudtirol's set-piece edge."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Targets the two highest-probability Poisson goal totals (25.4% for 2 goals and 21.9% for 3 goals) around the 2.66 lambda total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Sudtirol's 33.3% first-half goal share and 66.7% home draw-then-win conversion alongside a tight 1:1 stalemate branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:07:54 UTC"
+}
