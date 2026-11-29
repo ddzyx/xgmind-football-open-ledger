@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492473,
+    "matchup": "Corinthians vs Gremio",
+    "home_team": "Corinthians",
+    "away_team": "Gremio",
+    "league": "Serie A",
+    "kickoff_utc": "2026-11-29 21:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-corinthians-vs-gremio/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Corinthians vs Gremio Prediction & Match Analysis: Can Seedorf Unlock Gremio's Block? — xG Preview",
+    "meta": {
+      "matchId": "1492473",
+      "league": "Serie A",
+      "matchup": "Corinthians vs Gremio",
+      "matchTime": "2026-11-29 21:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Corinthians hold the structural edge at Neo Quimica Arena in a tight Home Win / Draw, Under 2.5, and BTTS: No profile led by a 1:0 projection.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw backed by Corinthians' 1.15 xGA home floor and Noriega's suspension while covering Draw variance (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Under 2.5 and 1:0 / 1:1 containment anchored by a 2.40 combined lambda and 58.8% home Under rate (Confidence: Moderate, Value: High)",
+      "Contingency Angle: BTTS: No driven by Corinthians' 41.2% home clean-sheet rate against Gremio's 37.5% away blanking rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492473",
+      "league": "Serie A",
+      "homeTeam": "Corinthians",
+      "awayTeam": "Gremio",
+      "match_time": "21:30",
+      "match_highlight": "Corinthians' 1.15 xGA defense faces Gremio without suspended pivot Erick Noriega.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492473,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the 1:0 home squeeze against Gremio's 1.65 xGA defense and Noriega's ban alongside the 1:1 draw script because Corinthians' 69.5% big-chance waste and 35.3% home win rate make a single home call too exposed."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.40 combined lambda (57.0% Under probability), 58.8% home Under rate for Corinthians, and Gremio's 37.5% road failed-to-score frequency."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Corinthians' 41.2% home clean-sheet rate and 1.15 xGA baseline restrict a Gremio attack posting 0.87 away lambda and 38.6 FW-OTI."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 (13.3% model density) reflects Corinthians' home defensive control capped by finishing waste against Weverton, while 1:1 (12.7%) covers Gremio's 41.3% set-piece equalizer path."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (26.7%) and 1 goal (20.6%) anchor the Under 2.5 distribution around tight relegation-battle margins."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams draw heavily at half-time (47.1% home / 56.2% away), with Gremio losing 5 of 9 away half-time draws after the interval while Draw-Draw covers persistent home finishing frustration."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 09:38:10 UTC"
+}
