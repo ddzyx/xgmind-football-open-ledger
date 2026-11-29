@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570471,
+    "matchup": "Real Sociedad vs Sevilla",
+    "home_team": "Real Sociedad",
+    "away_team": "Sevilla",
+    "league": "La Liga",
+    "kickoff_utc": "2026-11-29 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-real-sociedad-vs-sevilla/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Real Sociedad vs Sevilla Prediction & Match Analysis: Fatigue vs Home xG Edge — Scoreline Preview",
+    "meta": {
+      "matchId": "1570471",
+      "league": "La Liga",
+      "matchup": "Real Sociedad vs Sevilla",
+      "matchTime": "2026-11-29 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Side with Real Sociedad Win or Draw (Home Win / Draw) anchored by Over 2.5 Goals and BTTS: Yes in a competitive Anoeta contest.",
+    "possibilityAssessment": [
+      "Real Sociedad Win or Draw (Home Win / Draw) led by Home Win via superior 1.62 xG creation (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by a 3.04 combined lambda and 15.4% home clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Sevilla Second-Half Transition Threat exploiting Real Sociedad's 72-hour post-European fatigue (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570471",
+      "league": "La Liga",
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "Sevilla",
+      "match_time": "20:00",
+      "match_highlight": "La Real's Anoeta xG edge meets 72-hour UEL fatigue and Sevilla's road scoring.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570471,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Real Sociedad's dominant 2:1 home creation script and the 1:1 draw risk from post-European fatigue, as a single home call underweights La Real's 1.77 xGA allowance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.04 combined lambda, 58.6% Dixon-Coles Over 2.5 probability, and Real Sociedad's 76.9% seasonal Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 60.9% model probability, Real Sociedad's 15.4% clean-sheet rate, and Sevilla scoring in all six away league matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Real Sociedad's four one-goal Anoeta wins against a Carmona-less defense, while 1:1 captures the top 11.4% Poisson cell if fatigue blunts finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals centers directly on the 3.04 lambda total and 2:1 primary script, with two goals covering the high-density 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Real Sociedad have drawn 66.7% of home first halves and Sevilla score 70% of away goals late, pointing to a level halftime before either a home breakthrough or 1:1 deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 08:14:28 UTC"
+}
