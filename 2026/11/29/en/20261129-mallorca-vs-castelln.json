@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570044,
+    "matchup": "Mallorca vs Castellón",
+    "home_team": "Mallorca",
+    "away_team": "Castellón",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-11-29 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261129-mallorca-vs-castellón/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Mallorca vs Castellón Tactical Breakdown & Preview: Set-Piece Edge vs High-Press xG",
+    "meta": {
+      "matchId": "1570044",
+      "league": "Segunda División",
+      "matchup": "Mallorca vs Castellón",
+      "matchTime": "2026-11-29 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Projecting Home Win / Draw in a tight tactical contest anchored by Under 2.5 goals, with 1:1 as the primary convergence scoreline and 1:0 as the secondary home-breakthrough branch.",
+    "possibilityAssessment": [
+      "Home Win / Draw driven by 65.47% blended model mass and 1:1 / 1:0 scoreline alignment (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals backed by 2.34 combined lambda and 58.5% Poisson probability across two low-conceding defenses (Confidence: Moderate, Value: Moderate)",
+      "Mallorca 1:0 clean-sheet hedge powered by returning defenders and dead-ball superiority without Brignani (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570044",
+      "league": "Segunda División",
+      "homeTeam": "Mallorca",
+      "awayTeam": "Castellón",
+      "match_time": "15:15",
+      "match_highlight": "Mallorca's Son Moix set-piece threat tests Castellón's elite road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570044,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the primary 1:1 stalemate and the 1:0 home-win branch rather than picking a single winner because Castellón's 1.86 xG away threat matches Mallorca's 5-1-1 Son Moix resilience."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.34 combined lambda, 58.5% model Under 2.5 density, and both clubs' high league clean-sheet rates (50.0% vs 64.3%)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Venue scoring floors (6/7 home for Mallorca, 7/8 away for Castellón) alongside Brignani's absence and Suero's return align with a 1:1 exchange."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.8%, while 1:0 (10.0%) reflects Mallorca's second-half set-piece edge if returning defenders shut out the visitors."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.0%) and one goal (21.2%) lead the Poisson total-goals distribution beneath the 2.5 ceiling."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Mallorca's low first-half goal share (26.7% at home) points to a level interval before either a 1:1 finish or a second-half 1:0 home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:45:07 UTC"
+}
