@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494819,
+    "matchup": "Viking vs Valerenga",
+    "home_team": "Viking",
+    "away_team": "Valerenga",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-11-29 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261129-viking-vs-valerenga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Viking vs Valerenga Prediction & Match Analysis: Can Home xG Overcome UCL Fatigue? — Scoreline Preview",
+    "meta": {
+      "matchId": "1494819",
+      "league": "Eliteserien",
+      "matchup": "Viking vs Valerenga",
+      "matchTime": "2026-11-29 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Viking are projected to claim a regulation-time Home Win in an open contest exceeding 2.5 total goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Home Win driven by Viking's 13-0-0 home record and 218-point ClubElo advantage (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes backed by 4.13 combined lambda and Viking's 100% home Over 2.5 rate (Confidence: High, Value: Moderate)",
+      "Narrow 2:1 Home Margin contingency if midweek Champions League exertion slows Viking's second half (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494819",
+      "league": "Eliteserien",
+      "homeTeam": "Viking",
+      "awayTeam": "Valerenga",
+      "match_time": "18:15",
+      "match_highlight": "Viking's unbeaten home attack tests depleted Valerenga defense after UCL turnaround.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494819,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Viking's 13-0-0 SR-Bank Arena record and 2.34 xG/match output point toward a 3:1 or 2:1 home victory over Valerenga's 1.95 xGA defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 4.13 combined lambda, 78.0% model Over 2.5 rate, and Viking's 13-of-13 home Over 2.5 record support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Viking have scored in 100% of home league matches while keeping clean sheets in just 23.1% at home, aligning with Valerenga's 1.82 xG/match."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "2:1"
+        ],
+        "comment": "3:1 matches Viking's 61.5% home multi-goal win rate and 2.96 home lambda, while 2:1 reflects the tightest post-UCL fatigue compression."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "The Poisson total-goals distribution peaks at 4 goals (19.5%) and 3 goals (18.9%), matching a high-tempo home victory."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Viking led at half-time in 10 of 13 home league games (all Win-Win), with Draw-Win covering early resistance from a fresher Valerenga."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 06:41:12 UTC"
+}
