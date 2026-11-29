@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557481,
+    "matchup": "Fulham vs Bournemouth",
+    "home_team": "Fulham",
+    "away_team": "Bournemouth",
+    "league": "Premier League",
+    "kickoff_utc": "2026-11-29 14:05:00",
+    "source_url": "https://xgmind.com/matches/20261129-fulham-vs-bournemouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fulham vs Bournemouth Tactical Breakdown & Match Analysis: Bobb Absence Meets High Press",
+    "meta": {
+      "matchId": "1557481",
+      "league": "Premier League",
+      "matchup": "Fulham vs Bournemouth",
+      "matchTime": "2026-11-29 14:05 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bournemouth's rested attack and superior 1.90 xG process against a reshuffled Fulham midfield position Draw / Away Win as the balanced full-time direction in an open contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 Trajectory: Draw / Away Win led by Bournemouth's 38.45% model win probability and +91 ClubElo margin (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & BTTS Axis: Over 2.5 Goals paired with BTTS Yes backed by 2.79 combined lambda and 100% away Over 2.5 rate for Bournemouth (Confidence: Moderate, Value: High)",
+      "Secondary Stalemate Branch: 1:1 Draw covering Fulham's 100% home scoring record and Bournemouth's 50% away half-time lead drop-rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557481",
+      "league": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Bournemouth",
+      "match_time": "14:05",
+      "match_highlight": "Bournemouth's rested high press tests depleted Fulham creativity at Craven Cottage.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557481,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the primary 1:2 Bournemouth win built on superior xG and Fulham absences and the 1:1 draw script driven by Bournemouth's 68-hour turnaround, whereas a single call would leave either the turnaround risk or class gap exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.79 lambda total, 52.8% model Over 2.5 probability, and Bournemouth's 5-for-5 Over 2.5 away Premier League record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 57.2% model BTTS probability, Fulham scoring in all 5 home league games, and Bournemouth conceding in 4 of 5 away league fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Bournemouth's attacking superiority against an Andersen-less defense, while 1:1 reflects Fulham's consecutive home/away draws and the modal Poisson scoreline."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Centers on the 3-goal primary branch matching 1:2 and Over 2.5, with 2 goals covering the tight 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Bournemouth's 80.0% away half-time lead rate translating into victory, while Draw-Draw covers Fulham holding firm through a level break to earn a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:21:36 UTC"
+}
