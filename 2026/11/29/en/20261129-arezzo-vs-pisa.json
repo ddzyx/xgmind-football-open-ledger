@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601623,
+    "matchup": "Arezzo vs Pisa",
+    "home_team": "Arezzo",
+    "away_team": "Pisa",
+    "league": "Serie B",
+    "kickoff_utc": "2026-11-29 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-arezzo-vs-pisa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arezzo vs Pisa Tactical Breakdown & Preview: Can Caserta's New Setup Slow Pisa's xG Edge?",
+    "meta": {
+      "matchId": "1601623",
+      "league": "Serie B",
+      "matchup": "Arezzo vs Pisa",
+      "matchTime": "2026-11-29 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Pisa hold a clear underlying xG, set-piece, and squad-depth advantage against winless-at-home Arezzo, making Draw / Away Win (led by Pisa Away Win) the most balanced probabilistic call.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Pisa lead via a 1.80 vs 1.00 xG gap and 49.0% set-piece scoring share, while Draw covers Pisa's 38.5% draw rate and Arezzo's 50.0% home draw record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS Yes: A 2.83 combined lambda, 61.5% Over 2.5 season frequency for both clubs, and Bozhinov's defensive absence point toward a 1:2 or 1:1 exchange (Confidence: Moderate, Value: Moderate)",
+      "1:1 Tactical Stalemate: Should Fabio Caserta's debut tighten Arezzo's first-half structure and Pisa miss early chances, a second-half equalizer protects the Draw branch (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601623",
+      "league": "Serie B",
+      "homeTeam": "Arezzo",
+      "awayTeam": "Pisa",
+      "match_time": "18:30",
+      "match_highlight": "Pisa's 49% set-piece threat meets Caserta's debuting Arezzo defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601623,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading Pisa win (1.80 xG, 49% set-piece share) and a 1:1 draw, as Pisa's 38.5% draw rate and Caserta's debut make a single away call weaker."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.83 combined lambda (53.8% Over 2.5 model probability) and 61.5% Over 2.5 season rates for both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Pisa score in 84.6% of matches while holding a 23.1% overall clean-sheet rate without injured defender Rosen Bozhinov (55.0% BTTS model support)."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Pisa's superior xG and set-piece edge against Arezzo's 1.85 GA/game, while 1:1 captures the highest single-scoreline Poisson density (11.7%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the 1:2 primary script and 53.8% Over 2.5 profile, while 2 goals covers the 24.2% modal Poisson peak and 1:1 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Pisa's 50% away half-time lead conversion into wins, while Draw-Draw covers Arezzo's 66.7% home HT-draw-to-FT-draw pattern."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 06:48:44 UTC"
+}
