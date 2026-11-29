@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494350,
+    "matchup": "Kalmar FF vs AIK Stockholm",
+    "home_team": "Kalmar FF",
+    "away_team": "AIK Stockholm",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-kalmar-ff-vs-aik-stockholm/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kalmar FF vs AIK Stockholm Prediction & Preview: Can Home xG Exploit AIK's 1.84 xGA? — Scoreline Model",
+    "meta": {
+      "matchId": "1494350",
+      "league": "Allsvenskan",
+      "matchup": "Kalmar FF vs AIK Stockholm",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kalmar FF are positioned to avoid defeat against AIK Stockholm in Round 30 behind strong home underlying chance creation and the visitors' defensive fragility.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Kalmar's 1.67 vs 1.29 expected-goal edge and 57.1% home unbeaten rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes backed by 2.96 combined expected goals and AIK's 84.6% away BTTS rate (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency reflecting Kalmar's 72.4% big-chance waste and single-point survival sufficiency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494350",
+      "league": "Allsvenskan",
+      "homeTeam": "Kalmar FF",
+      "awayTeam": "AIK Stockholm",
+      "match_time": "14:00",
+      "match_highlight": "Survival-hungry Kalmar face AIK's porous 1.84 xGA defense at home.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494350,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Kalmar's leading 2:1 home-win script and the 1:1 draw branch, as AIK's 1.84 xGA and defensive absences offset Kalmar's 72.4% big-chance waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.96 combined expected goals, 56.8% cumulative Over 2.5 model probability, and AIK's 76.9% away Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides post identical 17.9% clean-sheet rates while AIK concede in 84.6% of away matches and score in 84.6% of road trips."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Kalmar's 1.67 home lambda overcoming AIK's depleted defense while conceding on transition, with 1:1 capturing finishing waste and survival game management."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (23.3%) and three goals (22.4%) dominate the Poisson integer distribution, corresponding directly to the 1:1 and 2:1 game scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "AIK draw 69.2% of away first halves and score 60.0% of goals after the break, pointing to a level interval before Kalmar either push through or settle for a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:52:00 UTC"
+}
