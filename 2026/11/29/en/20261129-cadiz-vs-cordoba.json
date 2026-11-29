@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570038,
+    "matchup": "Cadiz vs Cordoba",
+    "home_team": "Cadiz",
+    "away_team": "Cordoba",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-11-29 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-cadiz-vs-cordoba/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Cadiz vs Cordoba: Expected Goals, Carracedo Suspension & Match Intelligence",
+    "meta": {
+      "matchId": "1570038",
+      "league": "Segunda División",
+      "matchup": "Cadiz vs Cordoba",
+      "matchTime": "2026-11-29 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cadiz are projected to avoid defeat in an open encounter where both sides clear the scoring threshold.",
+    "possibilityAssessment": [
+      "Home Win / Draw priority leans on a 2:1 Cadiz breakthrough against Cordoba's 1.85 xGA/match defense (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes driven by a 3.27 combined lambda and Cordoba's 87.5% away BTTS and Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Second-half Cadiz surge counter-script covers late goals if Cordoba score early before fading (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570038",
+      "league": "Segunda División",
+      "homeTeam": "Cadiz",
+      "awayTeam": "Cordoba",
+      "match_time": "17:30",
+      "match_highlight": "Suspended Carracedo tests Cordoba's leaky away defense at Nuevo Mirandilla.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570038,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Cadiz home victory and a 1:1 stalemate, as Cordoba's 1.82 xG attack makes a pure home shutout risky while their 12.5% away clean-sheet rate undermines an away win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.27 combined lambda, 63.5% Over 2.5 model probability, and Cordoba's 87.5% away Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cordoba have scored in all eight away league matches (1.82 xG/g) while keeping only one road clean sheet against Cadiz's 1.87 home lambda."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on the two leading Dixon-Coles outcomes, prioritizing 2:1 for Cadiz's returning defenders and Carracedo's suspension with 1:1 covering finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two Poisson goal-count probabilities (22.1% for 3 goals, 20.8% for 2 goals) around a 3.27 match lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams draw half of their venue matches at the interval before Cadiz's 80% second-half goal share pushes for a win or 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 05:45:16 UTC"
+}
