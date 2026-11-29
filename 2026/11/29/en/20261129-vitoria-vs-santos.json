@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492479,
+    "matchup": "Vitoria vs Santos",
+    "home_team": "Vitoria",
+    "away_team": "Santos",
+    "league": "Serie A",
+    "kickoff_utc": "2026-11-29 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-vitoria-vs-santos/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Vitoria vs Santos Prediction & Match Analysis: Barradao Fortress vs Santos xG — Scoreline Preview",
+    "meta": {
+      "matchId": "1492479",
+      "league": "Serie A",
+      "matchup": "Vitoria vs Santos",
+      "matchTime": "2026-11-29 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Vitória's 64.7% Barradão home win rate and 2:1 scoring edge anchor a Home Win / Draw projection in an open contest expected to clear Over 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Primary 1X2 Call: Home Win / Draw — backed by Vitória's 11-win home sample and 2:1 primary convergence (Confidence: Moderate, Value: High)",
+      "Scoring & BTTS Angle: Over 2.5 Goals and BTTS Yes — Santos' 76.5% away Over 2.5 and BTTS profile meets compromised goalkeeping and holding-midfield absences (Confidence: Moderate, Value: Moderate)",
+      "Stalemate Contingency: 1:1 Draw (Draw-Draw) — accounts for the 12.9% modal Poisson scoreline if Santos' 52.9% away half-time draw rate holds through 45 minutes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492479",
+      "league": "Serie A",
+      "homeTeam": "Vitoria",
+      "awayTeam": "Santos",
+      "match_time": "19:00",
+      "match_highlight": "Barradão home fortress meets Brazão-less Santos and Martínez-less Vitória midfield.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492479,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Vitória's 2:1 Barradão edge and the 1:1 draw branch because Santos' 94.1% away scoring floor prevents discounting a stalemate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.69 combined lambda, Santos' 76.5% away Over 2.5 rate, and defensive absences on both teams."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear scoring thresholds with Gabriel Brazão out for Santos and Emmanuel Martínez suspended for Vitória."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Vitória's home attacking punch against backup goalkeeper Diógenes, with 1:1 covering the modal Poisson draw."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals captures the 2:1 open-game baseline, while 2 goals covers the 25.2% raw Poisson mode in a 1:1 draw."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win matches Vitória's 52.9% home half-time lead rate, while Draw-Draw covers Santos' 52.9% away half-time draw tendency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 07:12:29 UTC"
+}
