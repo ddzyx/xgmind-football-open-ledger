@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494347,
+    "matchup": "IF Elfsborg vs Gais",
+    "home_team": "IF Elfsborg",
+    "away_team": "Gais",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-if-elfsborg-vs-gais/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "IF Elfsborg vs GAIS Prediction & Match Analysis: Can Wikström-Less Hosts Contain High-Press Surge?",
+    "meta": {
+      "matchId": "1494347",
+      "league": "Allsvenskan",
+      "matchup": "IF Elfsborg vs Gais",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Statistical modeling favors IF Elfsborg to win or draw (Home Win / Draw, 71.36% combined probability) in a tight, second-half-decided Allsvenskan finale.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw (71.36% combined Dixon-Coles and ClubElo probability, led by 44.23% Home Win) (Confidence: Moderate, Value: Moderate)",
+      "Secondary Total Goals Thesis: Under 2.5 and 2 Goals (50.3% Under 2.5 edge; 25.4% modal 2-goal probability) (Confidence: Moderate, Value: Moderate)",
+      "Contingency BTTS Thesis: BTTS Yes (53.6% model probability, backed by 78.3% Home and 67.7% Away scoring expectations) (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494347",
+      "league": "Allsvenskan",
+      "homeTeam": "IF Elfsborg",
+      "awayTeam": "Gais",
+      "match_time": "14:00",
+      "match_highlight": "Borås home resilience meets GAIS's five-match pressing surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494347,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 44.23% Home Win (2:1) and the modal 1:1 Draw (12.7%), as Elfsborg's 8W-3D-2L home record resists GAIS's pressing form."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both clubs waste over 61% of big chances and play cautious first halves, keeping the 2.66 total lambda tilted narrowly toward Under 2.5 (50.3%)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model projects 78.3% Home and 67.7% Away scoring chances (53.6% BTTS Yes), aligning with both sides' defensive absences and recent concession trends."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 (12.7%) captures two balanced 1.52 vs 1.54 xG attacks cancelling out, while 2:1 (9.3%) reflects Elfsborg's second-half home edge."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "The total-goal distribution peaks cleanly at 2 goals (25.4%) followed by 3 goals (21.9%) on a 2.66 combined expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Elfsborg draw 69.2% of home first halves and GAIS draw 57.1% away before over 72% of goals arrive after the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:42:01 UTC"
+}
