@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494349,
+    "matchup": "Halmstad vs Mjallby AIF",
+    "home_team": "Halmstad",
+    "away_team": "Mjallby AIF",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-halmstad-vs-mjallby-aif/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Halmstad vs Mjallby AIF Prediction & Match Analysis: Survival Urgency vs Fatigue — xG Preview",
+    "meta": {
+      "matchId": "1494349",
+      "league": "Allsvenskan",
+      "matchup": "Halmstad vs Mjallby AIF",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads the tactical projection as Mjallby AIF's set-piece efficiency and superior expected-goal balance counter Halmstad's home urgency, with a 1:2 away win or 1:1 draw representing the primary outcomes.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Mjallby's 40.5% blended win probability and 69.2% away unbeaten rate against a 2.10 xGA host (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 and BTTS: Yes supported by a 2.76 combined lambda and 15.4% venue clean-sheet rates for both teams (Confidence: Moderate, Value: High)",
+      "1:1 Draw-Draw contingency covering Mjallby's 70-hour post-European recovery and Halmstad's 75.0% big-chance waste rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494349",
+      "league": "Allsvenskan",
+      "homeTeam": "Halmstad",
+      "awayTeam": "Mjallby AIF",
+      "match_time": "14:00",
+      "match_highlight": "Mjallby's 30.3% set-piece threat tests leaky Halmstad after 70-hour European turnaround.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494349,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Mjallby AIF's 1:2 structural edge via superior xG and set pieces while retaining the 1:1 draw script given their 70-hour post-UECL turnaround and six away league draws."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.76 combined lambda, 52.1% baseline Over 2.5 probability, and Halmstad's 2.10 xGA per match against urgent final-round game states."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aligned with a 56.6% baseline BTTS rate as Halmstad (15.4% home clean sheets) and Mjallby (15.4% away clean sheets, 61.5% away BTTS) both struggle to shut out opponents."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Mjallby's dead-ball and quality edge over Halmstad's leaky defense, while 1:1 covers the rested host holding a fatigued visitor."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 Goals aligns with the primary 1:2 Over 2.5 script and Halmstad's late-game push, while 2 Goals reflects the modal 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw around half of their venue first halves (53.8% home, 46.2% away) before second-half fatigue and set pieces decide between 1:2 (Draw-Loss) and 1:1 (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:48:35 UTC"
+}
