@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557480,
+    "matchup": "Everton vs Liverpool",
+    "home_team": "Everton",
+    "away_team": "Liverpool",
+    "league": "Premier League",
+    "kickoff_utc": "2026-11-29 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-everton-vs-liverpool/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Everton vs Liverpool Prediction & Match Analysis: Can Moyes Survive Without Tarkowski? — xG Preview",
+    "meta": {
+      "matchId": "1557480",
+      "league": "Premier League",
+      "matchup": "Everton vs Liverpool",
+      "matchTime": "2026-11-29 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Liverpool's unbeaten away league record and midfield playmaking edge position them to avoid defeat at Hill Dickinson Stadium, with a 1:2 away win leading and a 1:1 draw formally retained.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Liverpool's 1.83 xG/g attack faces a Tarkowski-less Everton backline while Everton's 80% home unbeaten record keeps 1:1 draw protection live (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals (1:2 / 3 Goals): Combined 2.73 expected goals and Liverpool's 100% away scoring rate support a three-goal contest (Confidence: Moderate, Value: Moderate)",
+      "1:1 Stalemate & HT/FT Win-Draw Reversal: Everton's 48-hour rest edge and 33.1% set-piece share threaten an early lead before Liverpool's strong 2H recovery rate forces a draw (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557480",
+      "league": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Liverpool",
+      "match_time": "12:00",
+      "match_highlight": "Suspended Tarkowski leaves Everton vulnerable against Wirtz, Szoboszlai, and Isak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557480,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains Liverpool's 1:2 winning edge alongside the 1:1 draw branch because a 0.11 lambda gap, 88-hour UCL recovery, and Everton's 80% home unbeaten record make a single away call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 2.73 combined expected goals, Liverpool's 60% away Over 2.5 rate, and Tarkowski's defensive suspension."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Liverpool have scored in 100% of away league games while conceding in 60%, matching Everton's 73.0% home scoring probability and 33.1% set-piece share."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Liverpool's midfield superiority breaking through after half-time, while 1:1 captures the top Poisson density outcome if fatigue slows the visitors."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns directly with the 1:2 primary script and 1:1 secondary branch across the 2.73 expected-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Everton have not trailed at half-time in five home league matches while Liverpool score 70% of away goals after the break, steering second-half outcomes toward Draw-Loss or Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 00:08:03 UTC"
+}
