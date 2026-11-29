@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494817,
+    "matchup": "Sandefjord vs Tromso",
+    "home_team": "Sandefjord",
+    "away_team": "Tromso",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-11-29 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-sandefjord-vs-tromso/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sandefjord vs Tromso: Expected Goals (xG), Injury Gaps & Match Intelligence",
+    "meta": {
+      "matchId": "1494817",
+      "league": "Eliteserien",
+      "matchup": "Sandefjord vs Tromso",
+      "matchTime": "2026-11-29 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Tromso are projected to avoid defeat in a high-probability both-teams-to-score matchup tilted toward a 1:2 away victory with 1:1 covered.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures Tromso's 1.67 xG creation against Sandefjord's 1.91 xGA defense while covering the hosts' 46.2% home draw frequency (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes reflect a 3.00 combined lambda total and defensive absences across both backlines (Confidence: Moderate, Value: High)",
+      "1:1 draw contingency accounts for Tromso's missing midfielder Tobias Nyhammer and Sandefjord's nine Under 2.5 outcomes in 13 home fixtures (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494817",
+      "league": "Eliteserien",
+      "homeTeam": "Sandefjord",
+      "awayTeam": "Tromso",
+      "match_time": "16:00",
+      "match_highlight": "Sandefjord's depleted 1.91 xGA defense faces Tromso's leaky away backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494817,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Tromso win backed by +0.70 xG differential edge alongside a 1:1 draw given Sandefjord's six home draws and Tromso's two away clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.00 combined lambda total and 57.7% Over 2.5 baseline align with defensive absences on both sides and Sandefjord's 21-goal three-game league burst."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 60.8% BTTS baseline as Tromso carry a 16.7% away clean-sheet rate and Sandefjord concede 1.91 xGA per match without Lambrix and Koswal."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Tromso's superior finishing against injured home defenders, while 1:1 covers the top raw Poisson outcome if Nyhammer's absence slows play."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals fits the 3.00 lambda total and second-half scoring surge, with two goals capturing the tight 1:1 equilibrium branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Low first-half goal shares point to a level break before Tromso's second-half efficiency decides it or both sides settle for a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 04:16:43 UTC"
+}
