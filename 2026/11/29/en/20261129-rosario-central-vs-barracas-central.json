@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651631,
+    "matchup": "Rosario Central vs Barracas Central",
+    "home_team": "Rosario Central",
+    "away_team": "Barracas Central",
+    "league": "Liga Profesional Argentina",
+    "kickoff_utc": "2026-11-29 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-rosario-central-vs-barracas-central/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rosario Central vs Barracas Central Prediction & Match Analysis: Cracking 0.69 xGA Block — xG Preview",
+    "meta": {
+      "matchId": "1651631",
+      "league": "Liga Profesional Argentina",
+      "matchup": "Rosario Central vs Barracas Central",
+      "matchTime": "2026-11-29 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rosario Central holds the tactical and ClubElo edge at home, yet Barracas Central's 0.69 xGA containment makes Home Win / Draw paired with Under 2.5 and BTTS: No the most coherent regulation-time projection.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Rosario Central's 10W-4D-2L home record and Barracas Central's 14-of-16 away unbeaten containment (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No supported by 1.5 total lambda, sub-0.70 xGA profiles on both sides, and Barracas's 31.2% away failed-to-score rate (Confidence: High, Value: Moderate)",
+      "Second-half breakthrough or goalless stalemate via Draw-Win / Draw-Draw tempo profiles under strict officiating (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651631",
+      "league": "Liga Profesional Argentina",
+      "homeTeam": "Rosario Central",
+      "awayTeam": "Barracas Central",
+      "match_time": "20:00",
+      "match_highlight": "Di Maria's 57% possession attack tests Barracas's 0.69 xGA road wall.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651631,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Rosario Central leads via 1:0 home control behind Di Maria and Campaz, while Barracas Central's 14-of-16 away unbeaten low block preserves a realistic 0:0 draw script that makes a single Home Win insufficient coverage."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 1.5 total lambda, sub-0.70 xGA defenses for both clubs, and Barracas Central's 75.0% away Under 2.5 rate strongly compress scoring expectation below three goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Barracas Central averages just 0.87 xG per game with a 31.2% away failed-to-score rate against Rosario Central's 0.68 xGA home defense and 54.9% clean-sheet projection."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "0:0"
+        ],
+        "comment": "Both scorelines capture the tight 1.5 lambda distribution, balancing Rosario Central's home winning edge against Barracas Central's goalless road containment."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "One-goal (32.3%) and two-goal (25.7%) outcomes dominate the quantitative goal-count curve in a low-chance quarter-final matchup."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams score over half their goals after half-time, making a level interval followed by either a late Rosario breakthrough or a full-time stalemate the primary paths."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 08:22:02 UTC"
+}
