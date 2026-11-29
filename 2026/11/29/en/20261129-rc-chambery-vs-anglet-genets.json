@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650289,
+    "matchup": "RC Chambery vs Anglet Genets",
+    "home_team": "RC Chambery",
+    "away_team": "Anglet Genets",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-rc-chambery-vs-anglet-genets/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "RC Chambery vs Anglet Genets Prediction & Match Analysis: Can R2 Hosts Halt N2 Form? — Scoreline Preview",
+    "meta": {
+      "matchId": "1650289",
+      "league": "Coupe de France",
+      "matchup": "RC Chambery vs Anglet Genets",
+      "matchTime": "2026-11-29 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Anglet Genets are projected to win in regulation time at Stade Pierre-Brossolette as their fourth-tier attacking depth wears down RC Chambery's Régional 2 defense in a multi-goal cup tie.",
+    "possibilityAssessment": [
+      "Away Win — Anglet Genets leverage second-place National 2 quality and an 11-match unbeaten run against a leaky host defense (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals — Both sides' November cup and league fixtures consistently exceeded two goals with open second-half transitions (Confidence: Moderate, Value: High)",
+      "BTTS Yes — Anglet conceded in three straight November matches while Chambéry scored six across their sixth and seventh cup ties (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:3",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650289",
+      "league": "Coupe de France",
+      "homeTeam": "RC Chambery",
+      "awayTeam": "Anglet Genets",
+      "match_time": "12:30",
+      "match_highlight": "Can R2 host Chambery withstand unbeaten National 2 contender Anglet Genets?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1650289,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Supported by a 1:3 primary projection, Anglet Genets' National 2 quality and unbeaten momentum outweigh RC Chambery's home cup spirit."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Anglet scored 2+ goals in every November fixture while Chambéry conceded 2+ goals in three of their last four league and cup matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Anglet failed to keep a clean sheet in any November outing, giving home counters a realistic path to one goal despite conceding 2–3."
+      },
+      "score": {
+        "selection": [
+          "1:3",
+          "1:2"
+        ],
+        "comment": "Both scorelines mirror Anglet's November away 3:1 and home 2:1 wins, capturing fourth-tier finishing superiority alongside one home transition strike."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Expected goal output clusters around three to four goals once Anglet's pressure opens Chambéry's compact block after half-time."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Chambéry's low-block discipline can keep the interval level before fourth-tier fitness decides it, with an early away breakthrough as the alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 00:56:04 UTC"
+}
