@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494346,
+    "matchup": "Djurgardens IF vs BK Hacken",
+    "home_team": "Djurgardens IF",
+    "away_team": "BK Hacken",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-djurgardens-if-vs-bk-hacken/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Djurgardens IF vs BK Hacken Prediction & Match Analysis: Can Interim Hosts Hold 3rd? — Scoreline Preview",
+    "meta": {
+      "matchId": "1494346",
+      "league": "Allsvenskan",
+      "matchup": "Djurgardens IF vs BK Hacken",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Djurgardens IF's 3Arena attacking volume, set-piece edge, and returning defender Jacob Une-Larsson favor a Home Win, with the Draw formally covered given interim coaching uncertainty and BK Hacken's road resilience.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Djurgardens IF lead on home scoring consistency (11 of 12 fixtures), +51 ClubElo edge, and 47.37% blended win probability, while a 28.0 five-match form score and table incentive make the Draw essential protection (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & 2:1 Home Win — Combined 3.03 expected goals, 9 of 12 home matches clearing 2.5, and BK Hacken's obligation to chase a win support a three-goal contest (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw / Win-Draw Erosion — Djurgardens IF's 25.0% home half-time lead-not-won rate meets BK Hacken's 50.0% season half-time recovery rate if the hosts drop deep late (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494346",
+      "league": "Allsvenskan",
+      "homeTeam": "Djurgardens IF",
+      "awayTeam": "BK Hacken",
+      "match_time": "14:00",
+      "match_highlight": "Final-day 3rd-place decider: Djurgardens needs draw against must-win Hacken.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494346,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 home-victory baseline driven by 3Arena dominance and set pieces, and the 1:1 draw script created by Djurgardens IF's interim coaching dip and BK Hacken's 10-draw resilience, where a single outcome would overlook genuine stalemate risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.03 combined lambda (58.3% Over 2.5 model probability), near-identical 1.88 and 1.89 season xG rates, 9 of 12 Djurgardens IF home games clearing 2.5, and BK Hacken's must-win Round 30 posture."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model projects 60.3% BTTS Yes with 82.4% home and 72.5% away scoring probabilities, reflecting Djurgardens IF scoring in 11 of 12 home games while keeping clean sheets in just 5 of 12 against an in-form BK Hacken attack."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Djurgardens IF's 1.74 vs 1.29 lambda advantage and set-piece edge alongside BK Hacken's transition threat, while 1:1 (11.4% top Poisson density) captures high big-chance waste and late draw protection."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4% baseline) takes the tactical lead over 2 goals (22.7% baseline) due to BK Hacken needing an outright win to overturn a 10-goal deficit, while 2 goals covers the 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Djurgardens IF leads at half-time in 8 of 12 home games (Win-Win primary), while a 25.0% home half-time lead-not-won rate and BK Hacken's 50.0% deficit recovery rate make Win-Draw the key second-half risk fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:31:33 UTC"
+}
