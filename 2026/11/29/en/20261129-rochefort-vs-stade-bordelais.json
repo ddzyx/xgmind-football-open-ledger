@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650291,
+    "matchup": "Rochefort vs Stade Bordelais",
+    "home_team": "Rochefort",
+    "away_team": "Stade Bordelais",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-rochefort-vs-stade-bordelais/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rochefort vs Stade Bordelais Prediction & Match Analysis: Can R2 Underdogs Halt Unbeaten R1 Leaders?",
+    "meta": {
+      "matchId": "1650291",
+      "league": "Coupe de France",
+      "matchup": "Rochefort vs Stade Bordelais",
+      "matchTime": "2026-11-29 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Stade Bordelais's unbeaten Regional 1 pedigree gives them the 90-minute edge at Perigny, with the regulation draw retained as secondary protection.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by six of Rochefort's last seven games clearing three total goals (Confidence: Moderate, Value: High)",
+      "BTTS: Yes supported by both clubs conceding in Round 7 while maintaining active autumn scoring streaks (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650291",
+      "league": "Coupe de France",
+      "homeTeam": "Rochefort",
+      "awayTeam": "Stade Bordelais",
+      "match_time": "12:30",
+      "match_highlight": "Unbeaten R1 leaders Stade Bordelais test R2 cup giant-killers Rochefort.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1650291,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "A 1:2 away win leads on division superiority, while 2:2 covers both clubs' Round 7 90-minute draw habits without overcommitting amid missing lineups."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Six of Rochefort's last seven documented games and three of Stade Bordelais's last four verified outings produced three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rochefort scored in seven straight matches despite conceding 10 goals in five, while Stade Bordelais conceded in both November tests."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Stade Bordelais's R1 edge over a leaky R2 defense, while 2:2 mirrors both sides' recent high-scoring November draws."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Both attacks regularly clear the scoring floor in open matches, centering regulation totals on three or four goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "A tight opening half at Perigny projects Stade Bordelais pulling away after the interval, with a 90-minute stalemate as the main fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 00:59:34 UTC"
+}
