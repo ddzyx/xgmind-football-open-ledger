@@ -1,4 +1,91 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-11-29,Liga Profesional Argentina,Rosario Central,Barracas Central,2-2,1-1,D,1,2.5,OVER,0,0,0,1,0,0,2026-11-29 08:22:02,https://xgmind.com/matches/20261129-rosario-central-vs-barracas-central/
+2026-11-29,Segunda División,Almeria,Sporting Gijon,1-0,1-0,H,1,2.5,UNDER,1,0,0,1,0,1,2026-11-29 08:18:14,https://xgmind.com/matches/20261129-almeria-vs-sporting-gijon/
+2026-11-29,La Liga,Real Sociedad,Sevilla,2-4,0-2,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-29 08:14:28,https://xgmind.com/matches/20261129-real-sociedad-vs-sevilla/
+2026-11-29,Ligue 1,Lyon,Monaco,1-3,1-1,A,0,2.5,OVER,0,0,0,0,0,0,2026-11-29 08:11:34,https://xgmind.com/matches/20261129-lyon-vs-monaco/
+2026-11-29,Serie A,Como,Juventus,3-0,1-0,H,1,2.5,OVER,0,0,0,0,0,1,2026-11-29 08:08:08,https://xgmind.com/matches/20261129-como-vs-juventus/
+2026-11-29,Eredivisie,NEC Nijmegen,Twente,0-1,0-1,A,1,2.5,UNDER,0,0,0,0,0,0,2026-11-29 07:16:36,https://xgmind.com/matches/20261129-nec-nijmegen-vs-twente/
+2026-11-29,Serie A,Vitoria,Santos,2-3,1-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-29 07:12:29,https://xgmind.com/matches/20261129-vitoria-vs-santos/
+2026-11-29,Serie A,Coritiba,Flamengo,2-2,1-1,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-29 07:08:43,https://xgmind.com/matches/20261129-coritiba-vs-flamengo/
+2026-11-29,Serie B,Arezzo,Pisa,1-0,1-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-29 06:48:44,https://xgmind.com/matches/20261129-arezzo-vs-pisa/
+2026-11-29,Bundesliga,Borussia Dortmund,Bayer Leverkusen,1-2,1-0,A,0,2.5,OVER,1,0,1,0,0,1,2026-11-29 06:38:28,https://xgmind.com/matches/20261129-borussia-dortmund-vs-bayer-leverkusen/
+2026-11-29,Jupiler Pro League,Union St. Gilloise,Gent,3-1,1-0,H,1,2.5,OVER,0,0,0,0,0,0,2026-11-29 06:44:58,https://xgmind.com/matches/20261129-union-st-gilloise-vs-gent/
+2026-11-29,Eliteserien,Viking,Valerenga,7-2,4-0,H,1,2.5,OVER,1,0,0,1,0,1,2026-11-29 06:41:12,https://xgmind.com/matches/20261129-viking-vs-valerenga/
+2026-11-29,Primeira Liga,GIL Vicente,Estoril,4-1,1-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-11-29 06:08:43,https://xgmind.com/matches/20261129-gil-vicente-vs-estoril/
+2026-11-29,Segunda División,Cadiz,Cordoba,1-3,1-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-29 05:45:16,https://xgmind.com/matches/20261129-cadiz-vs-cordoba/
+2026-11-29,Jupiler Pro League,Standard Liege,Club Brugge KV,3-1,1-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-11-29 05:41:50,https://xgmind.com/matches/20261129-standard-liege-vs-club-brugge-kv/
+2026-11-29,La Liga,Celta Vigo,Villarreal,1-2,1-1,A,1,2.5,OVER,0,1,1,1,0,1,2026-11-29 05:38:27,https://xgmind.com/matches/20261129-celta-vigo-vs-villarreal/
+2026-11-29,Serie A,AS Roma,Monza,4-0,3-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-29 05:08:20,https://xgmind.com/matches/20261129-as-roma-vs-monza/
+2026-11-29,Bundesliga,1899 Hoffenheim,FC Augsburg,0-4,0-4,A,0,2.5,OVER,1,0,1,0,0,0,2026-11-29 04:49:19,https://xgmind.com/matches/20261129-1899-hoffenheim-vs-fc-augsburg/
+2026-11-29,Premier League,Arsenal,Manchester City,2-2,1-1,D,1,2.5,OVER,1,0,0,1,0,1,2026-11-29 04:41:49,https://xgmind.com/matches/20261129-arsenal-vs-manchester-city/
+2026-11-29,Serie B,Sampdoria,Cremonese,1-2,0-1,A,1,2.5,OVER,0,1,1,0,0,1,2026-11-29 04:53:03,https://xgmind.com/matches/20261129-sampdoria-vs-cremonese/
+2026-11-29,Ligue 1,Toulouse,Rennes,3-2,2-0,H,1,2.5,OVER,1,0,0,0,0,1,2026-11-29 04:38:27,https://xgmind.com/matches/20261129-toulouse-vs-rennes/
+2026-11-29,Eliteserien,Start,Sarpsborg 08 FF,2-1,1-1,H,0,2.5,OVER,1,0,1,0,0,1,2026-11-29 04:20:04,https://xgmind.com/matches/20261129-start-vs-sarpsborg-08-ff/
+2026-11-29,Eliteserien,Sandefjord,Tromso,2-2,1-2,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-29 04:16:43,https://xgmind.com/matches/20261129-sandefjord-vs-tromso/
+2026-11-29,Eliteserien,Brann,Kristiansund BK,2-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-29 04:12:26,https://xgmind.com/matches/20261129-brann-vs-kristiansund-bk/
+2026-11-29,Eredivisie,PEC Zwolle,AZ Alkmaar,1-1,1-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-11-29 04:08:11,https://xgmind.com/matches/20261129-pec-zwolle-vs-az-alkmaar/
+2026-11-29,Segunda División,Mallorca,Castellón,0-0,0-0,D,1,2.5,UNDER,1,0,0,1,0,0,2026-11-29 03:45:07,https://xgmind.com/matches/20261129-mallorca-vs-castellón/
+2026-11-29,La Liga,Deportivo La Coruna,Barcelona,1-5,1-2,A,1,2.5,OVER,1,0,0,1,0,1,2026-11-29 03:37:43,https://xgmind.com/matches/20261129-deportivo-la-coruna-vs-barcelona/
+2026-11-29,Coupe de France,Nantes,Nueillaubiers,3-1,1-0,H,1,2.5,OVER,1,1,1,1,1,0,2026-11-29 03:28:43,https://xgmind.com/matches/20261129-nantes-vs-nueillaubiers/
+2026-11-29,Jupiler Pro League,Antwerp,Anderlecht,0-1,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-11-29 03:25:55,https://xgmind.com/matches/20261129-antwerp-vs-anderlecht/
+2026-11-29,Premiership,Heart Of Midlothian,Celtic,3-1,0-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-11-29 03:22:02,https://xgmind.com/matches/20261129-heart-of-midlothian-vs-celtic/
+2026-11-29,Coupe de France,La Tamponnaise,Angoulême,2-1,2-0,H,0,2.5,OVER,0,0,0,0,0,0,2026-11-29 03:18:48,https://xgmind.com/matches/20261129-la-tamponnaise-vs-angoul-me/
+2026-11-29,Bundesliga,SC Freiburg,RB Leipzig,2-2,2-0,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-29 02:38:03,https://xgmind.com/matches/20261129-sc-freiburg-vs-rb-leipzig/
+2026-11-29,Premier League,Sunderland,Tottenham,0-2,0-1,A,1,2.5,UNDER,1,0,1,0,0,1,2026-11-29 02:24:39,https://xgmind.com/matches/20261129-sunderland-vs-tottenham/
+2026-11-29,Premier League,Fulham,Bournemouth,1-2,1-1,A,1,2.5,OVER,1,1,1,0,0,1,2026-11-29 02:21:36,https://xgmind.com/matches/20261129-fulham-vs-bournemouth/
+2026-11-29,Premier League,Crystal Palace,Hull City,2-3,0-1,A,1,2.5,OVER,1,0,0,0,0,1,2026-11-29 02:18:06,https://xgmind.com/matches/20261129-crystal-palace-vs-hull-city/
+2026-11-29,Premier League,Brighton,Newcastle,0-1,0-1,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-29 02:14:51,https://xgmind.com/matches/20261129-brighton-vs-newcastle/
+2026-11-29,Coupe de France,Marseille Endoume,Fréjus St-Raphaël,2-1,1-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-11-29 03:15:33,https://xgmind.com/matches/20261129-marseille-endoume-vs-fr-jus-st-rapha-l/
+2026-11-29,Coupe de France,Limonest,Hauts Lyonnais,2-1,1-1,H,0,2.5,OVER,0,0,1,0,0,1,2026-11-29 03:11:42,https://xgmind.com/matches/20261129-limonest-vs-hauts-lyonnais/
+2026-11-29,Serie B,Sudtirol,Mantova,0-2,0-1,A,0,2.5,UNDER,1,0,1,0,0,0,2026-11-29 03:07:54,https://xgmind.com/matches/20261129-sudtirol-vs-mantova/
+2026-11-29,Serie B,Modena,Padova,3-0,1-0,H,1,2.5,OVER,0,0,0,1,0,1,2026-11-29 03:02:16,https://xgmind.com/matches/20261129-modena-vs-padova/
+2026-11-29,Allsvenskan,Vasteras SK FK,Hammarby FF,1-0,1-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-29 02:58:42,https://xgmind.com/matches/20261129-vasteras-sk-fk-vs-hammarby-ff/
+2026-11-29,Allsvenskan,Malmo FF,IF Brommapojkarna,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-11-29 02:55:42,https://xgmind.com/matches/20261129-malmo-ff-vs-if-brommapojkarna/
+2026-11-29,Allsvenskan,Kalmar FF,AIK Stockholm,5-0,2-0,H,1,2.5,OVER,1,0,0,0,0,0,2026-11-29 02:52:00,https://xgmind.com/matches/20261129-kalmar-ff-vs-aik-stockholm/
+2026-11-29,Allsvenskan,Halmstad,Mjallby AIF,2-1,2-1,H,0,2.5,OVER,1,0,1,0,0,1,2026-11-29 02:48:34,https://xgmind.com/matches/20261129-halmstad-vs-mjallby-aif/
+2026-11-29,Allsvenskan,IFK Goteborg,Sirius,0-1,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-11-29 02:45:16,https://xgmind.com/matches/20261129-ifk-goteborg-vs-sirius/
+2026-11-29,Allsvenskan,IF Elfsborg,Gais,1-1,0-0,D,1,2.5,UNDER,1,1,1,1,1,1,2026-11-29 02:42:00,https://xgmind.com/matches/20261129-if-elfsborg-vs-gais/
+2026-11-29,Allsvenskan,Djurgardens IF,BK Hacken,1-0,0-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-11-29 02:31:32,https://xgmind.com/matches/20261129-djurgardens-if-vs-bk-hacken/
+2026-11-29,Allsvenskan,Degerfors IF,Orgryte IS,0-2,0-0,A,0,2.5,UNDER,0,0,1,0,0,0,2026-11-29 02:28:04,https://xgmind.com/matches/20261129-degerfors-if-vs-orgryte-is/
+2026-11-29,Ligue 1,Auxerre,Marseille,0-2,0-2,A,1,2.5,UNDER,0,0,0,0,0,0,2026-11-29 02:11:42,https://xgmind.com/matches/20261129-auxerre-vs-marseille/
+2026-11-29,Serie A,Sassuolo,Napoli,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-11-29 02:08:31,https://xgmind.com/matches/20261129-sassuolo-vs-napoli/
+2026-11-29,Coupe de France,Biesheim,Racing Besançon,0-1,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 04:29:09,https://xgmind.com/matches/20261128-biesheim-vs-racing-besan-on/
+2026-11-29,Eredivisie,Fortuna Sittard,Heerenveen,1-2,0-0,A,1,2.5,OVER,1,1,1,1,1,1,2026-11-29 01:45:35,https://xgmind.com/matches/20261129-fortuna-sittard-vs-heerenveen/
+2026-11-29,Eredivisie,Feyenoord,Ajax,1-1,1-1,D,1,2.5,UNDER,0,0,0,0,0,1,2026-11-29 01:42:15,https://xgmind.com/matches/20261129-feyenoord-vs-ajax/
+2026-11-29,Eliteserien,Fredrikstad,Aalesund,4-3,1-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-11-29 01:38:42,https://xgmind.com/matches/20261129-fredrikstad-vs-aalesund/
+2026-11-29,Coupe de France,Kellermann,Sochaux,0-1,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-11-29 01:17:50,https://xgmind.com/matches/20261129-kellermann-vs-sochaux/
+2026-11-29,Segunda División,Granada CF,AD Ceuta FC,3-1,1-0,H,1,2.5,OVER,1,0,0,1,0,0,2026-11-29 01:15:00,https://xgmind.com/matches/20261129-granada-cf-vs-ad-ceuta-fc/
+2026-11-29,La Liga,Valencia,Osasuna,1-1,0-0,D,1,2.5,UNDER,1,1,1,1,1,1,2026-11-29 01:08:20,https://xgmind.com/matches/20261129-valencia-vs-osasuna/
+2026-11-29,Coupe de France,Talange,Oberlauterbach,0-4,0-3,A,1,2.5,OVER,1,0,0,0,0,0,2026-11-29 01:11:44,https://xgmind.com/matches/20261129-talange-vs-oberlauterbach/
+2026-11-29,Coupe de France,Saint Paul en Jarez,Chassieu Décines,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-29 01:03:15,https://xgmind.com/matches/20261129-saint-paul-en-jarez-vs-chassieu-d-cines/
+2026-11-29,Coupe de France,Rochefort,Stade Bordelais,1-4,0-0,A,1,2.5,OVER,1,0,0,1,0,1,2026-11-29 00:59:34,https://xgmind.com/matches/20261129-rochefort-vs-stade-bordelais/
+2026-11-29,Coupe de France,RC Chambery,Anglet Genets,0-3,0-0,A,1,2.5,OVER,1,0,1,1,0,0,2026-11-29 00:56:04,https://xgmind.com/matches/20261129-rc-chambery-vs-anglet-genets/
+2026-11-29,Coupe de France,Les Ulis,Linas-Montlhery,1-0,1-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-29 00:52:29,https://xgmind.com/matches/20261129-les-ulis-vs-linas-montlhery/
+2026-11-29,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,2-1,1-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-11-29 00:49:01,https://xgmind.com/matches/20261129-1-fc-magdeburg-vs-energie-cottbus/
+2026-11-29,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-11-29 00:45:52,https://xgmind.com/matches/20261129-spvgg-greuther-furth-vs-arminia-bielefeld/
+2026-11-29,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,1-1,0-0,D,1,2.5,UNDER,0,0,0,0,0,1,2026-11-29 00:41:39,https://xgmind.com/matches/20261129-eintracht-braunschweig-vs-vfl-wolfsburg/
+2026-11-29,Jupiler Pro League,St. Truiden,Genk,3-3,1-0,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-29 00:38:05,https://xgmind.com/matches/20261129-st-truiden-vs-genk/
+2026-11-29,Championship,Swansea,Cardiff,3-0,1-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-29 00:11:02,https://xgmind.com/matches/20261129-swansea-vs-cardiff/
+2026-11-29,Premier League,Everton,Liverpool,1-1,1-1,D,1,2.5,UNDER,0,1,1,1,0,1,2026-11-29 00:08:03,https://xgmind.com/matches/20261129-everton-vs-liverpool/
+2026-11-29,Serie A,Udinese,Fiorentina,1-0,1-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 23:38:11,https://xgmind.com/matches/20261129-udinese-vs-fiorentina/
+2026-11-29,Eredivisie,ADO Den Haag,Utrecht,3-4,1-2,A,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 23:41:26,https://xgmind.com/matches/20261129-ado-den-haag-vs-utrecht/
+2026-11-29,K League 1,Incheon United,Gangwon FC,1-4,0-1,A,0,2.5,OVER,0,0,0,0,0,1,2026-11-28 19:42:54,https://xgmind.com/matches/20261129-incheon-united-vs-gangwon-fc/
+2026-11-29,J1 League,Machida Zelvia,Tokyo Verdy,4-1,2-0,H,1,2.5,OVER,0,0,0,0,0,0,2026-11-28 19:09:00,https://xgmind.com/matches/20261129-machida-zelvia-vs-tokyo-verdy/
+2026-11-29,J1 League,Nagoya Grampus,Avispa Fukuoka,1-0,0-0,H,1,2.5,UNDER,1,1,1,1,1,1,2026-11-28 18:12:49,https://xgmind.com/matches/20261129-nagoya-grampus-vs-avispa-fukuoka/
+2026-11-29,J1 League,Kawasaki Frontale,Gamba Osaka,1-2,1-0,A,0,2.5,OVER,1,0,1,0,0,1,2026-11-28 18:08:39,https://xgmind.com/matches/20261129-kawasaki-frontale-vs-gamba-osaka/
+2026-11-29,K League 1,Ulsan Hyundai FC,Jeonbuk Motors,1-2,0-0,A,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 17:17:21,https://xgmind.com/matches/20261129-ulsan-hyundai-fc-vs-jeonbuk-motors/
+2026-11-29,J1 League,Yokohama F. Marinos,FC Tokyo,1-1,1-1,D,1,2.5,UNDER,0,1,1,1,0,1,2026-11-28 17:13:18,https://xgmind.com/matches/20261129-yokohama-f-marinos-vs-fc-tokyo/
+2026-11-29,J1 League,Mito Hollyhock,V-varen Nagasaki,1-0,0-0,H,0,2.5,UNDER,1,0,1,0,0,0,2026-11-28 17:10:04,https://xgmind.com/matches/20261129-mito-hollyhock-vs-v-varen-nagasaki/
+2026-11-29,Major League Soccer,Portland Timbers,FC Dallas,2-2,0-1,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 15:41:41,https://xgmind.com/matches/20261129-portland-timbers-vs-fc-dallas/
+2026-11-29,Liga MX,Club America,Monterrey,0-2,0-0,A,0,2.5,UNDER,0,0,1,0,0,0,2026-11-28 15:38:18,https://xgmind.com/matches/20261129-club-america-vs-monterrey/
+2026-11-29,Major League Soccer,Los Angeles FC,St. Louis City,4-1,3-0,H,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 13:38:38,https://xgmind.com/matches/20261129-los-angeles-fc-vs-st-louis-city/
+2026-11-29,Liga Profesional Argentina,Instituto Cordoba,River Plate,0-1,0-1,A,0,2.5,UNDER,1,0,1,0,0,1,2026-11-28 13:12:26,https://xgmind.com/matches/20261129-instituto-cordoba-vs-river-plate/
+2026-11-29,Liga MX,Atlas,Toluca,2-2,2-0,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-28 13:08:25,https://xgmind.com/matches/20261129-atlas-vs-toluca/
+2026-11-29,Serie A,Botafogo,Bahia,1-2,0-1,A,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 12:08:30,https://xgmind.com/matches/20261129-botafogo-vs-bahia/
+2026-11-28,Major League Soccer,FC Cincinnati,Nashville SC,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-11-28 11:38:03,https://xgmind.com/matches/20261128-fc-cincinnati-vs-nashville-sc/
+2026-11-28,Liga Profesional Argentina,Velez Sarsfield,Independiente,0-0,0-0,D,1,2.5,UNDER,1,1,0,1,0,1,2026-11-28 11:08:15,https://xgmind.com/matches/20261128-velez-sarsfield-vs-independiente/
+2026-11-28,Major League Soccer,Philadelphia Union,New England Revolution,1-0,0-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-11-28 09:38:05,https://xgmind.com/matches/20261128-philadelphia-union-vs-new-england-revolution/
+2026-11-28,Primeira Liga,Guimaraes,Estrela,1-1,1-1,D,1,2.5,UNDER,0,1,1,1,0,1,2026-11-28 08:48:39,https://xgmind.com/matches/20261128-guimaraes-vs-estrela/
 2026-11-28,CONMEBOL Libertadores,Palmeiras,Estudiantes L.P.,1-0,0-0,H,1,2.5,UNDER,1,1,1,0,0,1,2026-11-28 08:45:11,https://xgmind.com/matches/20261128-palmeiras-vs-estudiantes-l-p/
 2026-11-28,Segunda División,Valladolid,Real Sociedad II,3-1,2-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-11-28 08:42:00,https://xgmind.com/matches/20261128-valladolid-vs-real-sociedad-ii/
 2026-11-28,Eredivisie,Cambuur,Sparta Rotterdam,2-2,1-0,D,1,2.5,OVER,1,1,1,1,1,1,2026-11-28 08:38:14,https://xgmind.com/matches/20261128-cambuur-vs-sparta-rotterdam/
@@ -16,10 +103,12 @@ match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_
 2026-11-28,Serie B,Palermo,Benevento,3-0,3-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-28 07:32:55,https://xgmind.com/matches/20261128-palermo-vs-benevento/
 2026-11-28,Coupe de France,TA Rennes,Rouen,1-2,0-2,A,1,2.5,OVER,0,0,0,0,0,0,2026-11-28 07:29:27,https://xgmind.com/matches/20261128-ta-rennes-vs-rouen/
 2026-11-28,Coupe de France,Saint Etienne,Villefranche,5-0,2-0,H,1,2.5,OVER,0,0,0,1,0,1,2026-11-28 07:26:07,https://xgmind.com/matches/20261128-saint-etienne-vs-villefranche/
+2026-11-28,Coupe de France,Puissalicon,Riviera,1-4,0-3,A,1,2.5,OVER,1,0,0,1,0,0,2026-11-28 07:23:05,https://xgmind.com/matches/20261128-puissalicon-vs-riviera/
 2026-11-28,Coupe de France,Montluçon,Clermont Foot,0-2,0-0,A,1,2.5,UNDER,0,1,1,1,0,1,2026-11-28 07:19:56,https://xgmind.com/matches/20261128-montlu-on-vs-clermont-foot/
 2026-11-28,Coupe de France,Massay,Orleans,0-4,,A,1,2.5,OVER,1,0,1,0,0,1,2026-11-28 07:16:15,https://xgmind.com/matches/20261128-massay-vs-orleans/
 2026-11-28,Coupe de France,Lannion,Laval,1-1,1-0,D,1,2.5,UNDER,1,1,1,0,0,0,2026-11-28 07:12:39,https://xgmind.com/matches/20261128-lannion-vs-laval/
 2026-11-28,Coupe de France,Furiani-Agliani,Nancy,0-2,0-0,A,1,2.5,UNDER,0,0,1,1,0,0,2026-11-28 07:08:29,https://xgmind.com/matches/20261128-furiani-agliani-vs-nancy/
+2026-11-28,Coupe de France,Bressuire,La Baule-Le Pouliguen,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 07:02:13,https://xgmind.com/matches/20261128-bressuire-vs-la-baule-le-pouliguen/
 2026-11-28,Primeira Liga,Academico Viseu,Alverca,1-2,0-1,A,1,2.5,OVER,1,1,1,0,0,1,2026-11-28 06:58:45,https://xgmind.com/matches/20261128-academico-viseu-vs-alverca/
 2026-11-28,Premiership,Motherwell,Hibernian,3-0,2-0,H,0,2.5,OVER,1,0,1,0,0,0,2026-11-28 06:55:40,https://xgmind.com/matches/20261128-motherwell-vs-hibernian/
 2026-11-28,Eredivisie,PSV Eindhoven,GO Ahead Eagles,4-0,2-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-11-28 06:51:31,https://xgmind.com/matches/20261128-psv-eindhoven-vs-go-ahead-eagles/
@@ -72,6 +161,7 @@ match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_
 2026-11-28,Eliteserien,Bodo/Glimt,KFUM Oslo,6-0,3-0,H,1,2.5,OVER,1,0,0,1,0,0,2026-11-28 03:16:09,https://xgmind.com/matches/20261128-bodo-glimt-vs-kfum-oslo/
 2026-11-28,Premier League,Manchester United,Brentford,0-4,0-2,A,1,2.5,OVER,1,0,1,0,0,0,2026-11-28 03:11:52,https://xgmind.com/matches/20261128-manchester-united-vs-brentford/
 2026-11-28,Premier League,Leeds,Coventry,3-0,2-0,H,1,2.5,OVER,0,0,1,1,0,1,2026-11-28 03:08:19,https://xgmind.com/matches/20261128-leeds-vs-coventry/
+2026-11-28,Coupe de France,Etoile Matoury,Fleury 91,2-6,2-2,A,1,2.5,OVER,1,0,0,1,0,1,2026-11-28 02:55:18,https://xgmind.com/matches/20261128-etoile-matoury-vs-fleury-91/
 2026-11-28,Bundesliga,SC Paderborn 07,FC Schalke 04,8-1,3-0,H,1,2.5,OVER,0,0,0,0,0,0,2026-11-28 02:48:27,https://xgmind.com/matches/20261128-sc-paderborn-07-vs-fc-schalke-04/
 2026-11-28,Bundesliga,1. FC Köln,SV Elversberg,5-0,3-0,H,1,2.5,OVER,1,0,0,0,0,0,2026-11-28 02:45:12,https://xgmind.com/matches/20261128-1-fc-k-ln-vs-sv-elversberg/
 2026-11-28,Bundesliga,Hamburger SV,Bayern München,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-11-28 02:42:15,https://xgmind.com/matches/20261128-hamburger-sv-vs-bayern-m-nchen/
