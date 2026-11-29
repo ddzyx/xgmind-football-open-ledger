@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552237,
+    "matchup": "Feyenoord vs Ajax",
+    "home_team": "Feyenoord",
+    "away_team": "Ajax",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-11-29 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-feyenoord-vs-ajax/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Feyenoord vs Ajax: Expected Goals (xG), Injury Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1552237",
+      "league": "Eredivisie",
+      "matchup": "Feyenoord vs Ajax",
+      "matchTime": "2026-11-29 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Feyenoord's superior Eredivisie expected-goal differential and 46-hour rest edge support Home Win / Draw in an open, both-teams-to-score De Klassieker.",
+    "possibilityAssessment": [
+      "Feyenoord Win or Draw: Superior 2.49 xG creation and 46-hour rest edge against Ajax's 1.48 xGA away vulnerability (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes: Combined 3.54 statistical lambda and 100% Eredivisie scoring consistency from both sides (Confidence: High, Value: High)",
+      "Second-Half Defensive Variance: Ajax's 65% second-half away goal share testing a depleted Feyenoord back four after 65 minutes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552237",
+      "league": "Eredivisie",
+      "homeTeam": "Feyenoord",
+      "awayTeam": "Ajax",
+      "match_time": "13:30",
+      "match_highlight": "Feyenoord's 2.49 xG attack tests Ajax's defense amid four Rotterdam defensive absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552237,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Feyenoord's 40.16% model-leading 2:1 win script and 2:2 draw path; a single Home Win leaves no protection against four defensive injuries facing unbeaten-away Ajax."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.54 lambda, 68.6% Over 2.5 projection, and Over 2.5 in 10 of 13 Ajax league games point past 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs carry a 0.0% failed-to-score rate in 13 Eredivisie games while projecting sub-18% clean-sheet probabilities."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Feyenoord's xG and rest edge; 2:2 covers Ajax exploiting Rotterdam's four-defender injury crisis."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.5%) and 4 goals (19.0%) lead the Poisson distribution around a 3.54 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Win-Win tracks Feyenoord's 61.5% HT lead rate on superior rest, while Loss-Draw reflects Ajax's 83.3% away HT lead rate meeting Feyenoord's 66.7% deficit recovery."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 01:42:16 UTC"
+}
