@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558689,
+    "matchup": "Antwerp vs Anderlecht",
+    "home_team": "Antwerp",
+    "away_team": "Anderlecht",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-11-29 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-antwerp-vs-anderlecht/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Antwerp vs Anderlecht Prediction & Match Analysis: Can Shorthanded Hosts Hold? — Scoreline Preview",
+    "meta": {
+      "matchId": "1558689",
+      "league": "Jupiler Pro League",
+      "matchup": "Antwerp vs Anderlecht",
+      "matchTime": "2026-11-29 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads the model outlook as Anderlecht's superior attacking process targets a reshuffled Antwerp defense in a high-scoring encounter.",
+    "possibilityAssessment": [
+      "Draw / Away Win with Anderlecht favored to edge an open contest while covering the 1:1 stalemate branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals anchored by a 3.12 combined lambda and Antwerp's 83.3% league Over 2.5 frequency (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) supported by Antwerp's 83.3% home scoring rate and Anderlecht's 16.7% away clean-sheet mark (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558689",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Antwerp",
+      "awayTeam": "Anderlecht",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Antwerp defense hosts fatigued Anderlecht in open clash",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558689,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Anderlecht's 1:2 quality edge over a Cortés-less Antwerp backline alongside the 1:1 draw branch driven by Anderlecht's 67-hour rest deficit and 63.9% big-chance waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.12 lambda (60.3% Over 2.5) meets Antwerp's 2.42 xGA per match and 83.3% Over 2.5 league rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Anderlecht's 1.74 xG/g faces Antwerp's 16.7% clean-sheet rate, while Antwerp have scored in 83.3% of home matches against Anderlecht's 16.7% away shutout rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Anderlecht's single-goal away winning pattern against leaking hosts, while 1:1 reflects the 10.9% modal Poisson stalemate under European fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Exact goal probabilities peak at 3 goals (22.4%) and 2 goals (22.0%), matching the 1:2 and 1:1 scoreline scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Antwerp have lost five of six league matches tied at half-time (Draw-Loss), while Draw-Draw covers the tight stalemate if Anderlecht's finishing waste persists."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:25:55 UTC"
+}
