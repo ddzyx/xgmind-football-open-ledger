@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651509,
+    "matchup": "Guadalajara Chivas vs CF Pachuca",
+    "home_team": "Guadalajara Chivas",
+    "away_team": "CF Pachuca",
+    "league": "Liga MX",
+    "kickoff_utc": "2026-11-30 01:07:00",
+    "source_url": "https://xgmind.com/matches/20261130-guadalajara-chivas-vs-cf-pachuca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Guadalajara Chivas vs CF Pachuca Prediction & Match Analysis: Can Home xG Overcome Idrissi-Less Tuzos?",
+    "meta": {
+      "matchId": "1651509",
+      "league": "Liga MX",
+      "matchup": "Guadalajara Chivas vs CF Pachuca",
+      "matchTime": "2026-11-30 01:07 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Guadalajara Chivas are projected to secure a disciplined home victory over CF Pachuca in regulation time to overturn their 2:1 aggregate deficit.",
+    "possibilityAssessment": [
+      "Home Win — Chivas exploit a 1.07 vs 1.64 xGA defensive gap against an Idrissi-less visitor (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals / BTTS: No — 2:0 or 1:0 shutout win aligned with Chivas's 66.7% home Under 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 Transition Draw — Contingency risk if Luis Romo misses out and Salomón Rondón converts a lone break (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651509",
+      "league": "Liga MX",
+      "homeTeam": "Guadalajara Chivas",
+      "awayTeam": "CF Pachuca",
+      "match_time": "01:07",
+      "match_highlight": "Top-seeded Chivas host suspended-Idrissi Pachuca needing any win to advance.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651509,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Chivas's 1.07 vs 1.64 xGA edge, 66.7% home win rate, and Pachuca's confirmed loss of Oussama Idrissi point toward a 2:0 or 1:0 home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Chivas's 66.7% Under 2.5 home record, 8-of-10 Under 2.5 H2H sample, and Idrissi's suspension reduce expected goal volume below 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Chivas keep clean sheets in 44.4% of home games while Pachuca lose two-goal first-leg catalyst Oussama Idrissi to suspension."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 reflects Chivas sealing a late second once Pachuca chase the tie, while 1:0 captures the minimum tiebreaker win."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals leads the Poisson distribution (25.1%) with 3 goals (22.0%) covering late aggregate-chasing expansion."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Chivas won all 4 home games when leading at HT (Win-Win) and both home games when tied at HT (Draw-Win)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 13:38:37 UTC"
+}
