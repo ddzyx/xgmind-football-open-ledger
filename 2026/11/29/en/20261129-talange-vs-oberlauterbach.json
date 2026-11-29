@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650298,
+    "matchup": "Talange vs Oberlauterbach",
+    "home_team": "Talange",
+    "away_team": "Oberlauterbach",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-talange-vs-oberlauterbach/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Talange vs Oberlauterbach Prediction & Match Analysis: R2 Leaders Test Home Resolve — Scoreline Preview",
+    "meta": {
+      "matchId": "1650298",
+      "league": "Coupe de France",
+      "matchup": "Talange vs Oberlauterbach",
+      "matchTime": "2026-11-29 12:30 UTC"
+    },
+    "recommendationLevel": "Low",
+    "coreRecommendation": "Oberlauterbach's league-leading Régional 2 attack and dual away cup wins over Régional 1 opponents tilt this Round of 128 tie toward Draw / Away Win in a goal-trading contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Low, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes anchored by 1:2 away win (Confidence: Low, Value: Moderate)",
+      "1:1 regulation draw contingency via Talange's compact home structure (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650298",
+      "league": "Coupe de France",
+      "homeTeam": "Talange",
+      "awayTeam": "Oberlauterbach",
+      "match_time": "12:30",
+      "match_highlight": "Oberlauterbach's league-leading attack tests Talange's resilient home knockout defense.",
+      "ai_confidence": "Low",
+      "fixtureId": 1650298,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 away-win script driven by Oberlauterbach's 7W-0D-1L R2 run and the 1:1 stalemate branch given Talange's home resilience and 4/9 league draws, avoiding an unverified single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Oberlauterbach average 2.38 goals scored per R2 game alongside 3:1 and 2:1 cup results, pairing with Talange's high-scoring R2 fixtures to support 3+ total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Oberlauterbach scored in every recent outing yet conceded in both away R1 cup ties, while Talange struck twice at home in Round 7."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Oberlauterbach's attacking edge over Talange's home goal threat, while 1:1 reflects a disciplined knockout deadlock."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 exchange, while 2 goals aligns with the compact 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both branches anticipate a cagey first half like Talange's 0:0 Round 7 interval before Oberlauterbach's second-half quality either tells (Draw-Loss) or a deadlock holds (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 01:11:44 UTC"
+}
