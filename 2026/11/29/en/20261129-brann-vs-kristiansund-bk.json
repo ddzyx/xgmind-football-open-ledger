@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494813,
+    "matchup": "Brann vs Kristiansund BK",
+    "home_team": "Brann",
+    "away_team": "Kristiansund BK",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-11-29 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-brann-vs-kristiansund-bk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Brann vs Kristiansund BK: Expected Goals (xG), Midfield Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1494813",
+      "league": "Eliteserien",
+      "matchup": "Brann vs Kristiansund BK",
+      "matchTime": "2026-11-29 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "MatchMind AI projects Home Win / Draw led by a Brann victory, as superior home firepower meets a depleted central midfield.",
+    "possibilityAssessment": [
+      "Brann Win / Draw captures the 60.92% modeled home win expectation alongside second-half stalemate insurance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes align with a 3.81 combined goal expectancy and mutual defensive xGA near 2.0 per game (Confidence: Moderate, Value: High)",
+      "A 2:2 second-half parity script covers rested Kristiansund exploiting Brann's 70-hour post-European turnaround (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494813",
+      "league": "Eliteserien",
+      "homeTeam": "Brann",
+      "awayTeam": "Kristiansund BK",
+      "match_time": "16:00",
+      "match_highlight": "Depleted Brann midfield faces rested Kristiansund in high-xG Eliteserien clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494813,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Brann's intact attack should outscore a winless-clean-sheet away defense for 2:1, while Sørensen's absence and 70-hour fatigue make a 2:2 draw worth formal retention over a single win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.81 goal expectancy, 73.3% modeled Over 2.5 rate, and 10 of 12 Brann home league games clearing 2.5 strongly support an open contest."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Brann has kept only one clean sheet in 12 home league games (1.96 xGA) while Kristiansund has zero away shutouts in 12 trips (2.11 xGA)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 tops the Poisson matrix at 9.1% behind Brann's 2.50 goal expectancy, while 2:2 (5.9%) covers late fatigue against a rested visitor."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (20.4%) and four goals (19.4%) carry the highest Poisson probability mass under a 3.81 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Low first-half goal shares at both venues (33.3% home, 38.5% away) favor level half-time parity before Brann's second-half push or a shared 2:2 finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 04:12:26 UTC"
+}
