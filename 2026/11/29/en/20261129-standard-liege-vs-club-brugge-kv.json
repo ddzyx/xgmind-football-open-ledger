@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558695,
+    "matchup": "Standard Liege vs Club Brugge KV",
+    "home_team": "Standard Liege",
+    "away_team": "Club Brugge KV",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-11-29 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-standard-liege-vs-club-brugge-kv/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Standard Liege vs Club Brugge KV: Expected Goals (xG), UCL Fatigue & Match Intelligence",
+    "meta": {
+      "matchId": "1558695",
+      "league": "Jupiler Pro League",
+      "matchup": "Standard Liege vs Club Brugge KV",
+      "matchTime": "2026-11-29 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Club Brugge KV hold the decisive structural edge in chance creation and finishing efficiency, making Draw / Away Win alongside Over 2.5 and BTTS: Yes the optimal analytical projection.",
+    "possibilityAssessment": [
+      "Club Brugge KV's 68.7 MF-OTI, 2.49 xG per game, and 83.3% away win rate favor an away victory over a Standard backline missing Fossey and Homawoo (Confidence: Moderate, Value: Moderate)",
+      "Combined 3.63 statistical lambda and Club Brugge's 83.3% away Over 2.5 rate strongly support Over 2.5 goals (Confidence: Moderate, Value: High)",
+      "Standard Liege's 1.97 xG/match against Brugge's 33.3% away clean-sheet rate supports Both Teams To Score: Yes (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558695",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Standard Liege",
+      "awayTeam": "Club Brugge KV",
+      "match_time": "17:30",
+      "match_highlight": "Club Brugge's fast-start attack tests Standard's depleted defense post-UCL.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558695,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Club Brugge KV's leading 1:2 away win projection while retaining the 1:1 draw branch driven by Standard's 83.3% home unbeaten rate and Brugge's 93-hour turnaround, as a single away call carries unverified Ordoñez and post-UCL fatigue risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.63 combined lambda, 4.46 combined season xG, and Club Brugge's 83.3% away Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Club Brugge have scored in all 12 league games while Standard average 1.97 xG/match against a visitor keeping clean sheets in just 33.3% of away fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Brugge's attacking and finishing edge against Standard's depleted defense, while 1:1 covers the top Poisson density outcome under post-UCL fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.1%) and 4 goals (19.2%) form the two highest probability bins in the Dixon-Coles distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Brugge's 83.3% half-time lead rate converting to an away win, while Draw-Draw covers Standard's 66.7% home half-time stalemate pattern holding through 90 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 05:41:51 UTC"
+}
