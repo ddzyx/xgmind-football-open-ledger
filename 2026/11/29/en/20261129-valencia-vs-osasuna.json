@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570472,
+    "matchup": "Valencia vs Osasuna",
+    "home_team": "Valencia",
+    "away_team": "Osasuna",
+    "league": "La Liga",
+    "kickoff_utc": "2026-11-29 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-valencia-vs-osasuna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Valencia vs Osasuna Match Analysis: Can Catena's Absence Unlock Mestalla? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1570472",
+      "league": "La Liga",
+      "matchup": "Valencia vs Osasuna",
+      "matchTime": "2026-11-29 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Valencia hold a tactical and personnel edge at Mestalla against a Catena-less Osasuna away defense, making Home Win / Draw alongside Under 2.5 and BTTS Yes the strongest analytical stance.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw captures Valencia's 41.0% blended win probability against an Osasuna side without Alejandro Catena and Abel Bretones while covering the 1:1 draw risk caused by Valencia's home finishing waste (Confidence: Moderate, Value: Moderate)",
+      "Totals & Goal-Ceiling Thesis: Under 2.5 (53.9% model probability, 2 goals mode at 26.2%) aligns with Valencia's 0.69 goals-per-game output and controlled 2.52 lambda_total (Confidence: Moderate, Value: High)",
+      "Single-Side Scoring Contingency: BTTS Yes (51.9% probability) reflects Osasuna's 0% away clean-sheet record colliding with Ante Budimir's 1.39 team xG threat against a Valencia side with Guido Rodriguez doubtful (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570472",
+      "league": "La Liga",
+      "homeTeam": "Valencia",
+      "awayTeam": "Osasuna",
+      "match_time": "13:00",
+      "match_highlight": "Suspended Catena exposes Osasuna's winless road defense at Mestalla.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570472,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Built around the 1:1 modal draw and 2:1 home-win scripts, pairing Home Win and Draw is stronger than a single call because Osasuna's away defensive absences meet Valencia's 72.7% big-chance waste."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.52 lambda_total yields 53.9% Under 2.5 probability as Valencia average 0.69 goals per game and Osasuna stay under 2.5 in 61.5% of league outings."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides exceed 70% single-side scoring expectancy as Osasuna carry a 0% away clean-sheet rate without Catena while Valencia hold just a 28.6% home shutout rate."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.4% density given Valencia's home conversion struggles, while 2:1 covers a narrow breakthrough against Osasuna's depleted back line."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.2%) and three goals (21.5%) represent the top two probability buckets around the 2.52 lambda_total baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Valencia draw 53.8% of first halves and score two-thirds of home goals after the break, making a level interval followed by a late winner or 1:1 stalemate the primary forks."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 01:08:21 UTC"
+}
