@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563295,
+    "matchup": "Swansea vs Cardiff",
+    "home_team": "Swansea",
+    "away_team": "Cardiff",
+    "league": "Championship",
+    "kickoff_utc": "2026-11-29 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-swansea-vs-cardiff/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Swansea vs Cardiff: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1563295",
+      "league": "Championship",
+      "matchup": "Swansea vs Cardiff",
+      "matchTime": "2026-11-29 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Swansea are projected to avoid defeat in a high-scoring South Wales derby led by a narrow home win, with the score-draw retained as a formal secondary outcome.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw (Confidence: Moderate, Value: High)",
+      "Total Goals & BTTS Axis: Over 2.5 Goals and BTTS Yes (Confidence: Moderate, Value: High)",
+      "Score-Draw Contingency: 2:2 stalemate if Swansea midfield absences allow Cardiff set-piece conversion (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563295",
+      "league": "Championship",
+      "homeTeam": "Swansea",
+      "awayTeam": "Cardiff",
+      "match_time": "12:00",
+      "match_highlight": "Swansea high press targets Cardiff depleted backline in open derby",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563295,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Swansea's strong home record and Cardiff's defensive injuries favour 2:1, while Swansea's midfield absences make a 2:2 draw worth retaining over a single win call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.75 combined lambda, 72.3% Over 2.5 model projection, and both teams' 70.6% Over 2.5 season rates strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cardiff generate 1.98 xG per match with a 0.0% away clean-sheet rate, while Swansea face midfield absentees alongside a 1.58 xGA average."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 (8.6% density) captures Swansea's home pressing edge against a porous defence, while 2:2 (7.0%) reflects Swansea's recent home draw pattern."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (20.7%) and four goals (19.4%) lead the Dixon-Coles distribution alongside the 3.75 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Swansea convert 100% of half-time leads into wins against slow-starting Cardiff away, while Draw-Draw covers a cagey first half ending 2:2."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 00:11:03 UTC"
+}
