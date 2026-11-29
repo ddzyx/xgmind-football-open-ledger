@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601631,
+    "matchup": "Sampdoria vs Cremonese",
+    "home_team": "Sampdoria",
+    "away_team": "Cremonese",
+    "league": "Serie B",
+    "kickoff_utc": "2026-11-29 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261129-sampdoria-vs-cremonese/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sampdoria vs Cremonese Tactical Breakdown & Match Analysis: Midfield Crisis Tests Home Streak",
+    "meta": {
+      "matchId": "1601631",
+      "league": "Serie B",
+      "matchup": "Sampdoria vs Cremonese",
+      "matchTime": "2026-11-29 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "With the blended quantitative model nearly deadlocked and Sampdoria severely depleted in central midfield, backing Cremonese to avoid defeat via Draw or Away Win—anchored by a 1:1 stalemate—offers the strongest risk-adjusted alignment.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by 36.02% vs 35.70% model parity and Cremonese bench depth (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 with Both Teams To Score Yes converging on a 1:1 equilibrium (Confidence: Moderate, Value: Moderate)",
+      "Win-Draw HT/FT reversal capturing Sampdoria's fast home starts before second-half fade (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Win-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601631",
+      "league": "Serie B",
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Cremonese",
+      "match_time": "16:15",
+      "match_highlight": "Sampdoria's depleted midfield faces returning Bonazzoli at Luigi Ferraris.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601631,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the modal 1:1 stalemate and a late 1:2 Cremonese breakthrough against a depleted Sampdoria midfield, where a single call would ignore either home scoring resilience or late visiting depth."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.43 total lambda (56.2% Under 2.5 model probability) and Cremonese's 61.5% season Under 2.5 rate despite Sampdoria's home scoring consistency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sampdoria have scored in 100% of home matches while keeping just 15.4% clean sheets overall, and Federico Bonazzoli's return exploits a host missing Henderson, Esposito, and Conti."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.6%, with 1:2 capturing the secondary branch if Cremonese's deeper bench breaks the deadlock late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.6% modal probability) aligns with the 1:1 primary script, while 3 goals (21.1%) covers a late 1:2 Cremonese winner."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Win-Draw tracks Sampdoria's 60.0% home half-time lead rate fading late, while Draw-Loss captures a level first half broken by Cremonese's second-half surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 04:53:03 UTC"
+}
