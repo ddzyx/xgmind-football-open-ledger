@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552833,
+    "matchup": "Lyon vs Monaco",
+    "home_team": "Lyon",
+    "away_team": "Monaco",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-11-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261129-lyon-vs-monaco/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Lyon vs Monaco: Expected Goals (xG), Squad Absences & Match Analysis",
+    "meta": {
+      "matchId": "1552833",
+      "league": "Ligue 1",
+      "matchup": "Lyon vs Monaco",
+      "matchTime": "2026-11-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lyon hold the home tactical and availability advantage at Groupama Stadium against an eight-absentee Monaco squad, pointing to a controlled Home Win / Draw projection led by a narrow home victory.",
+    "possibilityAssessment": [
+      "Lyon Win / Draw double chance anchored by 4W-1D-0L home record and 44.4% blended model win share (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals supported by 2.39 combined lambda, 57.2% Dixon-Coles Under probability, and missing attackers on both sides (Confidence: Moderate, Value: High)",
+      "1:1 draw contingency driven by Monaco's 75% half-time deficit recovery rate and Lyon's 1.21 xGA exposure (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552833",
+      "league": "Ligue 1",
+      "homeTeam": "Lyon",
+      "awayTeam": "Monaco",
+      "match_time": "19:45",
+      "match_highlight": "Lyon's home clean-sheet discipline tests Monaco's injury-hit attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552833,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a narrow Lyon home victory against depleted Monaco and a 1:1 stalemate given near-even Elo ratings and Lyon's midfield absences, where a single win call would carry unnecessary draw exposure."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.39 combined lambda, 57.2% Dixon-Coles Under probability, 63.6% season Under rates for both sides, and key attacking absences."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Lyon's 45.5% clean-sheet rate and 0.82 goals conceded per match align with Monaco losing Brunner, Golovin, Fati, and Idumbo."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "A 1:0 home win captures Lyon's home control and Monaco's missing firepower, while 1:1 covers Monaco's persistent scoring resilience."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals anchors the Dixon-Coles modal total at 26.8%, with one goal elevated by both teams' missing creators and high chance waste."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win reflects Lyon's 80% home half-time lead rate and 100% lead conversion, while Draw-Draw covers a cagey tactical stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 08:11:34 UTC"
+}
