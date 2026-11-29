@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552241,
+    "matchup": "Fortuna Sittard vs Heerenveen",
+    "home_team": "Fortuna Sittard",
+    "away_team": "Heerenveen",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-11-29 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-fortuna-sittard-vs-heerenveen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fortuna Sittard vs Heerenveen Prediction & Match Analysis: Can Home Variance Hold? — xG Preview",
+    "meta": {
+      "matchId": "1552241",
+      "league": "Eredivisie",
+      "matchup": "Fortuna Sittard vs Heerenveen",
+      "matchTime": "2026-11-29 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Heerenveen carry clear attacking and personnel superiority into Sittard, making Draw / Away Win alongside Over 2.5 goals and BTTS Yes the strongest data-backed match projection.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures Heerenveen's 1.64 xG/g creative edge and five-match winning run alongside Fortuna's home unbeaten resilience against fragile away clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 aligns with a 3.02 lambda_total baseline and Heerenveen's 83.3% away Over 2.5 rate against Fortuna's 2.22 xGA/match (Confidence: Moderate, Value: High)",
+      "BTTS Yes reflects Fortuna's 92.3% season scoring consistency and Heerenveen's 16.7% away clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552241",
+      "league": "Eredivisie",
+      "homeTeam": "Fortuna Sittard",
+      "awayTeam": "Heerenveen",
+      "match_time": "13:30",
+      "match_highlight": "Heerenveen's 1.64 xG surge tests Fortuna's 2.22 xGA variance.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552241,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Heerenveen's 1.64 xG/g and Fortuna's Michut and Branderhorst absences favour a 1:2 away win, while Heerenveen's 65.0% big-chance waste rate and 16.7% away clean-sheet rate justify covering the 1:1 draw rather than forcing a single outcome."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.02 combined lambda (58.1% Over 2.5 probability), Heerenveen's 83.3% away Over 2.5 rate, and Fortuna's 2.22 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear scoring thresholds cleanly (56.4% model BTTS Yes), with Fortuna scoring in 12 of 13 league games and Heerenveen keeping just one clean sheet in six away matches."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Converges on Heerenveen's 1.97 away lambda breaking through in the second half for 1:2, with 1:1 covering Fortuna's compact home draw resilience."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Anchored on the two highest-probability Poisson totals (22.4% for 3 goals, 22.8% for 2 goals) aligned with the 1:2 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Fortuna's 66.7% home half-time draw rate meets Heerenveen's 66.7% second-half goal distribution, splitting between an away breakthrough and a shared stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 01:45:35 UTC"
+}
