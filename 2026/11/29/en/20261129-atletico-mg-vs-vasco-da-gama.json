@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492470,
+    "matchup": "Atletico-MG vs Vasco DA Gama",
+    "home_team": "Atletico-MG",
+    "away_team": "Vasco DA Gama",
+    "league": "Serie A",
+    "kickoff_utc": "2026-11-29 22:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-atletico-mg-vs-vasco-da-gama/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Atletico-MG vs Vasco DA Gama Prediction & Match Analysis: Can Depleted Visitors Hold Arena MRV?",
+    "meta": {
+      "matchId": "1492470",
+      "league": "Serie A",
+      "matchup": "Atletico-MG vs Vasco DA Gama",
+      "matchTime": "2026-11-29 22:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atletico-MG are projected to avoid defeat against a severely weakened Vasco DA Gama side in a tight, controlled Serie A Round 37 contest.",
+    "possibilityAssessment": [
+      "Primary direction: Home Win / Draw led by Atletico-MG's home efficiency (Confidence: Moderate, Value: Moderate)",
+      "Secondary angle: Under 2.5 goals and BTTS No supported by verified attacking absences and recent scoring ceilings (Confidence: Moderate, Value: High)",
+      "Contingency angle: Early set-piece pressure opening a two-goal home margin against Vasco's rebuilt back four (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492470",
+      "league": "Serie A",
+      "homeTeam": "Atletico-MG",
+      "awayTeam": "Vasco DA Gama",
+      "match_time": "22:30",
+      "match_highlight": "Atletico-MG's set-piece edge tests Vasco's four-defender absence crisis.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492470,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:0 home win over Vasco's depleted defense and a 1:1 draw driven by Atletico-MG's recent finishing waste, avoiding overexposure to a single call during a five-match winless run."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 50.3% baseline Under 2.5 lean, Atletico-MG's 0.45 decayed recent scoring average, and Vasco's loss of leading attacker Facundo Colidio."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Vasco's 35.3% away failed-to-score rate worsens without Colidio, Nuno Moreira, and Cauan Barros against a host scoring in 87.5% of home league matches."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "2:0 reflects home dominance over a makeshift back four with a clean sheet, while 1:1 captures Atletico-MG's 67.1% big-chance waste against Vasco's high press."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals is the modal 25.4% Poisson outcome matching both core scripts, with three goals covering late transition variance."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams concentrate goals heavily in the second half, positioning a level interval followed by either a home breakthrough or shared points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 10:38:31 UTC"
+}
