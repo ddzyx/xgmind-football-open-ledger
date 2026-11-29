@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570464,
+    "matchup": "Celta Vigo vs Villarreal",
+    "home_team": "Celta Vigo",
+    "away_team": "Villarreal",
+    "league": "La Liga",
+    "kickoff_utc": "2026-11-29 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-celta-vigo-vs-villarreal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Celta Vigo vs Villarreal Prediction & Match Analysis: Can Balaídos Hold Out? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1570464",
+      "league": "La Liga",
+      "matchup": "Celta Vigo vs Villarreal",
+      "matchTime": "2026-11-29 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win is projected as the balanced full-time direction, pairing a 1:1 modal draw with a 1:2 away-win alternative.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by 1:1 and 1:2 scripts (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals with Both Teams To Score Yes at 2 Goals / 1:1 (Confidence: Moderate, Value: Moderate)",
+      "Late Away Conversion at 3 Goals / 1:2 on rest disparity (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570464",
+      "league": "La Liga",
+      "homeTeam": "Celta Vigo",
+      "awayTeam": "Villarreal",
+      "match_time": "17:30",
+      "match_highlight": "Villarreal's 1.88 xG attack faces Celta's Balaídos draw resilience.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570464,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the modal 1:1 stalemate driven by Celta's home resilience and the 1:2 away win built on Villarreal's 1.88 xG creation, where neither single outcome dominates cleanly."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.47 combined lambda, 55.2% Dixon-Coles Under probability, and Celta's 61.5% season Under 2.5 rate with 72.7% big chances missed."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Villarreal hold a 0.0% away clean-sheet rate with defensive absences, while their 1.88 xG/match attack faces a 1.31 xGA/match host."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.5% density, with 1:2 capturing Villarreal's rest and attacking superiority if Celta tire late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Matches the top two probabilities in the Poisson distribution (26.4% for 2 goals, 21.2% for 3 goals) around the 2.47 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Reflects Villarreal's 61.5% half-time draw rate and Celta's 83.3% conversion of drawn halves into full-time draws, with late away pressure as the alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 05:38:28 UTC"
+}
