@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558696,
+    "matchup": "St. Truiden vs Genk",
+    "home_team": "St. Truiden",
+    "away_team": "Genk",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-11-29 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-st-truiden-vs-genk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "St. Truiden vs Genk Tactical Breakdown & Probabilistic Modeling: Smets Ban Tests Winless Road Form",
+    "meta": {
+      "matchId": "1558696",
+      "league": "Jupiler Pro League",
+      "matchup": "St. Truiden vs Genk",
+      "matchTime": "2026-11-29 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project St. Truiden to avoid defeat (Home Win / Draw) in a high-scoring Limburg derby featuring Over 2.5 goals and both teams scoring.",
+    "possibilityAssessment": [
+      "Home Win / Draw — St. Truiden's home attacking output meets Genk's winless road record and suspended defensive core, with the Draw retained for late fatigue (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes — Combined 3.53 lambda and sub-18% clean-sheet probabilities point toward 3 or 4 total goals (Confidence: Moderate, Value: High)",
+      "Late Set-Piece Equalizer Branch (2:2 Draw) — Rested Genk threaten late dead-ball goals if St. Truiden's legs fade past 70 minutes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558696",
+      "league": "Jupiler Pro League",
+      "homeTeam": "St. Truiden",
+      "awayTeam": "Genk",
+      "match_time": "12:30",
+      "match_highlight": "Smets suspension exposes winless away Genk against STVV's 2.13 xG attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558696,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 2:1 home win against Genk's Smets-less, winless road defense and the 2:2 draw branch driven by St. Truiden's 64-hour European turnaround, as either script alone omits a major verified driver."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.53 combined lambda, 68.5% Dixon-Coles Over 2.5 probability, and defensive vulnerabilities on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "St. Truiden's 8.3% clean-sheet rate and Genk's 16.7% away shutout rate align with a 69.1% model BTTS-Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects St. Truiden's 2.13 xG edge and Genk's pattern of single-goal away defeats, while 2:2 captures late home fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Top two outcomes in the Dixon-Coles goal matrix (21.5% and 19.0%) surrounding the 3.53 expected total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "A level opening half suits Genk's 50% away half-time draw rate and St. Truiden's slow home starts before second-half acceleration."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 00:38:05 UTC"
+}
