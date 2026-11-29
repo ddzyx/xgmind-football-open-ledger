@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494352,
+    "matchup": "Vasteras SK FK vs Hammarby FF",
+    "home_team": "Vasteras SK FK",
+    "away_team": "Hammarby FF",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-vasteras-sk-fk-vs-hammarby-ff/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Vasteras SK FK vs Hammarby FF Prediction & Preview: Can Home Resilience Halt Title-Chasing xG?",
+    "meta": {
+      "matchId": "1494352",
+      "league": "Allsvenskan",
+      "matchup": "Vasteras SK FK vs Hammarby FF",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Hammarby FF's 2.17 xG attack and second-half road conversion support a Draw / Away Win direction led by a 1:2 away victory.",
+    "possibilityAssessment": [
+      "Hammarby FF's superior midfield creation (64.8 MF-OTI) and 71.4% away draw-to-win rate drive a 1:2 away victory (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and BTTS Yes align with the 3.11 combined lambda and Hammarby's 35.7% away clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Vasteras SK FK's 69.2% home unbeaten record and zero 2+ goal home defeats support a 1:1 draw contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494352",
+      "league": "Allsvenskan",
+      "homeTeam": "Vasteras SK FK",
+      "awayTeam": "Hammarby FF",
+      "match_time": "14:00",
+      "match_highlight": "Title-chasing Hammarby second-half surge faces Vasteras unbeaten single-goal home margin floor.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494352,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains the Draw / Away Win pair to capture Hammarby FF's 1:2 title-push script alongside Vasteras SK FK's 1:1 home-containment path rather than forcing an exposed single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.11 lambda_total and 60.1% Over 2.5 baseline projection fueled by Hammarby's 2.17 xG against Vasteras's 1.56 xGA."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hammarby's 86.2% scoring projection meets Vasteras's 33.2% set-piece threat and Hammarby's 35.7% away clean-sheet rate, yielding a 58.8% BTTS Yes expectancy."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Hammarby's one-goal away winning tendency and Vasteras's zero 2+ goal home losses, while 1:1 covers the top 10.5% Poisson stalemate node."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.1%) lead the Poisson distribution, bridging the primary 1:2 win and secondary 1:1 draw scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Hammarby draws 50.0% of away first halves before scoring 70.0% of road goals after the break, pointing to Draw-Loss primary with Draw-Draw as the second-half containment fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:58:43 UTC"
+}
