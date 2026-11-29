@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651508,
+    "matchup": "Cruz Azul vs Leon",
+    "home_team": "Cruz Azul",
+    "away_team": "Leon",
+    "league": "Liga MX",
+    "kickoff_utc": "2026-11-30 03:00:00",
+    "source_url": "https://xgmind.com/matches/20261130-cruz-azul-vs-leon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cruz Azul vs Leon Prediction & Match Analysis: Will Rotation Open Leg 2? — xG Preview",
+    "meta": {
+      "matchId": "1651508",
+      "league": "Liga MX",
+      "matchup": "Cruz Azul vs Leon",
+      "matchTime": "2026-11-30 03:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Cruz Azul to avoid defeat (Home Win / Draw) with Over 2.5 Goals and Both Teams To Score (Yes) in a 2:1 or 1:1 second-leg script.",
+    "possibilityAssessment": [
+      "Primary Match Result: Home Win / Draw led by Cruz Azul's superior midfield creation and home form (Confidence: Moderate, Value: High)",
+      "Total Goals & BTTS Angle: Over 2.5 and BTTS Yes anchored by 3.29 combined lambda and mutual defensive concessions (Confidence: Moderate, Value: Moderate)",
+      "Contingency Draw Branch: Second-half deceleration toward 1:1 if Cruz Azul rotate early on a 4-0 aggregate lead (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651508",
+      "league": "Liga MX",
+      "homeTeam": "Cruz Azul",
+      "awayTeam": "Leon",
+      "match_time": "03:00",
+      "match_highlight": "Cruz Azul manage a 4-0 aggregate lead against pride-seeking Leon.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651508,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Cruz Azul's primary 2:1 home-win script and the 1:1 aggregate-management draw branch, as defensive rotation and a 4-0 cushion make a single result call riskier."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.29 combined lambda, 63.9% Over 2.5 model probability, and 14 of 18 Cruz Azul Apertura matches clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 64.5% BTTS model expectation, Cruz Azul's 16.7% season clean-sheet rate without Orozco Chiquete, and Leon scoring in 8 of 9 away matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Cruz Azul's one-goal home winning pattern and xG edge, while 1:1 captures the top Poisson draw cell under second-half load management."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the top two Poisson total-goal probabilities (22.1% for 3 goals, 20.7% for 2 goals) across the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Cruz Azul's 6-of-7 conversion from level half-times alongside Leon's 50% half-time draw rate and low first-half goal share."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 15:08:46 UTC"
+}
