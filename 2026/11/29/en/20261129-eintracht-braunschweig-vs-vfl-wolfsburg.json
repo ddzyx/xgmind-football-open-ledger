@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576243,
+    "matchup": "Eintracht Braunschweig vs VfL Wolfsburg",
+    "home_team": "Eintracht Braunschweig",
+    "away_team": "VfL Wolfsburg",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-11-29 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-eintracht-braunschweig-vs-vfl-wolfsburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Eintracht Braunschweig vs VfL Wolfsburg Match Analysis: Defensive Crisis & xG Preview",
+    "meta": {
+      "matchId": "1576243",
+      "league": "2. Bundesliga",
+      "matchup": "Eintracht Braunschweig vs VfL Wolfsburg",
+      "matchTime": "2026-11-29 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "VfL Wolfsburg's superior attacking firepower favors Draw / Away Win in a high-scoring derby where both compromised defenses point to Over 2.5 Goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes via 3.56 combined lambda (Confidence: Moderate, Value: High)",
+      "Correct Score 2:2 & HT/FT Loss-Draw second-half comeback hedge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576243",
+      "league": "2. Bundesliga",
+      "homeTeam": "Eintracht Braunschweig",
+      "awayTeam": "VfL Wolfsburg",
+      "match_time": "12:30",
+      "match_highlight": "Wolfsburg's elite wide attack faces Braunschweig's injury-depleted backline in a fiery derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576243,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a 1:2 Wolfsburg win exploiting Braunschweig's centre-back crisis and a 2:2 draw driven by Wolfsburg's 16.7% away clean-sheet rate and missing keeper/defender, as a single away call overlooks their road fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.56 combined lambda (69.0% Poisson Over 2.5 probability), both clubs conceding over 1.54 xGA per game, and key defensive absences on each side."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 69.4% model BTTS Yes probability as both sides clear 81% single-side scoring expectancy against depleted opposing backlines."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Wolfsburg's 2.10 xG creative edge breaking a makeshift home defense while conceding on transition, whereas 2:2 covers Wolfsburg's high away half-time lead-surrender rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Reflects the top two Poisson goal-count probabilities (21.4% for 3 goals and 19.0% for 4 goals) in an open 3.56-lambda derby."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Loss-Loss reflects Wolfsburg's 58.3% half-time lead rate holding against a depleted host, while Loss-Draw covers their 66.7% away lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 00:41:39 UTC"
+}
