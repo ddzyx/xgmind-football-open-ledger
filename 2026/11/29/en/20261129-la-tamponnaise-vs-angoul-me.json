@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650299,
+    "matchup": "La Tamponnaise vs Angoulême",
+    "home_team": "La Tamponnaise",
+    "away_team": "Angoulême",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 14:45:00",
+    "source_url": "https://xgmind.com/matches/20261129-la-tamponnaise-vs-angoul-me/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "La Tamponnaise vs Angoulême Tactical Breakdown & Match Analysis: Island Resilience Tests Leaders",
+    "meta": {
+      "matchId": "1650299",
+      "league": "Coupe de France",
+      "matchup": "La Tamponnaise vs Angoulême",
+      "matchTime": "2026-11-29 14:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Angoulême's unbeaten fourth-tier structure makes an away regulation victory the leading projection, with a tight draw retained against La Tamponnaise's disciplined home defense in an Under 2.5 contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win covers Angoulême's fourth-tier quality edge and La Tamponnaise's compact island resistance (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals aligns with two defenses conceding 0.50 and 0.60 goals per league match (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No reflects Angoulême's five clean sheets in their last eight competitive outings (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650299",
+      "league": "Coupe de France",
+      "homeTeam": "La Tamponnaise",
+      "awayTeam": "Angoulême",
+      "match_time": "14:45",
+      "match_highlight": "Fourth-tier leaders face Réunion champions after 9,000-kilometer travel test.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1650299,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Angoulême's higher-tier winning control (0:2) alongside the tight island stalemate script (1:1), as unaligned cross-tier metrics make excluding the 90-minute draw overly aggressive."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both clubs average roughly 1.60 goals scored and under 0.60 conceded per domestic league match, pointing strongly toward two goals or fewer."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Angoulême have conceded just six times in 10 National 1 Group B matches with five clean sheets in their last eight overall fixtures, restricting La Tamponnaise's scoring floor."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:1"
+        ],
+        "comment": "Projects either a patient second-half away shutout driven by Angoulême's deeper 27-man squad or a compact regulation deadlock."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Low-conceding defensive structures and warm afternoon tempo cluster total goals tightly around one or two."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Expects a cagey, level first half before Angoulême's fourth-tier conditioning breaks through after the interval or La Tamponnaise hold for 90 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:18:48 UTC"
+}
