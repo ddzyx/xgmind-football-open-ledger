@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494345,
+    "matchup": "Degerfors IF vs Orgryte IS",
+    "home_team": "Degerfors IF",
+    "away_team": "Orgryte IS",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-degerfors-if-vs-orgryte-is/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Degerfors IF vs Orgryte IS Prediction & Match Analysis: Who Survives the Allsvenskan Drop? — xG Preview",
+    "meta": {
+      "matchId": "1494345",
+      "league": "Allsvenskan",
+      "matchup": "Degerfors IF vs Orgryte IS",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and venue splits support Degerfors IF to claim at least a point against Orgryte IS in an open Allsvenskan finale leaning toward three total goals.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Degerfors IF's home attack meeting Orgryte IS's 2.15 away-weakened xGA profile (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals driven by 2.79 combined lambda, 14.3% clean-sheet rates, and final-day relegation urgency (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw hedge if Degerfors' 62.2% big-chance waste rate and missing flank service cap home output (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494345",
+      "league": "Allsvenskan",
+      "homeTeam": "Degerfors IF",
+      "awayTeam": "Orgryte IS",
+      "match_time": "14:00",
+      "match_highlight": "Desperate Degerfors test Orgryte's 2.15-xGA road defense without suspended Sundgren.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494345,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Degerfors IF's 2:1 home breakthrough against Orgryte's 78.6% away loss rate and the 1:1 draw script given Degerfors' 62.2% chance waste and defensive bans."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.79 lambda, 57.1% home and 64.3% away Over 2.5 rates, and two 14.3% clean-sheet defenses support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses post 14.3% clean-sheet rates with key defensive absences, supporting the 56.5% Poisson BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Primary 2:1 reflects Degerfors' must-win home push over Orgryte's porous road backline, while 1:1 captures the 12.4% Poisson modal stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Adjusted match dynamics elevate 3 goals ahead of the 24.5% 2-goal Poisson peak as Degerfors press late for survival."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Degerfors' 50.0% home half-time draw rate and 68.2% second-half goal share point to a level break before a late 2:1 push or 1:1 deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:28:05 UTC"
+}
