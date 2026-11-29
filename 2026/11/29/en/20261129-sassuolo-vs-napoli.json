@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550213,
+    "matchup": "Sassuolo vs Napoli",
+    "home_team": "Sassuolo",
+    "away_team": "Napoli",
+    "league": "Serie A",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-sassuolo-vs-napoli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sassuolo vs Napoli Prediction & Match Analysis: Can Depleted Napoli Punish Leaky Hosts? — xG Preview",
+    "meta": {
+      "matchId": "1550213",
+      "league": "Serie A",
+      "matchup": "Sassuolo vs Napoli",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Napoli's superior underlying chance creation (1.79 xG/match) and intact frontline should avoid defeat at zero-clean-sheet Sassuolo, though confirmed absences to Kevin De Bruyne, Stanislav Lobotka, and three key defenders keep a 1:1 draw firmly in play alongside a 1:2 away win.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by Napoli's +0.60 xG differential and Sassuolo's 0-clean-sheet home record, tempered by Napoli's depleted spine (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes aligned with 3.22 combined lambda and defensive absentees on both backlines (Confidence: Moderate, Value: High)",
+      "1:1 Draw contingency if Billy Gilmour and Scott McTominay lack final-third incision without De Bruyne on 114 hours rest (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550213",
+      "league": "Serie A",
+      "homeTeam": "Sassuolo",
+      "awayTeam": "Napoli",
+      "match_time": "14:00",
+      "match_highlight": "Depleted Napoli attack faces Sassuolo's winless, zero-clean-sheet defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550213,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 Napoli win driven by Sassuolo's 2.01 xGA defense and the 1:1 draw risk caused by Napoli's confirmed absences to Kevin De Bruyne, Stanislav Lobotka, and key defenders."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.22 combined expected goals, 62.4% model Over 2.5 probability, and Sassuolo conceding 2.58 goals per match across 12 Serie A games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sassuolo have zero clean sheets in 12 matches while scoring in five of six at home, facing a Napoli side with one away clean sheet in six and missing Alex Meret, Giovanni Di Lorenzo, and Alessandro Buongiorno."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Napoli's clinical edge over a leaking host defense; 1:1 reflects Napoli's reduced midfield control without De Bruyne and Lobotka on short rest."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.2%) lead the Dixon-Coles goal distribution, bridging the 1:2 primary win and 1:1 draw scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Sassuolo have never led at half-time at home (66.7% HT draws) and Napoli are level at half-time in 83.3% of away league games before surging after the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:08:31 UTC"
+}
