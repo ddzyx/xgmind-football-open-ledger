@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557477,
+    "matchup": "Arsenal vs Manchester City",
+    "home_team": "Arsenal",
+    "away_team": "Manchester City",
+    "league": "Premier League",
+    "kickoff_utc": "2026-11-29 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-arsenal-vs-manchester-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arsenal vs Manchester City Prediction & Match Analysis: Can Gunners Survive Saka's Absence? — xG Preview",
+    "meta": {
+      "matchId": "1557477",
+      "league": "Premier League",
+      "matchup": "Arsenal vs Manchester City",
+      "matchTime": "2026-11-29 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arsenal are projected to avoid defeat against Manchester City at Emirates Stadium, with a narrow 2:1 home victory leading a competitive 1:1 draw alternative.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Home Win / Draw — Arsenal's 5-0-0 home league record and 0.85 xGA face City's 1.22 xGA defense, with the Draw retained for personnel disruptions (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Over 2.5 Total Goals — City's 2.00 xG/match and 4-of-5 away league Over 2.5 trend push the 2.67 lambda baseline past two goals (Confidence: Moderate, Value: High)",
+      "Contingency Angle (Hedge / Upset): 1:1 Draw via Second-Half Equalizer — Saka's absence trims Arsenal's cutting edge while City score 90% of away league goals after half-time (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557477",
+      "league": "Premier League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Manchester City",
+      "match_time": "16:30",
+      "match_highlight": "Emirates perfection meets Haaland's firepower despite Saka and Zubimendi absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557477,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchored by the 2:1 primary and 1:1 secondary scorelines, Home Win / Draw captures Arsenal's 5-0-0 home league dominance while covering the stalemate risk created by Saka and Zubimendi's absences, whereas a single Home Win overlooks Raya's fitness doubt."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "City's 2.00 xG/match and 4-of-5 away Over 2.5 rate meet Arsenal's home scoring consistency and depleted midfield screen on a 2.67 combined lambda."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Arsenal have scored in all five home league games against City's 27.3% clean-sheet rate, while City's 2.00 xG attack faces Arsenal without Zubimendi."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Arsenal's Emirates control and City's 1.22 xGA converge on 2:1, with 1:1 serving as the primary alternative if Saka's absence caps home output."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals leads on adjusted attacking trajectories and City's open away profile, with two goals covering a tighter 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Arsenal have won all six league matches drawn at half-time while City score 90% of away league goals after the break, making Draw-Win primary and Draw-Draw the natural hedge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 04:41:49 UTC"
+}
