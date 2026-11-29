@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650273,
+    "matchup": "Kellermann vs Sochaux",
+    "home_team": "Kellermann",
+    "away_team": "Sochaux",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-kellermann-vs-sochaux/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kellermann vs Sochaux Prediction & Match Analysis: Can Giant-Killers Exploit Leaky Ligue 2 Defense?",
+    "meta": {
+      "matchId": "1650273",
+      "league": "Coupe de France",
+      "matchup": "Kellermann vs Sochaux",
+      "matchTime": "2026-11-29 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sochaux are projected to avoid defeat over 90 minutes via a narrow away win, with a 1:1 regulation draw retained as the primary alternative.",
+    "possibilityAssessment": [
+      "Sochaux win in regulation led by professional midfield control and wide progression (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes driven by Sochaux's 2.23 decayed goals-conceded rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 regulation stalemate if Kellermann's home low block frustrates Sochaux's depleted attack (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650273",
+      "league": "Coupe de France",
+      "homeTeam": "Kellermann",
+      "awayTeam": "Sochaux",
+      "match_time": "13:00",
+      "match_highlight": "Depleted Sochaux face Metz giant-killers Kellermann at Stade Émile-Jeanpierre",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1650273,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Sochaux's projected 1:2 away win and a 1:1 stalemate, as five confirmed absences and leaky defending prevent ruling out a 90-minute draw."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Sochaux's 2.23 weighted goals-conceded rate and recent 3:2 cup win at Boulay support three total goals despite missing attackers."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sochaux have failed to keep a clean sheet in five straight matches while possessing enough professional firepower to score in Saint-Dié."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Anchors on Sochaux edging a competitive 1:2 tie, with 1:1 covering a stalled breakthrough against Kellermann's low block."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the 1:2 primary and 1:1 secondary game states around a two-to-three-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Kellermann holding level through a disciplined first half before Sochaux either break through late or settle for a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 01:17:51 UTC"
+}
