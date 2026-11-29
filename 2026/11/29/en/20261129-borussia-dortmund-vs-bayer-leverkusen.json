@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575230,
+    "matchup": "Borussia Dortmund vs Bayer Leverkusen",
+    "home_team": "Borussia Dortmund",
+    "away_team": "Bayer Leverkusen",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-11-29 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-borussia-dortmund-vs-bayer-leverkusen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Borussia Dortmund vs Bayer Leverkusen Tactical Breakdown: Can Unbeaten Leaders Hold Off 2.22 xG Attack?",
+    "meta": {
+      "matchId": "1575230",
+      "league": "Bundesliga",
+      "matchup": "Borussia Dortmund vs Bayer Leverkusen",
+      "matchTime": "2026-11-29 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Borussia Dortmund to avoid defeat via Home Win / Draw alongside Over 2.5 Goals and Both Teams To Score (Yes) in a high-tempo Signal Iduna Park clash.",
+    "possibilityAssessment": [
+      "Borussia Dortmund Home Win / Draw driven by 50.52% blended win probability and 75.40% combined home-unbeaten projection (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals anchored by 3.18 combined lambda and Leverkusen's 100% away Over 2.5 Bundesliga record (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) backed by Leverkusen's 0% away clean-sheet rate and 2.22 xG/match attacking output (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575230",
+      "league": "Bundesliga",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Bayer Leverkusen",
+      "match_time": "18:30",
+      "match_highlight": "Dortmund's 118-hour rest edge tests Leverkusen's winless away clean-sheet record.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575230,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 home victory driven by Dortmund's rest advantage and the 1:1 draw branch given Leverkusen's 2.22 xG/match firepower, where a single win call leaves Dortmund's 72.0% big-chance waste uncovered."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.18 combined lambda, 61.6% model Over 2.5 probability, and Leverkusen's 90% overall and 100% away Over 2.5 Bundesliga frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 61.0% BTTS model probability as Dortmund's 100% home scoring rate meets Leverkusen's 0% away clean-sheet record while Leverkusen's 2.22 xG attack challenges Dortmund's 1.34 xGA."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Pairs Dortmund's signature one-goal home margin (2:1) with the highest-density Poisson stalemate (1:1) inside the Home Win / Draw projection."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the two highest-probability buckets in the Poisson total-goals distribution (22.3% for 3 goals, 21.5% for 2 goals) around 3.18 lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Dortmund's 60% half-time draw rate and 82.4% second-half goal share breaking late for Draw-Win, with Draw-Draw covering an unresolved level finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 06:38:28 UTC"
+}
