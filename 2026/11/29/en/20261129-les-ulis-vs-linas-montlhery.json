@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650277,
+    "matchup": "Les Ulis vs Linas-Montlhery",
+    "home_team": "Les Ulis",
+    "away_team": "Linas-Montlhery",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-les-ulis-vs-linas-montlhery/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Les Ulis vs Linas-Montlhery Tactical Breakdown & Probabilistic Modeling: N2 Firepower Meets R1 Resilience",
+    "meta": {
+      "matchId": "1650277",
+      "league": "Coupe de France",
+      "matchup": "Les Ulis vs Linas-Montlhery",
+      "matchTime": "2026-11-29 12:30 UTC"
+    },
+    "recommendationLevel": "Low",
+    "coreRecommendation": "ESA Linas-Montlhery's National 2 attacking depth favors an away regulation victory or tightly contested derby stalemate against Régional 1 leaders CO Les Ulis.",
+    "possibilityAssessment": [
+      "Draw / Away Win covers both Linas-Montlhery's higher-tier scoring edge and Les Ulis's resilient home cup resistance (Confidence: Low, Value: Moderate)",
+      "Over 2.5 total goals backed by Linas-Montlhery's 2.29 goals scored and 1.71 conceded per National 2 fixture (Confidence: Low, Value: Moderate)",
+      "BTTS Yes supported by Linas-Montlhery's 100% scoring run colliding with their 1.71 league goals-conceded rate (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650277",
+      "league": "Coupe de France",
+      "homeTeam": "Les Ulis",
+      "awayTeam": "Linas-Montlhery",
+      "match_time": "12:30",
+      "match_highlight": "National 2 firepower tests Régional 1 leaders in Essonne Coupe de France derby.",
+      "ai_confidence": "Low",
+      "fixtureId": 1650277,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchors on Linas-Montlhery's National 2 attacking advantage for a 1:2 win while retaining the Draw for a 1:1 derby stalemate because unverified lineups and visiting defensive leaks make a single call narrower than the evidence supports."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Linas-Montlhery average 2.29 goals scored and 1.71 conceded in National 2 alongside 11 goals across three Coupe de France ties, tilting the match toward three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Linas-Montlhery have scored in all 10 matches this season but conceded 1.71 goals per league game, giving R1-leading Les Ulis a credible home route to score."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Linas-Montlhery's higher-tier scoring edge over a competitive host, while 1:1 reflects Les Ulis's disciplined cup containment."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the 1:2 primary script and Linas-Montlhery's high-scoring league average, with two goals covering a tighter 1:1 derby."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Les Ulis's home cup discipline should keep the opening half level before National 2 depth either breaks through late (Draw-Loss) or extends into a full-time draw (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 00:52:29 UTC"
+}
