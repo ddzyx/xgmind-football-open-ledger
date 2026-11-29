@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650280,
+    "matchup": "Marseille Endoume vs Fréjus St-Raphaël",
+    "home_team": "Marseille Endoume",
+    "away_team": "Fréjus St-Raphaël",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-marseille-endoume-vs-fr-jus-st-rapha-l/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Marseille Endoume vs Fréjus St-Raphaël Prediction & Match Analysis: Can R1 Hosts Repeat Cup Magic?",
+    "meta": {
+      "matchId": "1650280",
+      "league": "Coupe de France",
+      "matchup": "Marseille Endoume vs Fréjus St-Raphaël",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Low",
+    "coreRecommendation": "Fréjus St-Raphaël hold the leading 90-minute edge on two-division quality, while Marseille Endoume's unbeaten domestic form justifies retaining the draw in a projected two-way cup battle.",
+    "possibilityAssessment": [
+      "Draw / Away Win — National 2 scoring depth favors Fréjus St-Raphaël to edge 90 minutes, with the draw retained behind Endoume's unbeaten Régional 1 home form and recent upset of SC Toulon (Confidence: Low, Value: Moderate)",
+      "Over 2.5 Goals — Fréjus averaging 3.30 total goals across ten National 2 games aligns with Endoume's consecutive 2–1 wins over a 1–1 stalemate alternative (Confidence: Low, Value: Moderate)",
+      "Both Teams To Score: Yes — Endoume's four-match scoring streak at home meets a Fréjus defense conceding 1.40 goals per National 2 fixture (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650280",
+      "league": "Coupe de France",
+      "homeTeam": "Marseille Endoume",
+      "awayTeam": "Fréjus St-Raphaël",
+      "match_time": "14:00",
+      "match_highlight": "Unbeaten R1 giant-killers Endoume test N2 firepower from Fréjus St-Raphaël.",
+      "ai_confidence": "Low",
+      "fixtureId": 1650280,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Fréjus St-Raphaël's two-division edge supports a 1:2 away win, while Endoume's unbeaten home run and 2:1 cup scalp of SC Toulon make a 1:1 draw too credible to exclude with lineups unconfirmed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Fréjus's 19 goals scored and 14 conceded in ten National 2 matches alongside Endoume's consecutive 2:1 victories favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Endoume scored twice against National 2 side Toulon at Stade de Malpassé, while Fréjus have conceded 1.40 goals per league game while scoring freely."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Fréjus's higher-tier attacking edge breaking through late against home resistance, whereas 1:1 covers Endoume holding compact for 90 minutes."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the primary 1:2 scenario in line with both teams' recent 2:1 and 3:0 cup scorelines, with two goals covering a tight 1:1 cup branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Endoume's organized R1 backline can keep the opening half level before Fréjus's fourth-tier depth either breaks through after the interval or settles at 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:15:33 UTC"
+}
