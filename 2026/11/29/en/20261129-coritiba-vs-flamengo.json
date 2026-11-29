@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492474,
+    "matchup": "Coritiba vs Flamengo",
+    "home_team": "Coritiba",
+    "away_team": "Flamengo",
+    "league": "Serie A",
+    "kickoff_utc": "2026-11-29 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-coritiba-vs-flamengo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Coritiba vs Flamengo Tactical Breakdown & Probabilistic Modeling: Post-Title Rotation vs Home Resilience",
+    "meta": {
+      "matchId": "1492474",
+      "league": "Serie A",
+      "matchup": "Coritiba vs Flamengo",
+      "matchTime": "2026-11-29 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Flamengo's intact attacking core holds the decisive edge at Estádio Couto Pereira, though defensive rotation keeps a Draw / Away Win stance optimal.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Flamengo win leads via 1.80 xG/match firepower, with Draw retained for defensive rotation) (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes (Flamengo's 68.8% away Over 2.5 rate meets a rotated defense and Coritiba's set-piece threat) (Confidence: Moderate, Value: Moderate)",
+      "1:1 Second-Half Stalemate Hedge (Coritiba's 47.1% home half-time draw rate and 34.1% dead-ball share punish any post-title complacency) (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492474",
+      "league": "Serie A",
+      "homeTeam": "Coritiba",
+      "awayTeam": "Flamengo",
+      "match_time": "19:00",
+      "match_highlight": "Coritiba set-piece threat tests Flamengo's rotated defense against Pedro.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492474,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Flamengo's superior 1:2 attacking projection alongside the 1:1 draw script created by resting Rossi and Léo Pereira, avoiding a single win call amid verified defensive rotation."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.77 lambda total, 52.3% baseline Over 2.5 rate, and Flamengo's 68.8% away Over 2.5 frequency against 1.61 home xGA."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Coritiba scored in 13 of 17 home matches and face a backup keeper and reshuffled defense, while Flamengo scored in 15 of 16 away games."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Flamengo's intact elite attack breaking through a leaky home defense alongside one set-piece concession, with 1:1 covering home resilience."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the lineup-adjusted 1:2 equilibrium, while 2 goals accounts for Coritiba's tight recent scoring tempo in a 1:1 or 0:2 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Coritiba are level at half-time in 47.1% of home games before tiring after the break (Draw-Loss), while Flamengo's 50.0% road HT lead rate supports Loss-Loss."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 07:08:43 UTC"
+}
