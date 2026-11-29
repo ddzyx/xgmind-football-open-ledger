@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494348,
+    "matchup": "IFK Goteborg vs Sirius",
+    "home_team": "IFK Goteborg",
+    "away_team": "Sirius",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-ifk-goteborg-vs-sirius/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "IFK Goteborg vs Sirius Match Analysis & Preview: Can Injury-Hit Hosts Contain Title Chasers?",
+    "meta": {
+      "matchId": "1494348",
+      "league": "Allsvenskan",
+      "matchup": "IFK Goteborg vs Sirius",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sirius carry the decisive quality, health, and motivational edge to leave Gamla Ullevi unbeaten, with a narrow away victory slightly favored over a stubborn home draw.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures Sirius's 42.97% blended win expectancy alongside Goteborg's 78.6% home unbeaten record (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals reflects a 3.19 combined lambda, 61.8% model support, and Sirius's title-chasing attacking urgency (Confidence: Moderate, Value: Moderate)",
+      "1:1 Low-Margin Stalemate serves as the defensive hedge if Goteborg replicate their recent home draws against top sides (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494348",
+      "league": "Allsvenskan",
+      "homeTeam": "IFK Goteborg",
+      "awayTeam": "Sirius",
+      "match_time": "14:00",
+      "match_highlight": "Depleted IFK Goteborg defend home unbeaten run against title-chasing Sirius.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494348,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchors on Sirius's 1:2 away-win edge while formally covering the 1:1 draw script given Goteborg's 78.6% home unbeaten rate and tight effective ClubElo margin."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.19 lambda_total (61.8% Over 2.5 probability), Sirius's 2.03 goals per game, and Goteborg's 1.69 goals conceded per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 63.0% model BTTS expectancy as Sirius score in 84.6% of away games and Goteborg score in 78.6% of home fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Pairs Sirius's superior 1.94 xG and clinical finishing (1:2) with the modal Dixon-Coles draw cell (1:1 at 10.8%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the two highest-density bins in the Poisson distribution at 22.3% (3 goals) and 21.5% (2 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "IFK Goteborg have drawn 57.1% of home first halves before Sirius's 100% away HT-draw conversion rate or a full-time stalemate decides the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:45:17 UTC"
+}
