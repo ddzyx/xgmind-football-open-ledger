@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552829,
+    "matchup": "Auxerre vs Marseille",
+    "home_team": "Auxerre",
+    "away_team": "Marseille",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-auxerre-vs-marseille/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Auxerre vs Marseille Prediction & Match Analysis: Can Rested Hosts Exploit 2.40 xGA? — xG Preview",
+    "meta": {
+      "matchId": "1552829",
+      "league": "Ligue 1",
+      "matchup": "Auxerre vs Marseille",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Probabilistic modeling and open defensive metrics point toward a decisive, high-scoring contest between Auxerre and Marseille featuring goals from both sides.",
+    "possibilityAssessment": [
+      "Home Win / Away Win direction backed by Marseille's zero-draw league profile and two-way defensive vulnerability (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes supported by 4.00 combined lambda and 76.2% Over 2.5 expectancy (Confidence: High, Value: High)",
+      "Auxerre 2:1 home upset branch driven by 118-hour rest advantage and Marseille's 2.40 xGA (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552829",
+      "league": "Ligue 1",
+      "homeTeam": "Auxerre",
+      "awayTeam": "Marseille",
+      "match_time": "14:00",
+      "match_highlight": "Marseille's 2.40 xGA meets rested Auxerre after 68h UEL turnaround.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552829,
+      "spf": {
+        "selection": "Home Win / Away Win",
+        "comment": "Covers both Marseille's superior attacking quality (1:2) and rested Auxerre's home upset route against 2.40 xGA (2:1), as Marseille's 6W-0D-5L profile and 4.00 lambda make a stalemate weaker than either decisive script."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 4.00 combined lambda, 76.2% Over 2.5 model probability, and 63.6% season Over 2.5 rates for both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 75.1% BTTS probability, with Auxerre allowing 1.91 xGA (9.1% clean sheets) and Marseille allowing 2.40 xGA without Emerson and Cornelius."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:1"
+        ],
+        "comment": "Captures the two highest-probability decisive exchanges around a 3-goal expectation where both attacks breach depleted defences."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 and 4 goals tie at 19.5% each as the leading exact total-goal outcomes under a 4.00 combined expected-goal anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Win"
+        ],
+        "comment": "Reflects high first-half draw rates in tonight's venue splits (80% home Auxerre, 60% away Marseille) before second-half separation."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:11:42 UTC"
+}
