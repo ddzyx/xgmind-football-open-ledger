@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492476,
+    "matchup": "Internacional vs RB Bragantino",
+    "home_team": "Internacional",
+    "away_team": "RB Bragantino",
+    "league": "Serie A",
+    "kickoff_utc": "2026-11-29 21:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-internacional-vs-rb-bragantino/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Internacional vs RB Bragantino Prediction & Match Analysis: Can Alan Patrick Exploit Away Fragility?",
+    "meta": {
+      "matchId": "1492476",
+      "league": "Serie A",
+      "matchup": "Internacional vs RB Bragantino",
+      "matchTime": "2026-11-29 21:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Internacional are projected to avoid defeat (Home Win / Draw) in a 2:1 or 1:1 contest featuring Over 2.5 goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 projection leans Home Win / Draw with Internacional's home pressing and 1.54 expected goals leading over a draw cover (Confidence: Moderate, Value: Moderate)",
+      "Total goals expectation tilts toward Over 2.5 and BTTS: Yes as both sides combine for 2.79 expected goals and weak away or reshuffled defensive containment (Confidence: Moderate, Value: High)",
+      "Secondary 1:1 stalemate branch accounts for Internacional's high big-chance waste rate and backup goalkeeping exposure on set plays (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492476",
+      "league": "Serie A",
+      "homeTeam": "Internacional",
+      "awayTeam": "RB Bragantino",
+      "match_time": "21:30",
+      "match_highlight": "Alan Patrick returns as desperate Internacional press vulnerable Bragantino away.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492476,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchors on Internacional's 2:1 home pressing win while covering the 1:1 draw given Rochet's absence and home lead-erosion risk, where a single win call would ignore key defensive absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.79 combined expected goals, 52.8% baseline Over 2.5 probability, backup keeper exposure, and five straight 4+ goal head-to-head meetings."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks top 71% scoring probability against Bragantino's 12.5% away clean-sheet rate and Internacional's depleted back line."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects home attacking pressure overcoming an open away defense, while 1:1 captures half-time lead slippage."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Centres on the 3-goal primary branch (2:1) with 2 goals (24.5% Poisson peak, 1:1) covering finishing variance."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Internacional lead 43.8% of home halves while Bragantino trail 50% away, creating a direct fork between holding (Win-Win) and conceding late (Win-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 09:41:45 UTC"
+}
