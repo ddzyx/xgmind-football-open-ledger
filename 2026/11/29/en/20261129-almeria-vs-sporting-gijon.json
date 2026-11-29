@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570037,
+    "matchup": "Almeria vs Sporting Gijon",
+    "home_team": "Almeria",
+    "away_team": "Sporting Gijon",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-11-29 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-almeria-vs-sporting-gijon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Almeria vs Sporting Gijon Prediction & Match Analysis: Home Control vs Away Flank Absence — xG Preview",
+    "meta": {
+      "matchId": "1570037",
+      "league": "Segunda División",
+      "matchup": "Almeria vs Sporting Gijon",
+      "matchTime": "2026-11-29 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Almeria are projected to secure an ordinary full-time Home Win via a controlled 2:0 shutout built on home half-time dominance and Sporting Gijon's compromised defensive flanks.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Home Win driven by Almeria's 85.7% home win rate, 70.6% first-half home goal share, and Sporting Gijon's 0.0% recovery rate from half-time deficits (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Under 2.5 Goals & BTTS No anchored to Sporting Gijon's 40.0% failed-to-score rate, 61.3% big-chance waste, and 0.88 away lambda (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle (Hedge / Upset): 2:1 Home Win if returning forward Alejo Sarco exploits Almeria's 1.17 xGA on a late transition without altering the full-time winner (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570037",
+      "league": "Segunda División",
+      "homeTeam": "Almeria",
+      "awayTeam": "Sporting Gijon",
+      "match_time": "20:00",
+      "match_highlight": "Unbeaten Almeria test Sporting's flanks after Guille Rosas's suspension.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570037,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Almeria's unbeaten home platform (6W-1D-0L) and superior forward efficiency align with a 2:0 home victory over a depleted Sporting flank."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.52 combined lambda and Sporting's 60.0% season Under 2.5 rate with 40.0% failed-to-score frequency tilt expectations toward Under 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sporting's 0.88 away lambda and 61.3% big-chance waste rate face an Almeria defense boasting a 40.0% clean-sheet rate and 0.87 GA per game."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "A 2:0 shutout reconciles Almeria's 1.93 goals/game with Sporting's blunt attack, while 2:1 covers a single away transition reply."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "The Dixon-Coles goal distribution peaks at 2 goals (26.1%) followed by 3 goals (21.5%) across the 2:0 and 2:1 scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Almeria lead at half-time in 71.4% of home games (Win-Win), while Draw-Win covers Sporting holding early before fading after the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 08:18:14 UTC"
+}
