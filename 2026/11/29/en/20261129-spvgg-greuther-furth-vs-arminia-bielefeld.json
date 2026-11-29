@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576244,
+    "matchup": "SpVgg Greuther Fürth vs Arminia Bielefeld",
+    "home_team": "SpVgg Greuther Fürth",
+    "away_team": "Arminia Bielefeld",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-11-29 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-spvgg-greuther-furth-vs-arminia-bielefeld/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SpVgg Greuther Fürth vs Arminia Bielefeld Prediction & Match Analysis: Can Fürth's Home xG Hold? — Preview",
+    "meta": {
+      "matchId": "1576244",
+      "league": "2. Bundesliga",
+      "matchup": "SpVgg Greuther Fürth vs Arminia Bielefeld",
+      "matchTime": "2026-11-29 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SpVgg Greuther Fürth is projected to avoid defeat via Home Win / Draw in an open Over 2.5 and BTTS: Yes encounter driven by superior home goal expectancy and Bielefeld's away fragility.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by a 38.44% model home win rate and 27.14% draw probability (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals backed by 2.78 combined lambda and Bielefeld's 10-of-12 Over 2.5 league trend (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) supported by identical 16.7% clean-sheet rates and 56.7% Poisson BTTS expectancy (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576244",
+      "league": "2. Bundesliga",
+      "homeTeam": "SpVgg Greuther Fürth",
+      "awayTeam": "Arminia Bielefeld",
+      "match_time": "12:30",
+      "match_highlight": "Fürth's home xG edge meets Bielefeld's second-half away surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576244,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Fürth's 38.44% home win projection toward 2:1 alongside the 1:1 draw script because Sacha Bansé's absence prevents discounting a Bielefeld equalizer."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.78 combined lambda, 52.6% cumulative 3+ goal probability, and Bielefeld's 83.3% Over 2.5 league frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides hold 16.7% clean-sheet rates with zero 0:0 draws this season, aligning with a 56.7% Poisson BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Fürth's 1.49 home lambda and Bielefeld's away scoring floor, while 1:1 captures the 12.5% modal Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (24.6%) and 3 goals (22.2%) represent the two highest-density integer outcomes around a 2.78 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Fürth draws half-time in 60.0% of home matches while Bielefeld scores 83.3% of road goals after the break, placing the fork on second-half separation."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 00:45:52 UTC"
+}
