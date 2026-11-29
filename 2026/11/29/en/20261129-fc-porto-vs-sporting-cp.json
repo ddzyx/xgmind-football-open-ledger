@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575549,
+    "matchup": "FC Porto vs Sporting CP",
+    "home_team": "FC Porto",
+    "away_team": "Sporting CP",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-11-29 20:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-fc-porto-vs-sporting-cp/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Porto vs Sporting CP Prediction & Match Analysis: Can Sporting Breach Dragão? — Scoreline Preview",
+    "meta": {
+      "matchId": "1575549",
+      "league": "Primeira Liga",
+      "matchup": "FC Porto vs Sporting CP",
+      "matchTime": "2026-11-29 20:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Home Win / Draw with FC Porto holding the primary winning edge via home second-half dominance and set-piece superiority, while retaining the Draw to respect Sporting CP's unbeaten road league record.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — FC Porto win led by 69.2 MF-OTI creation and +24h rest, with Draw covered for 1:1 parity (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & BTTS Direction: Over 2.5 & BTTS: Yes — 2.79 combined lambda and 0.0% failed-to-score rates for both sides support two-way scoring (Confidence: Moderate, Value: High)",
+      "Scoreline & Chronology Trajectory: 2:1 primary / 1:1 secondary with Draw-Win and Draw-Draw HT/FT capturing late Dragão separation or stalemate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575549",
+      "league": "Primeira Liga",
+      "homeTeam": "FC Porto",
+      "awayTeam": "Sporting CP",
+      "match_time": "20:30",
+      "match_highlight": "Unbeaten Porto's high press collides with Sporting's 2.04 xG attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575549,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Porto's second-half home breakthrough script (2:1) alongside Sporting's unbeaten road xG parity script (1:1), as a narrow 0.15 lambda gap and 60% H2H draw rate make a single call the weaker expression."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.79 combined lambda, 52.8% Poisson Over probability, 63.6% season Over 2.5 rates for both teams, and Bet365's 1.85 Over pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold 0.0% failed-to-score rates across 11 league matches (77.0% and 73.3% scoring probabilities) while Sporting keep only 36.4% clean sheets."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Porto's midfield and set-piece edge over an attacking Sporting side, while 1:1 captures the 12.5% modal Dixon-Coles stalemate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (24.5%) and 3 goals (22.2%) lead the Poisson goal distribution and map directly onto the 1:1 and 2:1 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Six of the past seven Clássicos were level at half-time and both teams score predominantly in the second half, centering the fork between a late Porto winner and a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 08:38:31 UTC"
+}
