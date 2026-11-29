@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492477,
+    "matchup": "Mirassol vs Atletico Paranaense",
+    "home_team": "Mirassol",
+    "away_team": "Atletico Paranaense",
+    "league": "Serie A",
+    "kickoff_utc": "2026-11-29 21:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-mirassol-vs-atletico-paranaense/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Mirassol vs Atletico Paranaense Prediction & Match Analysis: Can Home Fortress Exploit Viveros Ban?",
+    "meta": {
+      "matchId": "1492477",
+      "league": "Serie A",
+      "matchup": "Mirassol vs Atletico Paranaense",
+      "matchTime": "2026-11-29 21:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Statistical modeling and venue splits support Mirassol to avoid defeat in a tightly contested Round 37 encounter anchored by Under 2.5 goals and both teams scoring.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction leans toward Mirassol avoiding defeat behind a 1.37 home goal expectancy and a 66.0% combined Dixon-Coles win-or-draw share (Confidence: Moderate, Value: High)",
+      "Total goal modeling favors Under 2.5 at 50.8% centered on a 2-goal to 3-goal band as both sides miss key attacking pieces (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score remains favored at 54.3% given sub-25% venue clean-sheet frequencies on both sides (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492477",
+      "league": "Serie A",
+      "homeTeam": "Mirassol",
+      "awayTeam": "Atletico Paranaense",
+      "match_time": "21:30",
+      "match_highlight": "Mirassol's home fortress tests Viveros-less Atletico Paranaense in crucial Round 37 clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492477,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Mirassol's 76.5% home unbeaten rate and Viveros's suspension favor a home win (1.37 lambda), while Mirassol's 70.1% big-chance waste rate requires retaining the 1:1 draw script over a single Home Win call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Mirassol's 58.8% Under 2.5 season rate, 50.8% model lean, and Kevin Viveros's suspension temper a 2.64 baseline lambda toward two goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Mirassol has scored in 14 of 17 home games while Atletico Paranaense holds a 16.7% away clean-sheet rate and Mirassol keeps clean sheets in just 11.8% of matches overall."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.0% density, with 2:1 (8.5%) capturing the primary decisive home breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.5%) and three goals (21.9%) account for nearly half of the Poisson total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Mirassol is level at half-time in 52.9% of home matches, making a tight opening 45 minutes followed by either a home breakthrough or 1:1 deadlock the two leading paths."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 09:45:12 UTC"
+}
