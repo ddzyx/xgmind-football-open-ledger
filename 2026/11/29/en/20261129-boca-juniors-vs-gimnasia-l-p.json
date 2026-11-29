@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1652887,
+    "matchup": "Boca Juniors vs Gimnasia L.P.",
+    "home_team": "Boca Juniors",
+    "away_team": "Gimnasia L.P.",
+    "league": "Liga Profesional Argentina",
+    "kickoff_utc": "2026-11-29 23:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-boca-juniors-vs-gimnasia-l-p/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Boca Juniors vs Gimnasia L.P.: Expected Goals, Keeper Ban & Match Intelligence",
+    "meta": {
+      "matchId": "1652887",
+      "league": "Liga Profesional Argentina",
+      "matchup": "Boca Juniors vs Gimnasia L.P.",
+      "matchTime": "2026-11-29 23:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and venue data favor Boca Juniors to avoid defeat via a low-scoring home victory or regulation draw against Gimnasia L.P.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Boca Juniors' unbeaten home record and clean-sheet baseline (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals and BTTS: No supported by a 1.88 combined lambda and 82.4% home Under 2.5 rate (Confidence: High, Value: Moderate)",
+      "0:0 regulation stalemate hedging against Boca Juniors' 65.4% big-chance miss rate and cup-final workload (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1652887",
+      "league": "Liga Profesional Argentina",
+      "homeTeam": "Boca Juniors",
+      "awayTeam": "Gimnasia L.P.",
+      "match_time": "23:30",
+      "match_highlight": "Boca's unbeaten home defense meets Gimnasia's suspended-keeper dilemma.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1652887,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 1:0 Boca Juniors control script and the 0:0 stalemate branch, as a single Home Win call would understate Boca's 35.3% home draw rate and midweek cup-final preservation."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 1.88 combined lambda, 70.9% model Under 2.5 probability, and Boca Juniors keeping Under 2.5 in 14 of 17 home league matches."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Boca Juniors' 0.55 xGA and 64.7% home clean-sheet rate align with a 65.6% model BTTS: No projection against Gimnasia L.P.'s 0.65 away lambda."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "0:0"
+        ],
+        "comment": "Reflects the top two exact outcomes in the Poisson matrix (18.2% and 15.9%), balancing Boca's five-match shutout streak against Gimnasia's compact low block."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.6%) and one goal (27.5%) sit virtually tied atop the goal-count distribution under tight knockout game states."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Boca Juniors have been level at half-time in 64.7% of home league games without trailing once, framing a second-half fork between breaking through late and holding level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 11:38:26 UTC"
+}
