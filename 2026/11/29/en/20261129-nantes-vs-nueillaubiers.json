@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650285,
+    "matchup": "Nantes vs Nueillaubiers",
+    "home_team": "Nantes",
+    "away_team": "Nueillaubiers",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-nantes-vs-nueillaubiers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Nantes vs Nueillaubiers Tactical Breakdown & Probabilistic Modeling: Cup Rotation vs Tier-Six Grit",
+    "meta": {
+      "matchId": "1650285",
+      "league": "Coupe de France",
+      "matchup": "Nantes vs Nueillaubiers",
+      "matchTime": "2026-11-29 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Nantes' four-division professional superiority and attacking depth at Stade de la Beaujoire position the hosts for a multi-goal Home Win over Régional 1 side Nueillaubiers despite defensive rotation.",
+    "possibilityAssessment": [
+      "Home Win — Four-tier quality edge and deep attacking options drive a comfortable regulation victory (Confidence: Moderate, Value: High)",
+      "Over 2.5 — Nantes' multi-goal cup firepower against sixth-tier defending supports three or more goals (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No — Professional midfield control favors a shutout, with 3:1 as the defensive-rotation contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650285",
+      "league": "Coupe de France",
+      "homeTeam": "Nantes",
+      "awayTeam": "Nueillaubiers",
+      "match_time": "15:00",
+      "match_highlight": "Four-tier gulf tested by Nantes' rotated defense at La Beaujoire.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1650285,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 3:0 core projection as Nantes' Ligue 2 tempo and depth overwhelm sixth-tier Nueillaubiers at home."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Nantes scored nine in their previous tier-six cup tie and carry enough attacking quality to clear 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Nantes' professional midfield screen should restrict sixth-tier chances, though defensive absences leave a narrow 3:1 risk."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "3:1"
+        ],
+        "comment": "3:0 reflects professional control under moderate rotation, while 3:1 covers a lapse from Nantes' reshuffled back line."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three to four goals capture Nantes' realistic scoring range alongside either a clean sheet or a late consolation."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Early quality favors Nantes leading throughout, with Draw-Win covering stubborn amateur resistance until second-half fatigue hits."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:28:44 UTC"
+}
