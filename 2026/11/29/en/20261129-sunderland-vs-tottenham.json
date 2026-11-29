@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557486,
+    "matchup": "Sunderland vs Tottenham",
+    "home_team": "Sunderland",
+    "away_team": "Tottenham",
+    "league": "Premier League",
+    "kickoff_utc": "2026-11-29 14:05:00",
+    "source_url": "https://xgmind.com/matches/20261129-sunderland-vs-tottenham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sunderland vs Tottenham: Expected Goals (xG), Spine Absences & Match Analysis",
+    "meta": {
+      "matchId": "1557486",
+      "league": "Premier League",
+      "matchup": "Sunderland vs Tottenham",
+      "matchTime": "2026-11-29 14:05 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Tottenham hold the structural and physical upper hand against a spine-depleted, fatigued Sunderland side, supporting Draw / Away Win in a low-scoring Under 2.5 contest with Both Teams To Score: No.",
+    "possibilityAssessment": [
+      "Tottenham avoid defeat (Draw / Away Win) led by a 125-hour rest advantage and 62.8% possession monopoly (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by Sunderland's 100% home Under 2.5 record and Tottenham's 80% away Under 2.5 profile (Confidence: Moderate, Value: High)",
+      "BTTS: No supported by Sunderland's 0% home BTTS rate and confirmed absences of Brian Brobbey and Granit Xhaka (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557486",
+      "league": "Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Tottenham",
+      "match_time": "14:05",
+      "match_highlight": "Fatigued, spine-depleted Sunderland host possession-dominant Tottenham after Europa League action.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557486,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a narrow 0:1 Tottenham breakthrough against Sunderland's missing spine and the 0:0 stalemate hedge given Spurs' 60% away failed-to-score rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.43 statistical lambda_total (56.2% Under 2.5), Sunderland's 5/5 home Under 2.5 record, and Tottenham's 4/5 away Under 2.5 trend."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sunderland have 0% BTTS across five home league games and lose Xhaka and Brobbey against a Spurs defense with three clean sheets in four league matches."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:0"
+        ],
+        "comment": "0:1 reflects Tottenham's second-half quality edging a tired low block, while 0:0 guards against Spurs' road scoring friction."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals leads the Poisson distribution (26.6%) and aligns with Spurs' 2:0 wins, while 1 goal captures the 0:1 primary script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams stand level at half-time in 80% of venue-specific league games, pointing to a second-half Spurs breakthrough or goalless stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:24:39 UTC"
+}
