@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557479,
+    "matchup": "Crystal Palace vs Hull City",
+    "home_team": "Crystal Palace",
+    "away_team": "Hull City",
+    "league": "Premier League",
+    "kickoff_utc": "2026-11-29 14:05:00",
+    "source_url": "https://xgmind.com/matches/20261129-crystal-palace-vs-hull-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Crystal Palace vs Hull City: Expected Goals, Attacking Bans & Match Intelligence",
+    "meta": {
+      "matchId": "1557479",
+      "league": "Premier League",
+      "matchup": "Crystal Palace vs Hull City",
+      "matchTime": "2026-11-29 14:05 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Hull City are positioned to leave Selhurst Park unbeaten against an overvalued host missing three frontline starters and surrendering 2.45 goals per league match.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by current-season Dixon-Coles modeling (62.4% combined) and a +5.20% blended edge against the 1.80 home price (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals backed by 2.92 combined lambda, 55.9% Poisson probability, and Palace's 80.0% home Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) driven by 59.5% Poisson expectancy, Palace's 0.0% home clean-sheet record, and Hull's depleted midfield screen (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557479",
+      "league": "Premier League",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Hull City",
+      "match_time": "14:05",
+      "match_highlight": "Depleted Palace frontline meets Hull's compact counter and set-piece threat.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557479,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Hull's primary 1:2 transition breakthrough and a 1:1 stalemate, as Palace's 0.0% home clean sheets and missing Mateta/Pino/Sarr prevent backing a single home or away outcome alone."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.92 total lambda, 55.9% Poisson Over 2.5 probability, and Crystal Palace's 2.18 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Palace have kept zero home league clean sheets (80.0% home BTTS) while Hull miss midfield ball-winner Tim Iroegbunam."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Hull's rest and transition edge over Palace's leaky defense, while 1:1 covers the 12.1% modal draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with Palace's 80.0% home Over 2.5 profile, with two goals reflecting a tighter 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Loss captures Hull's 61.5% second-half scoring surge, while Loss-Draw reflects Palace's 63.6% half-time deficit rate meeting Hull's 66.7% lead-erosion rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:18:07 UTC"
+}
