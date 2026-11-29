@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575233,
+    "matchup": "SC Freiburg vs RB Leipzig",
+    "home_team": "SC Freiburg",
+    "away_team": "RB Leipzig",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-11-29 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-sc-freiburg-vs-rb-leipzig/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SC Freiburg vs RB Leipzig Prediction & Match Analysis: Can Home Defense Halt 2.84 xG? — xG Preview",
+    "meta": {
+      "matchId": "1575233",
+      "league": "Bundesliga",
+      "matchup": "SC Freiburg vs RB Leipzig",
+      "matchTime": "2026-11-29 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SC Freiburg's 80% home win profile and 1.12 xGA prevention support a Home Win / Draw projection in a high-expectancy clash against Lukeba-depleted RB Leipzig.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on Freiburg's unbroken league scoring streak, Leipzig's 60% away loss rate, and shared 3.42 expected-goal intensity (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes backed by 66.4% and 66.3% hybrid model probabilities alongside 4.57 combined seasonal xG per match (Confidence: High, Value: Moderate)",
+      "Controlled 1:1 Draw hedge capturing Leipzig's +48-hour recovery advantage and 76.8 FW-OTI transition threat if Freiburg's finishing lags (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575233",
+      "league": "Bundesliga",
+      "homeTeam": "SC Freiburg",
+      "awayTeam": "RB Leipzig",
+      "match_time": "14:30",
+      "match_highlight": "Freiburg's unbeaten home scoring streak tests Lukeba-depleted Leipzig defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575233,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Freiburg's 2:1 home control script without Lukeba in Leipzig's backline alongside a 1:1 draw branch driven by Leipzig's 2.84 xG firepower and 48-hour rest edge."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.42 lambda, 66.4% Over 2.5 model probability, and 70%–80% seasonal Over 2.5 rates point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Freiburg's 100% Bundesliga scoring rate meets Leipzig's 2.84 xG frontline with low projected clean-sheet odds for both sides (23.5% and 13.9%)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Freiburg's home edge and modal 3-goal expectation, while 1:1 captures the highest individual Poisson scoreline density (9.8%) if Leipzig's rest advantage holds."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (21.8%) and two goals (19.6%) represent the two highest-probability bands in the Dixon-Coles goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Low first-half goal shares for both sides (35.7% Freiburg home, 22.2% Leipzig away) point to a level interval before a decisive second-half split."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 02:38:03 UTC"
+}
