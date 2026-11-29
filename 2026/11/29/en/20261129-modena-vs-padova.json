@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601629,
+    "matchup": "Modena vs Padova",
+    "home_team": "Modena",
+    "away_team": "Padova",
+    "league": "Serie B",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-modena-vs-padova/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Modena vs Padova Prediction & Match Analysis: Can Depleted Padova Hold Braglia? — xG Preview",
+    "meta": {
+      "matchId": "1601629",
+      "league": "Serie B",
+      "matchup": "Modena vs Padova",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Modena's 1.56 xG/match attacking process and 0.78 xGA/match defensive control project a disciplined 2:0 or 1:0 home shutout victory over a Padova side stripped of nine first-team players.",
+    "possibilityAssessment": [
+      "Home Win — Modena's intact Belotti-Ambrosino-Bianco-Brugman spine and 59.2%-67.2% model win baseline capitalize on Padova's missing three center-backs and suspended midfield shield Pietro Fusi (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS: No — Padova's four confirmed forward absences suppress road scoring expectancy below 0.68 lambda while Modena's flank injuries favor a 2:0 or 1:0 scoreline (Confidence: Moderate, Value: Moderate)",
+      "Modena 1:0 Grind — Goalkeeper Alessandro Sorrentino's shot-stopping and Modena's 61.8% big-chance waste rate compress scoring into a single second-half breakthrough (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601629",
+      "league": "Serie B",
+      "homeTeam": "Modena",
+      "awayTeam": "Padova",
+      "match_time": "14:00",
+      "match_highlight": "Depleted Padova backline faces Modena's possession attack at Alberto Braglia.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601629,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored on the 2:0 and 1:0 shutout scripts where Modena's intact central attack breaks down a nine-absences Padova squad."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Driven by the 50.8% baseline Under 2.5 tilt, Padova's four missing attackers, and Modena's wing-back absences keeping total output near 1-2 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Modena's 0.78 xGA/match prevention and 50.7% baseline clean-sheet projection strengthen further with Artistico, Caprari, Lasagna, and Buonaiuto out."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "Top two Dixon-Coles baseline scorelines reinforced by Padova's defensive center-back losses and depleted away attack."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Matches the primary 2:0 and secondary 1:0 shutout scripts once away goal expectancy shifts downward."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Modena score 63.6% of home goals in the second half to break a compact block late, with Win-Win covering an early breakthrough against Padova's reshuffled backline."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:02:16 UTC"
+}
