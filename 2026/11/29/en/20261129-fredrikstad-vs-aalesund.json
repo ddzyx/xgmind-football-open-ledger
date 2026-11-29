@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494814,
+    "matchup": "Fredrikstad vs Aalesund",
+    "home_team": "Fredrikstad",
+    "away_team": "Aalesund",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-11-29 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-fredrikstad-vs-aalesund/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Fredrikstad vs Aalesund: Expected Goals (xG), Goalkeeper Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1494814",
+      "league": "Eliteserien",
+      "matchup": "Fredrikstad vs Aalesund",
+      "matchTime": "2026-11-29 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Home Win / Draw alongside Over 2.5 and BTTS Yes as Aalesund's dual goalkeeper absences collide with a Fredrikstad defense missing suspended leader Fredrik Holmé.",
+    "possibilityAssessment": [
+      "Home Win / Draw leads on Fredrikstad's 1.90 home lambda and Aalesund's 0-from-12 away clean-sheet record against a third-choice goalkeeper (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes supported by 3.53 combined lambda, 68.8% BTTS probability, and mutual defensive/goalkeeping absences (Confidence: Moderate, Value: High)",
+      "High-scoring 2:2 Draw hedge covers Aalesund's 1.67 xG/match counter-attack exploiting Fredrikstad's depleted backline if home finishing stalls without Bryan Fiabema (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494814",
+      "league": "Eliteserien",
+      "homeTeam": "Fredrikstad",
+      "awayTeam": "Aalesund",
+      "match_time": "13:30",
+      "match_highlight": "Fredrikstad target Aalesund's third-choice goalkeeper without suspended defender Fredrik Holmé.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494814,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home win against Aalesund's third-choice keeper and a 2:2 draw given Fredrik Holmé's suspension, as neither single direction safely clears both teams' confirmed defensive absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.53 combined expected-goal lambda, 68.5% Poisson Over 2.5 probability, and Aalesund's 2.34 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Driven by 68.8% model BTTS probability, Aalesund scoring in 24 of 26 league matches, and both sides missing key defensive/goalkeeping starters."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Fredrikstad's home edge against an inexperienced keeper, while 2:2 captures Aalesund's 1.67 xG/match attack exploiting a Holmé-less home defense."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.5%) and 4 goals (19.0%) represent the two highest-probability bins in the Poisson total-goals distribution around a 3.53 lambda total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Win reflects an even first half before Fredrikstad exploit Aalesund's second-half fade, while Loss-Draw covers Aalesund striking early before their 83.3% away lead-erosion pattern."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 01:38:42 UTC"
+}
