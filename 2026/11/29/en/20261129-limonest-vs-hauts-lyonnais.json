@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650278,
+    "matchup": "Limonest vs Hauts Lyonnais",
+    "home_team": "Limonest",
+    "away_team": "Hauts Lyonnais",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-limonest-vs-hauts-lyonnais/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Limonest vs Hauts Lyonnais Prediction & Match Analysis: Can Away Defense Survive Derby Heat? — Preview",
+    "meta": {
+      "matchId": "1650278",
+      "league": "Coupe de France",
+      "matchup": "Limonest vs Hauts Lyonnais",
+      "matchTime": "2026-11-29 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Hauts Lyonnais is projected to avoid defeat in regulation (Draw / Away Win), anchored by a tight 1:1 stalemate and a secondary 1:2 away breakthrough.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by 1:1 regulation stalemate and 1:2 away edge (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals with BTTS: Yes across compact 2-goal derby progression (Confidence: Moderate, Value: Moderate)",
+      "Draw-Loss second-half breakthrough if Limonest concedes late transitions (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650278",
+      "league": "Coupe de France",
+      "homeTeam": "Limonest",
+      "awayTeam": "Hauts Lyonnais",
+      "match_time": "14:00",
+      "match_highlight": "Hauts Lyonnais defensive structure faces Limonest home surge without injured captain.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1650278,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the modal 1:1 league-style stalemate and a 1:2 Hauts Lyonnais victory, as high draw rates prevent ruling out 90-minute parity while Limonest's captain absence weakens a pure home call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "League-derived combined expectancy sits at 2.50 goals with Hauts Lyonnais conceding just 1.00 goal per league match, concentrating probability on 2 total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Limonest scored seven goals across their last two matches, while their 1.50 league concession rate and injured captain support a Hauts Lyonnais goal."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 reflects the Poisson mode and frequent league stalemates, with 1:2 capturing Hauts Lyonnais capitalizing late if Limonest's reshuffled defense tires."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals aligns with the 1:1 core projection at 2.50 total expectancy, while 3 goals covers the secondary 1:2 decisive derby branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Tight knockout derby dynamics favor a level first half before either staying deadlocked at 1:1 or breaking toward a second-half Hauts Lyonnais win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:11:42 UTC"
+}
