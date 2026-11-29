@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494818,
+    "matchup": "Start vs Sarpsborg 08 FF",
+    "home_team": "Start",
+    "away_team": "Sarpsborg 08 FF",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-11-29 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-start-vs-sarpsborg-08-ff/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Start vs Sarpsborg 08 FF: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1494818",
+      "league": "Eliteserien",
+      "matchup": "Start vs Sarpsborg 08 FF",
+      "matchTime": "2026-11-29 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sarpsborg 08 FF hold a narrow quantitative edge on superior xG creation against a depleted Start backline, making Draw / Away Win the primary direction alongside an open two-way goal script.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures 65.54% of the blended Dixon-Coles and ClubElo distribution behind Sarpsborg's 1.76 xG/match baseline and Start's defensive absences (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes reflects a 3.24 combined lambda, clean-sheet rates below 20% for both teams, and >79% single-side scoring expectations (Confidence: Moderate, Value: High)",
+      "1:1 Stalemate / Late Start Equalizer remains an active branch if Sarpsborg's 76.4% big-chance miss rate continues against Start's home set-piece threat (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494818",
+      "league": "Eliteserien",
+      "homeTeam": "Start",
+      "awayTeam": "Sarpsborg 08 FF",
+      "match_time": "16:00",
+      "match_highlight": "Depleted defenses clash as Start chase survival points against wasteful Sarpsborg.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494818,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both Sarpsborg's leading 1:2 away-win script (39.63%) and the modal 1:1 draw script (25.91%), as neither a solo away win amid a three-game league skid nor a home win without key defenders justifies dropping the draw."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.24 combined lambda, 62.8% model Over 2.5 probability, and Start's 1.99 xGA against Sarpsborg's 1.76 xG per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses post sub-20% clean-sheet rates with key absentees, yielding a 64.8% BTTS Yes probability and >79% scoring expectancy per side."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 anchors Sarpsborg's midfield edge over Start's weakened rearguard, while 1:1 reflects the modal 10.8% density if away finishing waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.1%) dominate the Poisson distribution around a 3.24 expected-goal total."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "From Start's perspective, Loss-Loss fits Start trailing in 53.8% of home first halves and Sarpsborg winning all three away HT leads, while Draw-Draw covers Sarpsborg's 50% away HT draw rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 04:20:04 UTC"
+}
