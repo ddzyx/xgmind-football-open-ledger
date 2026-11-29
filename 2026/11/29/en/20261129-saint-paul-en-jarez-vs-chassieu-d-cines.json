@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1650293,
+    "matchup": "Saint Paul en Jarez vs Chassieu Décines",
+    "home_team": "Saint Paul en Jarez",
+    "away_team": "Chassieu Décines",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-11-29 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-saint-paul-en-jarez-vs-chassieu-d-cines/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Saint Paul en Jarez vs Chassieu Décines Prediction & Preview: Can R3 Hosts Extend Cup Run?",
+    "meta": {
+      "matchId": "1650293",
+      "league": "Coupe de France",
+      "matchup": "Saint Paul en Jarez vs Chassieu Décines",
+      "matchTime": "2026-11-29 12:30 UTC"
+    },
+    "recommendationLevel": "Low",
+    "coreRecommendation": "Chassieu Décines's two-division quality edge and consistent scoring form support a narrow away-or-draw trajectory led by 1:2 and 1:1 scorelines, alongside Over 2.5 goals and both teams to score.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Chassieu Décines's Régional 1 superiority and 1:2 / 1:1 script coverage (Confidence: Low, Value: Moderate)",
+      "Over 2.5 Goals backed by Chassieu Décines exceeding 2.5 regulation goals in 5 of their last 7 matches (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes supported by Chassieu Décines scoring in 7 straight games while keeping just 1 clean sheet (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1650293",
+      "league": "Coupe de France",
+      "homeTeam": "Saint Paul en Jarez",
+      "awayTeam": "Chassieu Décines",
+      "match_time": "12:30",
+      "match_highlight": "Régional 1 class confronts leaky defense at Stade des Fraries.",
+      "ai_confidence": "Low",
+      "fixtureId": 1650293,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Chassieu Décines's two-tier quality edge (1:2) and Saint Paul en Jarez's route to a 90-minute stalemate (1:1), whereas a single call would ignore Chassieu Décines's recent defensive leaks and missing lineup/market data."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by Chassieu Décines averaging 3.71 total regulation goals across their last seven verified matches and Saint Paul en Jarez netting seven times in two prior cup rounds."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Chassieu Décines scored in all seven verified October-November fixtures while conceding in six of seven, meeting a home attack fresh off three goals at Veauche."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Balances Chassieu Décines's superior attacking depth over 90 minutes against their porous back line and Saint Paul en Jarez's proven cup competitiveness."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Directly aligns with the 1:2 primary win script and the tighter 1:1 cup-draw alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Projects Saint Paul en Jarez to hold level through the first half before Chassieu Décines's Régional 1 conditioning either breaks through late or settles into a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 01:03:16 UTC"
+}
