@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558694,
+    "matchup": "Union St. Gilloise vs Gent",
+    "home_team": "Union St. Gilloise",
+    "away_team": "Gent",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-11-29 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261129-union-st-gilloise-vs-gent/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Union St. Gilloise vs Gent Tactical Breakdown & Probabilistic Modeling: High Press vs Depleted Backline",
+    "meta": {
+      "matchId": "1558694",
+      "league": "Jupiler Pro League",
+      "matchup": "Union St. Gilloise vs Gent",
+      "matchTime": "2026-11-29 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Union St. Gilloise are projected to secure a disciplined home victory by one or two goals while keeping a clean sheet against a defensively depleted Gent.",
+    "possibilityAssessment": [
+      "Home Win behind 1.93 xG per game, 66.7% home clean sheets, and second-half scoring acceleration against Burgess-less Gent (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored by a 2.34 combined lambda and Gent's 0.90 xGA defensive structure (Confidence: Moderate, Value: High)",
+      "Draw-Draw stalemate contingency if Union's 62.9% big-chance waste persists on 72-hour European recovery (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558694",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Union St. Gilloise",
+      "awayTeam": "Gent",
+      "match_time": "18:15",
+      "match_highlight": "High-pressing leaders test depleted Gent defense lacking anchor Christian Burgess.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558694,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Union St. Gilloise's 1.93 xG output and second-half surge point to a 1:0 or 2:0 victory over a Burgess-less Gent side scoreless in three straight away trips."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.34 lambda_total, Gent's 0.90 xGA per game, and 58.5% Dixon-Coles Under 2.5 probability favor a controlled sub-three-goal contest."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Union's 66.7% home clean-sheet rate meets a Gent attack with a 0.89 lambda_away and zero goals in three consecutive away matches."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "2:0"
+        ],
+        "comment": "1:0 leads the Dixon-Coles matrix at 13.3% given Gent's compact low block, while 2:0 (10.1%) captures late separation if Burgess's absence tells."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.0%) and one goal (21.3%) form the twin modal buckets in the baseline distribution under a 2.34 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Gent have never trailed at half-time this season while Union score 71% of their goals after the break, making Draw-Win primary and Draw-Draw the main stalemate fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 06:44:58 UTC"
+}
