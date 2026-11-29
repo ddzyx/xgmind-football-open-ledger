@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575232,
+    "matchup": "1899 Hoffenheim vs FC Augsburg",
+    "home_team": "1899 Hoffenheim",
+    "away_team": "FC Augsburg",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-11-29 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261129-1899-hoffenheim-vs-fc-augsburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling 1899 Hoffenheim vs FC Augsburg: Expected Goals, Defensive Absences & Match Analysis",
+    "meta": {
+      "matchId": "1575232",
+      "league": "Bundesliga",
+      "matchup": "1899 Hoffenheim vs FC Augsburg",
+      "matchTime": "2026-11-29 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "1899 Hoffenheim are projected to avoid defeat in a high-scoring Bundesliga encounter featuring goals from both sides.",
+    "possibilityAssessment": [
+      "Home Win / Draw leaning toward 1899 Hoffenheim's intact attacking core against Augsburg's 2.43 xGA defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals and BTTS Yes backed by 4.35 combined lambda and 10.0% clean-sheet rates for both clubs (Confidence: High, Value: Moderate)",
+      "Late second-half scoring surge after 60 minutes if Hoffenheim's 74.3% big-chance waste leaves the contest open (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575232",
+      "league": "Bundesliga",
+      "homeTeam": "1899 Hoffenheim",
+      "awayTeam": "FC Augsburg",
+      "match_time": "16:30",
+      "match_highlight": "Depleted defenses collide as 4.35 lambda fuels an open Bundesliga clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575232,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 2:1 Hoffenheim win driven by home attacking continuity against Augsburg's 2.43 xGA defense and a 2:2 draw given Hoffenheim's 68-hour recovery and Kabak/Burger absences, whereas a single home win leaves that fatigue-driven draw branch unprotected."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 4.35 combined lambda, 80.9% model Over 2.5 probability, and 80%-90% Over 2.5 season rates across both clubs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Augsburg have scored in all 10 Bundesliga matches (2.26 xG/game) against a 10% clean-sheet host missing Kabak and Burger, while Hoffenheim face an away defense with zero road shutouts."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 tops the Dixon-Coles matrix (7.9%) balancing home territorial superiority with 74.3% big-chance waste, while 2:2 (6.0%) captures Augsburg's second-half set-piece and transition response."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Four goals (19.3%) and three goals (17.7%) represent the two highest-density total-goal buckets in the 4.35-lambda scoring distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Hoffenheim lead at half-time in 60% of home league games while Augsburg trail at HT in 75% of away fixtures, with Win-Draw covering Augsburg's 65.2% second-half goal skew against a 40% home lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 04:49:19 UTC"
+}
