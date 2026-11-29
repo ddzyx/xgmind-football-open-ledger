@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552836,
+    "matchup": "Toulouse vs Rennes",
+    "home_team": "Toulouse",
+    "away_team": "Rennes",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-11-29 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261129-toulouse-vs-rennes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Toulouse vs Rennes: Expected Goals, Coaching Turmoil & Match Analysis",
+    "meta": {
+      "matchId": "1552836",
+      "league": "Ligue 1",
+      "matchup": "Toulouse vs Rennes",
+      "matchTime": "2026-11-29 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Toulouse are favored to avoid defeat in a high-scoring encounter as their second-half surge and 120-hour rest edge target Rennes's depleted midfield and 2.08 xGA per-match defense.",
+    "possibilityAssessment": [
+      "Toulouse Win or Draw (Home Win / Draw) captures the hosts' +2.99% model edge against Rennes's away defensive leaks alongside Toulouse's 45.5% league draw rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes reflects a 3.82 combined lambda with 73.4% Over 2.5 and 71.2% BTTS model probabilities (Confidence: High, Value: Moderate)",
+      "Second-Half Turnaround (Draw-Win / Loss-Draw) leverages Toulouse's 81.2% second-half scoring share against Rennes's 68-hour European fatigue (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552836",
+      "league": "Ligue 1",
+      "homeTeam": "Toulouse",
+      "awayTeam": "Rennes",
+      "match_time": "16:15",
+      "match_highlight": "Rested Toulouse test interim-led Rennes amid midfield absences and 2.08 xGA.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552836,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 Toulouse win driven by Rennes's 68-hour UEL fatigue and midfield absences and the 2:2 draw branch given Toulouse's 59.4% big-chance waste rate and 5 league draws."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.82 combined lambda, 73.4% model probability, and Rennes's 80.0% away Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides post 18.2% clean-sheet rates while Rennes bring 2.00 xG/gm and Toulouse carry a 2.25 home lambda against a 0.0% away clean-sheet defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 tops the Poisson matrix at 8.7%, while 2:2 (6.8%) captures Rennes's 76.6 FW-OTI threat forcing a share of points."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.4%) and 4 goals (19.5%) lead the Poisson total-goals distribution beneath a 3.82 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Toulouse have drawn 80% of home first halves and score 81.2% after the break (Draw-Win), while Rennes's 59.1% first-half goal share meets Toulouse's 66.7% deficit-recovery rate (Loss-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 04:38:27 UTC"
+}
