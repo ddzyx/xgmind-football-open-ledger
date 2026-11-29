@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552239,
+    "matchup": "NEC Nijmegen vs Twente",
+    "home_team": "NEC Nijmegen",
+    "away_team": "Twente",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-11-29 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-nec-nijmegen-vs-twente/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling NEC Nijmegen vs Twente: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1552239",
+      "league": "Eredivisie",
+      "matchup": "NEC Nijmegen vs Twente",
+      "matchTime": "2026-11-29 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Twente hold a decisive attacking and defensive metrics advantage against winless-at-home NEC Nijmegen, warranting Draw / Away Win led by a 1:2 away victory alongside Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Twente win primary, Draw secondary) driven by Twente's 2.51 xG edge vs NEC's 0% clean-sheet rate and Unnerstall's absence (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes supported by a 3.41 combined lambda total and NEC's 7/7 home scoring streak (Confidence: Moderate, Value: High)",
+      "Half-Time Draw transition into second-half separation, reflecting NEC's 0% home half-time lead rate and Twente's 62.5% HT-draw conversion (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552239",
+      "league": "Eredivisie",
+      "homeTeam": "NEC Nijmegen",
+      "awayTeam": "Twente",
+      "match_time": "19:00",
+      "match_highlight": "Twente's 2.51 xG attack targets NEC's depleted backline without Lars Unnerstall.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552239,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Twente's superior 2.51 xG vs 0.75 xGA profile (1:2) alongside NEC's 4/7 home draw rate and Unnerstall's absence (2:2), as an outright single win carries elevated clean-sheet risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Aligned 3.41 combined lambda total, 66.2% Dixon-Coles Over 2.5 probability, and NEC's 85.7% home Over 2.5 rate support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "NEC have scored in 7/7 home Eredivisie games while Twente miss starting goalkeeper Lars Unnerstall, and NEC hold a 0% league clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Twente's attacking superiority conceding once to NEC's home scoring floor; 2:2 covers a high-scoring stalemate if NEC exploit Drommel and Twente's 71-hour turnaround."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals peak at 21.8% in the Poisson distribution, while four goals (18.6%) absorb open second-half transitions across both depleted backlines."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw the first half frequently (NEC 57.1% home, Twente 66.7% away) before Twente's 62.5% HT-draw conversion or NEC's 75% home Draw-Draw hold decides the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 07:16:36 UTC"
+}
