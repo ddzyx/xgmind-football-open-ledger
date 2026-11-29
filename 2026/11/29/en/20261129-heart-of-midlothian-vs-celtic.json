@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556714,
+    "matchup": "Heart Of Midlothian vs Celtic",
+    "home_team": "Heart Of Midlothian",
+    "away_team": "Celtic",
+    "league": "Premiership",
+    "kickoff_utc": "2026-11-29 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261129-heart-of-midlothian-vs-celtic/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Heart Of Midlothian vs Celtic Prediction & Match Analysis: Can Injury-Hit Hosts Halt Celtic's xG Surge?",
+    "meta": {
+      "matchId": "1556714",
+      "league": "Premiership",
+      "matchup": "Heart Of Midlothian vs Celtic",
+      "matchTime": "2026-11-29 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Celtic's superior xG creation and defensive prevention project to overwhelm an injury-hit Heart Of Midlothian backline in a high-scoring away victory.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Celtic Away Win driven by a 2.58 vs 2.03 xG edge and 5W-0D-1L road record (Confidence: Moderate, Value: High)",
+      "Total Goals & BTTS Thesis: Over 2.5 Goals and BTTS Yes anchored by 3.86 combined lambda and Hearts' 100% league scoring rate (Confidence: Moderate, Value: High)",
+      "Margin & Variance Thesis: Single-goal 1:2 contingency if Benjamin Nygren misses out and Celtic's 67.7% big-chance waste persists (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556714",
+      "league": "Premiership",
+      "homeTeam": "Heart Of Midlothian",
+      "awayTeam": "Celtic",
+      "match_time": "15:00",
+      "match_highlight": "Celtic's 95.8th-percentile press targets Hearts' injury-hit, 1.56-xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556714,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Celtic's 2.58 xG output and 1.13 xGA solidity support an outright away win in 1:2 or 1:3 scripts against a depleted Hearts defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.86 combined lambda, 74.1% Poisson Over 2.5 rating, and Hearts' 6-for-6 home Over 2.5 trend point clearly past 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hearts have scored in all 13 Premiership matches while Celtic hold just a 33.3% away clean-sheet rate, yielding a 70.7% BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "1:2 reflects Celtic's frequent one-goal away wins and Hearts' home scoring floor, while 1:3 captures late defensive breakdown."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Dixon-Coles density peaks at 3 goals (20.2%) and 4 goals (19.5%), matching the 1:2 and 1:3 match trajectories."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Celtic score 65.6% of their goals before half-time with zero surrendered leads (Loss-Loss), with Draw-Loss covering a tight opening half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-29 03:22:02 UTC"
+}
