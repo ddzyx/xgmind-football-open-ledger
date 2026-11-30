@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1629993,
+    "matchup": "Vissel Kobe vs Newcastle Jets",
+    "home_team": "Vissel Kobe",
+    "away_team": "Newcastle Jets",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-01 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-vissel-kobe-vs-newcastle-jets/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Vissel Kobe vs Newcastle Jets Prediction & Match Analysis: Can Returning Wood Dent Kobe's Press?",
+    "meta": {
+      "matchId": "1629993",
+      "league": "AFC Champions League Elite",
+      "matchup": "Vissel Kobe vs Newcastle Jets",
+      "matchTime": "2026-12-01 10:00 UTC"
+    },
+    "recommendationLevel": "High",
+    "coreRecommendation": "Vissel Kobe are projected to secure a high-scoring Home Win (3:1 primary, 4:1 secondary) featuring Over 2.5 goals and Both Teams To Score: Yes.",
+    "possibilityAssessment": [
+      "Home Win supported by Vissel Kobe's 76.11% blended model probability and 4W-1L continental record (Confidence: High, Value: High)",
+      "Over 2.5 goals and BTTS Yes backed by 4.73 total lambda and 0.0% failed-to-score rates for both clubs (Confidence: High, Value: Moderate)",
+      "High-scoring home margin expansion (3:1 or 4:1) driven by Kobe's set-piece threat and Jets' 4.20 goals conceded per match (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "5"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "4:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1629993",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Vissel Kobe",
+      "awayTeam": "Newcastle Jets",
+      "match_time": "10:00",
+      "match_highlight": "Kobe's 98th-percentile press targets Jets' 4.20 goals-conceded defense.",
+      "ai_confidence": "High",
+      "fixtureId": 1629993,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored by a 3:1 primary scoreline, Vissel Kobe's 76.11% blended win probability and 4W-1L continental record overwhelm a 0W-5L Jets side."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 4.73 combined goal lambda and 85.0% model Over 2.5 probability reflect Kobe's 1.80 goals/match against Jets' 4.20 goals conceded/match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold 0.0% failed-to-score rates in the competition, with Patrick Wood returning against a Kobe defense without a clean sheet in five straight games."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "4:1"
+        ],
+        "comment": "Top Dixon-Coles outcomes (7.8% and 7.0% density) align Kobe's 3.60 home lambda with a single transition reply from Newcastle Jets."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "5"
+        ],
+        "comment": "Four goals (18.4%) and five goals (17.4%) lead the single-integer Poisson distribution under a 4.73 total goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Kobe hold two home Win-Win scripts in the competition, while their 66.7% second-half scoring share keeps Draw-Win as the main alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-30 22:16:29 UTC"
+}
