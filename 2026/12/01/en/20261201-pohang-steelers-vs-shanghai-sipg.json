@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1629992,
+    "matchup": "Pohang Steelers vs SHANGHAI SIPG",
+    "home_team": "Pohang Steelers",
+    "away_team": "SHANGHAI SIPG",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-01 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-pohang-steelers-vs-shanghai-sipg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Pohang Steelers vs SHANGHAI SIPG Tactical Breakdown & Probabilistic Modeling: Rest & Firepower Divide",
+    "meta": {
+      "matchId": "1629992",
+      "league": "AFC Champions League Elite",
+      "matchup": "Pohang Steelers vs SHANGHAI SIPG",
+      "matchTime": "2026-12-01 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SHANGHAI SIPG are projected to avoid defeat in an open, multi-goal contest at Pohang Steel Yard, with an away victory leading over a high-scoring draw.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by SHANGHAI SIPG's 3.20 ACLE goals per game and 91-hour rest advantage, with Draw retained for visitor defensive concessions (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and Both Teams To Score (Yes) backed by a 4.35 combined lambda and 0/5 clean sheets for both clubs in ACLE play (Confidence: Moderate, Value: High)",
+      "High-scoring 2:2 stalemate if Pohang's flank transitions punish visitor transition gaps or SHANGHAI SIPG manage minutes ahead of December 6 (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1629992",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Pohang Steelers",
+      "awayTeam": "SHANGHAI SIPG",
+      "match_time": "10:00",
+      "match_highlight": "Fatigued Pohang face SHANGHAI SIPG's 3.20-goal attack and zero-clean-sheet defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1629992,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains SHANGHAI SIPG's superior 3.20-goal attack and 91-hour rest edge (1:2) alongside a 2:2 draw branch driven by visitor defensive leaks and FA Cup final proximity."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 4.35 combined lambda (80.9% Over 2.5) and both teams conceding over 2.20 goals per ACLE match without a clean sheet."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Neither club has kept a clean sheet in five ACLE matches, aligning the 74.4% model BTTS expectancy with Bet365's 1.62 Yes quote."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 (7.8%) reflects visitor attacking superiority despite conceding, while 2:2 (6.1%) covers Pohang's home transition threat and late visitor caution."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Total-goal density peaks at 4 goals (19.3%) and 3 goals (17.7%), matching both clubs' high-scoring continental profiles."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides drew half-time in three of five ACLE outings, with Pohang's 74-hour fatigue tipping late toward Draw-Loss or a shared Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-30 22:12:47 UTC"
+}
