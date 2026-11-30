@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575547,
+    "matchup": "Benfica vs Famalicao",
+    "home_team": "Benfica",
+    "away_team": "Famalicao",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-11-30 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261130-benfica-vs-famalicao/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Benfica vs Famalicao: Expected Goals (xG), Lineup Recovery & Tactical Match Analysis",
+    "meta": {
+      "matchId": "1575547",
+      "league": "Primeira Liga",
+      "matchup": "Benfica vs Famalicao",
+      "matchTime": "2026-11-30 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Benfica's restored first-choice attacking structure and superior home chance creation project to secure an ordinary clean-sheet victory over a low-volume Famalicão attack.",
+    "possibilityAssessment": [
+      "Ordinary Home Win driven by Gianluca Prestianni and Vangelis Pavlidis returning fresh against a 1.32 xGA defense (Confidence: High, Value: Moderate)",
+      "Over 2.5 Goals paired with BTTS: No via a 3:0 Benfica shutout (Confidence: Moderate, Value: High)",
+      "Controlled 2:0 Home Win and Draw-Win slow-breakthrough alternative if Famalicão holds firm through half-time (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575547",
+      "league": "Primeira Liga",
+      "homeTeam": "Benfica",
+      "awayTeam": "Famalicao",
+      "match_time": "20:15",
+      "match_highlight": "Fresh Prestianni and Pavlidis target immediate home response after Plzen.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575547,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Retains single Home Win as Benfica's 2.15 xG home attack and restored frontline outweigh Famalicão's 0.92 xG output without needing draw coverage."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by Benfica's 2.73 league goals per game, 54.0% Poisson Over 2.5 probability, and Bet365's 1.44 Over 2.5 pricing."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Famalicão averages just 0.92 xG and 3.3 shots on target per match while failing to score in six straight Estádio da Luz visits against Benfica's 0.84 xGA defense."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects Benfica's post-Plzen response and Over 2.5 plus BTTS No convergence, with 2:0 covering a more measured two-goal shutout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the Over 2.5 projection behind Benfica's 2.73 league scoring average, while two goals covers the Dixon-Coles modal 2:0 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Benfica leads at half-time in 63.6% of league matches (Win-Win), while Draw-Win covers their 70% second-half goal share if Famalicão holds level early."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-30 08:40:13 UTC"
+}
