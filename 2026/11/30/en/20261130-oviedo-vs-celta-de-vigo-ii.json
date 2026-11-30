@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570045,
+    "matchup": "Oviedo vs Celta de Vigo II",
+    "home_team": "Oviedo",
+    "away_team": "Celta de Vigo II",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-11-30 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261130-oviedo-vs-celta-de-vigo-ii/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Oviedo vs Celta de Vigo II Tactical Breakdown & Probabilistic Modeling: Midfield Depletion at Carlos Tartiere",
+    "meta": {
+      "matchId": "1570045",
+      "league": "Segunda División",
+      "matchup": "Oviedo vs Celta de Vigo II",
+      "matchTime": "2026-11-30 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Oviedo Win / Draw captures the match's dual reality, led by a 2:1 home victory over a depleted visiting midfield while covering 1:1 against home finishing waste.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Oviedo's set-piece edge and Celta de Vigo II's midfield absences, with Draw covering home finishing waste (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 anchored on 3.09 combined lambda and both sides' defensive concessions, centered on 3 goals primary and 2 goals secondary (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes backed by 59.0% baseline probability and Oviedo's recent defensive leakage without Dani Calvo (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570045",
+      "league": "Segunda División",
+      "homeTeam": "Oviedo",
+      "awayTeam": "Celta de Vigo II",
+      "match_time": "19:30",
+      "match_highlight": "Oviedo's set-piece edge tests depleted Celta de Vigo II midfield.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570045,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 2:1 home win over a 71.4%-away-loss depleted visitor and the 1:1 draw risk created by Oviedo's 73.9% big-chance waste and defensive absences, where a single home-win call would ignore home conversion fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.09 combined goal lambda, 59.7% baseline Over 2.5 probability, and Celta de Vigo II's 1.80 goals conceded per match without key midfield shielding."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 59.0% baseline BTTS probability, Celta de Vigo II's 13.3% clean-sheet rate, and Oviedo conceding 2+ goals in four of its last five games without Dani Calvo."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Oviedo's 1.94 goal expectancy against a depleted defense alongside visiting transition threat, while 1:1 covers Oviedo's home finishing inefficiency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4% baseline) and 2 goals (22.2% baseline) dominate the total-goal distribution around a 3.09 combined expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win targets Celta de Vigo II's 57.1% away half-time trailing rate and 0.0% recovery rate, while Draw-Draw covers Oviedo's 42.9% home half-time draw frequency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-30 01:22:16 UTC"
+}
