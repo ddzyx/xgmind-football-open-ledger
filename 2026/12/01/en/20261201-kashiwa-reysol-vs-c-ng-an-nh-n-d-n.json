@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1629991,
+    "matchup": "Kashiwa Reysol vs Công An Nhân Dân",
+    "home_team": "Kashiwa Reysol",
+    "away_team": "Công An Nhân Dân",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-01 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-kashiwa-reysol-vs-c-ng-an-nh-n-d-n/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kashiwa Reysol vs Công An Nhân Dân Prediction & Match Analysis: Depleted Defense Faces High-Press Test",
+    "meta": {
+      "matchId": "1629991",
+      "league": "AFC Champions League Elite",
+      "matchup": "Kashiwa Reysol vs Công An Nhân Dân",
+      "matchTime": "2026-12-01 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kashiwa Reysol's 2.00 goals-per-match continental attack and intact creative core are positioned to claim a full-time home win over a Công An Nhân Dân side missing goalkeeper Nguyễn Filip and three defenders.",
+    "possibilityAssessment": [
+      "Home Win behind Kashiwa Reysol's 59.2% possession and high-pressing structure against a reshuffled visiting defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals and BTTS Yes (2:1 / 3:1) driven by 2.97 combined lambda and an intact away transition frontline (Confidence: Moderate, Value: Moderate)",
+      "Second-half transition pressure or home finishing wastefulness (50.0% big-chance waste rate) narrowing the winning margin (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1629991",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Kashiwa Reysol",
+      "awayTeam": "Công An Nhân Dân",
+      "match_time": "10:00",
+      "match_highlight": "Kashiwa high press targets CAHN backup keeper and depleted backline",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1629991,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Kashiwa Reysol's 2.02 attacking lambda and full creative core outclass a visiting defense missing Nguyễn Filip and three defenders, aligning with a 2:1 or 3:1 home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.97 lambda_total baseline (57.0% Over 2.5), Kashiwa's 2.37 recent decayed scoring average, and visiting defensive absences support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kashiwa have conceded in four of their last five matches overall while Công An Nhân Dân retain Alan Grafite, Brayan Perea, Léo Artur, and Stefan Mauk after scoring in all three away continental games."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 reflects Kashiwa's home control against a compromised backline alongside a visiting transition reply, while 3:1 captures wider separation if home finishing improves."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Baseline density around 3 goals (22.4%) shifts higher toward 3–4 total goals once visiting goalkeeping and defensive absences are factored in."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Kashiwa's 70.0% first-half continental goal share favors leading at the interval and winning, with Draw-Win covering an initially compact visiting block."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-30 22:09:12 UTC"
+}
