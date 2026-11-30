@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570467,
+    "matchup": "Espanyol vs Getafe",
+    "home_team": "Espanyol",
+    "away_team": "Getafe",
+    "league": "La Liga",
+    "kickoff_utc": "2026-11-30 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261130-espanyol-vs-getafe/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Espanyol vs Getafe Prediction & Match Analysis: Away Drought vs Home Clean Sheets — xG Preview",
+    "meta": {
+      "matchId": "1570467",
+      "league": "La Liga",
+      "matchup": "Espanyol vs Getafe",
+      "matchTime": "2026-11-30 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Espanyol to avoid defeat in a tightly controlled, low-scoring encounter led by a narrow home win.",
+    "possibilityAssessment": [
+      "Primary 1X2 lean favors Home Win / Draw with Under 2.5 goals behind defensive solidity and low combined xG (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals aligns with a 1.9 combined lambda total and sub-1.0 xG averages from both attacks (Confidence: High, Value: Moderate)",
+      "BTTS: No capitalizes on Getafe failing to score in all six away league fixtures against Espanyol's recent shutout streak (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570467",
+      "league": "La Liga",
+      "homeTeam": "Espanyol",
+      "awayTeam": "Getafe",
+      "match_time": "20:00",
+      "match_highlight": "Rested Espanyol defense tests Getafe's zero-goal away record without suspended Djene.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570467,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 1:0 home breakthrough against a fatigued Getafe defense and the 0:0 stalemate script given Espanyol's modest home conversion without Kike Garcia."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported at 70.4% by the Dixon-Coles matrix with a 1.9 combined lambda total, 0.97 vs 0.70 xG per match, and high big-chance waste rates."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Espanyol brings three consecutive La Liga clean sheets while Getafe has failed to score in all six away league fixtures and four straight games overall."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "0:0"
+        ],
+        "comment": "The top two Poisson scorelines (17.3% and 15.6%) reflect Espanyol's second-half edge versus Getafe's compact defensive resistance."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "One and two total goals account for 54.8% of the Poisson goal distribution, led tactically by a single decisive strike."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Espanyol has drawn 66.7% of home first halves before leveraging superior rest late, with Draw-Draw covering a full 90-minute stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-11-30 01:15:47 UTC"
+}
