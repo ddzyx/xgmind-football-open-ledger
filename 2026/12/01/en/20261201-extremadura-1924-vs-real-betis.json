@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651663,
+    "matchup": "Extremadura 1924 vs Real Betis",
+    "home_team": "Extremadura 1924",
+    "away_team": "Real Betis",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-extremadura-1924-vs-real-betis/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Extremadura 1924 vs Real Betis Prediction & Match Analysis: Can Cup Rotation Disrupt Betis? — xG Preview",
+    "meta": {
+      "matchId": "1651663",
+      "league": "Copa del Rey",
+      "matchup": "Extremadura 1924 vs Real Betis",
+      "matchTime": "2026-12-01 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Real Betis possess the technical depth and 1.98 Cup xG creation to secure a regulation-time Away Win against Extremadura 1924's porous defense despite expected cup rotation.",
+    "possibilityAssessment": [
+      "Away Win in regulation time driven by Real Betis's La Liga squad depth and 73.4% Cup possession against a host conceding 2.10 decayed goals per match (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by five straight three-goal-plus Extremadura fixtures and 3.38 combined Copa del Rey expected goals (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes as Extremadura's five-match scoring streak tests a rotated Betis defense yielding 1.42 Cup xGA per game (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651663",
+      "league": "Copa del Rey",
+      "homeTeam": "Extremadura 1924",
+      "awayTeam": "Real Betis",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Betis attack faces Extremadura's high-scoring, leaky home setup",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651663,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Real Betis's superior Cup xG output (1.98) and bench quality should overcome early home resistance to deliver a 1:2 or 1:3 victory inside 90 minutes."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "All five of Extremadura 1924's recent games cleared 2.5 goals, combining with Betis's 1.98 xG and 1.42 xGA Cup figures to support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Extremadura 1924 have scored 11 goals across their last five outings and face a rotated Betis side carrying a 1.42 Cup xGA average, while the hosts' porous defense offers minimal clean-sheet resistance."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "A 1:2 away win balances Extremadura's home scoring threat against Betis's 75.0% big-chance waste rate, with 1:3 emerging if late substitutes punish an open host."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Combined Copa del Rey xG of 3.38 and Extremadura's recent high-scoring home results center expected match volume around three to four total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Rotating visitors may need until after half-time to break down energetic hosts (Draw-Loss), though immediate territorial control can also establish a half-time lead (Loss-Loss)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 08:25:08 UTC"
+}
