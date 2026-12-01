@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651677,
+    "matchup": "Reddis vs Racing Santander",
+    "home_team": "Reddis",
+    "away_team": "Racing Santander",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-reddis-vs-racing-santander/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Reddis vs Racing Santander Tactical Breakdown & Probabilistic Modeling: Cup Rotation Meets La Liga Depth",
+    "meta": {
+      "matchId": "1651677",
+      "league": "Copa del Rey",
+      "matchup": "Reddis vs Racing Santander",
+      "matchTime": "2026-12-01 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Racing Santander are projected to overcome cup rotation and prevail in 90 minutes via superior La Liga depth and second-half attacking reserves.",
+    "possibilityAssessment": [
+      "Away Win in regulation time supported by three-tier quality gap, 94-hour rest edge, and available Iñigo Vicente, Pablo García, and Asier Villalibre (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals driven by Racing Santander's 2.24 decayed scoring rate and 33 La Liga goals conceded against a five-match Reddis scoring streak (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score Yes reflecting Reddis's home cup threat against a rotated Racing defense missing Mantilla, Gueye, and Belocian (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651677",
+      "league": "Copa del Rey",
+      "homeTeam": "Reddis",
+      "awayTeam": "Racing Santander",
+      "match_time": "18:00",
+      "match_highlight": "Rotated La Liga depth tests Reddis's compact home cup defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651677,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Racing Santander's available La Liga attackers and 94-hour recovery advantage justify a 1:2 away victory over fourth-tier Reddis despite three rested starters."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Racing's 2.24 decayed goals scored and 33 goals conceded in 14 La Liga games align with Reddis's five-match scoring streak to push totals past 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Reddis have scored in five consecutive fixtures and face a Racing backline missing Mantilla, Gueye, and Belocian that has conceded in four of its last five games."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "A competitive 1:2 Racing win leads against a rotated visiting XI, with 1:3 capturing late separation if Reddis tire after their 74-hour turnaround."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals align directly with the 1:2 base script, while four goals cover an open final half-hour producing 1:3."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "A level first half before Racing's bench quality decides the tie mirrors Round 1 at Ribadesella, while Loss-Loss covers an early visiting breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 06:11:46 UTC"
+}
