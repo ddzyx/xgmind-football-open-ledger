@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651669,
+    "matchup": "Huesca vs Girona",
+    "home_team": "Huesca",
+    "away_team": "Girona",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261201-huesca-vs-girona/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Huesca vs Girona Tactical Breakdown & Probabilistic Modeling: Cup Rotation Meets Away Fragility",
+    "meta": {
+      "matchId": "1651669",
+      "league": "Copa del Rey",
+      "matchup": "Huesca vs Girona",
+      "matchTime": "2026-12-01 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Girona hold the decisive second-tier quality and Elo advantage over a rotating third-tier host, but persistent away defensive lapses justify retaining the regulation-time draw alongside an away victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Girona Win leading on superior Segunda División depth and 174-point Elo edge; Draw retained for rotated cup cohesion risks) (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes — Open transitional phases and Girona's five-match conceding run point toward 3 total goals with both teams scoring (Confidence: Moderate, Value: Moderate)",
+      "1:1 Regulation-Time Draw — Compact home resistance against altered Girona midfield combinations represents the primary alternative branch (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651669",
+      "league": "Copa del Rey",
+      "homeTeam": "Huesca",
+      "awayTeam": "Girona",
+      "match_time": "18:30",
+      "match_highlight": "Heavily rotated Huesca host Girona in a fragile, open Copa tie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651669,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a 1:2 Girona breakthrough driven by superior squad depth and a 1:1 draw if rotated midfields stall early, where a single win call ignores Girona's road conceding streak."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by Girona's 2.20 Copa del Rey xG/match, 3.06 decayed recent league goal rate, and rotated defensive structures on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Girona's superior attacking OTI (55.7) should breach a rotated Huesca defense, while Girona's five-game league run without a clean sheet keeps Huesca's scoring floor intact."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Girona's second-half quality edge amid defensive concessions, while 1:1 captures a cohesive home stalemate if early rotation limits tempo."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the 1:2 primary script, with two goals covering the 1:1 regulation-time deadlock."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Rotated lineups favor an even first half before Girona's superior bench depth decides the tie late or Huesca hold out for 90 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 06:38:19 UTC"
+}
