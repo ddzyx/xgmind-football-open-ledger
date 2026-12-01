@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1629996,
+    "matchup": "Johor Darul Takzim FC vs Daejeon Citizen",
+    "home_team": "Johor Darul Takzim FC",
+    "away_team": "Daejeon Citizen",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-01 12:15:00",
+    "source_url": "https://xgmind.com/matches/20261201-johor-darul-takzim-fc-vs-daejeon-citizen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Johor Darul Takzim FC vs Daejeon Citizen Prediction & Match Analysis: JDT Without Bergson — Scoreline Preview",
+    "meta": {
+      "matchId": "1629996",
+      "league": "AFC Champions League Elite",
+      "matchup": "Johor Darul Takzim FC vs Daejeon Citizen",
+      "matchTime": "2026-12-01 12:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Johor Darul Takzim FC to avoid defeat in a controlled, low-scoring encounter led by a 1-0 home victory, with 1-1 retained as the primary draw contingency.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Johor Darul Takzim FC hold superior rest and home control against fatigued visitors, while Bérgson da Silva's absence justifies retaining the draw (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals — Both sides recorded Under 2.5 in 80.0% of continental games and project 2.24 combined lambda goals against market Over pricing (Confidence: Moderate, Value: High)",
+      "BTTS: No — Daejeon Citizen's 40.0% continental failed-to-score rate and zero set-piece goals clash with JDT's 0.80 goals conceded per game (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1629996",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Johor Darul Takzim FC",
+      "awayTeam": "Daejeon Citizen",
+      "match_time": "12:15",
+      "match_highlight": "Can JDT's rested attack crack fatigued Daejeon without Bérgson da Silva?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1629996,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 1:0 home control script and the 1:1 transition draw risk created by Bérgson da Silva's absence and JDT's high chance waste."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both teams hit Under 2.5 in four of five continental fixtures alongside a 2.24 combined lambda total and 61.2% Dixon-Coles Under probability."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Daejeon's 40.0% continental failed-to-score rate, zero set-piece goals, and travel fatigue support JDT's 44.5% clean-sheet projection."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Represents the top two Dixon-Coles densities (14.6% and 12.9%), capturing JDT's second-half breakthrough edge and the high-press stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Reflects the top two exact-total probabilities in the Dixon-Coles matrix (27.3% for 2 goals and 22.6% for 1 goal)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams posted 100% half-time draw rates at tonight's respective venues, pushing the decisive outcome fork into the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 00:45:57 UTC"
+}
