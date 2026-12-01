@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1639884,
+    "matchup": "Inter vs Genoa",
+    "home_team": "Inter",
+    "away_team": "Genoa",
+    "league": "Coppa Italia",
+    "kickoff_utc": "2026-12-01 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-inter-vs-genoa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Inter vs Genoa Prediction & Match Analysis: Can Genoa Exploit Inter's Missing Spine? — Preview",
+    "meta": {
+      "matchId": "1639884",
+      "league": "Coppa Italia",
+      "matchup": "Inter vs Genoa",
+      "matchTime": "2026-12-01 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Inter are projected to secure a regulation-time victory without conceding at San Siro, leaning on superior squad depth and attacking OTI to overcome two key spine absences.",
+    "possibilityAssessment": [
+      "Home Win behind Inter's 60.5 FW-OTI / 64.4 MF-OTI firepower and six-match home H2H winning streak (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals via one-sided home scoring pressure as Inter's 3.10 time-decayed goal rate targets a 3:0 scoreline (Confidence: Moderate, Value: Moderate)",
+      "Controlled 2:0 home shutout / Draw-Win delay if cup rotation and missing playmakers slow Inter's first-half rhythm (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1639884",
+      "league": "Coppa Italia",
+      "homeTeam": "Inter",
+      "awayTeam": "Genoa",
+      "match_time": "20:00",
+      "match_highlight": "Inter's rotated spine tested by Genoa press 72 hours after 4:0 rout.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1639884,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored by a 3:0 primary scoreline, Inter's 265-point ClubElo advantage, recent 4:0 H2H dominance, and superior midfield OTI outweigh cup-tie absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Inter's 3.10 time-decayed goals scored per match and Bet365's 1.48 Over 2.5 pricing point toward three home goals despite Genoa's low scoring floor."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Inter hold three straight home clean sheets and five shutouts in six home H2H wins against Genoa, who miss Confirmed Out forward Lorenzo Colombo."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects Inter's multi-goal San Siro surge trimmed slightly by absences, while 2:0 covers a controlled cup shutout under modest rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals lead on Inter's recent offensive volume, with two goals representing the pragmatic knockout-management alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Inter led at half-time in five of their last six home H2H wins (Win-Win), while Genoa's high press could delay the breakthrough until after the break (Draw-Win)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 08:21:06 UTC"
+}
