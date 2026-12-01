@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651664,
+    "matchup": "Europa Fc vs Rayo Vallecano",
+    "home_team": "Europa Fc",
+    "away_team": "Rayo Vallecano",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-europa-fc-vs-rayo-vallecano/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Europa Fc vs Rayo Vallecano Prediction & Match Analysis: Artificial Turf Test vs La Liga Depth",
+    "meta": {
+      "matchId": "1651664",
+      "league": "Copa del Rey",
+      "matchup": "Europa Fc vs Rayo Vallecano",
+      "matchTime": "2026-12-01 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Draw / Away Win alongside Over 2.5 goals and BTTS: Yes as Rayo Vallecano's two-division attacking edge meets artificial-turf resistance and defensive absences in Gracia.",
+    "possibilityAssessment": [
+      "Over 2.5 Goals & BTTS: Yes driven by two 1.69 goals-conceded league defenses and Rayo's missing goalkeeper Augusto Batalla (Confidence: Moderate, Value: High)",
+      "Draw / Away Win covering a 1:2 top-flight win and a 1:1 synthetic-turf cup stalemate (Confidence: Moderate, Value: Moderate)",
+      "Second-half scoring surge led by Rayo Vallecano's La Liga bench against tiring third-tier defenders (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651664",
+      "league": "Copa del Rey",
+      "homeTeam": "Europa Fc",
+      "awayTeam": "Rayo Vallecano",
+      "match_time": "20:00",
+      "match_highlight": "Nou Sardenya artificial turf tests rotated Rayo against leaky Europa.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651664,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both a 1:2 Away Win driven by Rayo Vallecano's La Liga attacking quality and a 1:1 Draw because artificial turf, 57.1% big-chance waste, and cup rotation leave a single Away Win call exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both clubs concede 1.69 goals per game in league play, Rayo miss Batalla and Luiz Felipe, and Bet365's 1.70 Over 2.5 price aligns with a three-goal 1:2 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rayo have only 2 clean sheets in 13 La Liga games and miss Augusto Batalla on artificial turf, while Europa Fc have conceded 22 goals in 13 third-tier fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 balances Rayo's superior depth with Europa's home synthetic-turf threat, while 1:1 mirrors Rayo's Round 1 stalemate at Recreativo Huelva."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the central 1:2 away win, while two goals cover a tighter 1:1 draw if Rayo's finishing waste persists."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Artificial turf and early home energy favor a level first half before Rayo's bench pushes for a second-half winner (Draw-Loss) or settles for 90-minute parity (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 08:28:24 UTC"
+}
