@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1629995,
+    "matchup": "Buriram United vs Kyoto Sanga",
+    "home_team": "Buriram United",
+    "away_team": "Kyoto Sanga",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-01 12:15:00",
+    "source_url": "https://xgmind.com/matches/20261201-buriram-united-vs-kyoto-sanga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Buriram United vs Kyoto Sanga Prediction & Match Analysis: Can New Boss Bidoglio Blunt Kyoto's Press?",
+    "meta": {
+      "matchId": "1629995",
+      "league": "AFC Champions League Elite",
+      "matchup": "Buriram United vs Kyoto Sanga",
+      "matchTime": "2026-12-01 12:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kyoto Sanga's high-pressing structure and superior continental defense position the visitors to avoid defeat in a tight, low-scoring encounter at Chang Arena.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Kyoto Sanga's second-half territorial squeeze, with the draw retained against road finishing variance (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals backed by a 1.90 total lambda and 80.0% League Phase Under 2.5 trends for both clubs (Confidence: High, Value: High)",
+      "BTTS: No anchored by Kyoto's 60.0% continental clean-sheet rate and Buriram's zero home goals in two ACLE outings (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1629995",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Buriram United",
+      "awayTeam": "Kyoto Sanga",
+      "match_time": "12:15",
+      "match_highlight": "Kyoto's high press meets Bidoglio's debut at Chang Arena.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1629995,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Derived from the 0:1 and 0:0 matrix leaders, Draw / Away Win prioritizes Kyoto's continental superiority while covering their away scoring drought rather than taking a risky single away call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A restrained 1.90 combined lambda, 70.4% Dixon-Coles Under probability, and 80% continental Under 2.5 rates for both sides anchor a low-scoring match."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Kyoto's 60% ACLE clean-sheet rate and 0.60 goals conceded per match meet a Buriram attack that failed to score in both home continental fixtures."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:0"
+        ],
+        "comment": "0:1 (16.3%) reflects Kyoto's second-half breakthrough pattern, while 0:0 (15.6%) covers both teams' respective home and away continental scoring freezes."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (27.6%) and 1 goal (27.1%) capture 54.7% of the Dixon-Coles distribution under a sub-2.0 expected goal ceiling."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs draw 80% of continental first halves before Kyoto's 85.7% second-half scoring surge drives Draw-Loss ahead of a Draw-Draw stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 00:41:48 UTC"
+}
