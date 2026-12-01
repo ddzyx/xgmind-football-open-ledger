@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651681,
+    "matchup": "Gimnástica Torrelavega vs Alaves",
+    "home_team": "Gimnástica Torrelavega",
+    "away_team": "Alaves",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-gimn-stica-torrelavega-vs-alaves/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gimnástica Torrelavega vs Alaves Prediction & Match Analysis: Can Home Defense Hold? — Scoreline Preview",
+    "meta": {
+      "matchId": "1651681",
+      "league": "Copa del Rey",
+      "matchup": "Gimnástica Torrelavega vs Alaves",
+      "matchTime": "2026-12-01 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Alaves are projected to assert their three-division superiority over 90 minutes, converting sustained territorial control into a clean-sheet away victory.",
+    "possibilityAssessment": [
+      "Alaves Win in regulation time driven by 63.6% possession dominance and second-half depth acceleration (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals anchored by Alaves's 2.58 decayed goals-for rate and Bet365 totals support at 1.67 (Confidence: Moderate, Value: Moderate)",
+      "0:2 Controlled Away Shutout if Gimnástica Torrelavega's home low block delays the breakthrough past half-time (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651681",
+      "league": "Copa del Rey",
+      "homeTeam": "Gimnástica Torrelavega",
+      "awayTeam": "Alaves",
+      "match_time": "20:00",
+      "match_highlight": "Alaves La Liga firepower tests compact fourth-tier host Gimnástica Torrelavega.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651681,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Alaves's top-flight attacking output (2.58 decayed goals/match) and available playmakers project a comfortable 0:3 or 0:2 victory over fourth-tier opposition."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Alaves's multi-goal Copa and La Liga scoring surge aligns with Bet365's Over 2.5 price (1.67) to push the 0:3 central projection past 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Gimnástica Torrelavega average just 0.73 decayed goals per fourth-tier match with two recent blanks, supporting an Alaves shutout alongside Bet365 BTTS No (1.80)."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:2"
+        ],
+        "comment": "0:3 reflects Alaves pulling clear against tiring fourth-tier legs, while 0:2 covers prolonged home low-block resistance and cautious late management."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "The goal distribution centers on 2 to 3 goals scored predominantly by Alaves, matching the 0:3 and 0:2 scoreline branches."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Loss-Loss projects an early Alaves lead held to full-time, while Draw-Loss covers a scoreless first half before superior top-flight depth tells."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 09:08:09 UTC"
+}
