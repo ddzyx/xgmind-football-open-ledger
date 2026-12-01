@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648356,
+    "matchup": "Holstein Kiel vs 1. FC Köln",
+    "home_team": "Holstein Kiel",
+    "away_team": "1. FC Köln",
+    "league": "DFB Pokal",
+    "kickoff_utc": "2026-12-01 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-holstein-kiel-vs-1-fc-k-ln/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Holstein Kiel vs 1. FC Köln: Expected Goals (xG), Keeper Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1648356",
+      "league": "DFB Pokal",
+      "matchup": "Holstein Kiel vs 1. FC Köln",
+      "matchTime": "2026-12-01 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "1. FC Köln's superior Bundesliga attacking efficiency and 2.40 cup xG favor an away win in a high-scoring tie, with the 90-minute draw retained due to late goalkeeper and defensive absences.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by 1. FC Köln's front-line firepower against a 17th-placed 2. Bundesliga defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes supported by Köln's 2.40 cup xG and depleted backline facing Kiel's final-third press (Confidence: Moderate, Value: High)",
+      "1:1 Regulation Draw contingency if Kiel's pressing slows Köln early and Zieler concedes on a transition break (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648356",
+      "league": "DFB Pokal",
+      "homeTeam": "Holstein Kiel",
+      "awayTeam": "1. FC Köln",
+      "match_time": "17:00",
+      "match_highlight": "Zieler steps in for injured Schwäbe against Kiel's aggressive cup press.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1648356,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers 1. FC Köln's leading 1:2 attacking win script alongside the 1:1 draw branch created by Marvin Schwäbe's late absence and Kiel's home cup press, avoiding a brittle single-result call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.80 DFB Pokal xG per match and Köln's 2.68 decayed scoring average support at least three regulation goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Köln's 2.40 cup xG meets Kiel's final-third pressing against a Köln backline missing Schwäbe, Skhiri, and Hübers."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Köln's superior chance conversion overcoming one conceded transition goal, while 1:1 covers Kiel holding firm at home over 90 minutes."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the primary 1:2 away-win script, with two goals covering the tighter 1:1 regulation stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Köln's low 14.3% first-half cup goal share and Kiel's early press point to a level interval before Köln's second-half push or a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 05:08:10 UTC"
+}
