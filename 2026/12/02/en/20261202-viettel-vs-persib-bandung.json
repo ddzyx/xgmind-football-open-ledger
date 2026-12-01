@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1637496,
+    "matchup": "Viettel vs Persib Bandung",
+    "home_team": "Viettel",
+    "away_team": "Persib Bandung",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-02 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-viettel-vs-persib-bandung/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Viettel vs Persib Bandung Match Analysis & Preview: Group E Efficiency Gap — Scoreline Modeling",
+    "meta": {
+      "matchId": "1637496",
+      "league": "AFC Champions League Two",
+      "matchup": "Viettel vs Persib Bandung",
+      "matchTime": "2026-12-02 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Persib Bandung are projected to complete a spotless Group E campaign with an Away Win over Viettel via a controlled Under 2.5 shutout.",
+    "possibilityAssessment": [
+      "Away Win for Persib Bandung backed by a 73.7% Dixon-Coles projection, five straight Group E victories, and Mariano Peralta's return against a 2.00 goals-conceded-per-game host (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals anchored by a 2.41 combined lambda, Viettel's 80.0% continental failed-to-score rate, and Persib's 66.7% Under 2.5 profile (Confidence: Moderate, Value: High)",
+      "BTTS: No supported by a 69.0% model probability as Viettel's 0.20 continental goals-per-match output confronts Persib's 66.7% clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1637496",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Viettel",
+      "awayTeam": "Persib Bandung",
+      "match_time": "10:00",
+      "match_highlight": "Returning Mariano Peralta tests Viettel's fragile defense against Group E leaders.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1637496,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Supported by 0:2 and 0:1 shutout projections as Persib's 1.97 lambda and five-win continental spine outclass a one-goal Viettel attack."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.41 combined lambda, 56.7% Under 2.5 baseline probability, and Viettel's 0.20 goals per match limit total-goal upside."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Viettel failed to score in 80.0% of Group E fixtures (35.6% model scoring probability) against Persib's 66.7% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "0:1"
+        ],
+        "comment": "Matrix leaders at 17.4% and 17.3% reflect Viettel's scoring drought and Persib's disciplined one-to-two goal away control."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Total-goal density peaks at 2 goals (26.5%) with 3 goals (21.0%) covering late defensive fatigue."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Viettel's 60.0% half-time draw rate and Persib's 60.0% second-half goal share favour Draw-Loss, with Loss-Loss covering an early breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 22:16:17 UTC"
+}
