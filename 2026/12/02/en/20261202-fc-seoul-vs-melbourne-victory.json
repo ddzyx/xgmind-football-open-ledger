@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630420,
+    "matchup": "FC Seoul vs Melbourne Victory",
+    "home_team": "FC Seoul",
+    "away_team": "Melbourne Victory",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-02 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-fc-seoul-vs-melbourne-victory/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Seoul vs Melbourne Victory Prediction & Match Analysis: Can Depleted Victory Topple Seoul?",
+    "meta": {
+      "matchId": "1630420",
+      "league": "AFC Champions League Two",
+      "matchup": "FC Seoul vs Melbourne Victory",
+      "matchTime": "2026-12-02 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Seoul is projected to avoid defeat in a Home Win or Draw scenario led by a 2:1 home victory as Melbourne Victory's depleted flanks open up in the second half.",
+    "possibilityAssessment": [
+      "Home Win / Draw (2:1 lead, 1:1 cover): Seoul's midfield playmaking and set-piece edge challenge Victory's injured full-back rotation (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: Victory's mandatory second-half push and Seoul's 80% ACL Two Over 2.5 rate drive goal expansion (Confidence: Moderate, Value: Moderate)",
+      "Draw-Win HT/FT Transition: Victory's 5-of-5 ACL Two half-time draws point to a tight opening half before late spaces decide the contest (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630420",
+      "league": "AFC Champions League Two",
+      "homeTeam": "FC Seoul",
+      "awayTeam": "Melbourne Victory",
+      "match_time": "10:00",
+      "match_highlight": "Seoul's set-piece edge tests depleted Victory in Group E decider.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630420,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers FC Seoul capitalizing on Victory's full-back absences for a 2:1 win alongside a controlled 1:1 qualifying draw, as Seoul's 101-hour turnaround and draw sufficiency make a single win call overly narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 2.56 total lambda, Seoul's four-of-five Over 2.5 ACL Two record, and Victory's elimination requirement forcing aggressive second-half attacking risk."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 52.2% baseline BTTS probability, 75.8% and 68.0% single-side scoring rates, and Victory's zero away clean sheets against Seoul's 1.40 goals conceded per group match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Anchors a 2:1 home breakthrough against Victory's patched flanks while retaining the 13.1% modal 1:1 draw if Seoul manages a point conservatively."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Captures the 2:1 three-goal winning script as primary and the 26.0% baseline two-goal peak for a 1:1 qualification draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Victory's 100% half-time draw rate and 0.0% first-half goal share in ACL Two before second-half urgency decides between a Seoul breakthrough and a level finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 22:12:38 UTC"
+}
