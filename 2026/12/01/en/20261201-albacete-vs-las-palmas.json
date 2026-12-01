@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651656,
+    "matchup": "Albacete vs Las Palmas",
+    "home_team": "Albacete",
+    "away_team": "Las Palmas",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-albacete-vs-las-palmas/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Albacete vs Las Palmas Prediction & Match Analysis: Can Home Defense Hold Away xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1651656",
+      "league": "Copa del Rey",
+      "matchup": "Albacete vs Las Palmas",
+      "matchTime": "2026-12-01 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Las Palmas avoiding defeat in 90 minutes offers the strongest analytical alignment, led by a 1:2 away win alongside Over 2.5 goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Las Palmas Draw / Away Win driven by +9.8 MF-OTI edge and 1:2 primary scoreline trajectory (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes supported by 8-of-10 Over 2.5 H2H rate and recent 4-goal league outings (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw contingency via Albacete home mid-block discipline and Las Palmas finishing variance (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651656",
+      "league": "Copa del Rey",
+      "homeTeam": "Albacete",
+      "awayTeam": "Las Palmas",
+      "match_time": "19:00",
+      "match_highlight": "Las Palmas midfield creativity meets Albacete home grit and lineup doubts.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651656,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:2 Las Palmas victory built on superior Elo and midfield OTI and the 1:1 draw script if Albacete home organization exploits away finishing waste, whereas a single call would ignore those balanced margins."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 1.32 and 1.70 Copa xGA allowances, recent four-goal wins for both sides, and five consecutive 2:1 or 1:2 H2H meetings."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear scoring floors against depleted back lines, matching 9-of-10 H2H BTTS outcomes and Bet365 1.57 Yes pricing."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Primary 1:2 reflects Las Palmas midfield superiority overcoming away defensive absences, while 1:1 accounts for home mid-block resistance."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches five straight 3-goal H2H clashes as primary volume, with 2 goals covering a tighter knockout stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Models a cagey level first half broken by Las Palmas quality after the interval, with Win-Draw covering an early home lead pegged back to 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 07:08:32 UTC"
+}
