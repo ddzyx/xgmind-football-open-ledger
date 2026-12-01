@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648353,
+    "matchup": "Borussia Mönchengladbach vs SV Darmstadt 98",
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "SV Darmstadt 98",
+    "league": "DFB Pokal",
+    "kickoff_utc": "2026-12-01 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261201-borussia-m-nchengladbach-vs-sv-darmstadt-98/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Borussia Mönchengladbach vs SV Darmstadt 98 Prediction: xG Edge vs Depleted Lilies — Scoreline Preview",
+    "meta": {
+      "matchId": "1648353",
+      "league": "DFB Pokal",
+      "matchup": "Borussia Mönchengladbach vs SV Darmstadt 98",
+      "matchTime": "2026-12-01 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Borussia Mönchengladbach project to win inside 90 minutes at Borussia-Park in an open cup tie yielding three or more total goals.",
+    "possibilityAssessment": [
+      "Primary 1X2 Home Win supported by Gladbach's midfield creation edge and home cup control (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes backed by Gladbach's 2.60 cup xG versus 1.59 decayed goals conceded (Confidence: Moderate, Value: Moderate)",
+      "Late set-piece stalemate contingency if rotational friction slows Gladbach's finishing efficiency (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648353",
+      "league": "DFB Pokal",
+      "homeTeam": "Borussia Mönchengladbach",
+      "awayTeam": "SV Darmstadt 98",
+      "match_time": "19:45",
+      "match_highlight": "Gladbach's cup xG firepower faces Darmstadt's injury-depleted low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1648353,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Superior midfield progression, returning attackers, and home territory should carry Gladbach to a 2:1 or 3:1 regulation victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Gladbach's 2.60 cup xG against a Pfeiffer-less defense combines with their 1.59 decayed goals conceded to push totals past 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sander's suspension and Gladbach's Bundesliga defensive leakage keep Darmstadt's 50% cup set-piece scoring route alive."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 reflects home control tempered by one conceded dead-ball strike, while 3:1 captures late space against a tired bench."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Expect two to three Gladbach goals alongside a strong chance of one Darmstadt reply across 90 minutes."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Early territorial dominance favors Win-Win, while an organized first-half low block before Gladbach's bench decides it yields Draw-Win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 08:17:05 UTC"
+}
