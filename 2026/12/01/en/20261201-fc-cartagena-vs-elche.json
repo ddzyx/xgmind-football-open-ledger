@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651668,
+    "matchup": "FC Cartagena vs Elche",
+    "home_team": "FC Cartagena",
+    "away_team": "Elche",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-fc-cartagena-vs-elche/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Cartagena vs Elche Prediction & Match Analysis: Can Rotated Visitors Hold? — xG Preview",
+    "meta": {
+      "matchId": "1651668",
+      "league": "Copa del Rey",
+      "matchup": "FC Cartagena vs Elche",
+      "matchTime": "2026-12-01 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project FC Cartagena to avoid defeat in 90 minutes (Home Win / Draw), led by a 2:1 home victory with a 1:1 draw as the secondary script.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction: Home Win / Draw — backing FC Cartagena to win or draw inside regulation time (Confidence: Moderate, Value: High)",
+      "Total goals and scoring outlook: Over 2.5 Goals paired with Both Teams To Score: Yes (Confidence: Moderate, Value: Moderate)",
+      "Tactical draw hedge: 1:1 regulation stalemate driven by Elche possession control and late bench quality (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651668",
+      "league": "Copa del Rey",
+      "homeTeam": "FC Cartagena",
+      "awayTeam": "Elche",
+      "match_time": "20:00",
+      "match_highlight": "Cartagena's surging attack tests Elche's heavily rotated defense at Cartagonova.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651668,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 home upset against a heavily rotated Elche XI and the 1:1 draw script, as Elche's residual technical quality makes excluding the draw weaker than retaining both."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.77 aligned cup xG, Cartagena's 2.44 decayed goal rate, and Elche's five-match conceding streak support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses have lacked clean-sheet reliability across their last five outings while retaining clear open-play and transition scoring routes."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects home continuity overcoming an unfamiliar Elche backline, while 1:1 covers a lower-tempo possession stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Anchored on the 2:1 primary and 1:1 secondary distributions across the 2.5-goal threshold."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Three of four recent competitive H2H meetings were 0:0 at half-time, pointing toward a level interval before a decisive or shared second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 08:32:05 UTC"
+}
