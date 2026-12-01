@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1629997,
+    "matchup": "Jeonbuk Motors vs Gamba Osaka",
+    "home_team": "Jeonbuk Motors",
+    "away_team": "Gamba Osaka",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-02 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-jeonbuk-motors-vs-gamba-osaka/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Jeonbuk Motors vs Gamba Osaka Prediction & Match Analysis: Miura Void Tests Unbeaten Run",
+    "meta": {
+      "matchId": "1629997",
+      "league": "AFC Champions League Elite",
+      "matchup": "Jeonbuk Motors vs Gamba Osaka",
+      "matchTime": "2026-12-02 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Projecting Jeonbuk Motors to avoid defeat via Home Win / Draw alongside Over 2.5 goals and BTTS: Yes in an open Round 6 contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 projection: Home Win / Draw driven by a 2:1 home breakthrough or 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Primary scoring projection: Over 2.5 Goals & BTTS: Yes anchored on 3.20 combined lambda and 20% ACLE clean-sheet rates (Confidence: Moderate, Value: High)",
+      "Secondary goal-count insurance: 2 Goals (1:1 Draw branch) if early tactical caution slows conversion (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1629997",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Jeonbuk Motors",
+      "awayTeam": "Gamba Osaka",
+      "match_time": "10:00",
+      "match_highlight": "Jeonbuk aerial forwards test Gamba backline missing injured captain Genta Miura.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1629997,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Jeonbuk home breakthrough exploiting Miura's absence and a 1:1 draw driven by Gamba's 60.6% possession, whereas a single call would ignore either home urgency or away firepower."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.20 combined lambda, 62.0% Dixon-Coles Over 2.5 baseline, and both clubs posting 60% Over 2.5 rates in ACLE play."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Gamba have scored in 100% of ACLE matches while Jeonbuk are unbeaten and scoring in every home ACLE game against a defense keeping just 20% clean sheets."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Jeonbuk's home aerial edge against a depleted defense; 1:1 covers Gamba's second-half resilience if Jeonbuk's finishing waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.4%) represent the top two probability bands in the 3.20-lambda distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Cautious early game management and Gamba's 23.1% first-half goal share favor a level interval before second-half separation or a 1:1 share."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 22:08:32 UTC"
+}
