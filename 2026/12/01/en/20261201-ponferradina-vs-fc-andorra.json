@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651673,
+    "matchup": "Ponferradina vs FC Andorra",
+    "home_team": "Ponferradina",
+    "away_team": "FC Andorra",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-ponferradina-vs-fc-andorra/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Ponferradina vs FC Andorra Prediction & Match Analysis: Can Hosts Exploit Andorra's Leaks? — xG Preview",
+    "meta": {
+      "matchId": "1651673",
+      "league": "Copa del Rey",
+      "matchup": "Ponferradina vs FC Andorra",
+      "matchTime": "2026-12-01 19:00 UTC"
+    },
+    "recommendationLevel": "Low",
+    "coreRecommendation": "Ponferradina are projected to avoid regulation-time defeat against FC Andorra in an open Round of 64 contest led by a 2:1 home win and a 1:1 draw branch.",
+    "possibilityAssessment": [
+      "Primary Thesis: Ponferradina Home Win / Draw backed by 0.57 ClubElo expected points and WWLDD form versus Andorra's 2.60 decayed goals conceded (Confidence: Low, Value: Moderate)",
+      "Secondary Angle: Over 2.5 goals and BTTS Yes driven by Andorra's 2.05 cup xG per game alongside four straight multi-goal defensive concessions (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 regulation-time draw if Cup rotation limits tempo and revives the tight 2024–2025 head-to-head pattern (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651673",
+      "league": "Copa del Rey",
+      "homeTeam": "Ponferradina",
+      "awayTeam": "FC Andorra",
+      "match_time": "19:00",
+      "match_highlight": "Andorra's 2.05 cup xG meets a defense leaking 2.60 decayed goals.",
+      "ai_confidence": "Low",
+      "fixtureId": 1651673,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 home win against Andorra's porous defense and the 1:1 knockout draw branch given unconfirmed cup lineups and Ponferradina's modest 0.70 cup xG."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by Andorra's 2.05 cup xG and 2.60 decayed goals conceded, alongside eight Over 2.5 finishes across both clubs' last ten combined games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks enter on four-to-five-match scoring runs while neither defense has shown reliable shutout stability in recent fixtures."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Ponferradina's recent home/away league wins and Andorra's defensive leaks, while 1:1 covers cup caution and 2024–2025 H2H parity."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals captures the central 2:1 two-way exchange, with 2 goals covering a tighter 1:1 regulation-time cup script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "An initially cagey cup first half gives way either to Ponferradina exploiting Andorra's second-half defensive drop-off or a 1:1 regulation draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 07:11:19 UTC"
+}
