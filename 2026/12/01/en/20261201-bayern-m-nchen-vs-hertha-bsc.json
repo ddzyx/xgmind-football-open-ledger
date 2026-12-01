@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648352,
+    "matchup": "Bayern München vs Hertha BSC",
+    "home_team": "Bayern München",
+    "away_team": "Hertha BSC",
+    "league": "DFB Pokal",
+    "kickoff_utc": "2026-12-01 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261201-bayern-m-nchen-vs-hertha-bsc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bayern München vs Hertha BSC Prediction & Match Analysis: Can Hertha Exploit Kane Void? — xG Preview",
+    "meta": {
+      "matchId": "1648352",
+      "league": "DFB Pokal",
+      "matchup": "Bayern München vs Hertha BSC",
+      "matchTime": "2026-12-01 19:45 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "With five confirmed Bayern München absentees thinning their attacking and goalkeeping spine, unbeaten Hertha BSC are well positioned to avoid defeat inside 90 minutes.",
+    "possibilityAssessment": [
+      "Primary 90-minute stalemate or away upset via Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Under 2.5 total goals driven by Bayern's recent scoring dip without Kane and Musiala (Confidence: Moderate, Value: High)",
+      "Both Teams To Score Yes as backup goalkeeper Jonas Urbig faces Hertha's five-match winning attack (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648352",
+      "league": "DFB Pokal",
+      "homeTeam": "Bayern München",
+      "awayTeam": "Hertha BSC",
+      "match_time": "19:45",
+      "match_highlight": "Depleted Bayern spine faces unbeaten Hertha high press at Allianz Arena.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1648352,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both a 1:1 regulation draw caused by Bayern's missing scoring spine and a 1:2 Hertha upset driven by high-press transitions, as a single away call would understate Bayern's home midfield control."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Bayern's 0.97 decayed recent scoring rate without Kane and Musiala suppresses total goals toward a 1:1 stalemate despite high early-round Pokal xG."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bayern hold a 0% clean-sheet rate in this season's Pokal without Neuer, while Hertha arrive with 15 goals in five games and Bayern retain home possession."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 captures Bayern's territorial parity without focal finishing, while 1:2 covers Hertha punishing second-half midfield fatigue."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals reflect the primary 1:1 regulation stalemate, with three goals covering a decisive late transition winner for Hertha."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "A level first half stems from Bayern's cautious buildup without Kane before either staying deadlocked or tipping toward Hertha against fatigued legs."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 08:12:53 UTC"
+}
