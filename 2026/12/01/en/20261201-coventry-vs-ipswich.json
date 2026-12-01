@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557491,
+    "matchup": "Coventry vs Ipswich",
+    "home_team": "Coventry",
+    "away_team": "Ipswich",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-01 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-coventry-vs-ipswich/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Coventry vs Ipswich: Expected Goals, Striker Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1557491",
+      "league": "Premier League",
+      "matchup": "Coventry vs Ipswich",
+      "matchTime": "2026-12-01 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "With Coventry missing both senior centre-forwards and Ipswich boasting superior expected goals and pressing intensity, backing Ipswich to avoid defeat alongside Over 2.5 Goals and BTTS Yes represents the strongest data-aligned posture.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557491",
+      "league": "Premier League",
+      "homeTeam": "Coventry",
+      "awayTeam": "Ipswich",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Coventry attack tests winless-clean-sheet Ipswich defense under high-press scrutiny.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557491,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:2 away win driven by Coventry's striker absences and the 1:1 draw branch tied to Ipswich's 50% lead-erosion rate, where a single outcome would ignore material two-way defensive vulnerability."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both clubs post 66.7% Over 2.5 league rates and concede 2.00 goals per match, aligning with a 3.05 baseline lambda total and 58.8% Over 2.5 model probability."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Coventry have zero home clean sheets and Ipswich have zero league clean sheets across 12 matches, supporting the 61.2% baseline BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Reflects Ipswich's superior xG and finishing efficiency tipping a three-goal affair (1:2), with the 11.4% Poisson modal 1:1 draw covering late fatigue on a short turnaround."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the Over 2.5 and 1:2 primary scenario, while two goals covers the co-equal 22.6% Poisson bucket aligned with a 1:1 draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Coventry draw 50% of home first halves and score 61.5% of their goals late, favoring a level interval before either an Ipswich second-half winner (Draw-Loss) or a 1:1 stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 08:08:52 UTC"
+}
