@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "fixture_id": 1622667,
+    "matchup": "Al Kuwait vs Al Salmiyah",
+    "home_team": "Al Kuwait",
+    "away_team": "Al Salmiyah",
+    "league": "Football",
+    "kickoff_utc": "2026-12-01 16:35:00",
+    "source_url": "https://xgmind.com/matches/20261120-al-kuwait-vs-al-salmiyah/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "meta": {
+      "league": "Premier League",
+      "matchId": "1622667",
+      "matchup": "Al Kuwait vs Al Salmiyah",
+      "matchTime": "2026-11-20 18:45 UTC"
+    },
+    "predictions": {
+      "btts": "Yes",
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ],
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "overUnder": "Over 2.5",
+      "totalGoals": [
+        "3",
+        "4"
+      ]
+    },
+    "articleTitle": "Al Kuwait vs Al Salmiyah Tactical Breakdown & Probabilistic Modeling: 4.00 Goals/Game Attack Tests Visitors",
+    "coreRecommendation": "Al Kuwait's four-goal-per-game league attack and 16-day rest edge support a Home Win in an open Over 2.5 and BTTS Yes contest.",
+    "bet_recommendations": {
+      "bqc": {
+        "comment": "Al Kuwait won from ahead at half-time in all three tracked league matches, with Draw-Win covering a slower start after a 16-day layoff.",
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ]
+      },
+      "spf": {
+        "comment": "Al Kuwait's 2.57 goal expectancy and multi-vector scoring depth anchor a 2:1 or 3:1 home victory.",
+        "selection": "Home Win"
+      },
+      "btts": {
+        "comment": "Al Salmiyah's 1.43 goals/match and 68.3% Poisson scoring probability meet an Al Kuwait side with one clean sheet in three tracked league games.",
+        "selection": "Yes"
+      },
+      "goals": {
+        "comment": "Three goals (20.8%) and four goals (19.3%) hold the highest Poisson density around our 2:1 and 3:1 projections.",
+        "selection": [
+          "3",
+          "4"
+        ]
+      },
+      "score": {
+        "comment": "2:1 leads the Poisson matrix at 9.2%, with 3:1 capturing a late two-goal stretch once Al Salmiyah chase the game.",
+        "selection": [
+          "2:1",
+          "3:1"
+        ]
+      },
+      "league": "Premier League",
+      "matchId": "1622667",
+      "awayTeam": "Al Salmiyah",
+      "homeTeam": "Al Kuwait",
+      "fixtureId": 1622667,
+      "match_time": "18:45",
+      "over_under": {
+        "comment": "A combined 3.72 goal expectancy and 71.8% Poisson Over 2.5 rate reflect Al Kuwait's 4.00 goals/match output and Al Salmiyah's recent high-scoring games.",
+        "selection": "Over 2.5"
+      },
+      "ai_confidence": "Moderate",
+      "match_highlight": "Al Kuwait's 4.00 goals/game frontline tests Al Salmiyah's transition defense."
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    },
+    "recommendationLevel": "Moderate",
+    "possibilityAssessment": [
+      "Home Win behind Al Kuwait's unbeaten 6-1-0 record and multi-scorer frontline (Confidence: Moderate, Value: High)",
+      "Over 2.5 total goals and BTTS Yes driven by a 3.72 combined goal expectancy and Al Salmiyah's counter-attacking floor (Confidence: Moderate, Value: Moderate)",
+      "Draw-Win slow-burn script if a 16-day layoff delays Al Kuwait's opening breakthrough before second-half depth decides it (Confidence: Low, Value: Moderate)"
+    ]
+  },
+  "result": {
+    "fulltime_score": "2-0",
+    "halftime_score": "1-0",
+    "hit_direction": true,
+    "hit_ou": false,
+    "hit_score": false,
+    "hit_goals": false,
+    "hit_htft": true,
+    "is_correct": true,
+    "settled_at": "2026-12-01 18:52:26 UTC"
+  }
+}
