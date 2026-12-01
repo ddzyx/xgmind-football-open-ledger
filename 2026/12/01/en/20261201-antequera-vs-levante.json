@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651659,
+    "matchup": "Antequera vs Levante",
+    "home_team": "Antequera",
+    "away_team": "Levante",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-antequera-vs-levante/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Antequera vs Levante Prediction & Match Analysis: Can Rotated Visitors Handle El Maulí? — Scoreline Preview",
+    "meta": {
+      "matchId": "1651659",
+      "league": "Copa del Rey",
+      "matchup": "Antequera vs Levante",
+      "matchTime": "2026-12-01 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Antequera to avoid defeat in 90 minutes (Home Win / Draw), projecting a tight 1:1 regulation draw with a live 2:1 home upset branch.",
+    "possibilityAssessment": [
+      "90-minute Draw or Antequera Home Win driven by Levante's heavy cup rotation and three-match home winning streak at El Maulí (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals anchored by Levante's 0.73 decayed goals per game and missing strikers, while retaining 2:1 as a 3-goal secondary branch (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes supported by defensive and goalkeeping absences across both squads (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651659",
+      "league": "Copa del Rey",
+      "homeTeam": "Antequera",
+      "awayTeam": "Levante",
+      "match_time": "18:00",
+      "match_highlight": "Depleted Levante rotation faces energized Antequera in historic El Maulí cup tie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651659,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 1:1 regulation stalemate mirroring Levante's Round 1 struggle at Tarancón and a 2:1 Antequera upset against Levante's rotated flanks, as a single direction would understate either the visitors' two-tier possession edge or the hosts' momentum."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Levante's 0.73 decayed goals per match and omissions of Iván Romero and Petar Ratkov anchor a 1:1 two-goal base case despite market shading toward Over 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Antequera's 1.42 decayed goals per match targets Levante's rotated backline and backup keeper, while Antequera's own goalkeeper injuries leave room for Levante's midfielders to score."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 reflects Levante's ball control neutralizing a spirited home side, while 2:1 captures Antequera punishing Levante's inexperienced rotated defense late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals aligns with the primary 1:1 stalemate, with three goals covering a late 2:1 transitional breakthrough."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "A level first half under cautious cup opening scripts either holds to a 1:1 full-time draw or breaks late for a 2:1 Antequera victory as Levante rotates with Sunday's league match in mind."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 06:08:02 UTC"
+}
