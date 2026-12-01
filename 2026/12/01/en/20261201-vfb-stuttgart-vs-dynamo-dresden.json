@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648358,
+    "matchup": "VfB Stuttgart vs Dynamo Dresden",
+    "home_team": "VfB Stuttgart",
+    "away_team": "Dynamo Dresden",
+    "league": "DFB Pokal",
+    "kickoff_utc": "2026-12-01 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-vfb-stuttgart-vs-dynamo-dresden/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "VfB Stuttgart vs Dynamo Dresden Preview & Match Analysis: Can Guests Breach Rotated VfB?",
+    "meta": {
+      "matchId": "1648358",
+      "league": "DFB Pokal",
+      "matchup": "VfB Stuttgart vs Dynamo Dresden",
+      "matchTime": "2026-12-01 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "VfB Stuttgart hold a decisive Bundesliga class and territorial advantage for a 90-minute DFB-Pokal victory in an open Over 2.5 contest where both teams are projected to score.",
+    "possibilityAssessment": [
+      "VfB Stuttgart 90-minute victory driven by superior midfield playmaking and home pressure (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals with both teams scoring as Stuttgart's 2.65 cup xG meets goalkeeper rotation and Dresden's five-match scoring streak (Confidence: Moderate, Value: Moderate)",
+      "Dynamo Dresden transition or dead-ball breakthrough exposing high home defensive fatigue without overturning the home result (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648358",
+      "league": "DFB Pokal",
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "Dynamo Dresden",
+      "match_time": "17:00",
+      "match_highlight": "Stuttgart's 2.65 cup xG faces depleted Dresden amidst Stiller fitness doubt.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1648358,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Stuttgart's 238-point Elo edge, 69.3% possession, and Dresden's five confirmed absences support a 2:1 or 3:1 home win within 90 minutes."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Stuttgart's 2.65 cup xG against a 2. Bundesliga defense conceding 1.77 goals per league match combines with Dresden's recent scoring streak to exceed 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Dresden's five-match scoring run and 20.0% cup big-chance waste rate align against rotated goalkeeper Fabian Bredlow and a Stuttgart side conceding two goals in three of their last five."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 balances Stuttgart's territorial dominance against their 55.6% cup big-chance waste rate, while 3:1 reflects late transition expansion if Dresden chase the game."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three and four total goals represent the natural Poisson center around Stuttgart's two-to-three goal expectation and a single visiting response."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Win-Win captures an early home breakthrough against depleted visitors, while Draw-Win reflects a tight first half like Stuttgart's Paderborn tie before Bundesliga depth decides the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 05:11:25 UTC"
+}
