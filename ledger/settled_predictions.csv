@@ -1,4 +1,42 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,0-2,0-1,A,1,2.5,UNDER,0,1,1,1,0,1,2026-12-01 09:08:08,https://xgmind.com/matches/20261201-gimn-stica-torrelavega-vs-alaves/
+2026-12-01,Copa del Rey,Numancia,Athletic Club,0-2,0-1,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-01 08:35:32,https://xgmind.com/matches/20261201-numancia-vs-athletic-club/
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,1-3,1-1,A,1,2.5,OVER,1,1,1,1,1,1,2026-12-01 08:25:08,https://xgmind.com/matches/20261201-extremadura-1924-vs-real-betis/
+2026-12-01,Coppa Italia,Inter,Genoa,1-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,1,2026-12-01 08:21:06,https://xgmind.com/matches/20261201-inter-vs-genoa/
+2026-12-01,Premier League,Coventry,Ipswich,2-0,1-0,H,0,2.5,UNDER,0,0,1,0,0,0,2026-12-01 08:08:52,https://xgmind.com/matches/20261201-coventry-vs-ipswich/
+2026-12-01,DFB Pokal,Borussia Mönchengladbach,SV Darmstadt 98,1-2,0-0,A,0,2.5,OVER,1,0,1,0,0,1,2026-12-01 08:17:04,https://xgmind.com/matches/20261201-borussia-m-nchengladbach-vs-sv-darmstadt-98/
+2026-12-01,DFB Pokal,Bayern München,Hertha BSC,6-1,3-1,H,0,2.5,OVER,0,0,0,0,0,1,2026-12-01 08:12:53,https://xgmind.com/matches/20261201-bayern-m-nchen-vs-hertha-bsc/
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-12-01 07:11:18,https://xgmind.com/matches/20261201-ponferradina-vs-fc-andorra/
+2026-12-01,Copa del Rey,Albacete,Las Palmas,2-1,2-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-12-01 07:08:32,https://xgmind.com/matches/20261201-albacete-vs-las-palmas/
+2026-12-01,Copa del Rey,Huesca,Girona,2-3,1-2,A,1,2.5,OVER,1,0,0,0,0,1,2026-12-01 06:38:18,https://xgmind.com/matches/20261201-huesca-vs-girona/
+2026-12-01,Copa del Rey,Reddis,Racing Santander,3-1,2-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-12-01 06:11:46,https://xgmind.com/matches/20261201-reddis-vs-racing-santander/
+2026-12-01,Copa del Rey,Antequera,Levante,2-0,0-0,H,1,2.5,UNDER,1,0,1,1,0,0,2026-12-01 06:08:02,https://xgmind.com/matches/20261201-antequera-vs-levante/
+2026-12-01,DFB Pokal,VfB Stuttgart,Dynamo Dresden,2-1,1-1,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-01 05:11:24,https://xgmind.com/matches/20261201-vfb-stuttgart-vs-dynamo-dresden/
+2026-12-01,DFB Pokal,Holstein Kiel,1. FC Köln,5-2,2-1,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-01 05:08:09,https://xgmind.com/matches/20261201-holstein-kiel-vs-1-fc-k-ln/
+2026-12-01,Premier League,Al Kuwait,Al Salmiyah,2-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-20 12:08:00,https://xgmind.com/matches/20261120-al-kuwait-vs-al-salmiyah/
+2026-12-01,AFC Champions League Elite,Johor Darul Takzim FC,Daejeon Citizen,3-1,1-1,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-01 00:45:57,https://xgmind.com/matches/20261201-johor-darul-takzim-fc-vs-daejeon-citizen/
+2026-12-01,AFC Champions League Elite,Buriram United,Kyoto Sanga,1-0,0-0,H,0,2.5,UNDER,1,0,1,0,0,1,2026-12-01 00:41:47,https://xgmind.com/matches/20261201-buriram-united-vs-kyoto-sanga/
+2026-12-01,AFC Champions League Elite,Beijing Guoan,Ratchaburi,0-1,0-1,A,0,2.5,UNDER,0,0,0,0,0,0,2026-12-01 00:38:13,https://xgmind.com/matches/20261201-beijing-guoan-vs-ratchaburi/
+2026-12-01,AFC Champions League Elite,Vissel Kobe,Newcastle Jets,1-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-30 22:16:28,https://xgmind.com/matches/20261201-vissel-kobe-vs-newcastle-jets/
+2026-12-01,AFC Champions League Elite,Pohang Steelers,SHANGHAI SIPG,2-1,2-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-11-30 22:12:47,https://xgmind.com/matches/20261201-pohang-steelers-vs-shanghai-sipg/
+2026-12-01,AFC Champions League Elite,Kashiwa Reysol,Công An Nhân Dân,5-0,2-0,H,1,2.5,OVER,1,0,0,1,0,0,2026-11-30 22:09:12,https://xgmind.com/matches/20261201-kashiwa-reysol-vs-c-ng-an-nh-n-d-n/
+2026-11-30,Primeira Liga,Benfica,Famalicao,4-0,1-0,H,1,2.5,OVER,1,0,0,1,0,1,2026-11-30 08:40:12,https://xgmind.com/matches/20261130-benfica-vs-famalicao/
+2026-11-30,Primeira Liga,Casa Pia,SC Braga,1-1,1-0,D,0,2.5,UNDER,1,0,1,0,0,0,2026-11-30 01:29:01,https://xgmind.com/matches/20261130-casa-pia-vs-sc-braga/
+2026-11-30,La Liga,Espanyol,Getafe,0-0,0-0,D,1,2.5,UNDER,1,1,0,1,0,1,2026-11-30 01:15:47,https://xgmind.com/matches/20261130-espanyol-vs-getafe/
+2026-11-30,Serie A,Cagliari,AC Milan,0-1,0-1,A,1,2.5,UNDER,0,0,0,0,0,0,2026-11-30 01:12:10,https://xgmind.com/matches/20261130-cagliari-vs-ac-milan/
+2026-11-30,Segunda División,Oviedo,Celta de Vigo II,2-2,1-0,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-30 01:22:16,https://xgmind.com/matches/20261130-oviedo-vs-celta-de-vigo-ii/
+2026-11-30,Serie B,Catanzaro,Avellino,2-1,2-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-11-28 02:19:57,https://xgmind.com/matches/20261128-catanzaro-vs-avellino/
+2026-11-30,Eliteserien,Lillestrom,Ham-Kam,2-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-30 01:18:50,https://xgmind.com/matches/20261130-lillestrom-vs-ham-kam/
+2026-11-30,Serie A,Lecce,Atalanta,1-2,1-2,A,1,2.5,OVER,1,1,1,0,0,1,2026-11-30 01:08:34,https://xgmind.com/matches/20261130-lecce-vs-atalanta/
+2026-11-30,Premier League,Kazma,Al Fahaheel,4-1,1-0,H,1,2.5,OVER,1,0,0,1,0,1,2026-11-20 12:12:32,https://xgmind.com/matches/20261120-kazma-vs-al-fahaheel/
+2026-11-30,Liga MX,Cruz Azul,Leon,2-2,0-1,D,1,2.5,OVER,1,0,0,0,0,1,2026-11-29 15:08:46,https://xgmind.com/matches/20261130-cruz-azul-vs-leon/
+2026-11-30,Liga MX,Guadalajara Chivas,CF Pachuca,4-1,2-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-11-29 13:38:36,https://xgmind.com/matches/20261130-guadalajara-chivas-vs-cf-pachuca/
+2026-11-29,Liga Profesional Argentina,Boca Juniors,Gimnasia L.P.,0-0,0-0,D,1,2.5,UNDER,1,1,0,1,0,1,2026-11-29 11:38:25,https://xgmind.com/matches/20261129-boca-juniors-vs-gimnasia-l-p/
+2026-11-29,Serie A,Atletico-MG,Vasco DA Gama,0-2,0-1,A,0,2.5,UNDER,1,0,1,0,0,1,2026-11-29 10:38:31,https://xgmind.com/matches/20261129-atletico-mg-vs-vasco-da-gama/
+2026-11-29,Serie A,Mirassol,Atletico Paranaense,3-0,2-0,H,1,2.5,OVER,0,0,1,0,0,0,2026-11-29 09:45:11,https://xgmind.com/matches/20261129-mirassol-vs-atletico-paranaense/
+2026-11-29,Serie A,Internacional,RB Bragantino,1-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-11-29 09:41:45,https://xgmind.com/matches/20261129-internacional-vs-rb-bragantino/
+2026-11-29,Serie A,Corinthians,Gremio,3-1,3-1,H,1,2.5,OVER,0,0,0,0,0,0,2026-11-29 09:38:10,https://xgmind.com/matches/20261129-corinthians-vs-gremio/
+2026-11-29,Primeira Liga,FC Porto,Sporting CP,2-0,2-0,H,1,2.5,UNDER,0,0,1,0,0,0,2026-11-29 08:38:30,https://xgmind.com/matches/20261129-fc-porto-vs-sporting-cp/
 2026-11-29,Liga Profesional Argentina,Rosario Central,Barracas Central,2-2,1-1,D,1,2.5,OVER,0,0,0,1,0,0,2026-11-29 08:22:02,https://xgmind.com/matches/20261129-rosario-central-vs-barracas-central/
 2026-11-29,Segunda División,Almeria,Sporting Gijon,1-0,1-0,H,1,2.5,UNDER,1,0,0,1,0,1,2026-11-29 08:18:14,https://xgmind.com/matches/20261129-almeria-vs-sporting-gijon/
 2026-11-29,La Liga,Real Sociedad,Sevilla,2-4,0-2,A,0,2.5,OVER,1,0,0,0,0,1,2026-11-29 08:14:28,https://xgmind.com/matches/20261129-real-sociedad-vs-sevilla/
