@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651672,
+    "matchup": "Numancia vs Athletic Club",
+    "home_team": "Numancia",
+    "away_team": "Athletic Club",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-01 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261201-numancia-vs-athletic-club/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Numancia vs Athletic Club Prediction & Match Analysis: Rotation Risk in Soria — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1651672",
+      "league": "Copa del Rey",
+      "matchup": "Numancia vs Athletic Club",
+      "matchTime": "2026-12-01 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Athletic Club hold enough territorial control and bench quality to secure an Away Win in regulation time despite confirmed rotation and defensive vulnerability at Los Pajaritos.",
+    "possibilityAssessment": [
+      "Athletic Club Away Win backed by +246 ClubElo edge and 67.9% Copa possession despite squad rotation (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals supported by 1.62 market pricing, 2.41 decayed scoring rates for both sides, and 1.46 away xGA (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score Yes driven by Athletic's five-match run without a clean sheet and Daniel Vivian's absence (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:3",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651672",
+      "league": "Copa del Rey",
+      "homeTeam": "Numancia",
+      "awayTeam": "Athletic Club",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Athletic attack tests unbeaten home grit in freezing Soria.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651672,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Projecting a 1:3 or 1:2 away victory as Athletic Club's +246 Elo superiority, 90th-percentile pressing, and Primera bench depth overcome a competitive rotated start in Soria."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined Copa xGA of 2.56, identical 2.41 decayed goals-for averages, and Bet365's 1.62 Over 2.5 line point toward at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Athletic Club have conceded in five consecutive matches with Daniel Vivian out injured, giving full-strength Numancia a credible scoring path against rotated visitors."
+      },
+      "score": {
+        "selection": [
+          "1:3",
+          "1:2"
+        ],
+        "comment": "Numancia's 25.0% big-chance waste efficiency supports one home counter-attacking goal, while Athletic's second-half quality favors a two-goal or one-goal away win."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Balanced scoring expectation centers on 3 or 4 total goals as Athletic's superior finishing depth breaks open a compact fourth-tier block after halftime."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Confirmed rotation and cold Soria conditions favor a level half-time before Athletic pull away, with an early pressing lead covered by Loss-Loss."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-01 08:35:32 UTC"
+}
