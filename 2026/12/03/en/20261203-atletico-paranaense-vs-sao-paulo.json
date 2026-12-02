@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492480,
+    "matchup": "Atletico Paranaense vs Sao Paulo",
+    "home_team": "Atletico Paranaense",
+    "away_team": "Sao Paulo",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-atletico-paranaense-vs-sao-paulo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Atletico Paranaense vs Sao Paulo Prediction & Match Analysis: Viveros Exit vs Away Rotation Crisis",
+    "meta": {
+      "matchId": "1492480",
+      "league": "Serie A",
+      "matchup": "Atletico Paranaense vs Sao Paulo",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atletico Paranaense are projected to secure a controlled Home Win over a heavily rotated Sao Paulo squad in a low-scoring Under 2.5 fixture with Both Teams To Score set to No.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Atletico Paranaense Home Win driven by 80.0% home unbeaten resilience, Libertadores urgency, and Sao Paulo resting seven starters (Confidence: Moderate, Value: High)",
+      "Secondary Goals & BTTS Angle: Under 2.5 and BTTS No as simultaneous absences of Kevin Viveros and Sao Paulo's front four compress total scoring toward 2:0 or 1:0 (Confidence: Moderate, Value: Moderate)",
+      "Contingency Variance Angle: Goalless or 1:1 frustration draw if Atletico's 62.2% big-chance waste rate surfaces without Viveros against fresh visiting youth legs (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492480",
+      "league": "Serie A",
+      "homeTeam": "Atletico Paranaense",
+      "awayTeam": "Sao Paulo",
+      "match_time": "00:30",
+      "match_highlight": "Libertadores-chasing hosts face a depleted, heavily rotated Sao Paulo backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492480,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Atletico Paranaense's strong home record and Libertadores urgency outweigh Viveros's absence against a Sao Paulo side missing five injured defenders and seven rested regulars."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.57 baseline lambda combined with Viveros's exit and Sao Paulo resting Calleri, Luciano, Artur, and Lucas Moura anchors scoring below 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sao Paulo failed to score in 37.5% of away matches even at full strength, and resting their primary attackers sharply lowers their scoring floor at Arena da Baixada."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "Both 2:0 and 1:0 reflect Atletico Paranaense breaking down a makeshift away defense after halftime while keeping a depleted visiting attack shut out."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two and one total goals capture the compressed scoring expectancy once both teams' leading league finishers are removed from the pitch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Atletico draw 53.3% of home first halves before accelerating after the break, while Sao Paulo have trailed at halftime in 37.5% of away matches."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 12:38:11 UTC"
+}
