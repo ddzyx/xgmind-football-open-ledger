@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648357,
+    "matchup": "1. FC Kaiserslautern vs SC Freiburg",
+    "home_team": "1. FC Kaiserslautern",
+    "away_team": "SC Freiburg",
+    "league": "DFB Pokal",
+    "kickoff_utc": "2026-12-02 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-1-fc-kaiserslautern-vs-sc-freiburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "1. FC Kaiserslautern vs SC Freiburg Prediction & Match Analysis: Can Cup Rotation Slow Freiburg?",
+    "meta": {
+      "matchId": "1648357",
+      "league": "DFB Pokal",
+      "matchup": "1. FC Kaiserslautern vs SC Freiburg",
+      "matchTime": "2026-12-02 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SC Freiburg's Bundesliga attacking quality and set-piece edge make Draw / Away Win the leading 90-minute projection in a competitive, goal-trading cup tie.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Freiburg's 187-point Elo edge, 2.30 cup xG/match, and FCK's recent defensive leaks while covering 74-hour turnaround rotation (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by Freiburg's high-scoring cup games and zero cup clean sheets against Betzenberg transition pace (Confidence: Moderate, Value: High)",
+      "1:1 Regulation Stalemate hedge capturing potential slow Freiburg rotation start against rested home resistance (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648357",
+      "league": "DFB Pokal",
+      "homeTeam": "1. FC Kaiserslautern",
+      "awayTeam": "SC Freiburg",
+      "match_time": "17:00",
+      "match_highlight": "Freiburg's 2.30 cup xG and set-piece threat test FCK's leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1648357,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Freiburg's leading 1:2 away-win script built on superior Bundesliga quality alongside the 1:1 cup-draw risk from a 74-hour turnaround and rotation, where a single call would ignore genuine knockout fatigue."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.80 combined cup xG per match, Freiburg's 5:1 and 3:2 Pokal ties, and Kaiserslautern conceding eight goals in four recent league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Freiburg conceded in both cup rounds and faces likely goalkeeper rotation, while Kaiserslautern's home counter-attacking pace meets a high-output Bundesliga attack."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Freiburg's second-half quality telling over FCK's porous defense, while 1:1 covers a rotated visitors' sluggish start at the Betzenberg."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 1:2 away win and combined cup xG output, with two goals representing the tighter 1:1 extra-time branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Freiburg scores 75% of its cup goals after half-time, pointing to a level interval before either an away breakthrough or a 90-minute stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 05:29:49 UTC"
+}
