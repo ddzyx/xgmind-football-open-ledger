@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492482,
+    "matchup": "RB Bragantino vs Fluminense",
+    "home_team": "RB Bragantino",
+    "away_team": "Fluminense",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-rb-bragantino-vs-fluminense/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling RB Bragantino vs Fluminense: Expected Goals, Rotation Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1492482",
+      "league": "Serie A",
+      "matchup": "RB Bragantino vs Fluminense",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "RB Bragantino are projected to win or draw at home against a heavily rotated and suspended Fluminense side, with 2:1 leading ahead of a 1:1 stalemate.",
+    "possibilityAssessment": [
+      "RB Bragantino Home Win / Draw driven by 1.55 home xG/game and Fluminense's missing spine (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals supported by 2.76 combined lambda and depleted away defensive personnel (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes backed by Fluminense's 83.3% away scoring rate and Bragantino's dual defensive suspensions (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492482",
+      "league": "Serie A",
+      "homeTeam": "RB Bragantino",
+      "awayTeam": "Fluminense",
+      "match_time": "00:30",
+      "match_highlight": "Bragantino's home pressure tests Fluminense's heavily rotated and suspended lineup.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492482,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "A 2:1 home win leads against a depleted Fluminense XI, while Bragantino's 70.6% big-chance waste and defensive suspensions keep a 1:1 draw too plausible for a single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.76 lambda, Bragantino's 56.2% home Over 2.5 rate, and Fluminense's absent defensive core favor at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Fluminense scored in 15 of 18 away games while Bragantino kept clean sheets in only 5 of 16 at home and miss two suspended defenders."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Home attacking pressure against a backup goalkeeper points to 2:1, with 1:1 capturing Bragantino's conversion waste on short rest."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Adjusted goal distribution centers on 3 goals (2:1) ahead of 2 goals (1:1) if finishing remains tight."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Bragantino's 63.0% home first-half goal share favors Win-Win, while their 50.0% home half-time draw rate keeps Draw-Draw as the main fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 12:45:52 UTC"
+}
