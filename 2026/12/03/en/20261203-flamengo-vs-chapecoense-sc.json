@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492484,
+    "matchup": "Flamengo vs Chapecoense-sc",
+    "home_team": "Flamengo",
+    "away_team": "Chapecoense-sc",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-flamengo-vs-chapecoense-sc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Flamengo vs Chapecoense-sc Prediction & Match Analysis: Can Pedro Seal the Golden Boot? — xG Preview",
+    "meta": {
+      "matchId": "1492484",
+      "league": "Serie A",
+      "matchup": "Flamengo vs Chapecoense-sc",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Flamengo project to claim a controlled Home Win over depleted Chapecoense-sc, led by superior home xG creation and Pedro's Golden Boot push despite title-celebration rotation.",
+    "possibilityAssessment": [
+      "Home Win — Dominant home possession, 5.89 shots on target per match, and Chapecoense-sc's 76.5% away loss rate support a decisive home victory (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: No — Driven by a 3.52 combined lambda anchored on Flamengo's 2.88 home goal expectancy against a visitor scoreless in 52.9% of away games (Confidence: Moderate, Value: High)",
+      "2:0 Early Rotation Management — Defensive hedge if Leonardo Jardim rests core starters early once a two-goal cushion is secured ahead of trophy celebrations (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492484",
+      "league": "Serie A",
+      "homeTeam": "Flamengo",
+      "awayTeam": "Chapecoense-sc",
+      "match_time": "00:30",
+      "match_highlight": "Champions Flamengo host depleted Chapecoense-sc as Pedro chases outright Golden Boot.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492484,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 3:0 primary scoreline reflecting Flamengo's 77.8% home win rate, 1.79 xG output, and Chapecoense-sc's 11 confirmed absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.52 combined lambda (2.88 home) and 68.3% Over 2.5 baseline align with Flamengo's 65.7% season Over 2.5 rate against 1.81 away xGA."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Chapecoense-sc failed to score in 52.9% of away matches and miss key attackers, supporting Flamengo's 52.7% projected clean sheet."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 captures Flamengo's attacking edge and Golden Boot drive, while 2:0 covers earlier rotation and tempo management."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (21.5%) and four goals (18.9%) lead the Dixon-Coles total-goals distribution under a 3.52 lambda_total."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Flamengo lead at half-time in 66.7% of home games (91.7% conversion), while Draw-Win covers early visitor compactness before second-half separation."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 12:52:54 UTC"
+}
