@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651675,
+    "matchup": "Rayo Majadahonda vs Mallorca",
+    "home_team": "Rayo Majadahonda",
+    "away_team": "Mallorca",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-rayo-majadahonda-vs-mallorca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rayo Majadahonda vs Mallorca Tactical Breakdown & Probabilistic Modeling: Cup Rotation vs Home Attrition",
+    "meta": {
+      "matchId": "1651675",
+      "league": "Copa del Rey",
+      "matchup": "Rayo Majadahonda vs Mallorca",
+      "matchTime": "2026-12-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Mallorca to win or draw within 90 minutes in a tight, low-scoring Copa del Rey tie shaped by visitor rotation and host scoring struggles.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals supported by consecutive 0:0 league draws for both clubs (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: No anchored by Rayo Majadahonda's 270-minute scoreless run (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651675",
+      "league": "Copa del Rey",
+      "homeTeam": "Rayo Majadahonda",
+      "awayTeam": "Mallorca",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Mallorca test goal-starved Rayo Majadahonda's home low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651675,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a narrow 0:1 Mallorca victory driven by superior Segunda División depth and a 0:0 stalemate caused by confirmed rotation, as single Away Win ignores Mallorca's four straight 90-minute draws."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both clubs enter off November 29 goalless draws, with Rayo averaging 0.57 third-tier goals per game and Mallorca conceding 0.63 per game in Segunda División."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Rayo Majadahonda have failed to score in three straight matches and face a disciplined Mallorca backline coming off consecutive league clean sheets."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:0"
+        ],
+        "comment": "0:1 reflects Mallorca breaking down a compact low block in the second half, while 0:0 captures the stalemate branch if rotated attackers misfire."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Compressed attacking expectations concentrate density on a 1-goal finish (0:1) followed by the 2-goal cluster (0:2 or 1:1)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Rayo Majadahonda's conservative first-half structure points to a level interval before Mallorca either find a second-half winner (Draw-Loss) or settle for extra time (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 09:37:36 UTC"
+}
