@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492489,
+    "matchup": "Vasco DA Gama vs Vitoria",
+    "home_team": "Vasco DA Gama",
+    "away_team": "Vitoria",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-vasco-da-gama-vs-vitoria/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Vasco DA Gama vs Vitoria Prediction & Match Analysis: Can Depleted Vitoria Hold? — Scoreline Preview",
+    "meta": {
+      "matchId": "1492489",
+      "league": "Serie A",
+      "matchup": "Vasco DA Gama vs Vitoria",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Vasco DA Gama project to claim a narrow Home Win over depleted Vitoria at São Januário, anchored by a 2:1 scoreline, Over 2.5 Goals, and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Primary Direction — Home Win: Vasco DA Gama convert their 1.92 home lambda and midfield progression edge into three points against a Vitoria squad with one away win in 17 trips (Confidence: Moderate, Value: Moderate)",
+      "Scoring & Totals Angle — Over 2.5 Goals & BTTS Yes: Twelve of Vasco's 16 home matches cleared 2.5 goals (75.0%) while Vitoria's intact frontline faces a home defense with only three home clean sheets (Confidence: Moderate, Value: High)",
+      "Shutout Contingency — Vasco 2:0: If Vasco's recent 0.55 decayed goals conceded holds against Vitoria's 35.3% away failed-to-score rate, the top Poisson scoreline caps the match at two goals (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Loss-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492489",
+      "league": "Serie A",
+      "homeTeam": "Vasco DA Gama",
+      "awayTeam": "Vitoria",
+      "match_time": "00:30",
+      "match_highlight": "Vasco's midfield engine tests Vitoria's nine-absence defense at São Januário.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492489,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored by the primary 2:1 projection, Vasco's 1.58 xG process and Vitoria's 58.8% away loss rate plus nine confirmed absences concentrate probability on a single Home Win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.81 combined lambda (53.3% Over 2.5 model probability) and 75.0% Over 2.5 frequency across Vasco's 16 home Serie A fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Vasco's 18.8% home clean-sheet rate and center-back absences give Vitoria's intact Renê-Erick frontline a clear path to score alongside Vasco's 85.3% scoring projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "Seven of Vasco's nine home wins came by one goal (2:1 primary), while 2:0 (11.1% top Poisson density) covers the clean-sheet control branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) align with the primary 2:1 Over 2.5 script, while two goals (24.3%) cover the 2:0 home shutout scenario."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Loss-Win"
+        ],
+        "comment": "Vasco have won all six home matches where they led at halftime (Win-Win), while their 42.9% home comeback-win rate and zero Draw-Win outcomes make Loss-Win the true secondary fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 13:42:54 UTC"
+}
