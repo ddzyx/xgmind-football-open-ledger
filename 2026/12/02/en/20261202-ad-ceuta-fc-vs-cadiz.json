@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651665,
+    "matchup": "AD Ceuta FC vs Cadiz",
+    "home_team": "AD Ceuta FC",
+    "away_team": "Cadiz",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261202-ad-ceuta-fc-vs-cadiz/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling AD Ceuta FC vs Cadiz: Expected Goals, Rotation Risks & Match Intelligence",
+    "meta": {
+      "matchId": "1651665",
+      "league": "Copa del Rey",
+      "matchup": "AD Ceuta FC vs Cadiz",
+      "matchTime": "2026-12-02 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Cadiz to remain unbeaten across 90 minutes (Draw / Away Win), with a 1:2 Away Win leading over a rotation-driven 1:1 stalemate.",
+    "possibilityAssessment": [
+      "Cadiz Away Win or Draw (1X2: Draw / Away Win) backed by 1.48 decayed goals scored against Ceuta's 2.69 decayed goals conceded (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and Both Teams To Score: Yes aligned with both clubs' 0.0% cup clean-sheet rates and leaky league transition profiles (Confidence: Moderate, Value: Moderate)",
+      "90-minute 1:1 Draw contingency reflecting Borja Jiménez's confirmed cup rotation and Cadiz's three away league draws (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651665",
+      "league": "Copa del Rey",
+      "homeTeam": "AD Ceuta FC",
+      "awayTeam": "Cadiz",
+      "match_time": "17:30",
+      "match_highlight": "Rotated Cadiz attack tests Ceuta defense conceding 2.69 decayed goals.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651665,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the leading 1:2 Cadiz win driven by Ceuta's defensive collapse and the secondary 1:1 draw triggered by confirmed away rotation, where a single Away Win call ignores rotation risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by Cadiz's 2.40 cup xG and six-match scoring streak meeting a Ceuta defense conceding two or more goals in five straight games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs posted 0.0% clean-sheet rates in Round 1 cup play, and Cadiz's rotated backline faces Ceuta's home midfield pressure despite Escobar's absence."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Cadiz's superior attacking depth over 90 minutes, while 1:1 accounts for reduced early cohesion from away cup rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Poisson expectancy near 2.65 total goals concentrates probability on 3 goals (1:2) ahead of a tighter 2-goal (1:1) rotation branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Rotated visitors likely share a tight opening half before either Cadiz's bench breaks Ceuta late (Draw-Loss) or the stalemate holds to 90' (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 05:39:31 UTC"
+}
