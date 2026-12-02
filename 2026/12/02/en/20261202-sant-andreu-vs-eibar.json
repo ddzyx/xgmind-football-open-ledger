@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651679,
+    "matchup": "Sant Andreu vs Eibar",
+    "home_team": "Sant Andreu",
+    "away_team": "Eibar",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-sant-andreu-vs-eibar/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sant Andreu vs Eibar Tactical Breakdown: Can Eibar Rotation Crack Sant Andreu's Low Block?",
+    "meta": {
+      "matchId": "1651679",
+      "league": "Copa del Rey",
+      "matchup": "Sant Andreu vs Eibar",
+      "matchTime": "2026-12-02 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Model output favors Eibar on superior division depth and Copa del Rey xG balance while retaining the 90-minute draw due to confirmed away squad rotation.",
+    "possibilityAssessment": [
+      "Draw / Away Win driven by Eibar's +145 Elo edge and 96-hour rest versus Sant Andreu's Narcís Sala containment (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored by 1.35 combined cup xG/match and tight decayed defensive rates for both sides (Confidence: High, Value: Moderate)",
+      "BTTS: No backed by Sant Andreu's 0.35 cup xG/match and Eibar's 0.37 cup xGA/match prevention (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651679",
+      "league": "Copa del Rey",
+      "homeTeam": "Sant Andreu",
+      "awayTeam": "Eibar",
+      "match_time": "18:00",
+      "match_highlight": "Rotated Eibar midfield quality tests Sant Andreu's compact Narcís Sala block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651679,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a narrow 0:1 Eibar breakthrough led by superior depth alongside the 0:0 draw script created by away rotation and home cup resilience, where a single away-win call would ignore confirmed minute-sharing."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by Sant Andreu's 0.35 xG/match and Eibar's 0.37 xGA/match in Copa del Rey play alongside cautious cup rotation."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sant Andreu's compressed 0.35 cup xG floor and absences of Noel Carbonell and Joan Anaya face Eibar's disciplined 0.37 cup xGA defense."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:0"
+        ],
+        "comment": "Centers on Eibar's second-half depth edging a tight cup tie (0:1) while preserving the realistic 90-minute stalemate branch (0:0)."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Low-scoring cup profile concentrates expectancy around one decisive goal or a two-goal ceiling."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Expects Sant Andreu to stay level through a cautious first half before either yielding to Eibar's bench (Draw-Loss) or holding out for 90 minutes (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 06:17:11 UTC"
+}
