@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651682,
+    "matchup": "Zamora vs Valladolid",
+    "home_team": "Zamora",
+    "away_team": "Valladolid",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-zamora-vs-valladolid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Zamora vs Valladolid Prediction & Match Analysis: Can Cup Rotation Open Ruta de la Plata? — Preview",
+    "meta": {
+      "matchId": "1651682",
+      "league": "Copa del Rey",
+      "matchup": "Zamora vs Valladolid",
+      "matchTime": "2026-12-02 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the optimal 90-minute projection as Valladolid's superior Segunda División attacking depth faces a rotated Zamora side at Estadio Ruta de la Plata.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Primary 1X2): Valladolid's second-tier bench and 1.53 goals-per-game output edge a rotated third-tier host while covering the visitors' 50% away league draw rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes (Secondary Angle): Valladolid's 1.47 goals conceded per match and Zamora's 21% clean-sheet rate align around a 1:2 or 1:1 scoring script (Confidence: Moderate, Value: Moderate)",
+      "2 Goals / Draw-Draw (Contingency Angle): Rotated starting XIs and Zamora's compact home structure could hold the tie level until late substitutions or extra time (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651682",
+      "league": "Copa del Rey",
+      "homeTeam": "Zamora",
+      "awayTeam": "Valladolid",
+      "match_time": "19:00",
+      "match_highlight": "Valladolid's road draw fragility meets Zamora's rotated cup defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651682,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:2 away breakthrough driven by Valladolid's deeper Segunda División attackers and the 1:1 stalemate reflecting their 1W-4D-3L away league record, avoiding a single away call under cup rotation."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Valladolid averages 3.00 total goals per Segunda División match and faces a rotated third-tier backline with a 21% clean-sheet rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Valladolid concedes 1.47 league goals per game without injured Trilli while possessing enough second-tier firepower to breach Zamora's rotated defense."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Valladolid's second-half quality edge alongside road concessions, while 1:1 reflects their high away draw tendency under rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 scenario in an open second half, while 2 goals aligns with a tighter 1:1 cup stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Rotated XIs favor a cagey, level first half before Valladolid's deeper bench either forces a second-half 1:2 win or settles for a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:28:49 UTC"
+}
