@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651671,
+    "matchup": "Mirandes vs Leganes",
+    "home_team": "Mirandes",
+    "away_team": "Leganes",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-mirandes-vs-leganes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Mirandes vs Leganes Prediction: Can Rotated Hosts Survive xG Gap? — Model Preview",
+    "meta": {
+      "matchId": "1651671",
+      "league": "Copa del Rey",
+      "matchup": "Mirandes vs Leganes",
+      "matchTime": "2026-12-02 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Leganes are projected to avoid defeat in regulation time via Draw / Away Win in a low-scoring Copa del Rey clash against a rotated Mirandes side.",
+    "possibilityAssessment": [
+      "Draw / Away Win leverages Leganes' 119-hour recovery window, Segunda Division forward depth, and Luis Carrion's cup priority while covering a compact 90-minute stalemate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 aligns with modest 0.75 vs 1.15 cup xG expectations, home rotation, and recent 0:0 and 1:0 head-to-head trends (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No builds on Leganes' back-to-back clean sheets against Sabadell and Trival Valderas meeting a rotated Mirandes attack (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651671",
+      "league": "Copa del Rey",
+      "homeTeam": "Mirandes",
+      "awayTeam": "Leganes",
+      "match_time": "19:00",
+      "match_highlight": "Leganes face rotated Mirandes at Anduva in a tactical Cup battle.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651671,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "A 0:1 Leganes win leads due to Mirandes' confirmed rotation and 46-hour rest deficit, while Draw covers a 1:1 stalemate given Morata's absence and Anduva resistance."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Low combined cup xG (0.75 vs 1.15), Morata's knee issue, and Mirandes' starter rotation suppress total scoring expectancy below 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Back-to-back Leganes shutouts and 0.79 decayed goals conceded meet a rotated third-tier attack with limited open-play penetration."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects a patient second-half Leganes breakthrough against tiring legs, while 1:1 covers a home set-piece or transition reply."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Adjusted goal expectancy near 1.80 centers tightly on a one-goal or two-goal match outcome."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams project a cautious level opening half before either Leganes convert late fatigue (Draw-Loss) or the stalemate holds (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:21:05 UTC"
+}
