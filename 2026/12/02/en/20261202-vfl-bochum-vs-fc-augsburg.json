@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648354,
+    "matchup": "VfL Bochum vs FC Augsburg",
+    "home_team": "VfL Bochum",
+    "away_team": "FC Augsburg",
+    "league": "DFB Pokal",
+    "kickoff_utc": "2026-12-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261202-vfl-bochum-vs-fc-augsburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling VfL Bochum vs FC Augsburg: Expected Goals (xG), Defensive Absences & Match Preview",
+    "meta": {
+      "matchId": "1648354",
+      "league": "DFB Pokal",
+      "matchup": "VfL Bochum vs FC Augsburg",
+      "matchTime": "2026-12-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Augsburg's superior top-flight attacking output (1.60 cup xG/match, 2.45 Bundesliga goals/game) meets a rested VfL Bochum home block, supporting Draw / Away Win alongside Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win prioritizing an Augsburg regulation victory while retaining the 1:1 home-resistance draw branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and Both Teams To Score (Yes) driven by Augsburg's 2.45 GF / 1.91 GA Bundesliga profile and Bochum's 100% cup scoring rate (Confidence: Moderate, Value: High)",
+      "Bochum second-half transition surge leveraging a 47-hour rest advantage against an Augsburg defense with five unverified/sidelined squad members (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648354",
+      "league": "DFB Pokal",
+      "homeTeam": "VfL Bochum",
+      "awayTeam": "FC Augsburg",
+      "match_time": "19:45",
+      "match_highlight": "Augsburg firepower tests rested Bochum block in floodlit DFB-Pokal tie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1648354,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Augsburg's +121 Elo and 1.60 cup xG edge (1:2) and Bochum's 47-hour rest advantage forcing a 1:1 regulation stalemate, whereas a single Away Win leaves the home cup draw unhedged."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Augsburg's last five matches averaged 4.80 total goals (2.45 GF / 1.91 GA in Bundesliga), outweighing Bochum's lower 0.90 cup xG to push the tie past 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Neither side has failed to score in the 2026/27 DFB-Pokal, and Augsburg's 1.91 Bundesliga goals conceded per match alongside defensive absences give Bochum a reliable home scoring route."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Augsburg's superior forward OTI (58.3) breaking down Bochum while conceding once; 1:1 covers Bochum dragging the visitors into a tighter cup tempo."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 1:2 Away Win projection, while 2 goals accounts for the secondary 1:1 regulation draw scenario."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Bochum held 0:0 half-time scores in both recent home 2:0 wins before second-half action decided matters, supporting a level interval followed by either an Augsburg winner or a shared draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 08:33:11 UTC"
+}
