@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630423,
+    "matchup": "Machida Zelvia vs Tampines Rovers",
+    "home_team": "Machida Zelvia",
+    "away_team": "Tampines Rovers",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-03 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-machida-zelvia-vs-tampines-rovers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Machida Zelvia vs Tampines Rovers Prediction & Match Analysis: Set-Piece Edge vs Leaky Defense",
+    "meta": {
+      "matchId": "1630423",
+      "league": "AFC Champions League Two",
+      "matchup": "Machida Zelvia vs Tampines Rovers",
+      "matchTime": "2026-12-03 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Machida Zelvia are projected to secure a full-time Home Win with a clean sheet, anchored by a 3:0 primary scoreline and Over 2.5 goals.",
+    "possibilityAssessment": [
+      "Home Win — Machida Zelvia full-time victory (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals — Driven by 3.03 lambda_total and 3:0 primary projection (Confidence: Moderate, Value: Moderate)",
+      "Machida Zelvia 2:0 — Controlled two-goal shutout if finishing variance slows early scoring (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630423",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Machida Zelvia",
+      "awayTeam": "Tampines Rovers",
+      "match_time": "10:00",
+      "match_highlight": "Machida's set-piece pressure tests Tampines' 3.40 GA/match continental defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630423,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Machida's 3:0 primary projection reflects their home territorial edge, set-piece efficiency, and Tampines' 0W-5L continental record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda_total of 3.03 and Tampines' 17 goals conceded in 5 Group G matches support a 3-goal home victory."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Machida's 0.60 ACL Two goals-conceded average and K. Tani's 83.6% save rate align with Tampines' 0.62 away scoring lambda."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 captures Machida's attacking ceiling against a porous visitor backline, while 2:0 covers finishing waste or late lead management."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.5%) lead the Dixon-Coles distribution and match the 3:0 and 2:0 projected scorelines."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Machida led at HT and won both home group games (Win-Win), with Draw-Win covering an early low-block stalemate before second-half pressure tells."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 22:15:20 UTC"
+}
