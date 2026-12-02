@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492481,
+    "matchup": "Bahia vs Atletico-MG",
+    "home_team": "Bahia",
+    "away_team": "Atletico-MG",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-bahia-vs-atletico-mg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Bahia vs Atletico-MG: Expected Goals, Squad Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1492481",
+      "league": "Serie A",
+      "matchup": "Bahia vs Atletico-MG",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bahia projects to secure a controlled home victory with a clean sheet against an Atletico-MG side hampered by six squad absences and a 0.36 five-match decayed scoring rate.",
+    "possibilityAssessment": [
+      "Bahia Home Win driven by Arena Fonte Nova territorial control, Nicolas Acevedo's return, and Atletico-MG's 9-of-17 away defeat rate (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals and BTTS No as Atletico-MG's forward omissions pull total goal expectancy below the unadjusted 2.88 lambda baseline (Confidence: Moderate, Value: High)",
+      "Single-goal 1:0 grind or late set-piece variance under Anderson Daronco if Bahia's 65.5% big-chance waste delays an early breakthrough (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492481",
+      "league": "Serie A",
+      "homeTeam": "Bahia",
+      "awayTeam": "Atletico-MG",
+      "match_time": "00:30",
+      "match_highlight": "Acevedo returns as Bahia hosts a depleted Atletico-MG attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492481,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Bahia's 13-of-17 home unbeaten record and midfield reinforcement project a 2:0 or 1:0 victory over an Atletico-MG side missing six players."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Atletico-MG's 10-of-17 away Under 2.5 rate, six absences, and Bahia's 65.5% big-chance waste pull expected scoring below 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Atletico-MG failed to score in 9 of 17 away matches and enters without Minda, Cassierra, Dudu, Maycon, and Reinier against Acevedo's returning midfield screen."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "Bahia's 1.54 xG per game supports a two-goal shutout, with 1:0 covering a lower-conversion home script."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals leads the unadjusted Poisson distribution at 23.8%, while one goal captures the downward shift from Atletico-MG's missing forwards."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Bahia converted all 6 home half-time leads into wins, while Draw-Win covers Atletico-MG's 47.1% away half-time draw rate followed by second-half fatigue."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 12:42:01 UTC"
+}
