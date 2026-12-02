@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557493,
+    "matchup": "Liverpool vs Sunderland",
+    "home_team": "Liverpool",
+    "away_team": "Sunderland",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-02 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261202-liverpool-vs-sunderland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Liverpool vs Sunderland Prediction & Match Analysis: Can Depleted Black Cats Resist? — xG Preview",
+    "meta": {
+      "matchId": "1557493",
+      "league": "Premier League",
+      "matchup": "Liverpool vs Sunderland",
+      "matchTime": "2026-12-02 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and Bet365 market structure converge on a Liverpool Home Win anchored by a 3:0 scoreline (Over 2.5 and BTTS: No), driven by a +0.43 xG/match edge and Sunderland's depleted attacking spine.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win — Liverpool's 1.81 xG/match attack and 61.3 MF-OTI playmaking advantage project to overpower a Sunderland side winless in six away league trips (Confidence: Moderate, Value: Moderate)",
+      "Totals & Clean-Sheet Axis: Over 2.5 Goals & BTTS: No — Market pricing (1.57 Over 2.5, 1.80 BTTS: No) reflects one-sided Anfield scoring output against Sunderland's 0.67 goals/game road-blunt attack (Confidence: Moderate, Value: High)",
+      "Controlled Margin Contingency: 2:0 Home Shutout — If Liverpool's 66.7% big-chance waste rate or 79-hour turnaround slows late tempo, a two-goal clean-sheet victory preserves the core direction (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557493",
+      "league": "Premier League",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Sunderland",
+      "match_time": "19:30",
+      "match_highlight": "Liverpool's Wirtz-Isak axis targets Sunderland's depleted backline and injury-hit midfield.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557493,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Projected 3:0 and 2:0 scripts both point to a Liverpool Home Win behind Wirtz, Szoboszlai, and Isak against Sunderland's injury-hit spine."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.95 baseline lambda total, 1.57 Over 2.5 market price, and Sunderland's loss of Ballard and Meunier support at least three goals led by Liverpool."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Liverpool's 16.7% home BTTS rate and Sunderland's 0.67 league goals/game without Xhaka, Le Fee, and Brobbey strongly favor a home shutout."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects Liverpool's recent multi-goal surges against a weakened backline, while 2:0 covers an early control and late-rest management script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4% baseline density) and two goals (23.3%) represent the two highest-probability buckets in a Liverpool-controlled shutout."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Liverpool convert 100% of half-time leads while Sunderland trail at the break in 50% of away games, with Draw-Win covering an early low-block hold."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:46:16 UTC"
+}
