@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651667,
+    "matchup": "Eldense vs Tenerife",
+    "home_team": "Eldense",
+    "away_team": "Tenerife",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-eldense-vs-tenerife/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Eldense vs Tenerife: Expected Goals, Cup Rotation & Match Analysis",
+    "meta": {
+      "matchId": "1651667",
+      "league": "Copa del Rey",
+      "matchup": "Eldense vs Tenerife",
+      "matchTime": "2026-12-02 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Eldense vs Tenerife projects as a tactical, low-scoring Copa del Rey tie leaning toward a Home Win or Draw under 2.5 goals, anchored by 1:0 and 1:1 scorelines.",
+    "possibilityAssessment": [
+      "Eldense Home Win or Draw leverages Nuevo Pepico Amat home advantage and Tenerife's confirmed spine rotation while covering late-game parity (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals aligns with subdued 0.60 vs 0.55 Copa xG baselines, mutual workload management, and Cervera's compact defensive blueprint (Confidence: Moderate, Value: High)",
+      "BTTS No reflects Tenerife's recent two-match league scoring drought and benched attacking starters against Alex Serradell's returning defense (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651667",
+      "league": "Copa del Rey",
+      "homeTeam": "Eldense",
+      "awayTeam": "Tenerife",
+      "match_time": "19:00",
+      "match_highlight": "Rotated Tenerife defense faces Eldense home resolve in Copa del Rey.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651667,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retaining Home Win / Draw covers both Eldense breaking through Tenerife's rotated defense for 1:0 and Cervera's rested bench salvaging 1:1 late, whereas a single call would ignore either verified script."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Modest Copa xG averages (0.60 vs 0.55), mutual cup rotation ahead of the weekend league rematch, and conservative first-half pacing point below 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Tenerife failed to score in its last two league games and starts without Nacho Gil, Enric Gallego, and Victor Moreno against a reinforced Eldense backline."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "A 1:0 home win captures Eldense's midfield edge over Tenerife's makeshift defense, while 1:1 hedges against rested visiting starters equalizing late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "One- and two-goal totals dominate the projected low-scoring distribution across 1:0, 2:0, and 1:1 regulation-time scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both rotated sides point to a cagey goalless first half before Eldense either breaks through late (Draw-Win) or Tenerife's substitutes preserve parity (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:16:34 UTC"
+}
