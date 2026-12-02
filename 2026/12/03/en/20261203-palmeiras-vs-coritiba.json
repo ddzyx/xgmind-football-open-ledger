@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492486,
+    "matchup": "Palmeiras vs Coritiba",
+    "home_team": "Palmeiras",
+    "away_team": "Coritiba",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-palmeiras-vs-coritiba/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Palmeiras vs Coritiba Prediction & Match Analysis: Can Heavy Rotation Derail the Hosts? — xG Preview",
+    "meta": {
+      "matchId": "1492486",
+      "league": "Serie A",
+      "matchup": "Palmeiras vs Coritiba",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Under expected home rotation and Coritiba's one-point Sudamericana target, Palmeiras' Nubank Parque defensive floor supports a tight Home Win / Draw corridor alongside Under 2.5 goals.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by a narrow 1:0 home victory or 1:1 stalemate (Confidence: Moderate, Value: High)",
+      "Under 2.5 total goals driven by rotated home attack and Coritiba's 60.0% away under-2.5 rate (Confidence: Moderate, Value: High)",
+      "Draw-Draw stalemate contingency if Coritiba's low block frustrates Palmeiras' makeshift lineup (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492486",
+      "league": "Serie A",
+      "homeTeam": "Palmeiras",
+      "awayTeam": "Coritiba",
+      "match_time": "00:30",
+      "match_highlight": "Rotated Palmeiras face motivated Coritiba in tense Serie A season finale.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492486,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both a narrow 1:0 home breakthrough and a 1:1 stalemate because Palmeiras' starter preservation weakens a single home-win call while Coritiba's 53.3% away blank rate and suspensions curb an upset."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Palmeiras' rotated attack lowers their 2.02 home lambda while Coritiba's compact road setup has produced Under 2.5 in 60.0% of away league matches."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Coritiba failed to score in 53.3% of away league games and miss suspended Sebastián Gómez and injured Lucas Ronier against Palmeiras' 41.2% home clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Palmeiras' 41.2% home one-goal win rate with reduced firepower, while 1:1 covers Coritiba converting a set piece for their Sudamericana point."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "The 2-goal cluster (24.7% baseline) and 1-goal cluster capture both primary tight scripts under late-season rotation."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "A rotated home lineup and cautious visitor point toward a level first half before either a late Palmeiras breakthrough or a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 13:00:15 UTC"
+}
