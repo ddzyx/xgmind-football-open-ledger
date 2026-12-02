@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556720,
+    "matchup": "Heart Of Midlothian vs Aberdeen",
+    "home_team": "Heart Of Midlothian",
+    "away_team": "Aberdeen",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261202-heart-of-midlothian-vs-aberdeen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Heart Of Midlothian vs Aberdeen Prediction & Match Analysis: Can Home xG Overcome Defensive Absences?",
+    "meta": {
+      "matchId": "1556720",
+      "league": "Premiership",
+      "matchup": "Heart Of Midlothian vs Aberdeen",
+      "matchTime": "2026-12-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Heart Of Midlothian are projected for an ordinary full-time Home Win in an open Tynecastle encounter clearing Over 2.5 goals with Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win backed by 56.1% Dixon-Coles probability and 3.58 combined lambda (Confidence: Moderate, Value: High)",
+      "Secondary Total Goals Angle: Over 2.5 supported by 69.4% model expectancy and 100% home Over 2.5 rate for Hearts (Confidence: High, Value: High)",
+      "Contingency Scoring Angle: BTTS Yes aligned with 66.8% model expectancy and both sides' clean-sheet vulnerability (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556720",
+      "league": "Premiership",
+      "homeTeam": "Heart Of Midlothian",
+      "awayTeam": "Aberdeen",
+      "match_time": "19:45",
+      "match_highlight": "Hearts' 2.03 xG home attack tests Aberdeen's injury-hit backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556720,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Backed by 2.03 xG/game, a 5W-1D-1L Tynecastle record, and Spittal's return against Aberdeen's 1.78 xGA/game defense missing Ronan and Palaversa, converging on 2:1 and 3:1."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.58 combined lambda, 69.4% Poisson Over 2.5 probability, and 7 of 7 home Hearts league matches clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hearts have scored in all 14 league games (89.0% model scoring chance) while conceding 1.56 xGA/match against Aberdeen's 41.4% set-piece threat."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 (9.3%) leads the Dixon-Coles matrix as Hearts' firepower overcomes an Aberdeen goal, with 3:1 (6.9%) capturing second-half home acceleration."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.3%) and 4 goals (19.1%) are the two densest buckets in the total-goals distribution around lambda_total 3.58."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Hearts converted all 3 home half-time leads into wins (Win-Win), while their 70% second-half home goal share keeps Draw-Win firmly in play."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 08:17:50 UTC"
+}
