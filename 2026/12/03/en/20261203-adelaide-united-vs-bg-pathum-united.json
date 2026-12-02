@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630421,
+    "matchup": "Adelaide United vs BG Pathum United",
+    "home_team": "Adelaide United",
+    "away_team": "BG Pathum United",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-03 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-adelaide-united-vs-bg-pathum-united/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Adelaide United vs BG Pathum United Prediction & Match Analysis: Can Reds Contain Must-Win Thai Attack?",
+    "meta": {
+      "matchId": "1630421",
+      "league": "AFC Champions League Two",
+      "matchup": "Adelaide United vs BG Pathum United",
+      "matchTime": "2026-12-03 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Adelaide United's playmaking superiority and Coopers Stadium qualification buffer support Home Win / Draw alongside Over 2.5 and BTTS Yes in a high-scoring Group F decider.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Adelaide's creative edge (56.6 MF-OTI, 57.7% set-piece dependency) leads toward 2:1 while covering a 2:2 draw given 1.80 continental GA/match (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals — Supported by 3.90 total lambda, 74.7% model probability, and 80.0% Group F Over 2.5 rates for both sides (Confidence: Moderate, Value: High)",
+      "Contingency Angle: Both Teams To Score (Yes) — 87.0% and 84.4% single-side scoring projections meet twin 20.0% clean-sheet floors as BG Pathum chase a mandatory win (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630421",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Adelaide United",
+      "awayTeam": "BG Pathum United",
+      "match_time": "10:00",
+      "match_highlight": "Adelaide need one point; must-win BG Pathum face high-scoring transition test.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630421,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 home win driven by Adelaide's OTI edge and the 2:2 draw script shaped by host defensive leaks and one-point qualification math."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.90 total lambda, 74.7% model probability, and four of five Group F games finishing Over 2.5 for each side."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses hold 20.0% Group F clean-sheet rates while Adelaide (2.40 GF/m) and BG Pathum (1.80 GF/m) clear 84% modeled scoring floors."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Adelaide's attacking edge and October reverse-fixture repeat, while 2:2 captures open late-game trading if BG Pathum strike first or equalize."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.0%) and 4 goals (19.5%) sit atop the Dixon-Coles exact-total curve under a 3.90 lambda total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "BG Pathum's fast-starting 66.7% first-half goal share points to a level break before Adelaide's 58.3% second-half surge decides 2:1 or settles at 2:2."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 22:08:46 UTC"
+}
