@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556721,
+    "matchup": "Kilmarnock vs Hibernian",
+    "home_team": "Kilmarnock",
+    "away_team": "Hibernian",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261202-kilmarnock-vs-hibernian/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kilmarnock vs Hibernian Match Analysis & Tactical Breakdown: Expected Goals (xG) & Squad Gaps",
+    "meta": {
+      "matchId": "1556721",
+      "league": "Premiership",
+      "matchup": "Kilmarnock vs Hibernian",
+      "matchTime": "2026-12-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "MatchMind AI projects Draw / Away Win, led by a Hibernian victory in a high-tempo contest where both sides find the net.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: High)",
+      "2-Goal Finishing Variance Stalemate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556721",
+      "league": "Premiership",
+      "homeTeam": "Kilmarnock",
+      "awayTeam": "Hibernian",
+      "match_time": "19:45",
+      "match_highlight": "Hibernian's 1.57 xG attack tests Kilmarnock's zero home clean sheets.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556721,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchors around the 1:2 away win from Hibernian's 1.57 xG and 42.9% road win rate while covering 1:1 because Hibs hold a 6.7% clean-sheet rate and a straight away call ignores their 0.44-goal finishing deficit."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.34 combined lambda (64.9% Over 2.5 probability) and both clubs clearing 2.5 goals in over 71% of their respective home and away Premiership matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kilmarnock have 0.0% home clean sheets (71.4% home BTTS) and Hibernian hold just a 6.7% season clean-sheet rate, yielding a 65.4% Dixon-Coles BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 (9.2% density) reflects Hibernian's superior xG and xGA profile with both teams scoring, while 1:1 (10.2%) covers finishing wastefulness and recent Rugby Park draw tendencies."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three (22.0%) and two (20.3%) total goals capture the top two Poisson probability buckets around a 3.34 expected-goal total."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Kilmarnock trailed at half-time in 57.1% of home matches with zero second-half recoveries (Loss-Loss), while Hibs' 70% second-half away goal share supports an opening-half deadlock if finishing stalls (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 08:21:57 UTC"
+}
