@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651660,
+    "matchup": "Arosa vs Celta Vigo",
+    "home_team": "Arosa",
+    "away_team": "Celta Vigo",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-arosa-vs-celta-vigo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arosa vs Celta Vigo Prediction & Match Analysis: Can Rotated Celta Overcome A Lomba? — Scoreline Preview",
+    "meta": {
+      "matchId": "1651660",
+      "league": "Copa del Rey",
+      "matchup": "Arosa vs Celta Vigo",
+      "matchTime": "2026-12-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Celta Vigo are projected to defeat fourth-tier Arosa in regulation time via a 1:2 or 1:3 scoreline despite significant midweek squad rotation.",
+    "possibilityAssessment": [
+      "Away Win driven by Celta Vigo's three-division quality margin and Round 1 cup scorers Ferran Jutglà and Williot Swedberg against Arosa's 23-goal league concession rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes supported by Arosa's five-match scoring run meeting Celta's rotated defense after three straight 1:2/2:1 matches (Confidence: Moderate, Value: High)",
+      "Draw-Loss HT/FT script capturing Arosa's compact first-half resistance at A Lomba before Celta's La Liga bench depth breaks the tie after the interval (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651660",
+      "league": "Copa del Rey",
+      "homeTeam": "Arosa",
+      "awayTeam": "Celta Vigo",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Celta Vigo test porous fourth-tier Arosa in packed Galician derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651660,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Celta Vigo's available La Liga attackers and proven cup scorers outclass Arosa's fourth-tier defense across 90 minutes to justify a single Away Win call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Arosa's 23 goals conceded in 11 Segunda Federación matches combined with Celta's clinical 16.7% big-chance waste rate point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Arosa have scored in five straight fixtures and can capitalize on Celta's rested defensive starters and three-match streak of conceding two goals."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "1:2 reflects derby resistance against a rotated Celta XI, while 1:3 captures late transition punishment if Arosa chase an equalizer."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals aligns with Celta's recent 1:2 scorelines, with four goals supported if late counter-attacks stretch the fourth-tier hosts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Arosa's recent goalless first halves at A Lomba favor Draw-Loss before Celta's class tells late, with Loss-Loss covering an early breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 09:33:43 UTC"
+}
