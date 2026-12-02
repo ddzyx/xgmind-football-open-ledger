@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1638135,
+    "matchup": "Udinese vs Atalanta",
+    "home_team": "Udinese",
+    "away_team": "Atalanta",
+    "league": "Coppa Italia",
+    "kickoff_utc": "2026-12-02 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-udinese-vs-atalanta/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Udinese vs Atalanta Tactical Breakdown & Probabilistic Modeling: Recovery Gap Tests Road Depth",
+    "meta": {
+      "matchId": "1638135",
+      "league": "Coppa Italia",
+      "matchup": "Udinese vs Atalanta",
+      "matchTime": "2026-12-02 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atalanta's superior attacking firepower and five-match unbeaten run support a Draw / Away Win direction with a 1:2 primary scoreline, tempered by their 47-hour turnaround.",
+    "possibilityAssessment": [
+      "Draw / Away Win leaning toward Atalanta via superior forward OTI (63.2 vs 47.3) and 1782 Elo class edge while covering stalemate risk on short rest (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS: Yes supported by both clubs conceding roughly two goals per Serie A match alongside Atalanta's 2.35 decayed goals scored (Confidence: Moderate, Value: High)",
+      "Late second-half scoring surge driven by Atalanta's deeper attacking bench exploiting Udinese's tiring back three after a level first half (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1638135",
+      "league": "Coppa Italia",
+      "homeTeam": "Udinese",
+      "awayTeam": "Atalanta",
+      "match_time": "17:00",
+      "match_highlight": "Atalanta's 47-hour turnaround meets Udinese's home resilience under Zanetti.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1638135,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains Atalanta's 1:2 quality advantage alongside a 1:1 draw script because a 47-hour turnaround and missing official lineups weaken confidence in a clean road victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by Atalanta's 23 goals scored and 25 conceded in 13 Serie A matches meeting Udinese's 26 goals conceded over the same span."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Atalanta's single clean sheet in five games and defensive absentees invite a Udinese reply, while La Dea's 2.35 decayed scoring rate threatens Udinese's 2.00 GA/g defense."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Atalanta's attacking depth favors a narrow 1:2 away win matching Monday's Lecce result, with 1:1 covering rotation-induced stagnation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns directly with the 1:2 primary victory and 1:1 fatigue-compressed stalemate branches."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Udinese's +30h rest edge and Zanetti's organization hold the first half level before Atalanta's bench decides or shares the points late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 05:18:24 UTC"
+}
