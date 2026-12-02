@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556718,
+    "matchup": "Dundee vs Celtic",
+    "home_team": "Dundee",
+    "away_team": "Celtic",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261202-dundee-vs-celtic/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Dundee vs Celtic: Expected Goals, Injury Doubts & Tactical Match Analysis",
+    "meta": {
+      "matchId": "1556718",
+      "league": "Premiership",
+      "matchup": "Dundee vs Celtic",
+      "matchTime": "2026-12-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Celtic hold the decisive attacking and possession edge to secure an away victory at Dens Park, though their shorter recovery window and forward fitness doubts support a competitive 1:2 primary scoreline.",
+    "possibilityAssessment": [
+      "Away Win driven by Celtic's 2.58 xG/match offense exploiting Dundee's 1.82 xGA/match defense and Bradley Halliday's absence (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes anchored by a 3.59 lambda total, Dundee's 41.4% set-piece threat, and Celtic's 28.6% away clean-sheet rate (Confidence: Moderate, Value: High)",
+      "0:2 controlled away shutout contingency if Celtic's forward doubts trim finishing volume while Simon Murray's absence leaves Dundee scoreless (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556718",
+      "league": "Premiership",
+      "homeTeam": "Dundee",
+      "awayTeam": "Celtic",
+      "match_time": "19:45",
+      "match_highlight": "Celtic's 2.58 xG attack tests Dundee's set-piece threat and depleted flanks.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556718,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Celtic's 2.58 xG/match output, 60.2% possession, and 5W-0D-2L away Premiership record outweigh Dundee's four-game losing slide without Bradley Halliday and Simon Murray, backing a primary 1:2 away win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.59 combined statistical lambda, 69.5% baseline Over 2.5 probability, and Dundee's 71.4% home Over 2.5 rate against a 1.82 xGA defense support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Celtic's 92.3% scoring probability meets Dundee's 63.9% scoring floor, backed by Dundee's 71.4% home BTTS rate, 41.4% set-piece dependency, and Celtic's 28.6% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "The top-ranked 1:2 matrix outcome captures Celtic's dominance alongside Dundee's dead-ball threat, while 0:2 covers the clean-sheet shutout branch if Dundee's depleted attack blanks."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.3%) and four (19.1%) total goals lead the Dixon-Coles distribution and align directly with the 3.59 combined lambda expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Loss-Loss tracks Celtic's 53.3% half-time lead rate and 100% conversion of interval leads, while Draw-Loss covers a tight opening half given Celtic's 76-hour turnaround before their depth decides the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 08:08:55 UTC"
+}
