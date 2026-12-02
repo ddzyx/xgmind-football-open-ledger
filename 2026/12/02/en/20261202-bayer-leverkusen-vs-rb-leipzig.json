@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648351,
+    "matchup": "Bayer Leverkusen vs RB Leipzig",
+    "home_team": "Bayer Leverkusen",
+    "away_team": "RB Leipzig",
+    "league": "DFB Pokal",
+    "kickoff_utc": "2026-12-02 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-bayer-leverkusen-vs-rb-leipzig/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bayer Leverkusen vs RB Leipzig Prediction & Match Analysis: Can Seiwald-Less Leipzig Survive BayArena?",
+    "meta": {
+      "matchId": "1648351",
+      "league": "DFB Pokal",
+      "matchup": "Bayer Leverkusen vs RB Leipzig",
+      "matchTime": "2026-12-02 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bayer Leverkusen's midfield superiority and four-match winning streak point toward a 2:1 home victory, with a 2:2 regulation draw formally covered in a high-scoring DFB-Pokal tie.",
+    "possibilityAssessment": [
+      "Primary Thesis (Home Win / Draw): Leverkusen lead via home control and recent head-to-head mastery while covering Leipzig's 34-goal league attack in 90 minutes (Confidence: Moderate, Value: High)",
+      "Secondary Angle (Over 2.5 & BTTS Yes): Combined cup xG above 5.90 and defensive-midfield absences on both teams support three or more goals with both sides scoring (Confidence: High, Value: Moderate)",
+      "Contingency Angle (2:2 Stalemate): High centre-back fatigue and Leipzig's clinical 33.3% waste profile can force extra time via a 2:2 draw (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648351",
+      "league": "DFB Pokal",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "RB Leipzig",
+      "match_time": "17:00",
+      "match_highlight": "Seiwald-less Leipzig test rotated Blaswich in high-scoring BayArena clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1648351,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a leading 2:1 Leverkusen win driven by midfield control and home form alongside a 2:2 draw script fueled by Leipzig's 3.09 Bundesliga goals-per-game threat, because goalkeeper rotation and Andrich's absence make an isolated single call unnecessarily narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.50 and 3.40 cup xG averages, 4.00+ Bundesliga match goal rates for both clubs, and Bet365's 1.33 Over 2.5 pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Leipzig's 76.2 FW-OTI attack faces a rotated cup goalkeeper without Robert Andrich, while Leverkusen's 62.1 MF-OTI midfield targets a Seiwald-less Leipzig defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Leverkusen's recent winning pattern and home edge, whereas 2:2 captures Leipzig's elite scoring ceiling forcing extra time."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Anchors on the three-to-four goal band produced by high attacking xG and vulnerable central midfield screens."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides open evenly in a tight first half before Leverkusen's late acceleration decides the tie at 2:1 or Leipzig match them in a 2:2 full-time deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 05:25:58 UTC"
+}
