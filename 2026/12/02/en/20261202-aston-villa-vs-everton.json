@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557487,
+    "matchup": "Aston Villa vs Everton",
+    "home_team": "Aston Villa",
+    "away_team": "Everton",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-02 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261202-aston-villa-vs-everton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Aston Villa vs Everton Prediction & Match Analysis: Can Villa Exploit Tarkowski's Ban? — xG Preview",
+    "meta": {
+      "matchId": "1557487",
+      "league": "Premier League",
+      "matchup": "Aston Villa vs Everton",
+      "matchTime": "2026-12-02 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Aston Villa hold the territorial and personnel edge against a Tarkowski-less Everton backline, making Home Win / Draw with Over 2.5 and BTTS Yes the strongest analytical path.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Villa's 1.61 home lambda and 47.11% win / 26.30% draw model balance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes via combined 2.83 expected goals and missing spine anchors Onana and Tarkowski (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw contingency via Everton's 33.1% set-piece dependency and Villa's 50% season draw rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557487",
+      "league": "Premier League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Everton",
+      "match_time": "20:15",
+      "match_highlight": "Villa face suspended Tarkowski's depleted Everton backline without Onana.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557487,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Aston Villa's leading 2:1 script against a Tarkowski-less defense and the 1:1 draw script given Villa's 1-3-2 home record and six league draws."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.83 blended lambda, 53.8% Poisson Over 2.5 share, and high xGA on both sides point above 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 57.0% Poisson BTTS expectancy, Villa's 16.7% home clean-sheet rate, and Tarkowski's suspension for Everton."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "A 2:1 home edge reflects Villa's 0% two-goal win rate alongside dual defensive leaks, while 1:1 is the 12.2% modal draw scoreline."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Captures the two tightest Poisson goal integers (24.2% for 2 goals, 22.3% for 3 goals) straddling the 2.83 expected-goal center."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Villa won all three league games from half-time leads while Everton never led away at the break, with Draw-Draw covering their shared four-match stalemate baseline."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 09:08:51 UTC"
+}
