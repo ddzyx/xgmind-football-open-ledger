@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556719,
+    "matchup": "Falkirk vs Motherwell",
+    "home_team": "Falkirk",
+    "away_team": "Motherwell",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261202-falkirk-vs-motherwell/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Falkirk vs Motherwell Prediction & Match Analysis: Can Bairns Survive Murrell Loss? — xG Preview",
+    "meta": {
+      "matchId": "1556719",
+      "league": "Premiership",
+      "matchup": "Falkirk vs Motherwell",
+      "matchTime": "2026-12-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Motherwell are projected to avoid defeat at Falkirk Stadium as the hosts' five confirmed core absences expose a vulnerable 1.82 xGA defensive structure.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by an away victory exploiting Falkirk's missing right flank and central shield (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes aligned with 71.4% venue Over 2.5 rates and Motherwell's 85.7% away BTTS frequency (Confidence: Moderate, Value: Moderate)",
+      "1:1 low-margin draw hedge if Murrell's absence caps home scoring and goalkeeper Scott Bain limits Motherwell to one goal (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556719",
+      "league": "Premiership",
+      "homeTeam": "Falkirk",
+      "awayTeam": "Motherwell",
+      "match_time": "19:45",
+      "match_highlight": "Murrell and Strain absences leave Falkirk vulnerable to Motherwell's possession press.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556719,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 away win exploiting Falkirk's five confirmed absences and a 1:1 draw driven by Motherwell's 0% away clean-sheet rate, where neither single side justifies exclusive selection."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.05 baseline lambda, 71.4% Over 2.5 venue rates for both clubs, and Falkirk's depleted midfield screen facing 1.55 xG per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Motherwell have conceded in all 7 away league games (85.7% away BTTS) while facing a Falkirk defense allowing 1.82 xGA per match without four key starters."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Motherwell's midfield superiority targets a two-goal away output against Falkirk's improvised defense, with 1:1 reflecting the baseline modal score if Bain excels."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total goal expectancy centers on three goals via 1:2 while retaining two goals (22.6% baseline probability) for a tighter 1:1 deadlock."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Falkirk's early threat is muted without Murrell and Strain before Motherwell's deeper midfield pushes for a second-half winner or 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 08:13:28 UTC"
+}
