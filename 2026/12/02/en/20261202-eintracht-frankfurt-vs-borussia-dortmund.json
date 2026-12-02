@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648355,
+    "matchup": "Eintracht Frankfurt vs Borussia Dortmund",
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Borussia Dortmund",
+    "league": "DFB Pokal",
+    "kickoff_utc": "2026-12-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261202-eintracht-frankfurt-vs-borussia-dortmund/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Eintracht Frankfurt vs Borussia Dortmund Match Analysis: Fatigue vs Press — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1648355",
+      "league": "DFB Pokal",
+      "matchup": "Eintracht Frankfurt vs Borussia Dortmund",
+      "matchTime": "2026-12-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Retain Draw / Away Win in 90-minute regulation, favoring Borussia Dortmund's superior spine to edge a competitive 1:2 contest while covering a 1:1 cup deadlock.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Draw / Away Win leaning toward Borussia Dortmund's quality edge in regulation (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Angle: Over 2.5 goals and BTTS Yes driven by both teams' active scoring streaks (Confidence: High, Value: Moderate)",
+      "Contingency Knockout Scenario: 1:1 regulation draw extending into extra time on late Dortmund fatigue (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648355",
+      "league": "DFB Pokal",
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "Borussia Dortmund",
+      "match_time": "19:45",
+      "match_highlight": "Rested Frankfurt press tests fatigued Dortmund midfield missing Sabitzer.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1648355,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 away win built on Dortmund's 1901 Elo spine and a 1:1 draw driven by Frankfurt's 98-hour rest edge, as fatigue and absences prevent a single-direction away lock."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Four of Frankfurt's last five games and three of Dortmund's last five cleared 2.5 goals, aligning with 1.40 totals pricing and open cup xG."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs scored in all five recent fixtures while keeping just one clean sheet each in that span, matching the 1:2 primary projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Dortmund's second-half quality edge against Frankfurt's 1.60 cup xGA, while 1:1 covers a repeat of last season's 90-minute cup deadlock."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the expected 1:2 outcome, with two goals hedging a tighter knockout stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Frankfurt's early pressing holds the opening half level before Dortmund either pull away after the break or settle into a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 08:37:40 UTC"
+}
