@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630422,
+    "matchup": "Home United vs Wofoo Tai Po",
+    "home_team": "Home United",
+    "away_team": "Wofoo Tai Po",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-03 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-home-united-vs-wofoo-tai-po/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Home United vs Wofoo Tai Po Tactical Breakdown & Probabilistic Modeling: Rotation Depth Tests Visitors",
+    "meta": {
+      "matchId": "1630422",
+      "league": "AFC Champions League Two",
+      "matchup": "Home United vs Wofoo Tai Po",
+      "matchTime": "2026-12-03 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Home United project to secure a comfortable home victory with Over 2.5 total goals and a clean sheet against a depleted Wofoo Tai Po side.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win driven by multi-source attacking depth and Wofoo Tai Po's 3.60 goals-conceded rate in Group F (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Thesis: Over 2.5 goals paired with BTTS No as Home United carry a 3.86 goal expectancy against a 34.3% visitor scoring projection (Confidence: Moderate, Value: High)",
+      "Contingency Script: Draw-Win progression if early host rotation allows Wofoo Tai Po to hold level until half-time before bench quality decides it (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "4:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630422",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Home United",
+      "awayTeam": "Wofoo Tai Po",
+      "match_time": "10:00",
+      "match_highlight": "Group leaders Home United host winless Wofoo Tai Po despite rotation risk.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630422,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "A 3:0 core projection reflects Home United's five-match winning run and superior depth over winless Wofoo Tai Po."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined Dixon-Coles expectancy of 4.28 goals and Wofoo Tai Po's 3.60 group goals conceded per match strongly favor Over 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Home United kept clean sheets in 4 of 5 Group F games while Wofoo Tai Po failed to score in 3 of 5 and miss suspended Paulinho Simionato."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "4:0"
+        ],
+        "comment": "3:0 leads the Dixon-Coles matrix at 13.3% under potential host rotation, with 4:0 (12.8%) capturing an early-breakthrough script."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "The 4-goal (19.4%) and 3-goal (18.1%) buckets represent the top two probability concentrations in the total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Wofoo Tai Po trailed at half-time in 4 of 5 group matches (Win-Win), while host rotation keeps a 0:0 interval then second-half pull-away (Draw-Win) viable."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 22:12:05 UTC"
+}
