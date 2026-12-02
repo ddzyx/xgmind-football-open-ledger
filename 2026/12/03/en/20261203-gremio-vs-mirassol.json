@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492485,
+    "matchup": "Gremio vs Mirassol",
+    "home_team": "Gremio",
+    "away_team": "Mirassol",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-gremio-vs-mirassol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gremio vs Mirassol Prediction & Match Analysis: Can Hosts Exploit Away Suspensions? — xG Preview",
+    "meta": {
+      "matchId": "1492485",
+      "league": "Serie A",
+      "matchup": "Gremio vs Mirassol",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Projecting Gremio to avoid defeat via Home Win / Draw in a tight Round 38 survival decider where both compromised back lines concede at least once.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Gremio's 40.05% model win probability and 67.62% combined unbeaten projection (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals driven by 50.8% Poisson probability, 58.8% home Under rate, and 64.7% away Under rate (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes as defensive suspensions strip Wallace, Igor Formiga, and Lucas Oliveira from both lineups (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492485",
+      "league": "Serie A",
+      "homeTeam": "Gremio",
+      "awayTeam": "Mirassol",
+      "match_time": "00:30",
+      "match_highlight": "Depleted defenses collide in Porto Alegre's final-day Serie A survival showdown.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492485,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 home breakthrough against Mirassol's winless-clean-sheet away defense and the modal 1:1 stalemate, as Wallace's suspension prevents relying solely on a single home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 50.8% model probability, sub-1.30 team xG averages, and high venue Under 2.5 rates (58.8% home, 64.7% away)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Mirassol's 0.0% away clean-sheet rate with two suspended defenders and Gremio's 1.65 xGA without Wallace support both sides scoring (54.2% model)."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 is the 13.0% modal Dixon-Coles convergence point while 2:1 (8.6%) captures Gremio's late second-half breakthrough script."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Reflects the top two exact-goal outcomes (25.5% and 21.9%) centered around the 2.64 expected-goal total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams draw 47.1% of half-times in tonight's venue splits before Gremio either break Mirassol late (5/8 away HT-draw losses) or share a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 12:56:39 UTC"
+}
