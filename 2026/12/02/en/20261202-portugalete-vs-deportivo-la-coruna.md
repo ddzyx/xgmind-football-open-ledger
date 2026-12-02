@@ -1,0 +1,83 @@
+# Portugalete vs Deportivo La Coruna Tactical Breakdown & Probabilistic Modeling: Rotation Risks
+
+> **Competition**: Copa del Rey
+> **Kickoff**: 2026-12-02 18:00 UTC
+> **Source**: [XG Mind AI — Predictive Football Terminal](https://xgmind.com)
+
+---
+
+Tactical debate surrounds Estadio La Florida on Wednesday evening as fourth-tier hosts Club Portugalete welcome La Liga side Deportivo La Coruna in the Copa del Rey Round of 64. Fresh off eliminating Basque neighbors Real Union on penalties after a scoreless stalemate, Egoitz Bilbao&#x27;s side faces a dramatic step up in class, yet the visitors arrive with a demanding schedule and confirmed squad rotation on the agenda following a heavy league defeat to Barcelona. At the heart of this contest lies whether Deportivo&#x27;s second-unit depth and superior ball progression can dismantle a compact Segunda RFEF defensive structure, or whether a 74-hour recovery turnaround opens the door for another dogged home resistance. XG Mind AI combines cup expected-goal baselines, squad availability checks, and tactical script modeling to project how the 90 minutes will unfold.
+
+📌 Portugalete vs Deportivo La Coruna: Match Intelligence Brief
+
+Fixture ID
+
+: 1651674
+
+Matchup
+
+: Portugalete vs Deportivo La Coruna
+
+Competition
+
+: Copa del Rey, Round of 64
+
+Kickoff Time
+
+: 2026-12-02 18:00 UTC
+
+Key Tactical Watchpoint
+
+: Whether Deportivo La Coruna&#x27;s heavily rotated attacking unit can convert sustained territorial control against a Portugalete low block that kept a clean sheet across 120 minutes in Round 1.
+
+📊 1. Portugalete Attacking Structure vs Deportivo La Coruna Defensive Counter
+
+⚔️ Head-to-Head History: No Recent Competitive Meetings
+
+No competitive matches have occurred between Portugalete and Deportivo La Coruna in recent seasons (games_played: 0 in the match dataset).
+
+Date
+
+Competition
+
+Home Team
+
+Score (HT)
+
+Away Team
+
+N/A
+
+N/A
+
+No competitive meetings recorded
+
+N/A
+
+N/A
+
+📈 Team Form &amp; Tactical Style Breakdown: Compact Cup Discipline vs Rotated Possession Control
+
+Home Team (Portugalete):
+
+Competing in Segunda Division RFEF Group 1 after winning Tercera Federacion promotion under head coach Egoitz Bilbao, Portugalete enters this tie with mixed league-and-cup momentum (DLDWW across its last five fixtures, posting a time-decayed average of 1.86 goals scored and 1.29 conceded). Recent domestic outings showcased strong attacking variance, highlighted by a 3:0 away victory over Ourense CF, a 4:1 home win against Marino de Luanco, and a chaotic 3:3 home draw with Racing Santander II on November 28, separated by a narrow 1:0 away loss at Gimnastica Torrelavega. However, when facing higher-caliber cup opposition at Estadio La Florida on November 18, Portugalete shifted sharply toward risk-averse organization, holding Real Union to a 0:0 draw before advancing on penalties.
+
+Across its two-match Copa del Rey sample, Portugalete registered just 0.45 xG and 0.55 xGA per match with a 100.0% cup clean-sheet ratio, signaling a deliberate containment blueprint over open trading.
+
+Anchored by goalkeeper I. Gonzalez, defenders Iñaki Recio and G. Alfaro, captain Y. Cuello, and forward threats G. C. Crespo and I. Aranburu, the hosts&#x27; primary scoring floor against top-flight opposition relies on compact midfield screening, transition directness, and dead-ball precision rather than sustained possession.
+
+Away Team (Deportivo La Coruna):
+
+Antonio Hidalgo&#x27;s La Liga outfit arrives in Biscay looking to steady its competitive footing after back-to-back top-flight setbacks—a 3:1 defeat at Alaves on November 21 and a 1:5 home loss to Barcelona on November 29 (LLDWW overall across five recent matches, with 1.20 time-decayed goals scored and 2.37 conceded). Prior to those two defeats, Deportivo held Espanyol 0:0 away, beat Osasuna 2:1 at Riazor, and opened its Copa del Rey campaign on October 29 with a professional 0:3 road victory over Auriense, leading at half-time and adding two second-half goals.
+
+In its tracked four-match sample, Deportivo generated 1.73 xG against 1.07 xGA per game while dominating 72.7% average possession and winning possession 15.0 times in the final third, establishing a clear structural edge in ball progression.
+
+Even with Hidalgo confirming rotation to manage a three-match week ahead of facing Racing Santander in La Liga, the travelling squad retains high-pedigree creators and finishers—including P. Aubameyang (form rating 7.1), Mario Soriano, Luismi Cruz, and L. Amatucci—alongside motivated second-unit options such as Diego Villares, Riki Rodriguez, Arnau Comas, and Lucas Noubi. Still, a 66.7% big-chance missed ratio in Deportivo&#x27;s cup fingerprint underscores lingering finishing wastefulness when breaking down deep blocks.
+
+🔍 Core Statistical Comparison: Clear Attacking xG Gap Against High-Discipline Cup Prevention
+
+---
+
+*This match preview is generated by XG Mind AI quant model for sports analytical research.*
+
+👉 [Read Full Tactical Breakdown & Probability Matrix on XG Mind AI](https://xgmind.com/matches/20261202-portugalete-vs-deportivo-la-coruna/)
