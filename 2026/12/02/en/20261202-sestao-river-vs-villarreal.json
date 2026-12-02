@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651680,
+    "matchup": "Sestao River vs Villarreal",
+    "home_team": "Sestao River",
+    "away_team": "Villarreal",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-sestao-river-vs-villarreal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sestao River vs Villarreal Prediction & Match Analysis: Can Hosts Exploit Villarreal Rotation?",
+    "meta": {
+      "matchId": "1651680",
+      "league": "Copa del Rey",
+      "matchup": "Sestao River vs Villarreal",
+      "matchTime": "2026-12-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative ClubElo baselines and goal-scoring profiles support Draw / Away Win led by a 1:2 Villarreal regulation victory alongside Over 2.5 Goals and Both Teams To Score: Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Draw / Away Win prioritizing Villarreal Away Win on superior class with 90-minute Draw retained (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Thesis: Over 2.5 Goals anchored on a 3-goal primary projection (Confidence: Moderate, Value: Moderate)",
+      "Contingency Scoring Thesis: Both Teams To Score Yes with a 1:1 regulation stalemate branch (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651680",
+      "league": "Copa del Rey",
+      "homeTeam": "Sestao River",
+      "awayTeam": "Villarreal",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Villarreal defense visits unbeaten Sestao River at Las Llanas.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651680,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Villarreal's 297-point Elo edge supports a 1:2 away win, while five confirmed absences, 74-hour turnaround, and Sestao's Round 1 2:2 regulation draw vs Espanyol justify retaining the 1:1 stalemate rather than isolating a single away win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Sestao's 1.90 decayed recent goals per game and Villarreal's top-flight attacking depth project a three-goal regulation finish despite missing aligned xG."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sestao have scored in five consecutive matches and face a rotated Villarreal backline missing Veiga, Foyth, Saliba, and Diatta, while Villarreal's forwards carry clear multi-goal threat."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Villarreal's second-half depth overcoming an energetic host goal; 1:1 covers Sestao frustrating a rotated lineup over 90 minutes."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 1:2 away win, while 2 goals aligns with the secondary 1:1 containment branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Sestao's fresh legs can hold level through a tight first half before either Villarreal's La Liga bench breaks through (Draw-Loss) or the hosts preserve a 90-minute stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 10:08:50 UTC"
+}
