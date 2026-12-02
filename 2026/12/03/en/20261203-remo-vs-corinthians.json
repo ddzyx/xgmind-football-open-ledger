@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492487,
+    "matchup": "Remo vs Corinthians",
+    "home_team": "Remo",
+    "away_team": "Corinthians",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-remo-vs-corinthians/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Remo vs Corinthians Prediction & Match Analysis: Can Depleted Visitors Hold On? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1492487",
+      "league": "Serie A",
+      "matchup": "Remo vs Corinthians",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win is the primary 1X2 direction, anchored around a 1:1 stalemate alongside Under 2.5 and BTTS: Yes as two injury-hit backlines meet in Belém.",
+    "possibilityAssessment": [
+      "Draw / Away Win combining a 1:1 stalemate and a 1:2 away breakthrough behind Kaio César and Rodrigo Garro (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 & BTTS: Yes aligned with a 2.38 combined lambda and 66.7%/70.6% venue both-teams-to-score rates (Confidence: Moderate, Value: High)",
+      "2:1 Home Win / Remo Half-Time Resilience if hosts capitalize on Corinthians' 75-hour turnaround and absent left flank (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492487",
+      "league": "Serie A",
+      "homeTeam": "Remo",
+      "awayTeam": "Corinthians",
+      "match_time": "00:30",
+      "match_highlight": "Depleted Corinthians need one point against resilient home hosts Remo.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492487,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains the 1:1 draw script driven by Corinthians' 41.2% away draw rate and survival threshold alongside a 1:2 away win against Remo's depleted defense, where a single outcome would expose either side's absences."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.38 combined lambda, 57.5% model Under 2.5 probability, and Remo's 61.1% home Under 2.5 profile."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Driven by Remo's 83.3% home scoring rate and Corinthians' 70.6% away BTTS frequency as both teams field weakened defenses."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.7% while 1:2 covers Corinthians' superior attacking quality exploiting Remo's four defensive and midfield absentees."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.9%) and three goals (20.8%) represent the top two probability buckets in the 2.38-lambda goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Reflects both teams' 50.0%+ half-time draw rates and Corinthians' 22.2% away first-half goal share before either a controlled 1:1 finish or a late away breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 13:05:09 UTC"
+}
