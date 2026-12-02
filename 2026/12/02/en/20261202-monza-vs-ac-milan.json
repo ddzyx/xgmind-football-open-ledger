@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1637927,
+    "matchup": "Monza vs AC Milan",
+    "home_team": "Monza",
+    "away_team": "AC Milan",
+    "league": "Coppa Italia",
+    "kickoff_utc": "2026-12-02 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-monza-vs-ac-milan/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Monza vs AC Milan Tactical Breakdown & Probabilistic Modeling: Defensive Fragility Meets Fatigue",
+    "meta": {
+      "matchId": "1637927",
+      "league": "Coppa Italia",
+      "matchup": "Monza vs AC Milan",
+      "matchTime": "2026-12-02 17:00 UTC"
+    },
+    "recommendationLevel": "Low",
+    "coreRecommendation": "Favor AC Milan to avoid defeat in 90 minutes via Draw / Away Win, balancing their decisive attacking superiority against a 45-hour turnaround and unverified cup lineups.",
+    "possibilityAssessment": [
+      "Draw / Away Win leaning toward a 1:2 AC Milan victory with 1:1 draw coverage for rotation risk (Confidence: Low, Value: Moderate)",
+      "Over 2.5 total goals driven by AC Milan's 2.23 Serie A goals per game meeting Monza's 2.23 goals conceded per game (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes as Gustavo Varela tests a fatigued Milan backline with a 23.1% league clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1637927",
+      "league": "Coppa Italia",
+      "homeTeam": "Monza",
+      "awayTeam": "AC Milan",
+      "match_time": "17:00",
+      "match_highlight": "Can rested Gustavo Varela exploit AC Milan's 45-hour turnaround?",
+      "ai_confidence": "Low",
+      "fixtureId": 1637927,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 AC Milan victory script driven by superior midfield quality and the 1:1 draw scenario caused by 45-hour fatigue and cup rotation, where a single call is weakened by unverified starting lineups."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a Serie A-derived lambda total of 3.54, pairing AC Milan's 2.23 goals per game with Monza's 2.23 goals conceded per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Monza has scored in 11 of 13 Serie A fixtures behind Gustavo Varela, while AC Milan has kept clean sheets in only 23.1% of league games and faces defensive uncertainty."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "A 1:2 away win captures Milan's edge over Monza's leaky defense while conceding a transition goal, whereas 1:1 accounts for heavy Rossoneri rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the leading 1:2 trajectory, while two goals covers a tighter rotated cup stalemate at 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "From Monza's perspective, Milan's 45-hour turnaround points toward a level first half before Milan's deeper bench decides the match or Monza holds a 90-minute draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 05:10:12 UTC"
+}
