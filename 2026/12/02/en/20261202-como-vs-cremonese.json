@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1637926,
+    "matchup": "Como vs Cremonese",
+    "home_team": "Como",
+    "away_team": "Cremonese",
+    "league": "Coppa Italia",
+    "kickoff_utc": "2026-12-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-como-vs-cremonese/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Como vs Cremonese Tactical Breakdown & Probabilistic Modeling: Cup Rotation Meets Serie A Depth",
+    "meta": {
+      "matchId": "1637926",
+      "league": "Coppa Italia",
+      "matchup": "Como vs Cremonese",
+      "matchTime": "2026-12-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Como are projected to secure a controlled home victory in regulation through superior Serie A depth and home defensive solidity despite midweek rotation.",
+    "possibilityAssessment": [
+      "Como Home Win driven by second-half depth and home shutout discipline (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals supported by dual cup rotation and Cremonese's compact defensive block (Confidence: Moderate, Value: Moderate)",
+      "First-half stalemate risk if rotated Como attackers lack early fluency before key substitutes enter (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1637926",
+      "league": "Coppa Italia",
+      "homeTeam": "Como",
+      "awayTeam": "Cremonese",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Serie A hosts test resilient Cremonese cup block at Sinigaglia.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1637926,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Como's superior midfield threat and second-half bench quality project a 2:0 or 1:0 regulation win over rotating Serie B opposition."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Dual cup rotation, Cremonese's two 2:0 Coppa Italia ties, and Como's upcoming Monza fixture suppress total goal expectancy below 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Como's three straight home clean sheets and Cremonese's midfield doubts around Gerli and Elia point toward a visiting blank."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 reflects Como breaking clear in the second half via depth while 1:0 covers a stubborn Cremonese low block."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Controlled home tempo and energy management concentrate scoring density at one or two total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "A rotated home front line favors a patient level first half before Como pull clear, with an early home breakthrough as secondary."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 09:27:02 UTC"
+}
