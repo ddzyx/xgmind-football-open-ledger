@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556722,
+    "matchup": "Rangers vs Dundee Utd",
+    "home_team": "Rangers",
+    "away_team": "Dundee Utd",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261202-rangers-vs-dundee-utd/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rangers vs Dundee Utd Prediction & Match Analysis: Can Set Pieces Test Ibrox? — xG Preview",
+    "meta": {
+      "matchId": "1556722",
+      "league": "Premiership",
+      "matchup": "Rangers vs Dundee Utd",
+      "matchTime": "2026-12-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rangers are projected to claim a full-time home win at Ibrox in an open match exceeding 2.5 goals with both teams finding the net.",
+    "possibilityAssessment": [
+      "Home Win supported by a 61.9% blended model probability and 2.54 xG creation (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes aligned behind 3.36 combined lambda and 65.2% Over 2.5 projection (Confidence: Moderate, Value: Moderate)",
+      "First-half Dundee Utd resistance via early transition and set-piece threats before tiring late (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556722",
+      "league": "Premiership",
+      "homeTeam": "Rangers",
+      "awayTeam": "Dundee Utd",
+      "match_time": "19:45",
+      "match_highlight": "Rangers' Ibrox shot volume tests Dundee Utd's fragile defense and set-piece punch.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556722,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Rangers' 2.54 xG output and six wins in seven home league games overwhelm a Dundee Utd defense conceding 1.71 goals per match."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.36 combined lambda, 65.2% model Over 2.5 share, and Dundee Utd's 85.7% away Over 2.5 rate strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rangers' 0.0% failed-to-score rate meets Dundee Utd's 33.7% set-piece threat and Rangers' 42.9% home clean-sheet rate, yielding a 61.5% BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 reflects Rangers' frequent one-goal Ibrox victories and Utd's set-piece threat, while 3:1 captures potential second-half defensive unraveling."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (22.0%) and 4 goals (18.4%) represent the primary Poisson distribution cluster around the 3.36 expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Rangers have won all three Ibrox half-time leads (Win-Win), while their 66.7% second-half home goal share underpins Draw-Win if Utd start compactly."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 08:25:36 UTC"
+}
