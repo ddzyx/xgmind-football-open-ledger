@@ -1,0 +1,83 @@
+# Port FC vs Kashima Prediction & Match Analysis: Can Thai Hosts Resist Japanese Leaders? — Scoreline Preview
+
+> **Competition**: AFC Champions League Elite
+> **Kickoff**: 2026-12-02 12:15 UTC
+> **Source**: [XG Mind AI — Predictive Football Terminal](https://xgmind.com)
+
+---
+
+Matchday 6 of the 2026–27 AFC Champions League Elite East Region brings a stark clash of trajectories to True BG Stadium, where 15th-placed Port FC host second-placed Kashima. With the hosts sitting on three points after conceding 16 goals in five continental outings and the unbeaten Japanese visitors arriving on 13 points with just a single goal conceded, the central dilemma centers on whether Port FC&#x27;s home counter-attacking firepower can disrupt Kashima&#x27;s structured control or merely soften the margin of defeat. Operating under an evidence-first analytical workflow, XG Mind AI integrates Poisson goal-expectancy modeling, team scoring-floor and clean-sheet profiles, verified squad availability, and schedule context to map the most probable scorelines and tactical progression for this December 2 encounter.
+
+📌 Port FC vs Kashima: Match Intelligence Brief
+
+Fixture ID
+
+: 1629998
+
+Matchup
+
+: Port FC vs Kashima
+
+Competition
+
+: AFC Champions League Elite, League Phase - 6
+
+Kickoff Time
+
+: 2026-12-02 12:15 UTC
+
+Key Tactical Watchpoint
+
+: Whether Kashima&#x27;s high-volume final-third pressing and 2.80 goals-per-match continental attack can break down Port FC&#x27;s low-block counter system early enough to prevent another chaotic True BG Stadium shootout.
+
+📊 1. Port FC Attacking Structure vs Kashima Defensive Counter
+
+⚔️ Head-to-Head History: No Prior Competitive Meetings on Record
+
+No competitive matches have occurred between Port FC and Kashima in recent seasons, leaving zero historical head-to-head sample to inform tonight&#x27;s tactical matchup.
+
+Date
+
+Competition
+
+Home Team
+
+Score (HT)
+
+Away Team
+
+N/A
+
+N/A
+
+Port FC
+
+No competitive meetings on record
+
+Kashima
+
+📈 Team Form &amp; Tactical Style Breakdown: Counter-Attacking Volatility vs Balanced Control
+
+Home Team (Port FC):
+
+Under head coach Božidar Bandović, appointed in September 2026, Port FC enter Matchday 6 in sluggish overall form, posting one win, two draws, and two defeats across their last five matches in all competitions (weighted form score 27.0, with decayed averages of 1.48 goals scored and 2.17 conceded). Their tactical identity is decisively reactive, averaging just 41.1% possession and 1.8 final-third ball recoveries in current-season tracking while leaning heavily on transition speed and dead balls (41.7% set-piece goal dependency, 3 set-piece goals). In ACL Elite play, Port FC have lost four of five fixtures, falling 1:2 to Vissel Kobe and 0:2 at Gamba Osaka on November 25, while their lone triumph was an extraordinary 7:4 comeback over Beijing Guoan on November 3 inspired by Bordin Phala&#x27;s hat-trick and Teerasak Poeiphimai&#x27;s stoppage-time brace against ten men. Domestically, 1:1 home stalemates against Chonburi FC and Prachuap on November 29 reflect an attack reliant on Teerasak Poeiphimai (75.0 FW OTI, 6.9 form rating), Worachit Kanitsribumphen (85.5 MF OTI), and Peeradol Chamrasamee (90.8 GIM).
+
+Port FC have scored in both ACL Elite home matches but failed to keep a single clean sheet across all five continental fixtures, leaking 3.20 goals per match.
+
+Away Team (Kashima):
+
+Managed by Toru Oniki for 669 days, Kashima arrive unbeaten in their last five matches across all competitions (three wins, two draws; weighted form score 67.3, with 2.02 decayed goals scored and 1.03 conceded). Their continental campaign has been clinical: four wins and one draw from five ACL Elite outings, netting 14 goals (2.80 per match) and conceding only once (0.20 per match), highlighted by a 3:0 home victory over Jeonbuk Motors on November 25 via goals from Ryoya Ogawa, Kaito Chida, and Yuma Suzuki. Playing a balanced, territory-assertive game (55.3% possession, 6.6 final-third regains), Kashima funnel threat through Aleksandar Čavrić (78.7 FW OTI), Élber (67.2 FW OTI), and Léo Ceará (61.8 FW OTI, 89.1 overall score), supported by Matheus Bueno&#x27;s 7.2 form rating in midfield. While consecutive 1:1 J1 League home draws against Shimizu S-Pulse and Fagiano Okayama (November 28) revealed occasional finishing wastefulness (53.3% big-chance miss ratio), their away ACL Elite record stands at one win and one goalless draw with two clean sheets.
+
+Kashima combine superior squad quality (7.18 vs 6.39 average rating) with elite continental prevention, conceding just once in five ACL Elite matches.
+
+🔍 Core Statistical Comparison: Clinical Away Balance Meets Exposed Home Backline
+
+(Aligned team-level Expected Goals and shot/corner feeds are unavailable for the 2026 ACL Elite sample; attacking and defensive averages below reflect verified competition-stage scoring and conceding rates.)
+
+Metric
+
+---
+
+*This match preview is generated by XG Mind AI quant model for sports analytical research.*
+
+👉 [Read Full Tactical Breakdown & Probability Matrix on XG Mind AI](https://xgmind.com/matches/20261202-port-fc-vs-kashima/)
