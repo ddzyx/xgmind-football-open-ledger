@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653395,
+    "matchup": "St. Louis City vs Los Angeles FC",
+    "home_team": "St. Louis City",
+    "away_team": "Los Angeles FC",
+    "league": "Major League Soccer",
+    "kickoff_utc": "2026-12-03 01:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-st-louis-city-vs-los-angeles-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "St. Louis City vs Los Angeles FC Prediction & Preview: Can High Press Break LAFC? — xG Analysis",
+    "meta": {
+      "matchId": "1653395",
+      "league": "Major League Soccer",
+      "matchup": "St. Louis City vs Los Angeles FC",
+      "matchTime": "2026-12-03 01:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "St. Louis City are projected to avoid regulation defeat at Citypark behind their home pressing structure, with a narrow 2:1 victory leading a 1:1 stalemate alternative.",
+    "possibilityAssessment": [
+      "Home Win / Draw driven by St. Louis City's 52.9% home win rate against LAFC's 43.8% away draw tendency (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes anchored by 3.18 combined season xG and St. Louis City's 17.6% home clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Loss-Draw counter-attacking stalemate if LAFC strike early before conceding a second-half equalizer (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653395",
+      "league": "Major League Soccer",
+      "homeTeam": "St. Louis City",
+      "awayTeam": "Los Angeles FC",
+      "match_time": "01:30",
+      "match_highlight": "St. Louis home press tests LAFC's elite transition defense in Game 3.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653395,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers St. Louis City's 2:1 home winning script and the 1:1 stalemate branch given Holse's absence and LAFC's 7 away draws, where a single call underestimates road resilience."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "3.18 combined season xG, St. Louis City's 64.7% home Over 2.5 rate, and prior 3:2 and 4:1 series games support a 3-goal primary outcome."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "St. Louis City's 17.6% home clean-sheet rate meets Bouanga and Son, while the hosts scored in 82.4% of Citypark league fixtures."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects St. Louis City's prior home wins over LAFC, while 1:1 captures the Dixon-Coles modal scoreline if depleted home wingers stall."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Primary 3-goal projection aligns with the 2:1 playoff script, backed by the 25.4% Dixon-Coles 2-goal peak in a tight decider."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "St. Louis City won 8 of 9 home half-time leads including both 2026 LAFC visits, with Draw-Draw covering a cagey first half leading to 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 13:47:16 UTC"
+}
