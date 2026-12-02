@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651674,
+    "matchup": "Portugalete vs Deportivo La Coruna",
+    "home_team": "Portugalete",
+    "away_team": "Deportivo La Coruna",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-portugalete-vs-deportivo-la-coruna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Portugalete vs Deportivo La Coruna Tactical Breakdown & Probabilistic Modeling: Rotation Risks",
+    "meta": {
+      "matchId": "1651674",
+      "league": "Copa del Rey",
+      "matchup": "Portugalete vs Deportivo La Coruna",
+      "matchTime": "2026-12-02 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Draw / Away Win alongside Under 2.5 Goals as Deportivo La Coruna's two-division depth faces compact home cup resistance under confirmed rotation.",
+    "possibilityAssessment": [
+      "Deportivo La Coruna's 1.73 cup xG and superior second-unit quality lead a Draw / Away Win trajectory against fourth-tier hosts (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals reflects Portugalete's 0.45 cup xG floor and 0.55 xGA defensive discipline at La Florida (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: No aligns with a controlled 0:2 visitor shutout if La Liga defensive organization holds (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651674",
+      "league": "Copa del Rey",
+      "homeTeam": "Portugalete",
+      "awayTeam": "Deportivo La Coruna",
+      "match_time": "18:00",
+      "match_highlight": "Deportivo rotation meets Portugalete's compact cup block at La Florida.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651674,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Deportivo's two-tier technical edge favors a 0:2 away win, while Draw covers second-unit rotation and Portugalete's 0:0 Round 1 home resilience."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Portugalete's 0.45 xG / 0.55 xGA cup profile and Deportivo's 66.7% big-chance waste ratio under rotation favor two or fewer goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Portugalete's low cup xG floor (0.45) faces a La Liga possession structure holding a 100.0% cup clean-sheet record."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:1"
+        ],
+        "comment": "0:2 reflects second-half bench superiority breaking a tight block, while 1:1 covers finishing waste and a potential defensive transition slip."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals anchors both 0:2 and 1:1 scripts, with three goals covering a late third strike if an early goal opens play."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Deportivo's 33.3% first-half cup goal share and Portugalete's home discipline favor a level break before either a late visitor breakthrough or shared spoils."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 06:14:05 UTC"
+}
