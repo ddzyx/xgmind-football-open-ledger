@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1638206,
+    "matchup": "AS Roma vs Hellas Verona",
+    "home_team": "AS Roma",
+    "away_team": "Hellas Verona",
+    "league": "Coppa Italia",
+    "kickoff_utc": "2026-12-02 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-as-roma-vs-hellas-verona/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AS Roma vs Hellas Verona Tactical Breakdown & Probabilistic Modeling: Cup Rotation & Lineup Asymmetry",
+    "meta": {
+      "matchId": "1638206",
+      "league": "Coppa Italia",
+      "matchup": "AS Roma vs Hellas Verona",
+      "matchTime": "2026-12-02 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AS Roma holds a decisive structural and class advantage to secure a regulation-time Home Win against mid-table Serie B visitor Hellas Verona.",
+    "possibilityAssessment": [
+      "AS Roma Home Win backed by +311.0 ClubElo superiority and unbeaten Serie A home scoring dominance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals driven by Roma's 3.32 decayed goal-scoring rate against Verona's 1.46 decayed goals conceded (Confidence: Moderate, Value: Moderate)",
+      "AS Roma 2:0 tempo-management shutout if Gasperini rotates early after securing a two-goal lead (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1638206",
+      "league": "Coppa Italia",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Hellas Verona",
+      "match_time": "17:00",
+      "match_highlight": "Gasperini's relentless Serie A attack tests Baroni's Serie B defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1638206,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "AS Roma's +311.0 Elo gap and dominant home form support a single Home Win anchored by a projected 3:0 shutout."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Roma's recent 4:0, 5:1, and 3:0 domestic surges against Verona's 1.36 Serie B goals conceded favor three or more total goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Roma's ~54% Serie A clean-sheet rate and three consecutive shutouts against Verona outweigh Verona's Serie B transition threat."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects full attacking superiority while 2:0 accounts for conservative second-half energy management under cup rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals represents the peak Poisson expectancy for a dominant home shutout, with two goals covering a controlled tempo branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Roma's fast home pressing favors leading both halves, while Draw-Win covers a patient first half against rotated legs."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 05:21:57 UTC"
+}
