@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492483,
+    "matchup": "Cruzeiro vs Internacional",
+    "home_team": "Cruzeiro",
+    "away_team": "Internacional",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-cruzeiro-vs-internacional/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cruzeiro vs Internacional Prediction & Match Analysis: Can Depleted Inter Survive Mineirão? — xG Preview",
+    "meta": {
+      "matchId": "1492483",
+      "league": "Serie A",
+      "matchup": "Cruzeiro vs Internacional",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cruzeiro are projected to secure a home victory at the Mineirão by exploiting Internacional's triple defensive absence through their intact Matheus Pereira and Kaio Jorge attacking core.",
+    "possibilityAssessment": [
+      "Home Win — Cruzeiro leverage a 52.02% model win probability, +46 hours rest advantage, and superior home efficiency over an improvised away defense (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals — Combined 2.97 expected-goal lambda and Internacional's 11.1% away clean-sheet rate support three or more goals as relegation urgency opens the second half (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes — Cruzeiro's 83.0% scoring expectancy and 29.4% home clean-sheet rate without Jonathan Jesus and L. Romero point toward goals at both ends (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492483",
+      "league": "Serie A",
+      "homeTeam": "Cruzeiro",
+      "awayTeam": "Internacional",
+      "match_time": "00:30",
+      "match_highlight": "Intact Cruzeiro attack tests Internacional's suspended, improvised backline at Mineirão.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492483,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Backed by a 2:1 core projection, Cruzeiro's 11W-4D-2L home record and intact attacking duo should overcome an Internacional side missing three defensive regulars."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.97 combined expected-goal lambda (57.0% Over 2.5 probability) and Internacional's relegation-driven need to push forward favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cruzeiro score in 88.2% of home matches while keeping clean sheets in just 29.4%, aligning with a 58.5% BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 matches the 2025-2026 H2H pattern and Cruzeiro's narrow winning run, while 2:0 covers a shutout if Internacional's 33.3% away blank rate holds."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the Over 2.5 and 2:1 base script (22.4% density), while 2 goals captures the top single integer bucket (23.2%) under a 2:0 outcome."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Draw-Win reflects both clubs' heavy second-half scoring profiles and Cruzeiro's 85.7% home conversion from level half-times, while Win-Win covers early pressure."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 12:49:36 UTC"
+}
