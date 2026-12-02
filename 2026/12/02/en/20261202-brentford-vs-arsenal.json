@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557489,
+    "matchup": "Brentford vs Arsenal",
+    "home_team": "Brentford",
+    "away_team": "Arsenal",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-02 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261202-brentford-vs-arsenal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Brentford vs Arsenal: Expected Goals (xG), Injury Asymmetry & Match Analysis",
+    "meta": {
+      "matchId": "1557489",
+      "league": "Premier League",
+      "matchup": "Brentford vs Arsenal",
+      "matchTime": "2026-12-02 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win best captures a tightly contested London derby shaped by Arsenal's deeper squad quality and the modal likelihood of a 1:1 stalemate.",
+    "possibilityAssessment": [
+      "Draw / Away Win covers both Arsenal's 41.47% Elo-blended win expectation and a 1:1 stalemate driven by mutual spine absences (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 reflects the 52.1% Poisson baseline and missing primary goalscorers on both sides despite active BTTS threats (Confidence: Moderate, Value: Moderate)",
+      "Contingency home upset relies on Declan Rice missing out and Brentford converting early high-press or set-piece chances (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557489",
+      "league": "Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Arsenal",
+      "match_time": "20:15",
+      "match_highlight": "Depleted Brentford attack tests Saka-less Arsenal in pivotal London derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557489,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:1 draw script and a narrow 1:2 Arsenal win, as mutual spine absences make a single away call too exposed to a fourth straight Arsenal draw."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by the 52.1% Under 2.5 model baseline, Arsenal's 0.86 xGA defense, and key attacking absences on both rosters."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by Brentford's 100% home scoring rate meeting an Arsenal midfield missing Zubimendi, alongside Arsenal's consistent road threat."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.2% density, while 1:2 represents Arsenal's deeper bench edging a fatigued host late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.8%) and three goals (21.7%) lead the Poisson total-goals distribution around the 2.59 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Arsenal draw 58.3% of first halves before dominating late (100% away Draw-Win conversion), while Draw-Draw covers a full-time 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 09:16:43 UTC"
+}
