@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1492488,
+    "matchup": "Santos vs Botafogo",
+    "home_team": "Santos",
+    "away_team": "Botafogo",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-03 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261203-santos-vs-botafogo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Santos vs Botafogo Prediction & Match Analysis: Can Neymar Break Botafogo's Survival Block? — xG Preview",
+    "meta": {
+      "matchId": "1492488",
+      "league": "Serie A",
+      "matchup": "Santos vs Botafogo",
+      "matchTime": "2026-12-03 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Santos hold the attacking advantage to lead a Home Win / Draw projection against relegation-threatened Botafogo in a high-scoring BTTS Yes encounter.",
+    "possibilityAssessment": [
+      "Santos Home Win / Draw backed by 1.86 home lambda and Neymar-Barbosa forward threat against 6.7% away clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by 2.99 combined lambda and confirmed defensive absences for both clubs (Confidence: Moderate, Value: High)",
+      "1:1 Score Draw contingency if Santos waste big chances against returning defender Nahuel Ferraresi (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1492488",
+      "league": "Serie A",
+      "homeTeam": "Santos",
+      "awayTeam": "Botafogo",
+      "match_time": "00:30",
+      "match_highlight": "Santos seek Libertadores berth against desperate Botafogo despite three defensive absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1492488,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Santos's home attacking edge leads toward 2:1, while Draw is retained for 1:1 because three confirmed home defensive absences and a 37.5% home draw rate make a single win call the weaker expression."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "2.99 combined lambda, high season Over 2.5 rates for both teams, and reshuffled backlines support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Botafogo's 6.7% away clean-sheet rate meets a Santos defense missing Brazão, Alencar, and Escobar."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Santos's front-line edge over leaky road defense; 1:1 covers home finishing waste and set-piece concessions."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Goal distribution peaks across 2 and 3 goals, with defensive absences nudging 3 ahead of 2."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Santos's 47.1% half-time draw rate and 59.1% second-half home goal share point to a level break before either a home breakthrough or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 13:39:03 UTC"
+}
