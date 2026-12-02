@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651657,
+    "matchup": "Almeria vs Granada CF",
+    "home_team": "Almeria",
+    "away_team": "Granada CF",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-almeria-vs-granada-cf/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Almeria vs Granada CF Prediction & Match Analysis: Rotation & Right-Back Crisis Shape Derby",
+    "meta": {
+      "matchId": "1651657",
+      "league": "Copa del Rey",
+      "matchup": "Almeria vs Granada CF",
+      "matchTime": "2026-12-02 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Almeria hold the structural 90-minute edge in a rotated Copa del Rey derby, making Home Win / Draw led by a 2:1 victory the balanced quantitative projection.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw driven by Almeria's squad depth and Granada CF's confirmed right-back injury void (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Thesis: Over 2.5 goals and BTTS Yes anchored by 2:1 and 1:1 derby scripts (Confidence: Moderate, Value: Moderate)",
+      "Contingency Draw Thesis: 1:1 regulation stalemate if mutual rotation slows tempo and Jorge Pascual impacts off the bench (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651657",
+      "league": "Copa del Rey",
+      "homeTeam": "Almeria",
+      "awayTeam": "Granada CF",
+      "match_time": "19:00",
+      "match_highlight": "Almeria wide depth targets Granada's injury-hit right-back channel amidst mutual rotation.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651657,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Almeria's 2:1 home edge over Granada's depleted right flank alongside a 1:1 draw script driven by mutual cup rotation, where a single call would ignore declared lineup changes."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.69–2.71 goal expectancy, four consecutive Over 2.5 derbies, and defensive rotation/right-back absences favor at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Almeria's 1.95 cup xG meets Granada's compromised right flank while Granada's 1.99 decayed scoring form and late bench threat challenge a rotated home backline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Almeria's superior FW-OTI breaking a rotated Granada defense, with 1:1 covering a tighter mid-block cup stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals captures the lead 2:1 derby script, while 2 goals accounts for slower first-half tempo under rotated XIs."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Rotated lineups and Rubén Alcaraz screening midfield point to a level half-time before second-half bench depth decides between an Almeria win or a 90-minute draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:08:59 UTC"
+}
