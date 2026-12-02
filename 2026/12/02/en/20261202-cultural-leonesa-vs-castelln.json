@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651666,
+    "matchup": "Cultural Leonesa vs Castellón",
+    "home_team": "Cultural Leonesa",
+    "away_team": "Castellón",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-cultural-leonesa-vs-castellón/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cultural Leonesa vs Castellón Match Analysis & Prediction: Can Heavy Away Rotation Spark a Cup Shock?",
+    "meta": {
+      "matchId": "1651666",
+      "league": "Copa del Rey",
+      "matchup": "Cultural Leonesa vs Castellón",
+      "matchTime": "2026-12-02 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the soundest 90-minute call, pairing Castellón's divisional defensive edge with protection for a rotation-induced stalemate under 2.5 total goals.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction Draw / Away Win favoring a narrow Castellón breakthrough or 90-minute stalemate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals and BTTS: No anchored by four visiting clean sheets in five and five straight low-scoring home outings (Confidence: Moderate, Value: High)",
+      "90-minute Draw contingency (1:1 or 0:0) if Castellón's heavily rotated second unit lacks attacking fluency on short rest (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651666",
+      "league": "Copa del Rey",
+      "homeTeam": "Cultural Leonesa",
+      "awayTeam": "Castellón",
+      "match_time": "19:00",
+      "match_highlight": "Rotated Castellón defense faces low-scoring Cultural Leonesa in León.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651666,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both a narrow 0:1 Castellón win driven by superior Segunda depth and a 1:1 draw script given confirmed heavy away rotation, whereas a single Away Win would ignore the 75-hour turnaround."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by Cultural Leonesa's 0.93 goals-per-game league attack, five straight Under 2.5 matches, and Castellón's 0.33 goals-conceded rate alongside attacking rotation."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Cultural Leonesa has failed to score in three of its last five matches while Castellón has kept four clean sheets in five, supporting at least one shutout."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Castellón's rotated defensive control edging past a Țîru-less home back line, while 1:1 covers a second-unit defensive lapse forcing extra time."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "A rotation-adjusted expectancy near 1.95 total goals concentrates probability mass tightly around one or two regulation-time goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both rotated sides should cancel each other out before half-time before Castellón either finds a late 0:1 winner or settles for a 90-minute stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:12:47 UTC"
+}
