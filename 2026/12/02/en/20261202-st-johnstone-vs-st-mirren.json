@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556723,
+    "matchup": "ST Johnstone vs ST Mirren",
+    "home_team": "ST Johnstone",
+    "away_team": "ST Mirren",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261202-st-johnstone-vs-st-mirren/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "ST Johnstone vs ST Mirren Prediction & Match Analysis: Can Depleted Buddies Halt Saints?",
+    "meta": {
+      "matchId": "1556723",
+      "league": "Premiership",
+      "matchup": "ST Johnstone vs ST Mirren",
+      "matchTime": "2026-12-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "ST Johnstone to win or draw stands as the optimal projection, anchored by superior home conversion and an open Over 2.5 scoring profile.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw led by ST Johnstone's attacking efficiency against a depleted ST Mirren defense (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Angle: Over 2.5 Goals and BTTS Yes driven by 3.33 combined lambda and ~2.00 xGA conceded per side (Confidence: Moderate, Value: High)",
+      "Contingency Score Angle: 1:1 Draw covering home xG regression against ST Mirren's 1.45 xG chance creation (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556723",
+      "league": "Premiership",
+      "homeTeam": "ST Johnstone",
+      "awayTeam": "ST Mirren",
+      "match_time": "19:45",
+      "match_highlight": "Gogic-less ST Mirren defense faces clinical ST Johnstone at McDiarmid Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556723,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the leading 2:1 home victory driven by ST Mirren's defensive injuries alongside the 1:1 draw script given ST Johnstone's zero home clean sheets, avoiding single-call exposure to home margin tightness."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.33 combined lambda, 64.7% model Over 2.5 probability, and both defenses conceding nearly 2.00 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 65.9% BTTS model rate, ST Johnstone's 0.0% home clean-sheet record, and ST Mirren's 1.45 xG/match creation despite Alex Gogic's defensive absence."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects ST Johnstone's single-goal home winning pattern against a weakened ST Mirren backline, while 1:1 covers home finishing regression."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the top two exact-goal Poisson probabilities (22.0% for 3 goals, 20.3% for 2 goals) across the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win mirrors ST Johnstone's 57.1% home HT draw rate and ST Mirren's second-half away collapses, while Win-Draw covers ST Johnstone's 33.3% dropped home interval leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 08:29:17 UTC"
+}
