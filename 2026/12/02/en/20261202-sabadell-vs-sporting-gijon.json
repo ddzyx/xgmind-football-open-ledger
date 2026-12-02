@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651678,
+    "matchup": "Sabadell vs Sporting Gijon",
+    "home_team": "Sabadell",
+    "away_team": "Sporting Gijon",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-02 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261202-sabadell-vs-sporting-gijon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sabadell vs Sporting Gijon: Expected Goals, Cup Rotation & Match Intelligence",
+    "meta": {
+      "matchId": "1651678",
+      "league": "Copa del Rey",
+      "matchup": "Sabadell vs Sporting Gijon",
+      "matchTime": "2026-12-02 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sabadell are projected to avoid regulation-time defeat against a heavily rotated Sporting Gijon side in a low-scoring Copa del Rey tie.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by Sabadell's 119-hour rest edge, full-strength cup intent, and 0.54 decayed GA/gm against Sporting's confirmed rotation and six injured absentees (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals and BTTS: No supported by sub-0.45 Copa xG averages, August's 0:0 meeting, and key attacking absences on both sides (Confidence: Moderate, Value: High)",
+      "0:0 regulation stalemate leading to extra time if Sabadell's 75.0% big-chance waste persists without Nicholas Gioacchini (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651678",
+      "league": "Copa del Rey",
+      "homeTeam": "Sabadell",
+      "awayTeam": "Sporting Gijon",
+      "match_time": "19:00",
+      "match_highlight": "Fresh, motivated Sabadell test rotated, injury-hit Sporting Gijon in tight cup tie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651678,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 1:0 Sabadell breakthrough driven by rest and rotation disparity alongside a 0:0 deadlock between two depleted attacks, avoiding a single win call without Gioacchini."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Low Copa xG baselines (0.25 vs 0.40), missing forwards on both sides, and compact league scoring profiles point under 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sabadell's 0.54 decayed GA/gm and three clean sheets in five meet a scoreless-in-two, rotated Sporting attack missing four offensive contributors."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "0:0"
+        ],
+        "comment": "1:0 reflects a late home set-piece decider against fatigued visitors, while 0:0 covers prolonged knockout attrition."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Scoring density peaks at one or two regulation goals given compressed attacking expectancies around 1.85-2.05 total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Cautious opening half favors a level interval before Sabadell's 48-hour rest edge forces a late winner or holds at stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:24:40 UTC"
+}
