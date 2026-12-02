@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557488,
+    "matchup": "Bournemouth vs Brighton",
+    "home_team": "Bournemouth",
+    "away_team": "Brighton",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-02 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261202-bournemouth-vs-brighton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Bournemouth vs Brighton: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1557488",
+      "league": "Premier League",
+      "matchup": "Bournemouth vs Brighton",
+      "matchTime": "2026-12-02 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bournemouth's high-intensity press is projected to edge a 2:1 contest or settle at 1:1 against a depleted Brighton defense in an open three-goal encounter.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on Bournemouth's 1.90 xG/match attacking output and five straight wins across all competitions while accounting for a 1:1 draw branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals supported by a 3.29 combined lambda, 63.9% model Over probability, and Bet365's 1.67 totals pricing (Confidence: Moderate, Value: High)",
+      "Second-half Win-Draw reversal risk driven by Bournemouth's 37.5% rate of failing to hold half-time leads against Brighton's 72.7% second-half away goal share (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557488",
+      "league": "Premier League",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Brighton",
+      "match_time": "20:15",
+      "match_highlight": "Bournemouth's high press targets Brighton's depleted centre-back pairing without Kluivert.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557488,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 2:1 Bournemouth press victory over a Dunk-less defense and the top-density 1:1 stalemate created by Kluivert's suspension, avoiding an overextended single-outcome call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.29 combined lambda, 63.9% model Over probability, and Brighton's 1.46 xGA/match exposure without both starting centre-backs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 65.2% model BTTS projection as Bournemouth's 91.7% scoring consistency meets Brighton's 2.13 xG/match attack and 28.9% set-piece threat."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on Bournemouth's recent 2:1 winning template as primary while retaining the top Poisson scoreline (1:1 at 10.5%) as the draw alternative."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two total-goal model buckets (22.1% for 3 goals, 20.7% for 2 goals) across the 2:1 and 1:1 game scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Bournemouth's 66.7% home half-time lead rate favors an early advantage, with Win-Draw capturing their 37.5% overall lead-not-won risk against Brighton's 72.7% second-half away scoring split."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 09:12:39 UTC"
+}
