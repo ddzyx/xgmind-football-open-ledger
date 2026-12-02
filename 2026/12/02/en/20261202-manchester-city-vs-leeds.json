@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557494,
+    "matchup": "Manchester City vs Leeds",
+    "home_team": "Manchester City",
+    "away_team": "Leeds",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-02 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261202-manchester-city-vs-leeds/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Manchester City vs Leeds Prediction & Match Analysis: Can Farke's Block Stifle Haaland?",
+    "meta": {
+      "matchId": "1557494",
+      "league": "Premier League",
+      "matchup": "Manchester City vs Leeds",
+      "matchTime": "2026-12-02 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Home Win / Draw alongside Over 2.5 goals and BTTS: Yes as Manchester City's Etihad attacking volume meets a compact yet set-piece-dangerous Leeds side.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by City's 51.89% blended win probability and Leeds's compact 3-4-2-1 resilience (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes supported by 2.86 combined lambda_total, City's 66.7% Over 2.5 rate, and Leeds's 45.5% set-piece threat (Confidence: Moderate, Value: High)",
+      "1:1 exact score branch covering the 12.1% top Dixon-Coles density if Leeds limit City's finishing efficiency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557494",
+      "league": "Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Leeds",
+      "match_time": "19:30",
+      "match_highlight": "City's 63.1% possession attacks Bogle-less Leeds against 45.5% set-piece threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557494,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Manchester City's Etihad edge from the 2:1 primary script alongside the 1:1 stalemate branch because City's 75-hour turnaround, four-match winless run, and 1.28 xGA make a single Home Win call overly exposed to Leeds's defensive and set-piece resilience."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 2.86 combined lambda_total, 54.5% Poisson Over 2.5 probability, City's 1.92 xG plus 1.28 xGA profile, and Bet365's 1.62 Over pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 57.5% baseline BTTS probability, City's 16.7% home clean-sheet rate, and Leeds's 70.8% scoring projection anchored by seven set-piece goals."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects City's narrow home winning pattern and Bogle's absence, while 1:1 captures the modal 12.1% Poisson draw scenario."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 Goals leads as the Over 2.5 convergence point aligned with 2:1, with 2 Goals covering the 24.0% raw Poisson modal count under a 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Leeds have drawn four of six away first halves with a 28.6% 1H goal share while City score 66.7% of their goals after the break, making a level interval followed by either a City breakthrough or a full-time stalemate the primary fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:50:16 UTC"
+}
