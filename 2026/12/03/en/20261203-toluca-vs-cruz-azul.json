@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653454,
+    "matchup": "Toluca vs Cruz Azul",
+    "home_team": "Toluca",
+    "away_team": "Cruz Azul",
+    "league": "Liga MX",
+    "kickoff_utc": "2026-12-03 02:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-toluca-vs-cruz-azul/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Toluca vs Cruz Azul Prediction & Preview: Can Qatar-Bound Diablos Breach La Maquina? — xG Analysis",
+    "meta": {
+      "matchId": "1653454",
+      "league": "Liga MX",
+      "matchup": "Toluca vs Cruz Azul",
+      "matchTime": "2026-12-03 02:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Toluca is projected to avoid defeat at Estadio Nemesio Diez behind a full-strength first-leg attacking core targeting Cruz Azul's 10.0% away clean-sheet rate.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Toluca's 100% home scoring floor and +26h rest edge (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals supported by 3.57 combined lambda and >77% venue Over 2.5 rates (Confidence: High, Value: Moderate)",
+      "BTTS Yes and 2:2 draw hedge driven by Cruz Azul's 1.97 xG/gm attack and Toluca's late lead-erosion risk (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653454",
+      "league": "Liga MX",
+      "homeTeam": "Toluca",
+      "awayTeam": "Cruz Azul",
+      "match_time": "02:00",
+      "match_highlight": "Full-strength Toluca chases first-leg lead before Qatar trip.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653454,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Toluca's 2:1 home-win script led by its 77.8% unbeaten home record and a 2:2 draw script given Cruz Azul's 1.97 xG attack, avoiding single-win exposure to Toluca's 28.6% home half-time lead-drop rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.57 combined lambda, 69.2% model Over 2.5 probability, and 77.8%–80.0% venue Over 2.5 rates across both clubs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 69.6% BTTS model probability, Toluca's 0.0% home failed-to-score rate, and Cruz Azul's 10.0% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Toluca's 1.88 home lambda and first-leg urgency, while 2:2 captures Cruz Azul's late transition threat if Toluca drops intensity."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.4%) and 4 goals (19.1%) are the two highest-density buckets in the Dixon-Coles distribution around a 3.57 lambda_total."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Toluca led at half-time in 77.8% of home games (Win-Win 55.6%), while Win-Draw captures Toluca's 28.6% home rate of dropping half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 14:08:36 UTC"
+}
