@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557495,
+    "matchup": "Newcastle vs Manchester United",
+    "home_team": "Newcastle",
+    "away_team": "Manchester United",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-02 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261202-newcastle-vs-manchester-united/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Newcastle vs Manchester United: Expected Goals (xG), Maguire Ban & Preview",
+    "meta": {
+      "matchId": "1557495",
+      "league": "Premier League",
+      "matchup": "Newcastle vs Manchester United",
+      "matchTime": "2026-12-02 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Newcastle Home Win / Draw led by a 2:1 home victory, alongside Over 2.5 Goals and Both Teams To Score: Yes.",
+    "possibilityAssessment": [
+      "Newcastle Home Win / Draw captures 71.81% of blended model probability against a depleted Manchester United back line while covering a 1:1 draw branch (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals is backed by 3.46 combined lambda, 67.2% model probability, and zero home or overall clean sheets from either side (Confidence: High, Value: Moderate)",
+      "BTTS: Yes aligns with Newcastle's 0.0% home clean-sheet rate and Manchester United's 1.72 xG per match creation against 2.05 xGA conceded (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557495",
+      "league": "Premier League",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Manchester United",
+      "match_time": "20:15",
+      "match_highlight": "Maguire's suspension exposes United's winless defense at St James' Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557495,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Newcastle's leading 2:1 victory against Maguire-less United alongside a 1:1 draw given Newcastle's 1W-3D-2L home record and zero home clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.46 combined lambda, 67.2% model probability, and United conceding 2.05 xGA per league match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses lack clean-sheet security (Newcastle 0/6 at home, United 0/12 overall) while United still create 1.72 xG per match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Newcastle exploiting United's depleted defense, while 1:1 covers the top single Poisson scoreline (9.7%) if United's attack holds pace."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (21.7%) and 2 goals (19.3%) represent the two highest exact-total densities in the Dixon-Coles distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "United draw 58.3% of first halves and Newcastle score 68.8% of goals after half-time, making a level interval leading to a home win or stalemate most likely."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 09:20:34 UTC"
+}
