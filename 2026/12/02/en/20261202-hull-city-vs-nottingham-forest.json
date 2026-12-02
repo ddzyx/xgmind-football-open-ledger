@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557492,
+    "matchup": "Hull City vs Nottingham Forest",
+    "home_team": "Hull City",
+    "away_team": "Nottingham Forest",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-02 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261202-hull-city-vs-nottingham-forest/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hull City vs Nottingham Forest Prediction: Can Tigers Hold Forest's xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1557492",
+      "league": "Premier League",
+      "matchup": "Hull City vs Nottingham Forest",
+      "matchTime": "2026-12-02 19:30 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Hull City's 35.0% set-piece efficiency and six-match unbeaten MKM Stadium record justify backing Home Win / Draw against an inconsistent Nottingham Forest side priced far above model probability.",
+    "possibilityAssessment": [
+      "Hull City Home Win / Draw driven by unbeaten home metrics and dead-ball superiority (Confidence: High, Value: High)",
+      "Under 2.5 Goals anchored by 2.49 lambda_total and Hull's 66.7% home under rate (Confidence: Moderate, Value: High)",
+      "BTTS Yes supported by Forest's 0.0% away clean-sheet rate and 1.59 xG output (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557492",
+      "league": "Premier League",
+      "homeTeam": "Hull City",
+      "awayTeam": "Nottingham Forest",
+      "match_time": "19:30",
+      "match_highlight": "Hull's unbeaten home set-piece blueprint tests Forest's winless away defense.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557492,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Hull's unbeaten 1:1 home stalemate script and the 2:1 dead-ball win path, avoiding single-call exposure to Hull's 66.7% home draw rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.49 lambda_total, 54.6% Poisson under probability, and Forest's 74.2% big-chance waste rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by Forest's 0.0% away clean-sheet record against Hull's home scoring reliability and Forest's 1.59 xG facing Hull's 1.49 xGA."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.5%, while 2:1 covers Hull's set-piece home breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 Goals (26.3%) and 3 Goals (21.3%) represent the two highest-probability outcomes in the Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win reflects Forest's 50.0% away halftime deficit rate with zero recovery, while Draw-Draw covers Hull's 50.0% home halftime stalemate profile."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 07:42:44 UTC"
+}
