@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653394,
+    "matchup": "New England Revolution vs Philadelphia Union",
+    "home_team": "New England Revolution",
+    "away_team": "Philadelphia Union",
+    "league": "Major League Soccer",
+    "kickoff_utc": "2026-12-03 00:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-new-england-revolution-vs-philadelphia-union/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "New England Revolution vs Philadelphia Union Prediction & Match Analysis: High Press vs Home Fortress",
+    "meta": {
+      "matchId": "1653394",
+      "league": "Major League Soccer",
+      "matchup": "New England Revolution vs Philadelphia Union",
+      "matchTime": "2026-12-03 00:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Philadelphia Union to avoid regulation defeat (Draw / Away Win) in a competitive, both-teams-to-score playoff decider led by an away win.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Away Win through Philadelphia Union's 1.99 xG/gm attack, 93.3-percentile high press, and +85 ClubElo edge, with Draw covering New England's 81.2% home unbeaten record (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes backed by 3.14 lambda_total (60.7% Over 2.5, 63.2% BTTS Yes) and Union's 11.8% away clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Second-half Philadelphia surge from a level interval (Draw-Loss) or a tight 90-minute stalemate (Draw-Draw) if Andre Blake misses out (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653394",
+      "league": "Major League Soccer",
+      "homeTeam": "New England Revolution",
+      "awayTeam": "Philadelphia Union",
+      "match_time": "00:00",
+      "match_highlight": "Philadelphia's 93.3-percentile high press collides with New England's 81.2% home unbeaten record.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653394,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:2 Away Win led by Philadelphia's +0.61 xG/gm differential and the 1:1 Draw hedge given New England's strong home record and Union's 11.8% away clean-sheet rate, as a single Away Win would omit the modal 11.2% 1:1 script."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.14 combined lambda (60.7% Over 2.5 probability) and 64.7% seasonal Over 2.5 rates for both teams."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Projected at 63.2% as New England's 80.2% scoring expectation meets Union's 11.8% away clean-sheet rate while Philadelphia averages 1.99 xG per game."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Union's second-half pressing edge and 3-goal peak, while 1:1 covers the top-ranked 11.2% Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (21.9%) lead the total-goals distribution around the 3.14 lambda anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Philadelphia scores 71.0% of road goals after half-time, pointing to a cagey opening 45 minutes before deciding or splitting Game 3 late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 12:11:09 UTC"
+}
