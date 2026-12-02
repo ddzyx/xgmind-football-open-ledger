@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570555,
+    "matchup": "Barcelona vs Atletico Madrid",
+    "home_team": "Barcelona",
+    "away_team": "Atletico Madrid",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-02 20:30:00",
+    "source_url": "https://xgmind.com/matches/20261202-barcelona-vs-atletico-madrid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Barcelona vs Atletico Madrid Prediction & Match Analysis: Can Atleti Halt 3.28 xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1570555",
+      "league": "La Liga",
+      "matchup": "Barcelona vs Atletico Madrid",
+      "matchTime": "2026-12-02 20:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Barcelona project to secure a high-tempo La Liga Home Win in an open 2:1 or 3:1 contest where both sides find the net.",
+    "possibilityAssessment": [
+      "Home Win behind 3.28 xG/game and Rodri's midfield return (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes anchored by 3.79 combined lambda expectancy (Confidence: High, Value: Moderate)",
+      "Atletico Madrid transition counter led by Julián Álvarez and Álex Baena (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570555",
+      "league": "La Liga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Atletico Madrid",
+      "match_time": "20:30",
+      "match_highlight": "Rodri's return anchors 3.28 xG Barcelona against Romero-less Atletico defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570555,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Barcelona's 3.28 xG attacking output and 13W-0D-1L league record project to overcome an Atletico defense missing Cristian Romero and Marc Pubill in a 2:1 or 3:1 home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.79 lambda, 72.9% model probability, and 13 of 14 Over 2.5 Barcelona league games strongly support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Barcelona's 100% league scoring rate meets a 28.6% home clean-sheet rate against an Atletico attack scoring in 13 of 14 league games."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 tops the Poisson matrix at 9.1% and matches recent H2H scripts, while 3:1 (7.4%) captures Barcelona's 71.4% home two-goal margin rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "The total-goal distribution peaks at 3 goals (20.5%) and 4 goals (19.4%) under a 3.79 combined lambda baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Win-Win tracks Barcelona's 71.4% half-time lead rate, while Draw-Win covers Atletico's 64.3% half-time draw resilience before late fatigue."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 09:23:27 UTC"
+}
