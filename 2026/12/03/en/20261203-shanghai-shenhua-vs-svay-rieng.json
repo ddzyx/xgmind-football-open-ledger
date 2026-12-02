@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630424,
+    "matchup": "Shanghai Shenhua vs Svay Rieng",
+    "home_team": "Shanghai Shenhua",
+    "away_team": "Svay Rieng",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-03 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-shanghai-shenhua-vs-svay-rieng/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Shanghai Shenhua vs Svay Rieng Prediction & Match Analysis: Must-Win Kunshan Clash — Scoreline Preview",
+    "meta": {
+      "matchId": "1630424",
+      "league": "AFC Champions League Two",
+      "matchup": "Shanghai Shenhua vs Svay Rieng",
+      "matchTime": "2026-12-03 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Shanghai Shenhua to avoid defeat with a home victory leading a competitive both-teams-to-score Group G finale.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Shenhua's home progression and must-win urgency with draw security for compact visitors (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS: Yes driven by Shenhua's recent 11-goal surge and porous 20.0% Group G clean-sheet record (Confidence: Moderate, Value: Moderate)",
+      "Draw-Win HT/FT script if Svay Rieng hold out until half-time before Shenhua's second-half pressure tells (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630424",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Shanghai Shenhua",
+      "awayTeam": "Svay Rieng",
+      "match_time": "10:00",
+      "match_highlight": "Must-win Shenhua attack tests Svay Rieng's win-streak defense in Kunshan.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630424,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the leading 2:1 home breakthrough alongside a 1:1 draw, as Shenhua's 61.0% chance waste and 20.0% ACL2 clean-sheet rate make a single win call overly exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Must-win home urgency pushes a 2.56 lambda_total baseline past 2.5 goals as Shenhua's 2.00 goals/match attack meets Svay Rieng's 0.0% away ACL2 clean-sheet record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks exceed 70% scoring probability on the Poisson matrix while Shenhua's 16.7% season clean-sheet ratio leaves transition space for Svay Rieng."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Shenhua's wide progression supports a 2:1 home win with one transition concession, while 1:1 captures Svay Rieng holding out for qualification."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Game-state urgency after 60 minutes nudges expected volume from the two-goal Poisson mode toward a three-goal 2:1 resolution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Shenhua score 60.0% of their ACL2 goals after half-time, pointing to a tight opening half resolved either by a second-half home winner or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-02 22:19:23 UTC"
+}
