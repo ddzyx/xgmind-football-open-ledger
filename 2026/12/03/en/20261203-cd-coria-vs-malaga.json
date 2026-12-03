@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651662,
+    "matchup": "CD Coria vs Malaga",
+    "home_team": "CD Coria",
+    "away_team": "Malaga",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-03 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-cd-coria-vs-malaga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "CD Coria vs Malaga Tactical Breakdown & Prediction: Can La Liga Strugglers Avoid a Cup Stumble?",
+    "meta": {
+      "matchId": "1651662",
+      "league": "Copa del Rey",
+      "matchup": "CD Coria vs Malaga",
+      "matchTime": "2026-12-03 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Draw / Away Win in 90 minutes, leaning on Malaga's two-division attacking quality while pairing Over 2.5 goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Draw / Away Win led by Malaga's superior final-third talent with 90-minute draw coverage (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Thesis: Over 2.5 goals and BTTS Yes built on both teams' ~1.71 to 2.00 league conceding rates (Confidence: Moderate, Value: Moderate)",
+      "Contingency Script: 1:1 regulation draw if Malaga rotate heavily and waste early box entries as in Round 1 (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651662",
+      "league": "Copa del Rey",
+      "homeTeam": "CD Coria",
+      "awayTeam": "Malaga",
+      "match_time": "20:00",
+      "match_highlight": "Malaga's rotated top-flight attack faces Coria's high-scoring, porous home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651662,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a narrow 1:2 away win driven by Malaga's superior attackers and a 1:1 draw script fueled by cup rotation and Coria's compact home intensity, avoiding an overconfident single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Coria average 3.29 total league goals and Malaga saw four of their last five matches hit 3+ goals, pointing past 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Malaga concede 2.00 goals per La Liga match and rotate defensively, while Coria have zero clean sheets in their last five supplied fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Primary 1:2 reflects Malaga's superior bench telling late against a leaky host; 1:1 captures a frustrated favorite scenario over 90 minutes."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 1:2 breakthrough, while two goals covers a tighter 1:1 cup stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Malaga started 0:0 at half-time in Round 1 before breaking clear late (Draw-Loss from Coria's perspective), with Draw-Draw covering a 90-minute tie."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 08:26:37 UTC"
+}
