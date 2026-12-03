@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653398,
+    "matchup": "Varbergs BoIS FC vs Orgryte IS",
+    "home_team": "Varbergs BoIS FC",
+    "away_team": "Orgryte IS",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-12-03 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-varbergs-bois-fc-vs-orgryte-is/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Varbergs BoIS FC vs Orgryte IS Prediction & Match Analysis: Can Home Momentum Break Playoff Hoodoo?",
+    "meta": {
+      "matchId": "1653398",
+      "league": "Allsvenskan",
+      "matchup": "Varbergs BoIS FC vs Orgryte IS",
+      "matchTime": "2026-12-03 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Varbergs BoIS FC are projected to avoid defeat at Påskbergsvallen in a tightly contested first leg likely to produce goals at both ends.",
+    "possibilityAssessment": [
+      "Varbergs BoIS FC Win or Draw driven by superior home playoff form against Orgryte IS's road defensive fragility (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals supported by a 3.12 cross-tier goal-expectancy baseline and Orgryte's 62 Allsvenskan goals conceded (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) backed by Varbergs' consistent scoring output and Orgryte's 28.2% set-piece dependency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653398",
+      "league": "Allsvenskan",
+      "homeTeam": "Varbergs BoIS FC",
+      "awayTeam": "Orgryte IS",
+      "match_time": "18:00",
+      "match_highlight": "Surging Varbergs attack tests depleted Orgryte defense in first leg.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653398,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Varbergs BoIS FC's 2:1 home-momentum victory and the 1:1 first-leg containment draw, as Orgryte IS's top-tier pedigree and unbeaten head-to-head run make a pure home win too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.12 derived goal-expectancy total, Varbergs' 2.48 decayed scoring pace, and Orgryte IS's 2.07 Allsvenskan goals-conceded average."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Varbergs' multi-source attack faces an Orgryte defense with a 17.2% clean-sheet rate, while Tobias Sana and set plays keep the visitors' scoring floor intact."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on a narrow 2:1 Varbergs edge via superior home sharpness or a 1:1 stalemate if Orgryte's compact block holds ahead of the Gothenburg return leg."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 2:1 projection from open second-half play, with 2 goals covering the cautious 1:1 first-leg playoff branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both scripts anticipate a cagey, level first half aligned with Orgryte's 61.1% second-half goal weighting before either a late Varbergs breakthrough or a shared draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 06:15:53 UTC"
+}
