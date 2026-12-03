@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557496,
+    "matchup": "Tottenham vs Fulham",
+    "home_team": "Tottenham",
+    "away_team": "Fulham",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-03 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-tottenham-vs-fulham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Tottenham vs Fulham Prediction & Match Analysis: Can Depleted Spurs Break Fulham's Away Grit?",
+    "meta": {
+      "matchId": "1557496",
+      "league": "Premier League",
+      "matchup": "Tottenham vs Fulham",
+      "matchTime": "2026-12-03 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Tottenham on Home Win / Draw in an Under 2.5 and BTTS: No matchup where Spurs' 1.10 xGA defensive structure faces an Andersen- and Bobb-less Fulham side.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw captures Tottenham's four-clean-sheet surge against depleted Fulham while hedging Spurs' five confirmed attacking absences and derby rotation (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Under 2.5 Total Goals aligns with a 2.45 combined lambda, 55.7% model Under probability, and 5 of 6 Fulham away games staying below 2.5 (Confidence: Moderate, Value: High)",
+      "Contingency Angle: BTTS: No leverages Tottenham's 50.0% clean-sheet rate against a Fulham forward line missing Oscar Bobb and Emile Smith Rowe (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557496",
+      "league": "Premier League",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Fulham",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Spurs attack tests Andersen-less Fulham away resilience under Paul Tierney.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557496,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:0 home shutout win alongside a 1:1 stalemate because Spurs' five confirmed attacking absences, Maddison's fitness doubt, and looming Arsenal derby make a single Home Win call exposed against Fulham's 66.7% away unbeaten rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.45 lambda total, 55.7% model Under probability, high big-chance waste on both sides, and 9 of 12 Tottenham plus 8 of 12 Fulham league fixtures finishing Under 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Driven by Tottenham's 50.0% clean-sheet frequency (four in five recent league games) and 52.3% model No projection against a Fulham attack missing Oscar Bobb and Emile Smith Rowe."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "2:0 reflects Tottenham's four 2:0 wins in five games against an Andersen-less defense, while 1:1 captures the highest baseline model density (12.8%) if Spurs' depleted attack stalls."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.5%) anchors both 2:0 and 1:1 primary scripts, with 3 goals (21.2%) covering the 2:1 branch if Rodrigo Muniz converts a transition chance."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams skew heavily toward second-half scoring and Fulham drew at half-time in 4 of 6 away games, splitting the second half between a Spurs breakthrough (Draw-Win) and a held stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 08:09:46 UTC"
+}
