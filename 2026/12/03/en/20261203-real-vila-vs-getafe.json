@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651676,
+    "matchup": "Real Ávila vs Getafe",
+    "home_team": "Real Ávila",
+    "away_team": "Getafe",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-03 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-real-vila-vs-getafe/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Real Ávila vs Getafe Prediction & Match Analysis: Can Home Grit Expose Rotated Visitors? — xG Preview",
+    "meta": {
+      "matchId": "1651676",
+      "league": "Copa del Rey",
+      "matchup": "Real Ávila vs Getafe",
+      "matchTime": "2026-12-03 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Getafe's three-division class advantage makes an away victory the primary expectation, though heavy cup rotation and Real Ávila's five-match home cup draw streak merit covering the 90-minute draw under a low-scoring profile.",
+    "possibilityAssessment": [
+      "Getafe away victory or 90-minute draw via superior depth against a low-scoring host block (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals driven by Real Ávila's 0.65 Copa xGA and Getafe's five-match overall goal drought (Confidence: Moderate, Value: Moderate)",
+      "Both teams to score No as Getafe's defensive organization limits Real Ávila's 0.60 Copa xG floor (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651676",
+      "league": "Copa del Rey",
+      "homeTeam": "Real Ávila",
+      "awayTeam": "Getafe",
+      "match_time": "18:00",
+      "match_highlight": "Rotated Getafe aims to end five-game drought at Real Ávila",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651676,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Getafe's 0:2 second-half class breakthrough alongside a 0:0 stalemate, as heavy rotation and a five-game drought prevent trusting a single away call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Getafe has failed to score in five straight overall matches and faces a Real Ávila side averaging 0.60 xG and 0.65 xGA in the Copa del Rey."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Real Ávila's 0.60 Copa xG and three November league blanks point toward a clean-sheet Getafe win or 0:0 regulation tie."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "0:0"
+        ],
+        "comment": "0:2 reflects Getafe's superior second-half bench telling late against a tiring fourth-tier defense, while 0:0 captures Real Ávila's proven cup stalemate resilience."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Both 2-goal and 1-goal totals align with Getafe's recent 0:1/0:2 match compression and Real Ávila's cautious knockout setup."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Getafe's rotated XI is projected to be held level at half-time before either breaking through late (Draw-Loss) or remaining deadlocked at 90 minutes (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 06:12:14 UTC"
+}
