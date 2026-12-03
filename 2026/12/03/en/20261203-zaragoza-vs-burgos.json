@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651683,
+    "matchup": "Zaragoza vs Burgos",
+    "home_team": "Zaragoza",
+    "away_team": "Burgos",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-03 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-zaragoza-vs-burgos/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Zaragoza vs Burgos Tactical Breakdown & Probabilistic Modeling: Cup Rotation Meets Road Fragility",
+    "meta": {
+      "matchId": "1651683",
+      "league": "Copa del Rey",
+      "matchup": "Zaragoza vs Burgos",
+      "matchTime": "2026-12-03 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dual cup rotation and tight prevention metrics point toward a low-scoring Draw / Away Win trajectory in regulation time, anchored by Under 2.5 goals and BTTS: No.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Draw / Away Win in regulation time — Segunda División bench depth and superior attacking OTI indices keep Burgos ahead of or level with a rotated third-tier host over 90 minutes (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Under 2.5 total goals — Compressed Copa del Rey xG averages and missing creative personnel favor fewer than three regulation goals (Confidence: Moderate, Value: High)",
+      "Contingency Angle (Hedge / Upset): BTTS: No shutout protection — Zaragoza's 0.30 decayed goals-against form and Burgos's loss of David González support at least one clean sheet (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651683",
+      "league": "Copa del Rey",
+      "homeTeam": "Zaragoza",
+      "awayTeam": "Burgos",
+      "match_time": "20:00",
+      "match_highlight": "Rotated cup elevens collide as Burgos tests Zaragoza's compact home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651683,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Aligned with the 0:1 primary and 1:1 secondary scripts, covering both Burgos's second-tier depth breakthrough and a rotated 90-minute stalemate rather than isolating a single fragile outcome."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 0.45 vs 1.00 Copa xG rates, compact xGA figures (0.65 and 0.68), dual rotation, and five Under 2.5 outcomes in the last six meetings."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Driven by Zaragoza's 0.30 decayed goals-against average, Burgos losing confirmed absentee David González, and five shutout-side results in six recent meetings."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 captures Burgos's second-half quality overcoming a rotated host, while 1:1 covers Burgos's recent away defensive concessions forcing extra time."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Modal goal expectations cluster tightly around 1 or 2 regulation goals given suppressed attacking cohesion."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both rotated sides point to a cagey level first half before Burgos's depth decides the tie late or both teams remain deadlocked after 90 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 08:34:10 UTC"
+}
