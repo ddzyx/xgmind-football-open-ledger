@@ -1,7 +1,7 @@
 # XG Mind — Open Football Forecast Ledger & Audit
 
 [![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
-[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,155-blue)](https://xgmind.com/performance/)
+[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,228-blue)](https://xgmind.com/performance/)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
 [![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
 
@@ -9,18 +9,18 @@
 
 This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
 
-- **Last Updated (UTC)**: 2026-12-01 22:30 UTC
-- **Total Settled Matches**: **4,155**
-- **Cumulative 1X2 Hit Rate**: **68.0%**
-- **Cumulative Over/Under 2.5 Hit Rate**: **53.5%**
-- **Cumulative Exact Score Hit Rate**: **20.0%**
+- **Last Updated (UTC)**: 2026-12-03 22:30 UTC
+- **Total Settled Matches**: **4,228**
+- **Cumulative 1X2 Hit Rate**: **68.1%**
+- **Cumulative Over/Under 2.5 Hit Rate**: **53.7%**
+- **Cumulative Exact Score Hit Rate**: **20.1%**
 
 ## Monthly Verification Breakdown
 
 | Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
 | :--- | ---: | ---: | ---: | ---: |
-| 2026-12 | 21 | 57.1% | 52.4% | 14.3% |
-| 2026-11 | 2,056 | 69.7% | 53.5% | 20.6% |
+| 2026-12 | 92 | 72.8% | 60.9% | 26.1% |
+| 2026-11 | 2,058 | 69.6% | 53.5% | 20.6% |
 | 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
 | 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
 
@@ -28,21 +28,21 @@ This repository is updated daily with XG Mind's public, non-retrospective match 
 
 | Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| 2026-12-01 | Copa del Rey | Gimnástica Torrelavega vs Alaves | `0-2` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261201-gimn-stica-torrelavega-vs-alaves/) |
-| 2026-12-01 | Copa del Rey | Numancia vs Athletic Club | `0-2` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261201-numancia-vs-athletic-club/) |
-| 2026-12-01 | Copa del Rey | Extremadura 1924 vs Real Betis | `1-3` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261201-extremadura-1924-vs-real-betis/) |
-| 2026-12-01 | Coppa Italia | Inter vs Genoa | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261201-inter-vs-genoa/) |
-| 2026-12-01 | Premier League | Coventry vs Ipswich | `2-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261201-coventry-vs-ipswich/) |
-| 2026-12-01 | DFB Pokal | Borussia Mönchengladbach vs SV Darmstadt 98 | `1-2` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261201-borussia-m-nchengladbach-vs-sv-darmstadt-98/) |
-| 2026-12-01 | DFB Pokal | Bayern München vs Hertha BSC | `6-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261201-bayern-m-nchen-vs-hertha-bsc/) |
-| 2026-12-01 | Copa del Rey | Ponferradina vs FC Andorra | `0-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261201-ponferradina-vs-fc-andorra/) |
-| 2026-12-01 | Copa del Rey | Albacete vs Las Palmas | `2-1` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261201-albacete-vs-las-palmas/) |
-| 2026-12-01 | Copa del Rey | Huesca vs Girona | `2-3` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261201-huesca-vs-girona/) |
-| 2026-12-01 | Copa del Rey | Reddis vs Racing Santander | `3-1` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261201-reddis-vs-racing-santander/) |
-| 2026-12-01 | Copa del Rey | Antequera vs Levante | `2-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261201-antequera-vs-levante/) |
-| 2026-12-01 | DFB Pokal | VfB Stuttgart vs Dynamo Dresden | `2-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261201-vfb-stuttgart-vs-dynamo-dresden/) |
-| 2026-12-01 | DFB Pokal | Holstein Kiel vs 1. FC Köln | `5-2` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261201-holstein-kiel-vs-1-fc-k-ln/) |
-| 2026-12-01 | Premier League | Al Kuwait vs Al Salmiyah | `2-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261120-al-kuwait-vs-al-salmiyah/) |
+| 2026-12-03 | Copa del Rey | Zaragoza vs Burgos | `5-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261203-zaragoza-vs-burgos/) |
+| 2026-12-03 | Copa del Rey | Real Jaén vs Valencia | `0-2` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261203-real-ja-n-vs-valencia/) |
+| 2026-12-03 | Copa del Rey | CD Coria vs Malaga | `0-2` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261203-cd-coria-vs-malaga/) |
+| 2026-12-03 | Copa del Rey | Amorebieta vs Osasuna | `0-3` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261203-amorebieta-vs-osasuna/) |
+| 2026-12-03 | Coppa Italia | Juventus vs Sassuolo | `2-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261203-juventus-vs-sassuolo/) |
+| 2026-12-03 | Premier League | Tottenham vs Fulham | `1-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261203-tottenham-vs-fulham/) |
+| 2026-12-03 | Allsvenskan | Varbergs BoIS FC vs Orgryte IS | `1-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261203-varbergs-bois-fc-vs-orgryte-is/) |
+| 2026-12-03 | Copa del Rey | Real Ávila vs Getafe | `1-0` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261203-real-vila-vs-getafe/) |
+| 2026-12-03 | Copa del Rey | Atlético Paso vs Sevilla | `1-8` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261203-atl-tico-paso-vs-sevilla/) |
+| 2026-12-03 | Pro League | Al-Hilal Saudi FC vs Al Diriyah | `3-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261203-al-hilal-saudi-fc-vs-al-diriyah/) |
+| 2026-12-03 | Pro League | Al Taawon vs Abha | `2-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261203-al-taawon-vs-abha/) |
+| 2026-12-03 | Pro League | Al Shabab vs Al-Ettifaq | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261203-al-shabab-vs-al-ettifaq/) |
+| 2026-12-03 | AFC Champions League Two | Phnom Penh Crown vs Gangwon FC | `0-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261203-phnom-penh-crown-vs-gangwon-fc/) |
+| 2026-12-03 | AFC Champions League Two | Kitchee vs Kuching FA | `2-0` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261203-kitchee-vs-kuching-fa/) |
+| 2026-12-03 | AFC Champions League Two | Shanghai Shenhua vs Svay Rieng | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261203-shanghai-shenhua-vs-svay-rieng/) |
 
 ## Repository Files
 
