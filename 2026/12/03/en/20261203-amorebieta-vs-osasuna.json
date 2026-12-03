@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651658,
+    "matchup": "Amorebieta vs Osasuna",
+    "home_team": "Amorebieta",
+    "away_team": "Osasuna",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-03 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-amorebieta-vs-osasuna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Amorebieta vs Osasuna Prediction & Match Analysis: Defensive Rotation Tests at Urritxe — Model Preview",
+    "meta": {
+      "matchId": "1651658",
+      "league": "Copa del Rey",
+      "matchup": "Amorebieta vs Osasuna",
+      "matchTime": "2026-12-03 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Draw / Away Win led by Osasuna's superior attacking spine, while accounting for defensive rotation with Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win covers an Osasuna regulation breakthrough and the rotated-backline stalemate risk (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes align with Osasuna's top-flight finishers facing a fourth-tier defense while fielding a backup goalkeeper (Confidence: Moderate, Value: Moderate)",
+      "1:1 regulation draw serves as the primary cup-attrition hedge if Urritxe's physical tempo slows Osasuna's conversion (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651658",
+      "league": "Copa del Rey",
+      "homeTeam": "Amorebieta",
+      "awayTeam": "Osasuna",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Osasuna backline faces physical Amorebieta cup test at Urritxe.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651658,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both an Osasuna 1:2 breakthrough driven by top-flight attackers and a 1:1 cup draw caused by defensive rotation, as a single away call underprices the reshuffled backline risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by Osasuna's 1.60 recent decayed goals per game against fourth-tier opposition alongside their 1.71 La Liga goals-conceded rate and backup goalkeeper start."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Osasuna's traveling forwards should breach Amorebieta's 1.15-GA fourth-tier defense, while resting three starting defenders and starting Rafa Fernández boosts the hosts' five-game scoring run."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Projects Osasuna's second-half quality overcoming a conceded goal for 1:2, with 1:1 capturing cup-tie friction if Amorebieta hold their compact shape."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with a 1:2 away win with defensive leaks, while two goals represent the tighter 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects a tight opening 45 minutes at Urritxe before Osasuna's bench depth tilts the second half (Draw-Loss) or the hosts hold on for a 1:1 draw (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 08:17:59 UTC"
+}
