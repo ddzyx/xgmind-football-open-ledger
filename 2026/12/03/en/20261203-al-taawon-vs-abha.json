@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603096,
+    "matchup": "Al Taawon vs Abha",
+    "home_team": "Al Taawon",
+    "away_team": "Abha",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-03 14:45:00",
+    "source_url": "https://xgmind.com/matches/20261203-al-taawon-vs-abha/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Taawon vs Abha Prediction & Match Analysis: Can Winless Hosts Break Their Home Scoring Drought?",
+    "meta": {
+      "matchId": "1603096",
+      "league": "Pro League",
+      "matchup": "Al Taawon vs Abha",
+      "matchTime": "2026-12-03 14:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Taawon hold a clear xG creation and squad-availability edge over injury-hit Abha, supporting Home Win / Draw in a tight, low-scoring contest.",
+    "possibilityAssessment": [
+      "Al Taawon avoid defeat (Home Win / Draw) as superior open-play xG (1.21 vs 0.75) meets an Abha backline missing Abdou Diallo and Khaled Al Shamrani, while covering the hosts' home scoring drought (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals & BTTS: No anchored by a 2.32 lambda_total, 59.1% Under 2.5 model probability, and mutual big-chance waste rates above 80% (Confidence: Moderate, Value: High)",
+      "Second-half set-piece equalization (1:1) driven by Abha's 55.6% dead-ball goal dependency and 50-hour rest advantage (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603096",
+      "league": "Pro League",
+      "homeTeam": "Al Taawon",
+      "awayTeam": "Abha",
+      "match_time": "14:45",
+      "match_highlight": "Al Taawon xG edge tests Abha's depleted defense amid mutual finishing drought.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603096,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Al Taawon's 1:0 home breakthrough against depleted Abha alongside the 1:1 stalemate risk given the hosts' 0-5-8 league record and 83.3% home failed-to-score rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 2.32 lambda_total (59.1% Under 2.5 baseline) and mutual big-chance waste rates exceeding 80% across both winless squads."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Backed by 52.3% BTTS No baseline, Al Taawon's 50.0% home clean-sheet rate, and Abha's 0.75 xG per match output."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Al Taawon's superior forward threat overcoming Abha's missing defenders, while 1:1 captures the top Poisson density if Abha convert a set piece."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Peak Dixon-Coles goal probabilities sit at 2 goals (27.1%) and 1 goal (21.5%), consistent with a cautious basement clash."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win mirrors Abha trailing at half-time in 5 of 6 away games, while Draw-Draw covers Al Taawon's 66.7% home half-time draw frequency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 03:12:32 UTC"
+}
