@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630426,
+    "matchup": "Phnom Penh Crown vs Gangwon FC",
+    "home_team": "Phnom Penh Crown",
+    "away_team": "Gangwon FC",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-03 12:15:00",
+    "source_url": "https://xgmind.com/matches/20261203-phnom-penh-crown-vs-gangwon-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Phnom Penh Crown vs Gangwon FC Tactical Breakdown & Probabilistic Modeling: Group H Duel",
+    "meta": {
+      "matchId": "1630426",
+      "league": "AFC Champions League Two",
+      "matchup": "Phnom Penh Crown vs Gangwon FC",
+      "matchTime": "2026-12-03 12:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win is projected as the balanced Group H finale direction, pairing a 1:1 home stalemate with a narrow 1:2 Gangwon FC breakthrough.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on 1:1 stalemate equilibrium and Gangwon FC late-game quality (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals with BTTS: Yes driven by 2.48 combined lambda and mutual defensive leaks (Confidence: Moderate, Value: Moderate)",
+      "Second-half Gangwon breakthrough (Draw-Loss HT/FT) via set pieces and squad depth (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630426",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Phnom Penh Crown",
+      "awayTeam": "Gangwon FC",
+      "match_time": "12:15",
+      "match_highlight": "Group H finale tests Crown's home resolve against surging Gangwon.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630426,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:1 stalemate suited to Crown's Group H cushion and a 1:2 Gangwon win driven by superior K League 1 attacking quality."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Aligned with the 2.48 lambda baseline, 54.9% model probability, and Gangwon's 100% Under 2.5 away record in ACL2."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Crown scored in both home ACL2 matches while keeping just 20.0% clean sheets against Gangwon's 2.56 decayed goal output."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "Balances the densest 13.4% stalemate scoreline with a narrow visiting win if Gangwon's late pressure breaks Crown's low block."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Reflects the top two Dixon-Coles goal buckets (26.4% and 21.3%) across 1:1 and 1:2 match progressions."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Crown's 0% first-half home ACL2 scoring share points to a level interval before holding 1:1 or conceding late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 00:42:52 UTC"
+}
