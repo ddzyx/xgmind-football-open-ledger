@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556171,
+    "matchup": "FC Tokyo vs Kawasaki Frontale",
+    "home_team": "FC Tokyo",
+    "away_team": "Kawasaki Frontale",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-04 09:30:00",
+    "source_url": "https://xgmind.com/matches/20261204-fc-tokyo-vs-kawasaki-frontale/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Tokyo vs Kawasaki Frontale Prediction & Match Analysis: Can High Press Break Frontale's Scoring Streak?",
+    "meta": {
+      "matchId": "1556171",
+      "league": "J1 League",
+      "matchup": "FC Tokyo vs Kawasaki Frontale",
+      "matchTime": "2026-12-04 09:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Tokyo are projected to secure an ordinary Home Win in a competitive, goal-rich Tamagawa Clasico driven by second-half attacking superiority.",
+    "possibilityAssessment": [
+      "Primary Thesis: FC Tokyo Home Win backed by a 1.99 vs 0.85 xG/xGA profile and 83.3% home half-time-draw-to-win conversion (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals and 2:1 scoreline aligned with 3.09 combined lambda and Kawasaki's 0.0% failed-to-score rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 2:0 home clean-sheet outcome if Kawasaki's 64.2% big-chance waste rate stalls against Tokyo's 77.8% home shutout record (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556171",
+      "league": "J1 League",
+      "homeTeam": "FC Tokyo",
+      "awayTeam": "Kawasaki Frontale",
+      "match_time": "09:30",
+      "match_highlight": "FC Tokyo's 77.8% home shutout record meets Kawasaki's 17-match scoring streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556171,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "FC Tokyo's +1.14 xG differential, 92.5th-percentile pressing, and three straight H2H wins support a single Home Win anchored to 2:1."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.09 lambda, 59.7% model probability, and Kawasaki's 1.59 goals conceded per game support Over 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kawasaki's 17-match scoring streak (88.2% BTTS rate) against Tokyo's 1.99 xG/game and recent 2:2 and 1:1 draws supports BTTS: Yes."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 balances Tokyo's 2.11 home lambda with Kawasaki's scoring floor, while 2:0 captures the hosts' 77.8% home shutout branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.2%) lead the Dixon-Coles goal-count distribution around a 3.09 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Tokyo convert 83.3% of home half-time draws into wins (Draw-Win), while 2026 H2H wins and 0.0% lead-not-won rate back Win-Win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 21:38:04 UTC"
+}
