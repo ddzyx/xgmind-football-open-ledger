@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651661,
+    "matchup": "Atlético Paso vs Sevilla",
+    "home_team": "Atlético Paso",
+    "away_team": "Sevilla",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-03 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-atl-tico-paso-vs-sevilla/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Atlético Paso vs Sevilla Tactical Breakdown & Preview: Can Artificial Turf Offset Top-Flight Depth?",
+    "meta": {
+      "matchId": "1651661",
+      "league": "Copa del Rey",
+      "matchup": "Atlético Paso vs Sevilla",
+      "matchTime": "2026-12-03 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sevilla's superior attacking depth should overcome heavy squad rotation to edge or draw a tight, both-teams-to-score Copa del Rey tie on Atlético Paso's narrow artificial pitch.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by a narrow Sevilla regulation victory as second-half quality breaks down a leaky fourth-tier defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and Both Teams To Score Yes driven by Atlético Paso's six-match scoring streak and zero clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Regulation 1:1 stalemate if synthetic turf and eight senior omissions slow Sevilla's combinations (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651661",
+      "league": "Copa del Rey",
+      "homeTeam": "Atlético Paso",
+      "awayTeam": "Sevilla",
+      "match_time": "18:00",
+      "match_highlight": "Rotated Sevilla faces Atlético Paso on narrow artificial turf.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651661,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Sevilla's top-flight attacking depth favors a 2:1 regulation win, while eight senior omissions on narrow artificial turf merit retaining the 1:1 draw script over a single away call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Atlético Paso's last six matches averaged 3.67 total goals with zero clean sheets, supporting three or more goals alongside Sevilla's clinical recent scoring."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Atlético Paso has scored in six straight games and faces a rotated Sevilla backline starting 19-year-old Adrián Pérez, while Sevilla's attackers should punish fourth-tier defensive leaks."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures early synthetic-turf resistance before Sevilla's depth tells late, while 1:1 covers a tight 90-minute stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 1:2 primary projection against leaky fourth-tier defending, with two goals covering the 1:1 low-block draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Narrow artificial turf and Sevilla's rotated starting spine favor a level half-time before either Sevilla pulls away late (Draw-Loss) or the tie ends level at 90 minutes (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 06:08:13 UTC"
+}
