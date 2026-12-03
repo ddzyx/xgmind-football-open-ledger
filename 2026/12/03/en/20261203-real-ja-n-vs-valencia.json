@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1651670,
+    "matchup": "Real Jaén vs Valencia",
+    "home_team": "Real Jaén",
+    "away_team": "Valencia",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-03 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261203-real-ja-n-vs-valencia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Real Jaén vs Valencia Prediction & Match Analysis: Can Aguirre's Rotated Squad Avoid a Cup Slip?",
+    "meta": {
+      "matchId": "1651670",
+      "league": "Copa del Rey",
+      "matchup": "Real Jaén vs Valencia",
+      "matchTime": "2026-12-03 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Valencia's superior La Liga attacking depth favors an Away Win over porous Real Jaén, though confirmed spine rotation warrants retaining the regulation Draw inside a Draw / Away Win framework.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Valencia's final-third quality exploiting Real Jaén's leaky defense while covering rotated defensive risk (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS: Yes driven by Real Jaén's open recent scoring profile and Valencia's rotated backline (Confidence: Moderate, Value: High)",
+      "1:1 regulation draw alternative if Valencia manage tempo conservatively ahead of their upcoming La Liga fixture against Getafe (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1651670",
+      "league": "Copa del Rey",
+      "homeTeam": "Real Jaén",
+      "awayTeam": "Valencia",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Valencia backline faces in-form Real Jaén attack at La Victoria.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1651670,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Valencia's leading 1:2 away win script against a porous host defense while retaining the 1:1 draw branch necessitated by Aguirre's confirmed spine rotation."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Real Jaén's five consecutive 3+ goal fixtures and Valencia's top-flight attacking depth project three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Real Jaén's home scoring form against a backup goalkeeper and Guido-less midfield pairs with Valencia's clear edge over a 2.83 GA/game defense."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Primary 1:2 reflects Valencia's class prevailing over 90 minutes; 1:1 captures the stalemate risk if rotation stalls tempo."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the 1:2 primary outcome, with two goals covering the tighter 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "A level first half against Jaén's early intensity resolves either via Valencia's second-half depth or a 90-minute stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 08:30:19 UTC"
+}
