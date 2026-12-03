@@ -1,6 +1,77 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-03,Copa del Rey,Zaragoza,Burgos,5-0,3-0,H,0,2.5,OVER,0,0,0,0,0,1,2026-12-03 08:34:09,https://xgmind.com/matches/20261203-zaragoza-vs-burgos/
+2026-12-03,Copa del Rey,Real Jaén,Valencia,0-2,0-0,A,1,2.5,UNDER,0,0,1,1,0,0,2026-12-03 08:30:18,https://xgmind.com/matches/20261203-real-ja-n-vs-valencia/
+2026-12-03,Copa del Rey,CD Coria,Malaga,0-2,0-0,A,1,2.5,UNDER,0,0,1,1,0,0,2026-12-03 08:26:36,https://xgmind.com/matches/20261203-cd-coria-vs-malaga/
+2026-12-03,Copa del Rey,Amorebieta,Osasuna,0-3,0-1,A,1,2.5,OVER,1,0,1,0,0,0,2026-12-03 08:17:59,https://xgmind.com/matches/20261203-amorebieta-vs-osasuna/
+2026-12-03,Coppa Italia,Juventus,Sassuolo,2-1,2-1,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-03 08:13:40,https://xgmind.com/matches/20261203-juventus-vs-sassuolo/
+2026-12-03,Premier League,Tottenham,Fulham,1-1,0-1,D,1,2.5,UNDER,1,1,1,0,0,0,2026-12-03 08:09:46,https://xgmind.com/matches/20261203-tottenham-vs-fulham/
+2026-12-03,Allsvenskan,Varbergs BoIS FC,Orgryte IS,1-1,1-0,D,1,2.5,UNDER,0,1,1,0,0,1,2026-12-03 06:15:52,https://xgmind.com/matches/20261203-varbergs-bois-fc-vs-orgryte-is/
+2026-12-03,Copa del Rey,Real Ávila,Getafe,1-0,0-0,H,0,2.5,UNDER,1,0,1,0,0,1,2026-12-03 06:12:13,https://xgmind.com/matches/20261203-real-vila-vs-getafe/
+2026-12-03,Copa del Rey,Atlético Paso,Sevilla,1-8,1-3,A,1,2.5,OVER,1,0,0,0,0,1,2026-12-03 06:08:13,https://xgmind.com/matches/20261203-atl-tico-paso-vs-sevilla/
+2026-12-03,Pro League,Al-Hilal Saudi FC,Al Diriyah,3-0,1-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-03 05:41:57,https://xgmind.com/matches/20261203-al-hilal-saudi-fc-vs-al-diriyah/
+2026-12-03,Pro League,Al Taawon,Abha,2-1,1-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-03 03:12:31,https://xgmind.com/matches/20261203-al-taawon-vs-abha/
+2026-12-03,Pro League,Al Shabab,Al-Ettifaq,1-0,0-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-12-03 03:09:08,https://xgmind.com/matches/20261203-al-shabab-vs-al-ettifaq/
+2026-12-03,AFC Champions League Two,Phnom Penh Crown,Gangwon FC,0-2,0-1,A,1,2.5,UNDER,1,0,1,0,0,0,2026-12-03 00:42:52,https://xgmind.com/matches/20261203-phnom-penh-crown-vs-gangwon-fc/
+2026-12-03,AFC Champions League Two,Kitchee,Kuching FA,2-0,1-0,H,0,2.5,UNDER,1,0,1,0,0,1,2026-12-03 00:38:44,https://xgmind.com/matches/20261203-kitchee-vs-kuching-fa/
+2026-12-03,AFC Champions League Two,Shanghai Shenhua,Svay Rieng,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-02 22:19:22,https://xgmind.com/matches/20261203-shanghai-shenhua-vs-svay-rieng/
+2026-12-03,AFC Champions League Two,Machida Zelvia,Tampines Rovers,2-1,0-1,H,1,2.5,OVER,1,0,1,0,0,0,2026-12-02 22:15:20,https://xgmind.com/matches/20261203-machida-zelvia-vs-tampines-rovers/
+2026-12-03,AFC Champions League Two,Home United,Wofoo Tai Po,3-0,2-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-02 22:12:05,https://xgmind.com/matches/20261203-home-united-vs-wofoo-tai-po/
+2026-12-03,AFC Champions League Two,Adelaide United,BG Pathum United,1-2,0-2,A,0,2.5,OVER,1,0,1,0,0,1,2026-12-02 22:08:45,https://xgmind.com/matches/20261203-adelaide-united-vs-bg-pathum-united/
+2026-12-03,Major League Soccer,San Jose Earthquakes,Houston Dynamo,3-1,1-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-02 15:08:30,https://xgmind.com/matches/20261203-san-jose-earthquakes-vs-houston-dynamo/
+2026-12-03,Liga MX,Toluca,Cruz Azul,2-1,2-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-02 14:08:36,https://xgmind.com/matches/20261203-toluca-vs-cruz-azul/
+2026-12-03,Major League Soccer,St. Louis City,Los Angeles FC,1-0,0-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-12-02 13:47:16,https://xgmind.com/matches/20261203-st-louis-city-vs-los-angeles-fc/
+2026-12-03,Serie A,Vasco DA Gama,Vitoria,3-0,2-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-02 13:42:54,https://xgmind.com/matches/20261203-vasco-da-gama-vs-vitoria/
+2026-12-03,Serie A,Santos,Botafogo,4-0,3-0,H,1,2.5,OVER,1,0,0,0,0,0,2026-12-02 13:39:02,https://xgmind.com/matches/20261203-santos-vs-botafogo/
+2026-12-03,Serie A,Remo,Corinthians,0-3,0-0,A,1,2.5,OVER,0,0,1,1,0,0,2026-12-02 13:05:09,https://xgmind.com/matches/20261203-remo-vs-corinthians/
+2026-12-03,Serie A,Palmeiras,Coritiba,1-1,0-0,D,1,2.5,UNDER,1,1,1,1,1,0,2026-12-02 13:00:15,https://xgmind.com/matches/20261203-palmeiras-vs-coritiba/
+2026-12-03,Serie A,Gremio,Mirassol,1-0,0-0,H,1,2.5,UNDER,1,0,0,1,0,0,2026-12-02 12:56:39,https://xgmind.com/matches/20261203-gremio-vs-mirassol/
+2026-12-03,Serie A,Flamengo,Chapecoense-sc,0-0,0-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-12-02 12:52:53,https://xgmind.com/matches/20261203-flamengo-vs-chapecoense-sc/
+2026-12-03,Serie A,Cruzeiro,Internacional,3-2,0-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-02 12:49:36,https://xgmind.com/matches/20261203-cruzeiro-vs-internacional/
+2026-12-03,Serie A,RB Bragantino,Fluminense,2-1,0-0,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-02 12:45:52,https://xgmind.com/matches/20261203-rb-bragantino-vs-fluminense/
+2026-12-03,Serie A,Bahia,Atletico-MG,2-1,1-1,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-02 12:42:01,https://xgmind.com/matches/20261203-bahia-vs-atletico-mg/
+2026-12-03,Serie A,Atletico Paranaense,Sao Paulo,1-1,1-1,D,0,2.5,UNDER,1,0,1,0,0,0,2026-12-02 12:38:10,https://xgmind.com/matches/20261203-atletico-paranaense-vs-sao-paulo/
+2026-12-03,Major League Soccer,New England Revolution,Philadelphia Union,2-1,1-1,H,0,2.5,OVER,1,0,1,0,0,1,2026-12-02 12:11:08,https://xgmind.com/matches/20261203-new-england-revolution-vs-philadelphia-union/
+2026-12-02,La Liga,Barcelona,Atletico Madrid,2-1,1-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-02 09:23:27,https://xgmind.com/matches/20261202-barcelona-vs-atletico-madrid/
+2026-12-02,Premier League,Newcastle,Manchester United,2-1,1-0,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-02 09:20:34,https://xgmind.com/matches/20261202-newcastle-vs-manchester-united/
+2026-12-02,Premier League,Brentford,Arsenal,1-1,0-1,D,1,2.5,UNDER,1,1,1,0,0,1,2026-12-02 09:16:43,https://xgmind.com/matches/20261202-brentford-vs-arsenal/
+2026-12-02,Premier League,Bournemouth,Brighton,0-0,0-0,D,1,2.5,UNDER,0,0,0,0,0,0,2026-12-02 09:12:39,https://xgmind.com/matches/20261202-bournemouth-vs-brighton/
+2026-12-02,Premier League,Aston Villa,Everton,2-1,0-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-02 09:08:51,https://xgmind.com/matches/20261202-aston-villa-vs-everton/
+2026-12-02,Copa del Rey,Sestao River,Villarreal,1-2,0-2,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-02 10:08:50,https://xgmind.com/matches/20261202-sestao-river-vs-villarreal/
+2026-12-02,Copa del Rey,Rayo Majadahonda,Mallorca,0-0,0-0,D,1,2.5,UNDER,1,1,0,1,0,1,2026-12-02 09:37:36,https://xgmind.com/matches/20261202-rayo-majadahonda-vs-mallorca/
+2026-12-02,Copa del Rey,Arosa,Celta Vigo,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-02 09:33:43,https://xgmind.com/matches/20261202-arosa-vs-celta-vigo/
+2026-12-02,Coppa Italia,Como,Cremonese,0-2,0-0,A,0,2.5,UNDER,1,0,1,0,0,1,2026-12-02 09:27:02,https://xgmind.com/matches/20261202-como-vs-cremonese/
+2026-12-02,DFB Pokal,Eintracht Frankfurt,Borussia Dortmund,5-2,1-0,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-02 08:37:40,https://xgmind.com/matches/20261202-eintracht-frankfurt-vs-borussia-dortmund/
+2026-12-02,DFB Pokal,VfL Bochum,FC Augsburg,1-2,1-0,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-02 08:33:10,https://xgmind.com/matches/20261202-vfl-bochum-vs-fc-augsburg/
+2026-12-02,Premiership,ST Johnstone,ST Mirren,1-4,0-2,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-02 08:29:17,https://xgmind.com/matches/20261202-st-johnstone-vs-st-mirren/
+2026-12-02,Premiership,Rangers,Dundee Utd,3-0,1-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-02 08:25:35,https://xgmind.com/matches/20261202-rangers-vs-dundee-utd/
+2026-12-02,Premiership,Kilmarnock,Hibernian,1-2,0-0,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-02 08:21:57,https://xgmind.com/matches/20261202-kilmarnock-vs-hibernian/
+2026-12-02,Premiership,Heart Of Midlothian,Aberdeen,4-1,3-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-02 08:17:50,https://xgmind.com/matches/20261202-heart-of-midlothian-vs-aberdeen/
+2026-12-02,Premiership,Falkirk,Motherwell,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-02 08:13:27,https://xgmind.com/matches/20261202-falkirk-vs-motherwell/
+2026-12-02,Premiership,Dundee,Celtic,1-3,1-1,A,1,2.5,OVER,1,0,1,1,0,1,2026-12-02 08:08:54,https://xgmind.com/matches/20261202-dundee-vs-celtic/
+2026-12-02,Premier League,Manchester City,Leeds,2-0,2-0,H,1,2.5,UNDER,0,0,1,0,0,0,2026-12-02 07:50:15,https://xgmind.com/matches/20261202-manchester-city-vs-leeds/
+2026-12-02,Premier League,Liverpool,Sunderland,2-1,1-1,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-02 07:46:16,https://xgmind.com/matches/20261202-liverpool-vs-sunderland/
+2026-12-02,Premier League,Hull City,Nottingham Forest,1-1,1-1,D,1,2.5,UNDER,1,1,1,1,1,1,2026-12-02 07:42:44,https://xgmind.com/matches/20261202-hull-city-vs-nottingham-forest/
+2026-12-02,Premier League,Chelsea,Crystal Palace,2-1,0-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-02 07:39:03,https://xgmind.com/matches/20261202-chelsea-vs-crystal-palace/
+2026-12-02,Copa del Rey,Zamora,Valladolid,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-12-02 07:28:48,https://xgmind.com/matches/20261202-zamora-vs-valladolid/
+2026-12-02,Copa del Rey,Sabadell,Sporting Gijon,0-3,0-1,A,0,2.5,OVER,0,0,0,0,0,1,2026-12-02 07:24:40,https://xgmind.com/matches/20261202-sabadell-vs-sporting-gijon/
+2026-12-02,Copa del Rey,Mirandes,Leganes,4-4,1-3,D,1,2.5,OVER,0,0,0,0,0,0,2026-12-02 07:21:05,https://xgmind.com/matches/20261202-mirandes-vs-leganes/
+2026-12-02,Copa del Rey,Eldense,Tenerife,1-2,0-1,A,0,2.5,OVER,0,0,0,0,0,0,2026-12-02 07:16:34,https://xgmind.com/matches/20261202-eldense-vs-tenerife/
+2026-12-02,Copa del Rey,Cultural Leonesa,Castellón,0-4,0-1,A,1,2.5,OVER,0,0,0,0,0,1,2026-12-02 07:12:46,https://xgmind.com/matches/20261202-cultural-leonesa-vs-castellón/
+2026-12-02,Copa del Rey,Almeria,Granada CF,0-2,0-2,A,0,2.5,UNDER,0,0,1,0,0,0,2026-12-02 07:08:59,https://xgmind.com/matches/20261202-almeria-vs-granada-cf/
+2026-12-02,Copa del Rey,Sant Andreu,Eibar,3-0,2-0,H,0,2.5,OVER,0,0,0,0,0,1,2026-12-02 06:17:10,https://xgmind.com/matches/20261202-sant-andreu-vs-eibar/
+2026-12-02,Copa del Rey,Portugalete,Deportivo La Coruna,2-3,2-3,A,1,2.5,OVER,0,0,0,0,0,0,2026-12-02 06:14:05,https://xgmind.com/matches/20261202-portugalete-vs-deportivo-la-coruna/
+2026-12-02,La Liga,Real Sociedad,Real Madrid,0-4,0-0,A,1,2.5,OVER,1,0,1,1,0,0,2026-12-02 06:11:02,https://xgmind.com/matches/20261202-real-sociedad-vs-real-madrid/
+2026-12-02,Copa del Rey,AD Ceuta FC,Cadiz,1-1,1-0,D,1,2.5,UNDER,0,1,1,0,0,1,2026-12-02 05:39:30,https://xgmind.com/matches/20261202-ad-ceuta-fc-vs-cadiz/
+2026-12-02,DFB Pokal,1. FC Kaiserslautern,SC Freiburg,1-2,0-1,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-02 05:29:49,https://xgmind.com/matches/20261202-1-fc-kaiserslautern-vs-sc-freiburg/
+2026-12-02,DFB Pokal,Bayer Leverkusen,RB Leipzig,3-3,1-2,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-02 05:25:58,https://xgmind.com/matches/20261202-bayer-leverkusen-vs-rb-leipzig/
+2026-12-02,AFC Champions League Elite,Port FC,Kashima,1-1,0-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-12-02 00:38:54,https://xgmind.com/matches/20261202-port-fc-vs-kashima/
+2026-12-02,AFC Champions League Two,Viettel,Persib Bandung,0-1,0-1,A,1,2.5,UNDER,1,1,0,1,0,1,2026-12-01 22:16:17,https://xgmind.com/matches/20261202-viettel-vs-persib-bandung/
+2026-12-02,AFC Champions League Two,FC Seoul,Melbourne Victory,2-2,2-1,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-01 22:12:37,https://xgmind.com/matches/20261202-fc-seoul-vs-melbourne-victory/
+2026-12-02,AFC Champions League Elite,Jeonbuk Motors,Gamba Osaka,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-01 22:08:32,https://xgmind.com/matches/20261202-jeonbuk-motors-vs-gamba-osaka/
 2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,0-2,0-1,A,1,2.5,UNDER,0,1,1,1,0,1,2026-12-01 09:08:08,https://xgmind.com/matches/20261201-gimn-stica-torrelavega-vs-alaves/
 2026-12-01,Copa del Rey,Numancia,Athletic Club,0-2,0-1,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-01 08:35:32,https://xgmind.com/matches/20261201-numancia-vs-athletic-club/
+2026-12-01,Copa del Rey,FC Cartagena,Elche,3-3,1-3,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-01 08:32:05,https://xgmind.com/matches/20261201-fc-cartagena-vs-elche/
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,4-4,1-2,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-01 08:28:23,https://xgmind.com/matches/20261201-europa-fc-vs-rayo-vallecano/
 2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,1-3,1-1,A,1,2.5,OVER,1,1,1,1,1,1,2026-12-01 08:25:08,https://xgmind.com/matches/20261201-extremadura-1924-vs-real-betis/
 2026-12-01,Coppa Italia,Inter,Genoa,1-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,1,2026-12-01 08:21:06,https://xgmind.com/matches/20261201-inter-vs-genoa/
 2026-12-01,Premier League,Coventry,Ipswich,2-0,1-0,H,0,2.5,UNDER,0,0,1,0,0,0,2026-12-01 08:08:52,https://xgmind.com/matches/20261201-coventry-vs-ipswich/
@@ -521,6 +592,7 @@ match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_
 2026-11-22,Liga MX,U.N.A.M. - Pumas,Monterrey,0-2,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-11-21 23:44:23,https://xgmind.com/matches/20261122-u-n-a-m-pumas-vs-monterrey/
 2026-11-22,Primera B,Deportes Copiapo,Antofagasta,1-1,1-0,D,1,2.5,UNDER,0,1,1,0,0,1,2026-11-21 23:05:49,https://xgmind.com/matches/20261122-deportes-copiapo-vs-antofagasta/
 2026-11-22,Serie A,Chapecoense-sc,Cruzeiro,1-2,0-0,A,1,2.5,OVER,1,1,1,1,1,1,2026-11-21 23:02:07,https://xgmind.com/matches/20261122-chapecoense-sc-vs-cruzeiro/
+2026-11-21,Primera División,Puerto Cabello,Monagas SC,0-1,0-0,A,0,2.5,UNDER,1,0,1,0,0,1,2026-11-21 22:58:18,https://xgmind.com/matches/20261121-puerto-cabello-vs-monagas-sc/
 2026-11-21,Primera División,Oriente Petrolero,Independiente Petrolero,2-2,1-1,D,1,2.5,OVER,1,0,0,1,0,1,2026-11-21 22:54:02,https://xgmind.com/matches/20261121-oriente-petrolero-vs-independiente-petrolero/
 2026-11-21,Primera División,Universidad de Concepcion,Nublense,2-3,1-2,A,1,2.5,OVER,0,0,0,0,0,0,2026-11-21 22:50:18,https://xgmind.com/matches/20261121-universidad-de-concepcion-vs-nublense/
 2026-11-21,Major League Soccer,Inter Miami,Columbus Crew,0-3,0-1,A,0,2.5,OVER,1,0,1,0,0,0,2026-11-21 22:46:34,https://xgmind.com/matches/20261121-inter-miami-vs-columbus-crew/
@@ -715,6 +787,7 @@ match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_
 2026-11-20,Liga Pro,Independiente del Valle,Macara,0-1,0-1,A,0,2.5,UNDER,0,0,0,0,0,0,2026-11-20 05:11:00,https://xgmind.com/matches/20261120-independiente-del-valle-vs-macara/
 2026-11-20,Ekstraklasa,Piast Gliwice,Korona Kielce,2-0,1-0,H,1,2.5,UNDER,0,0,1,0,0,0,2026-11-20 05:07:58,https://xgmind.com/matches/20261120-piast-gliwice-vs-korona-kielce/
 2026-11-20,Iraqi League,Duhok,Erbil,1-1,1-0,D,1,2.5,UNDER,1,1,1,0,0,0,2026-11-20 04:38:21,https://xgmind.com/matches/20261120-duhok-vs-erbil/
+2026-11-20,Premier League,Shakhtar Donetsk,Livyi Bereh,1-1,0-1,D,0,2.5,UNDER,1,0,1,0,0,0,2026-11-20 04:19:45,https://xgmind.com/matches/20261120-shakhtar-donetsk-vs-livyi-bereh/
 2026-11-20,First League,Septemvri Sofia,Lokomotiv Plovdiv,0-0,0-0,D,1,2.5,UNDER,1,0,0,1,0,1,2026-11-20 04:16:12,https://xgmind.com/matches/20261120-septemvri-sofia-vs-lokomotiv-plovdiv/
 2026-11-20,World Cup - U17,Côte d'Ivoire U17,Uzbekistan U17,2-1,1-0,H,0,2.5,OVER,0,0,1,0,0,1,2026-11-20 04:12:28,https://xgmind.com/matches/20261120-c-te-d-ivoire-u17-vs-uzbekistan-u17/
 2026-11-20,World Cup - U17,Fiji U17,Morocco U17,0-6,0-3,A,1,2.5,OVER,1,0,0,1,0,1,2026-11-20 04:08:12,https://xgmind.com/matches/20261120-fiji-u17-vs-morocco-u17/
