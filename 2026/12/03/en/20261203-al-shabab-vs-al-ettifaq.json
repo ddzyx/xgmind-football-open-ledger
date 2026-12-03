@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603095,
+    "matchup": "Al Shabab vs Al-Ettifaq",
+    "home_team": "Al Shabab",
+    "away_team": "Al-Ettifaq",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-03 14:40:00",
+    "source_url": "https://xgmind.com/matches/20261203-al-shabab-vs-al-ettifaq/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Shabab vs Al-Ettifaq Prediction & Match Analysis: Can Home xG Overcome Defensive Absences?",
+    "meta": {
+      "matchId": "1603095",
+      "league": "Pro League",
+      "matchup": "Al Shabab vs Al-Ettifaq",
+      "matchTime": "2026-12-03 14:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dixon-Coles modeling and aligned 2026 Pro League metrics favor Al Shabab on Home Win / Draw alongside Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 thesis Home Win / Draw captures Al Shabab's 45.1% model win lead and 24.5% draw density (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals thesis driven by 3.12 combined lambda and 60.3% model expectation across both 1.60+ xGA defenses (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes and 1:1 secondary branch reflect 62.3% mutual scoring probability and 80.0% second-half away scoring concentration (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603095",
+      "league": "Pro League",
+      "homeTeam": "Al Shabab",
+      "awayTeam": "Al-Ettifaq",
+      "match_time": "14:40",
+      "match_highlight": "Al Shabab's fast-starting xG engine tests Al-Ettifaq's unbeaten away resilience.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603095,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Al Shabab's leading 2:1 home-control script (45.1%) alongside the 1:1 draw branch (24.5%), as missing center-backs Jedvaj and Barry leave the hosts vulnerable to an away equalizer."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.12 total lambda (60.3% Over 2.5 probability), Al Shabab's 71.4% home Over 2.5 rate, and both defenses allowing at least 1.60 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al Shabab (82.3% to score, 1.62 xG/g) faces a 1.60 xGA/g defense, while Al-Ettifaq has scored in 100% of its away league games and faces a depleted home backline (62.3% BTTS)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 unifies the leading Home Win, Over 2.5, and BTTS: Yes distributions, while 1:1 captures the 11.1% modal Dixon-Coles stalemate seen in both recent H2H meetings."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.0%) lead the Dixon-Coles total-goal matrix around a 3.12 combined expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Al Shabab's 66.7% first-half goal share and 4-0-0 Win-Win league record support Win-Win, while Al-Ettifaq's 100% away deficit recovery rate makes Win-Draw the key second-half fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-03 03:09:09 UTC"
+}
