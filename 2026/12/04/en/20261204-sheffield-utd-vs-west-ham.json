@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563307,
+    "matchup": "Sheffield Utd vs West Ham",
+    "home_team": "Sheffield Utd",
+    "away_team": "West Ham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-04 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261204-sheffield-utd-vs-west-ham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sheffield Utd vs West Ham: Expected Goals (xG), Key Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1563307",
+      "league": "Championship",
+      "matchup": "Sheffield Utd vs West Ham",
+      "matchTime": "2026-12-04 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sheffield Utd are backed to avoid defeat at Bramall Lane in a balanced clash centered around a 1:1 draw and a 2:1 home victory.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Sheffield Utd avoid defeat as Jarrod Bowen's absence narrows West Ham's attacking edge (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 & BTTS: Yes — Measured tempo points toward a 1:1 stalemate with a 2:1 set-piece-driven home branch (Confidence: Moderate, Value: High)",
+      "HT/FT Draw-Draw — Tight opening 45 minutes before second-half transitions decide the points (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563307",
+      "league": "Championship",
+      "homeTeam": "Sheffield Utd",
+      "awayTeam": "West Ham",
+      "match_time": "20:00",
+      "match_highlight": "Bowen-less West Ham test Wilder's pressing Blades under Bramall Lane floodlights.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563307,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 1:1 draw script and the 2:1 home-win script because neither a single draw nor a single home win captures both Sheffield Utd's Bramall Lane set-piece edge and West Ham's residual possession threat."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Personnel absences for Jarrod Bowen and Sydie Peck, Scott Parker's recent low-scoring run, and Bet365's 1.91/1.91 pricing temper the raw 2.90 lambda toward a two-goal baseline."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "West Ham's 5.6% failed-to-score rate meets a Blades home side scoring in five straight games against a 22.2% away clean-sheet defense."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 12.1% and matches both sides' parity, while 2:1 captures Sheffield Utd's set-piece upside."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (23.7%) and 3 goals (22.4%) lead the goal distribution across both projected match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Cautious first-half pacing favors an interval deadlock before either ending level or breaking late for the hosts."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 08:23:58 UTC"
+}
