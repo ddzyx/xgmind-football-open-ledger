@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649690,
+    "matchup": "Wycombe vs Milton Keynes Dons",
+    "home_team": "Wycombe",
+    "away_team": "Milton Keynes Dons",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-04 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261204-wycombe-vs-milton-keynes-dons/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Wycombe vs Milton Keynes Dons Prediction & Match Analysis: Can Chairboys Exploit Dons' Goalkeeper Crisis?",
+    "meta": {
+      "matchId": "1649690",
+      "league": "FA Cup",
+      "matchup": "Wycombe vs Milton Keynes Dons",
+      "matchTime": "2026-12-04 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wycombe hold the stronger 90-minute path at Adams Park against a goalkeeper-depleted MK Dons side, though draw coverage remains prudent in a high-scoring cup tie.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Wycombe's midfield progression and MK Dons' goalkeeper disruption (Confidence: Moderate, Value: High)",
+      "Over 2.5 Total Goals driven by Wycombe's 1.96/1.87 decayed scoring-conceding profile and Aaron Collins' threat (Confidence: Moderate, Value: Moderate)",
+      "Win-Draw Half-Time/Full-Time if Wycombe strike early before MK Dons rally late for extra time (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649690",
+      "league": "FA Cup",
+      "homeTeam": "Wycombe",
+      "awayTeam": "Milton Keynes Dons",
+      "match_time": "19:45",
+      "match_highlight": "MK Dons goalkeeper crisis meets Wycombe's high-scoring Adams Park form",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649690,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Wycombe's 2:1 home edge against a debutant keeper and a 2:2 stalemate given Wycombe's leaky defense and MK Dons' nine-match unbeaten streak."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Wycombe's 1.96 goals scored and 1.87 conceded per recent match meet an MK Dons side missing Craig MacGillivray while still fielding 14-goal Aaron Collins."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wycombe have scored in five straight games and face an emergency goalkeeper, while conceding nine goals across their last four League One fixtures."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "Primary 2:1 captures Wycombe's home attacking edge over a makeshift keeper, while 2:2 mirrors both sides' recent League One drawing streaks."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Weighted recent goal environments and September's 3:3 meeting at Adams Park concentrate probability density around three or four total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects a cautious opening before Wycombe break through late, while Win-Draw covers an early home lead pegged back by MK Dons."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 08:19:58 UTC"
+}
