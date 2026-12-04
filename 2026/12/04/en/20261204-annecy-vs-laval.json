@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552540,
+    "matchup": "Annecy vs Laval",
+    "home_team": "Annecy",
+    "away_team": "Laval",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-04 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261204-annecy-vs-laval/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Annecy vs Laval Prediction & Match Analysis: Sahi Dion Absence Shifts Ligue 2 Balance",
+    "meta": {
+      "matchId": "1552540",
+      "league": "Ligue 2",
+      "matchup": "Annecy vs Laval",
+      "matchTime": "2026-12-04 19:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Back Laval to avoid defeat (Draw / Away Win) behind a primary 1:1 stalemate and a secondary 1:2 second-half road turnaround.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Laval capitalize on Annecy's depleted core across a 1:1 draw or 1:2 away win (Confidence: Moderate, Value: High)",
+      "BTTS Yes & Under 2.5: Mutual clean-sheet leaks meet Annecy's missing top scorer for a 1:1 script (Confidence: Moderate, Value: Moderate)",
+      "Exact Total 3 Goals (1:2): Laval's second-half scoring bias punishes Veillon and Kashi's defensive absence (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552540",
+      "league": "Ligue 2",
+      "homeTeam": "Annecy",
+      "awayTeam": "Laval",
+      "match_time": "19:00",
+      "match_highlight": "Depleted Annecy host road-shy Laval without Sahi Dion and Veillon.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1552540,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covering both the modal 1:1 stalemate and a 1:2 Laval second-half win is stronger than a single call given Annecy's core absences alongside Laval's winless away record."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Sahi Dion's confirmed absence, Laval's recent 1:0 league compression, and 70% Under 2.5 H2H history shade the 3.15 pre-injury lambda toward two goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Annecy's 16.7% home clean-sheet rate without Veillon and Kashi meets Laval's 0.0% away shutout record and 62.8% baseline BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads as the modal expectation with Sahi Dion out, while 1:2 captures Laval's second-half edge against Annecy's weakened central defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals anchors the primary 1:1 draw script, with three goals covering a late 1:2 breakthrough if defensive absences open space."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Laval's 66.7% away half-time draw rate sets up a level break before either a 1:1 hold or a second-half away winner."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 07:12:51 UTC"
+}
