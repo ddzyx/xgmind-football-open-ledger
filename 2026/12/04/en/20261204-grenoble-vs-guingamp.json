@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552545,
+    "matchup": "Grenoble vs Guingamp",
+    "home_team": "Grenoble",
+    "away_team": "Guingamp",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-04 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261204-grenoble-vs-guingamp/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Grenoble vs Guingamp Prediction & Match Analysis: Can Fragile Hosts Resist Guingamp's xG?",
+    "meta": {
+      "matchId": "1552545",
+      "league": "Ligue 2",
+      "matchup": "Grenoble vs Guingamp",
+      "matchTime": "2026-12-04 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Matchup fundamentals and rest asymmetry favor Guingamp avoiding defeat at Stade des Alpes in a contest where both vulnerable defenses are projected to concede.",
+    "possibilityAssessment": [
+      "Draw / Away Win balances Guingamp's creative superiority with their away defensive fragility (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes supported by 2.90 lambda_total and 1.56-1.57 xGA baselines (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency covers Guingamp's 50.0% half-time lead-erosion tendency if Louiserre misses out (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552545",
+      "league": "Ligue 2",
+      "homeTeam": "Grenoble",
+      "awayTeam": "Guingamp",
+      "match_time": "19:00",
+      "match_highlight": "Guingamp's 1.68 xG attack faces injury-hit Grenoble without Clément Vidal.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552545,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:2 Guingamp away win built on a +0.77 xG/game edge and the 1:1 draw branch driven by Guingamp's 50.0% away lead-not-won rate, as neither single direction captures both scripts safely."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.90 combined lambda, 55.4% Over 2.5 probability, and 1.56-1.57 xGA profiles support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams hold 16.7% venue clean-sheet rates and clear 70%+ Poisson scoring probabilities, matching the 58.0% BTTS baseline."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Guingamp's set-piece and rest edge over Vidal-less Grenoble, while 1:1 covers the modal draw scenario."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Adjusted expectancy leans toward 3 goals given Grenoble's defensive absence, with 2 goals closely trailing in the baseline distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Grenoble's 50.0% home half-time draw rate plus Guingamp's second-half strength favors Draw-Loss, with Loss-Draw covering an early Guingamp lead pegged back."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 07:28:41 UTC"
+}
