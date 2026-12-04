@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552250,
+    "matchup": "Telstar vs Groningen",
+    "home_team": "Telstar",
+    "away_team": "Groningen",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-04 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261204-telstar-vs-groningen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Telstar vs Groningen: Expected Goals (xG), Defensive Fragility & Match Preview",
+    "meta": {
+      "matchId": "1552250",
+      "league": "Eredivisie",
+      "matchup": "Telstar vs Groningen",
+      "matchTime": "2026-12-04 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Groningen's superior attacking firepower (1.93 xG per game) makes Draw / Away Win in a high-scoring encounter (Over 2.5 and BTTS: Yes) the best-supported trajectory against Telstar's zero-clean-sheet home defense.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Groningen's 1.93 xG per game and healthy front line lead the matchup, with the draw retained given their 0/6 away clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: Combined 3.70 lambda and 100% home Over 2.5 / 100% away BTTS records support a 1:2 or 2:2 high-scoring script (Confidence: High, Value: Moderate)",
+      "Second-Half Equalizer Hedge (Loss-Draw): Groningen have surrendered half-time leads to draw in 2 of 6 away league fixtures amid defensive absences (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552250",
+      "league": "Eredivisie",
+      "homeTeam": "Telstar",
+      "awayTeam": "Groningen",
+      "match_time": "19:00",
+      "match_highlight": "Groningen's 1.93 xG attack meets two 7.1% clean-sheet defenses.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552250,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Groningen's 1:2 winning script leads behind superior xG creation, while a 2:2 draw is formally covered due to their 0/6 away clean sheets and defensive absences, avoiding an overconfident single road call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.70 combined lambda, 71.5% model Over 2.5 probability, and Telstar's 7/7 home Over 2.5 streak."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 69.6% model BTTS probability, Groningen's 100% away BTTS record, and both defenses conceding around 2.0 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 is the highest-density Poisson outcome (9.0%), while 2:2 (6.8%) captures Groningen's frequent away lead-erosion pattern."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.9%) and 4 goals (19.3%) are the two densest total-goal buckets under the 3.70 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Groningen lead at half-time in 66.7% of away games while Telstar trail in 57.1% at home, creating a Loss-Loss primary and Loss-Draw second-half hedge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 07:08:27 UTC"
+}
