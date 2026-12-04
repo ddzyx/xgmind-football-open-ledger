@@ -1,4 +1,28 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-04,Championship,Sheffield Utd,West Ham,1-1,1-0,D,1,2.5,UNDER,1,1,1,0,0,1,2026-12-04 08:23:58,https://xgmind.com/matches/20261204-sheffield-utd-vs-west-ham/
+2026-12-04,La Liga,Alaves,Espanyol,2-2,1-1,D,1,2.5,OVER,0,0,0,1,0,0,2026-12-04 08:16:02,https://xgmind.com/matches/20261204-alaves-vs-espanyol/
+2026-12-04,FA Cup,Wycombe,Milton Keynes Dons,0-2,0-1,A,0,2.5,UNDER,0,0,0,0,0,0,2026-12-04 08:19:58,https://xgmind.com/matches/20261204-wycombe-vs-milton-keynes-dons/
+2026-12-04,Ligue 1,Toulouse,Paris Saint Germain,0-2,0-2,A,1,2.5,UNDER,0,0,1,0,0,0,2026-12-04 08:12:18,https://xgmind.com/matches/20261204-toulouse-vs-paris-saint-germain/
+2026-12-04,Serie A,Bologna,AS Roma,1-0,1-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-04 08:08:42,https://xgmind.com/matches/20261204-bologna-vs-as-roma/
+2026-12-04,FA Cup,Wimborne Town,Bradford,0-2,0-1,A,1,2.5,UNDER,1,1,1,1,1,1,2026-12-04 07:57:48,https://xgmind.com/matches/20261204-wimborne-town-vs-bradford/
+2026-12-04,Serie B,Pisa,Sampdoria,2-0,0-0,H,1,2.5,UNDER,0,0,1,1,0,0,2026-12-04 07:50:39,https://xgmind.com/matches/20261204-pisa-vs-sampdoria/
+2026-12-04,Bundesliga,Bayern München,SC Paderborn 07,1-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-04 07:42:22,https://xgmind.com/matches/20261204-bayern-m-nchen-vs-sc-paderborn-07/
+2026-12-04,Ligue 2,Montpellier,Nantes,1-1,0-1,D,1,2.5,UNDER,1,1,1,0,0,0,2026-12-04 07:32:30,https://xgmind.com/matches/20261204-montpellier-vs-nantes/
+2026-12-04,Ligue 2,Grenoble,Guingamp,1-2,1-2,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-04 07:28:41,https://xgmind.com/matches/20261204-grenoble-vs-guingamp/
+2026-12-04,Ligue 2,Dijon,Sochaux,0-0,0-0,D,0,2.5,UNDER,0,0,0,0,0,0,2026-12-04 07:25:07,https://xgmind.com/matches/20261204-dijon-vs-sochaux/
+2026-12-04,Ligue 2,Clermont Foot,Metz,0-3,0-1,A,1,2.5,OVER,0,0,1,0,0,0,2026-12-04 07:21:31,https://xgmind.com/matches/20261204-clermont-foot-vs-metz/
+2026-12-04,Ligue 2,Boulogne,PAU,4-3,3-2,H,0,2.5,OVER,0,0,0,0,0,1,2026-12-04 07:17:09,https://xgmind.com/matches/20261204-boulogne-vs-pau/
+2026-12-04,Ligue 2,Annecy,Laval,3-3,1-1,D,1,2.5,OVER,0,0,0,1,0,1,2026-12-04 07:12:51,https://xgmind.com/matches/20261204-annecy-vs-laval/
+2026-12-04,Eredivisie,Telstar,Groningen,1-1,0-1,D,1,2.5,UNDER,0,0,0,1,0,1,2026-12-04 07:08:26,https://xgmind.com/matches/20261204-telstar-vs-groningen/
+2026-12-04,Eliteserien,Molde,Viking,3-5,2-2,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-04 06:08:32,https://xgmind.com/matches/20261204-molde-vs-viking/
+2026-12-04,Pro League,Al-Nassr,Al-Qadisiyah FC,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-04 05:46:14,https://xgmind.com/matches/20261204-al-nassr-vs-al-qadisiyah-fc/
+2026-12-04,2. Bundesliga,Energie Cottbus,VfL Osnabrück,2-1,1-1,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-04 05:41:53,https://xgmind.com/matches/20261204-energie-cottbus-vs-vfl-osnabruck/
+2026-12-04,2. Bundesliga,Arminia Bielefeld,Dynamo Dresden,0-0,0-0,D,1,2.5,UNDER,0,0,0,0,0,0,2026-12-04 05:38:19,https://xgmind.com/matches/20261204-arminia-bielefeld-vs-dynamo-dresden/
+2026-12-04,Pro League,Al-Ahli Jeddah,Al-Faisaly FC,2-1,2-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-04 03:38:06,https://xgmind.com/matches/20261204-al-ahli-jeddah-vs-al-faisaly-fc/
+2026-12-04,Pro League,Al Khaleej Saihat,Al-Ittihad FC,2-2,1-1,D,1,2.5,OVER,1,0,0,1,0,1,2026-12-04 01:13:36,https://xgmind.com/matches/20261204-al-khaleej-saihat-vs-al-ittihad-fc/
+2026-12-04,Pro League,NEOM,Al Kholood,1-3,0-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-04 01:10:09,https://xgmind.com/matches/20261204-neom-vs-al-kholood/
+2026-12-04,J1 League,FC Tokyo,Kawasaki Frontale,1-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-03 21:38:03,https://xgmind.com/matches/20261204-fc-tokyo-vs-kawasaki-frontale/
+2026-12-04,Liga MX,Monterrey,Guadalajara Chivas,0-0,0-0,D,1,2.5,UNDER,1,0,0,0,0,0,2026-12-03 15:09:15,https://xgmind.com/matches/20261204-monterrey-vs-guadalajara-chivas/
 2026-12-03,Copa del Rey,Zaragoza,Burgos,5-0,3-0,H,0,2.5,OVER,0,0,0,0,0,1,2026-12-03 08:34:09,https://xgmind.com/matches/20261203-zaragoza-vs-burgos/
 2026-12-03,Copa del Rey,Real Jaén,Valencia,0-2,0-0,A,1,2.5,UNDER,0,0,1,1,0,0,2026-12-03 08:30:18,https://xgmind.com/matches/20261203-real-ja-n-vs-valencia/
 2026-12-03,Copa del Rey,CD Coria,Malaga,0-2,0-0,A,1,2.5,UNDER,0,0,1,1,0,0,2026-12-03 08:26:36,https://xgmind.com/matches/20261203-cd-coria-vs-malaga/
