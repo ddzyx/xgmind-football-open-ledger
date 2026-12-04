@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647402,
+    "matchup": "FC Anyang vs Gwangju FC",
+    "home_team": "FC Anyang",
+    "away_team": "Gwangju FC",
+    "league": "K League 1",
+    "kickoff_utc": "2026-12-05 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-fc-anyang-vs-gwangju-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Anyang vs Gwangju FC Prediction & Match Analysis: Can Playoff Rotation Halt Gwangju's Surge?",
+    "meta": {
+      "matchId": "1647402",
+      "league": "K League 1",
+      "matchup": "FC Anyang vs Gwangju FC",
+      "matchTime": "2026-12-05 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Anyang's Round 38 motivation and Gwangju FC's 1.99 xGA per match favor a narrow Home Win, with the Draw retained due to Anyang's 5.9% home clean-sheet rate.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by FC Anyang edging a tight home finale while covering a 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 3.39 combined goal expectancy and Gwangju's porous road defense (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) driven by Anyang's 70.6% home BTTS rate and Gwangju's five-match scoring surge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647402",
+      "league": "K League 1",
+      "homeTeam": "FC Anyang",
+      "awayTeam": "Gwangju FC",
+      "match_time": "05:00",
+      "match_highlight": "Anyang chase seventh place against playoff-bound Gwangju's leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647402,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers FC Anyang's 2:1 motivational win script alongside the high-density 1:1 draw branch given Anyang's zero two-goal home wins."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.39 combined lambda, 65.8% model Over probability, and Gwangju's 2.03 goals conceded per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by Anyang's 5.9% home clean-sheet rate, 66.6% Poisson BTTS projection, and Gwangju's recent 13-goal run."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Aligns Anyang's 100% one-goal home winning margin pattern (2:1) with the modal 10.1% Poisson draw scoreline (1:1)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two exact-total buckets (21.9% for 3 goals and 19.8% for 2 goals) across open and cautious scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw over half of their first halves before Anyang push late or Gwangju replicate their 75.0% away Draw-Draw conversion."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 17:15:51 UTC"
+}
