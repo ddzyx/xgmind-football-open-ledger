@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552541,
+    "matchup": "Boulogne vs PAU",
+    "home_team": "Boulogne",
+    "away_team": "PAU",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-04 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261204-boulogne-vs-pau/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Boulogne vs PAU: Expected Goals, Midfield Edge & Ligue 2 Match Analysis",
+    "meta": {
+      "matchId": "1552541",
+      "league": "Ligue 2",
+      "matchup": "Boulogne vs PAU",
+      "matchTime": "2026-12-04 19:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "With PAU's 60.1 midfield playmaking index and 1.58 xG countering Boulogne's 15.4% league win rate and 65.2% big-chance waste, Draw / Away Win paired with Under 2.5 Goals captures the strongest model-to-pitch alignment.",
+    "possibilityAssessment": [
+      "PAU avoid defeat (Draw / Away Win) via superior chance creation and dead-ball potency against Boulogne's draw-prone home block (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals backed by 2.22 combined lambda, 61.7% Poisson density, and Boulogne's 10-of-13 Under 2.5 league record (Confidence: High, Value: Moderate)",
+      "1:1 stalemate & BTTS Yes cover reflecting both clubs' 83.3% venue scoring rates and low away clean-sheet resilience (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552541",
+      "league": "Ligue 2",
+      "homeTeam": "Boulogne",
+      "awayTeam": "PAU",
+      "match_time": "19:00",
+      "match_highlight": "PAU's midfield progression and set-piece threat test Boulogne's home draw streak.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1552541,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the modal 1:1 stalemate and a 0:1 PAU win because Boulogne's 16.7% home win rate makes a single home call weak against PAU's 1.58 xG and 60.1 MF-OTI edge."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by 2.22 combined lambda (61.7% Under probability), Bet365's 1.65 Under pricing, and Boulogne finishing under 2.5 in 10 of 13 league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs have scored in 83.3% of their respective home and away league fixtures while PAU have kept just one clean sheet in six road games."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 14.1% and matches Boulogne's four home draws, while 0:1 (11.4%) captures PAU's midfield and set-piece edge if home chance waste persists."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.4%) and one goal (22.8%) represent the top two probability buckets under a 2.22 lambda total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Boulogne's 53.8% half-time draw rate sets up an even opening half before either ending level or breaking late toward PAU's 60.0% post-draw win conversion."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 07:17:09 UTC"
+}
