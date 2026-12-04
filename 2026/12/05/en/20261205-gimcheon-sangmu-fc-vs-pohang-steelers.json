@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647403,
+    "matchup": "Gimcheon Sangmu FC vs Pohang Steelers",
+    "home_team": "Gimcheon Sangmu FC",
+    "away_team": "Pohang Steelers",
+    "league": "K League 1",
+    "kickoff_utc": "2026-12-05 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-gimcheon-sangmu-fc-vs-pohang-steelers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gimcheon Sangmu FC vs Pohang Steelers Tactical Breakdown & Probabilistic Modeling: Draw Habit vs Road xG",
+    "meta": {
+      "matchId": "1647403",
+      "league": "K League 1",
+      "matchup": "Gimcheon Sangmu FC vs Pohang Steelers",
+      "matchTime": "2026-12-05 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Pohang Steelers hold the superior underlying xG and defensive prevention profile to avoid defeat at Gimcheon Stadium, with 1:1 serving as the modal equilibrium and 1:2 the primary away-win branch.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Pohang's 1.41 xG, 1.29 xGA, and 66.7% away unbeaten rate against Gimcheon's 11.1% home win rate (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS: Yes converging on 1:1 with both teams at 61.1% venue BTTS and 51.8% model Under 2.5 share (Confidence: Moderate, Value: Moderate)",
+      "Pohang Steelers 1:2 second-half road breakthrough if away-split 64.0% post-interval scoring exploits Gimcheon's 16.7% home clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647403",
+      "league": "K League 1",
+      "homeTeam": "Gimcheon Sangmu FC",
+      "awayTeam": "Pohang Steelers",
+      "match_time": "05:00",
+      "match_highlight": "Gimcheon's 20-draw home profile meets Pohang's road xG edge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647403,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:1 modal draw driven by Gimcheon's 10 home draws and a 1:2 away win backed by Pohang's 1.45 expected-goal lambda, whereas a single call would ignore either the 74-hour rest gap or Gimcheon's 11.1% home win rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.60 combined lambda, 51.8% model Under probability, Gimcheon's 65.7% season Under 2.5 rate, and five consecutive Under 2.5 head-to-head meetings."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides post 61.1% BTTS rates in their respective home and away splits while keeping clean sheets in just 16.7% (home) and 22.2% (away) of venue matches."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.0% and matches Gimcheon's home draw tendency, while 1:2 (9.0%) captures Pohang's 66.7% away Over 2.5 profile."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 Goals (25.7%) and 3 Goals (21.8%) hold the top two shares in the Dixon-Coles goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Four of the last five H2Hs were 0:0 at half-time and Gimcheon hold 70.0% home HT-draw-to-draw retention, while Pohang convert 42.9% of away HT draws into wins."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 17:19:52 UTC"
+}
