@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603092,
+    "matchup": "Al Khaleej Saihat vs Al-Ittihad FC",
+    "home_team": "Al Khaleej Saihat",
+    "away_team": "Al-Ittihad FC",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-04 12:55:00",
+    "source_url": "https://xgmind.com/matches/20261204-al-khaleej-saihat-vs-al-ittihad-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Khaleej Saihat vs Al-Ittihad FC Preview: Can Injury-Hit Tigers Break Home Resistance? — xG Analysis",
+    "meta": {
+      "matchId": "1603092",
+      "league": "Pro League",
+      "matchup": "Al Khaleej Saihat vs Al-Ittihad FC",
+      "matchTime": "2026-12-04 12:55 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win led by Al-Ittihad FC represents the soundest projection as the visitors' 2.09 xG attack meets Al Khaleej's 1.65 xGA home defense amid visiting rotation doubts.",
+    "possibilityAssessment": [
+      "Draw / Away Win with Al-Ittihad FC leading on superior 2.09 xG creation and En-Nesyri's finishing (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals anchored by a 3.03 combined lambda and 58.3% model probability (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes driven by Al-Ittihad's 1.50 xGA exposure and Al Khaleej's 67.0% scoring floor (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603092",
+      "league": "Pro League",
+      "homeTeam": "Al Khaleej Saihat",
+      "awayTeam": "Al-Ittihad FC",
+      "match_time": "12:55",
+      "match_highlight": "Al-Ittihad's 2.09 xG attack tests Al Khaleej's resilient home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603092,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Al-Ittihad FC's 1:2 edge behind 2.09 xG per game alongside the 1:1 draw script given Al Khaleej's 5-in-6 home unbeaten record and visiting injury attrition."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.03 combined lambda (58.3% Over 2.5 probability) and Al Khaleej's 1.65 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides project to score (57.7% BTTS probability) as Al-Ittihad's 1.50 xGA faces King and Fulgini while visitors score in 91.7% of league games."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Al-Ittihad's superior attacking firepower over 90 minutes, while 1:1 (10.8% modal density) covers Al Khaleej's home draw resilience."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 1:2 script and 58.3% Over 2.5 mass, with 2 goals covering the tight 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw 50.0% of first halves at tonight's venues before Al-Ittihad's quality tells late (Draw-Loss) or Al Khaleej holds out (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 01:13:37 UTC"
+}
