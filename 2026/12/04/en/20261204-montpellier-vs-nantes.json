@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552546,
+    "matchup": "Montpellier vs Nantes",
+    "home_team": "Montpellier",
+    "away_team": "Nantes",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-04 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261204-montpellier-vs-nantes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Montpellier vs Nantes: Expected Goals (xG), Attacking Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1552546",
+      "league": "Ligue 2",
+      "matchup": "Montpellier vs Nantes",
+      "matchTime": "2026-12-04 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Montpellier's home defensive control and returning core favor a narrow victory or stalemate in a low-scoring contest where attacking absences limit both sides.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Montpellier's 41.67% blended model projection and 83.3% home unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals backed by 2.40 total lambda, 57.0% Poisson baseline, and 61.5% season Under rates for both sides (Confidence: Moderate, Value: High)",
+      "BTTS: No supported by Montpellier's 53.8% clean-sheet rate and Nantes' 33.3% away failed-to-score profile amid offensive fitness doubts (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552546",
+      "league": "Ligue 2",
+      "homeTeam": "Montpellier",
+      "awayTeam": "Nantes",
+      "match_time": "19:00",
+      "match_highlight": "Montpellier's home control tests Nantes' 0.93 xGA defense amid attacking absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552546,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Montpellier's 1:0 home control script and the 1:1 stalemate branch because Megnan-Pave's absence and Nantes' 0.93 xGA prevent high-margin certainty for a single call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Grounded in a 2.40 total lambda, 57.0% Under 2.5 Poisson baseline, identical 61.5% league Under 2.5 records, and key attacking absences or doubts for both teams."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Aligned with Montpellier's 53.8% clean-sheet rate, returning home defensive starters, and Nantes' 33.3% away failed-to-score rate alongside three offensive fitness doubts."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "All three Nantes away league defeats came by a one-goal margin supporting 1:0, while 1:1 covers the 13.7% modal Poisson draw if Nantes convert a transition chance."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals lead the Poisson distribution at 26.8% while one goal captures Montpellier's single-margin home win and shutout profile."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw 66.7% of first halves in tonight's venues, creating a second-half fork between Montpellier's 55.6% draw-to-win conversion and a level finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 07:32:30 UTC"
+}
