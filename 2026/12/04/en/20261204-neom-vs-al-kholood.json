@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603097,
+    "matchup": "NEOM vs Al Kholood",
+    "home_team": "NEOM",
+    "away_team": "Al Kholood",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-04 12:40:00",
+    "source_url": "https://xgmind.com/matches/20261204-neom-vs-al-kholood/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "NEOM vs Al Kholood Prediction & Match Analysis: Can Galtier's Defense Hold 1.91 xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1603097",
+      "league": "Pro League",
+      "matchup": "NEOM vs Al Kholood",
+      "matchTime": "2026-12-04 12:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "NEOM's home winning consistency and Al Kholood's zero-clean-sheet defense point toward a Home Win / Draw trajectory alongside Over 2.5 Goals and Both Teams To Score.",
+    "possibilityAssessment": [
+      "Home Win / Draw leads as NEOM hold a 66.7% home win rate against a winless away side conceding 2.25 goals per game, while Al Kholood's 1.91 xG keeps the 1:1 draw live (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals is backed by a 3.07 combined goal expectancy and Al Kholood's 75.0% season Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) reflects Al Kholood's 83.3% away BTTS frequency and NEOM's 83.1% home scoring expectancy (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603097",
+      "league": "Pro League",
+      "homeTeam": "NEOM",
+      "awayTeam": "Al Kholood",
+      "match_time": "12:40",
+      "match_highlight": "NEOM's 0.85 GA defense faces Al Kholood's 1.91 xG counter threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603097,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 2:1 home win against Al Kholood's 0% clean-sheet defense and the 1:1 draw script driven by Al Kholood's 50% away draw rate and NEOM's spine fitness doubts."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.07 total lambda, 59.2% Poisson Over 2.5 probability, and Al Kholood's 1.89 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al Kholood have scored in 5 of 6 away matches (0% clean sheets all season) while NEOM carry an 83.1% Poisson scoring expectancy."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reconciles NEOM's home edge with Al Kholood's away scoring floor, while 1:1 captures the top single-cell Poisson draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total goals peak evenly at 3 and 2 (22.4% each in the Poisson distribution), aligning directly with 2:1 and 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Al Kholood have reached half-time level in 5 of 6 away matches (losing 3 and drawing 2 afterward), making a level interval before a second-half fork the primary chronology."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 01:10:09 UTC"
+}
