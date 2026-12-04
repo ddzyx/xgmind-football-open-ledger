@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603089,
+    "matchup": "Al-Ahli Jeddah vs Al-Faisaly FC",
+    "home_team": "Al-Ahli Jeddah",
+    "away_team": "Al-Faisaly FC",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-04 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261204-al-ahli-jeddah-vs-al-faisaly-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Ahli Jeddah vs Al-Faisaly FC Prediction & Match Analysis: Home Firepower vs Defensive Gaps — Preview",
+    "meta": {
+      "matchId": "1603089",
+      "league": "Pro League",
+      "matchup": "Al-Ahli Jeddah vs Al-Faisaly FC",
+      "matchTime": "2026-12-04 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Ahli Jeddah are projected to secure a Home Win in an open contest exceeding 2.5 total goals with both sides scoring.",
+    "possibilityAssessment": [
+      "Al-Ahli Jeddah Home Win driven by 3.11 home goal expectancy and superior forward/midfield threat (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and Both Teams To Score: Yes supported by 4.37 combined lambda and mutual defensive porosity (Confidence: Moderate, Value: High)",
+      "Draw contingency if Al-Ahli's 48-hour rest deficit and missing defenders enable a late Al-Faisaly reply (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603089",
+      "league": "Pro League",
+      "homeTeam": "Al-Ahli Jeddah",
+      "awayTeam": "Al-Faisaly FC",
+      "match_time": "15:15",
+      "match_highlight": "Al-Ahli's 6-0-0 home firepower confronts Al-Faisaly's fragile road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603089,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored on the 3:1 primary scoreline, Al-Ahli's flawless home record and 2.62 goals per match overwhelm a defense conceding 2.00 per game."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined goal expectancy of 4.37 and Al-Ahli's 100% home Over 2.5 rate strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Ahli's 30.8% clean-sheet rate and backline absences create a 71.6% scoring pathway for Al-Faisaly."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "2:1"
+        ],
+        "comment": "3:1 matches Al-Ahli's back-to-back home league results and top model density, while 2:1 covers tighter resistance."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Four goals (19.2%) and three goals (17.6%) represent the two highest-probability outcomes in the Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Al-Ahli lead 66.7% of home matches at half-time and convert 100% of half-time draws into full-time wins."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 03:38:06 UTC"
+}
