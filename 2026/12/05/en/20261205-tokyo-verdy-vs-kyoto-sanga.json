@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556179,
+    "matchup": "Tokyo Verdy vs Kyoto Sanga",
+    "home_team": "Tokyo Verdy",
+    "away_team": "Kyoto Sanga",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-05 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-tokyo-verdy-vs-kyoto-sanga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Tokyo Verdy vs Kyoto Sanga Prediction & Match Analysis: Can Tired Sanga Breach Ajinomoto? — xG Preview",
+    "meta": {
+      "matchId": "1556179",
+      "league": "J1 League",
+      "matchup": "Tokyo Verdy vs Kyoto Sanga",
+      "matchTime": "2026-12-05 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kyoto Sanga hold the stronger attacking and goalkeeping profile to avoid defeat against suspension-hit Tokyo Verdy in a low-scoring Matchweek 18 encounter.",
+    "possibilityAssessment": [
+      "Draw / Away Win behind Kyoto Sanga's superior finishing and Halls' shot prevention while covering post-ACL travel stalemate risk (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals and BTTS: No driven by a 2.24 total lambda, Verdy's 0.74 xG per match, and Yuta Arai's suspension (Confidence: Moderate, Value: High)",
+      "1:1 draw branch if Kyoto's 88-hour turnaround and 12.5% clean-sheet rate allow a Verdy set-piece equalizer (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556179",
+      "league": "J1 League",
+      "homeTeam": "Tokyo Verdy",
+      "awayTeam": "Kyoto Sanga",
+      "match_time": "05:00",
+      "match_highlight": "Kyoto's transition firepower tests fatigued Verdy without suspended creator Yuta Arai.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556179,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Kyoto's 40.5% away win projection leads via Rafael Elias and Halls (+3.9 goals prevented), while Draw covers their 88-hour ACL turnaround because Verdy lack the 0.74-xG punch for a standalone home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.24 combined lambda, Verdy's 0.74 xG per match without suspended Yuta Arai, and 61.2% Under 2.5 model probability align tightly with restrained totals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Verdy failed to score in five of nine home league games and face Halls (+3.9 goals prevented), supporting the 54.3% BTTS: No baseline."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Kyoto's finishing and goalkeeping edge over score-starved Verdy, while 1:1 covers Kyoto's 12.5% clean-sheet vulnerability on short rest."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.4%) and one goal (22.5%) represent the two highest probability buckets under the 2.24 total-goal expectation."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw over half their half-time intervals in tonight's venue roles, pointing to a level first half before Kyoto either break through (Draw-Loss) or share points (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 17:12:11 UTC"
+}
