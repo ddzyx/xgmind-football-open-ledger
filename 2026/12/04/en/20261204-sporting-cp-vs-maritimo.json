@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575562,
+    "matchup": "Sporting CP vs Maritimo",
+    "home_team": "Sporting CP",
+    "away_team": "Maritimo",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-04 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261204-sporting-cp-vs-maritimo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sporting CP vs Maritimo: Expected Goals (xG), Suspension Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1575562",
+      "league": "Primeira Liga",
+      "matchup": "Sporting CP vs Maritimo",
+      "matchTime": "2026-12-04 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sporting CP project to control territorial possession and secure a regulation-time Home Win anchored on an Over 2.5 and BTTS No scoring distribution.",
+    "possibilityAssessment": [
+      "Home Win behind superior chance creation and wide overloads (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals with 3:0 and 2:1 scorelines driven by one-sided home firepower (Confidence: Moderate, Value: High)",
+      "Late set-piece consolation spoiling the home clean sheet toward BTTS Yes (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575562",
+      "league": "Primeira Liga",
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Maritimo",
+      "match_time": "20:15",
+      "match_highlight": "Sporting CP's home dominance meets suspension-hit Maritimo's porous back three.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575562,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored on the primary 3:0 projection, Sporting CP's 2.04 xG attack faces a Maritimo back line missing suspended captain Romain Correia and midfielder Raphael Guzzo."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.92 combined lambda, Maritimo's 80.0% away Over 2.5 rate, and defensive suspensions align with three to four total goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Maritimo's 0.89 xG/match and 0.45 recent goal average without suspended Raphael Guzzo struggle against Sporting CP's 0.84 xGA/match prevention."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:1"
+        ],
+        "comment": "3:0 reflects one-sided home dominance over a depleted defense, while 2:1 covers Maritimo's set-piece consolation route if Sporting CP rotate late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals fits Sporting CP's controlled victory before midweek European travel, with four goals capturing an expanded rout or consolation."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Sporting CP lead at half-time in 66.7% of home league outings while Maritimo have never led at the interval, leaving early pressure or a second-half breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 08:38:42 UTC"
+}
