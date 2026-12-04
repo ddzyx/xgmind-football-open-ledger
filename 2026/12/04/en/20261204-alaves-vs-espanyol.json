@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570473,
+    "matchup": "Alaves vs Espanyol",
+    "home_team": "Alaves",
+    "away_team": "Espanyol",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-04 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261204-alaves-vs-espanyol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Alaves vs Espanyol: Expected Goals, Rotation Risks & Match Intelligence",
+    "meta": {
+      "matchId": "1570473",
+      "league": "La Liga",
+      "matchup": "Alaves vs Espanyol",
+      "matchTime": "2026-12-04 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Alaves are projected to avoid defeat in a tightly contested, low-scoring encounter at Mendizorroza anchored by Under 2.5 goals and BTTS: No.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — Alaves's 4W-1D-2L home record and 1.34 xG/match lead against Espanyol's 0.98 xG/match, while the visitors' 42.9% clean-sheet rate and 96-hour rest warrant formal draw coverage (Confidence: Moderate, Value: Moderate)",
+      "Total Goals Angle: Under 2.5 Goals — Combined 2.20 lambda, a 62.3% Poisson Under 2.5 probability, and Espanyol's four straight league clean sheets point to a one- or two-goal ceiling (Confidence: High, Value: Moderate)",
+      "BTTS & Clean-Sheet Contingency: BTTS: No — Supported at 55.4% in the model and 1.80 by the market, reflecting Kike Garcia's absence and Espanyol's compact road structure (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570473",
+      "league": "La Liga",
+      "homeTeam": "Alaves",
+      "awayTeam": "Espanyol",
+      "match_time": "20:00",
+      "match_highlight": "Alaves's late-surging attack challenges Espanyol's four-match league clean-sheet streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570473,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Alaves's 1:0 home-edge breakthrough and the 1:1 stalemate script against Espanyol's compact defense, as a single Home Win carries excess exposure to the 43.21% vs 48.91% model-market gap and 72-hour home turnaround."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by 2.20 combined expected-goal lambda, a 62.3% model Under probability, and Espanyol's run of four consecutive Under 2.5 league matches."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Supported at 55.4% by the Poisson matrix, as Espanyol generate just 0.98 xG per match without Kike Garcia while maintaining a 42.9% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 aligns with Alaves's home advantage and BTTS: No lean, while 1:1 (13.9% top Poisson cell) captures Espanyol's streak of scoring in all seven away league trips."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.5%) and one goal (23.1%) represent the two highest-probability bands in the 2.20-lambda total-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs enter the break level in 64.3% of league matches, pointing to a cagey first half before either Alaves's second-half surge decides it or the stalemate holds."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 08:16:02 UTC"
+}
