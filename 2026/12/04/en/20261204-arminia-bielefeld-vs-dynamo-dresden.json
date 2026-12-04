@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576251,
+    "matchup": "Arminia Bielefeld vs Dynamo Dresden",
+    "home_team": "Arminia Bielefeld",
+    "away_team": "Dynamo Dresden",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-04 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261204-arminia-bielefeld-vs-dynamo-dresden/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arminia Bielefeld vs Dynamo Dresden Prediction & Match Analysis: Can Depleted Visitors Hold? — xG Preview",
+    "meta": {
+      "matchId": "1576251",
+      "league": "2. Bundesliga",
+      "matchup": "Arminia Bielefeld vs Dynamo Dresden",
+      "matchTime": "2026-12-04 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arminia Bielefeld's counter-attacking edge and 53-hour rest advantage against a seven-absentee Dynamo Dresden defense justify a Home Win / Draw call led by Home Win, alongside Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Arminia Bielefeld victory against winless-away Dynamo Dresden (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS: Yes driven by 3.08 combined lambda and mutual clean-sheet fragility (Confidence: Moderate, Value: High)",
+      "1:1 draw contingency if Joel Grodowski misses out and Bielefeld waste big chances (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576251",
+      "league": "2. Bundesliga",
+      "homeTeam": "Arminia Bielefeld",
+      "awayTeam": "Dynamo Dresden",
+      "match_time": "17:30",
+      "match_highlight": "Bielefeld exploit depleted Dresden's 72-hour turnaround and leaky road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576251,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Arminia Bielefeld lead the 2:1 primary script on home scoring consistency and Dresden's seven confirmed absences, while Draw covers the 1:1 branch if Grodowski's fitness doubt limits finishing against a side that has drawn three of seven away games."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.08 lambda total, 6-of-6 Bielefeld home Over 2.5 record, and Dresden's 1.89 xGA per match strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bielefeld have scored in every home game while keeping just one home clean sheet, facing a 1.40 xG/match Dresden attack that has zero away shutouts."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Bielefeld's second-half acceleration against fatigued visitors, while 1:1 captures the top Poisson density cell if home finishing stalls."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.3%) sit atop the Dixon-Coles total-goal distribution, spanning the 2:1 primary and 1:1 secondary scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Win reflects Bielefeld's patient home openings and second-half surge, while Loss-Draw covers Dresden's 57.1% away half-time lead rate before fading."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 05:38:20 UTC"
+}
