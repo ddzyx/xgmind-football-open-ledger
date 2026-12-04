@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576252,
+    "matchup": "Energie Cottbus vs VfL Osnabrück",
+    "home_team": "Energie Cottbus",
+    "away_team": "VfL Osnabrück",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-04 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261204-energie-cottbus-vs-vfl-osnabruck/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Energie Cottbus vs VfL Osnabrück Prediction & Match Analysis: Press vs Porous Defense — Scoreline Preview",
+    "meta": {
+      "matchId": "1576252",
+      "league": "2. Bundesliga",
+      "matchup": "Energie Cottbus vs VfL Osnabrück",
+      "matchTime": "2026-12-04 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Decisive Home Win / Away Win outcomes led by Energie Cottbus align with Over 2.5 goals and BTTS Yes in a 2:1 primary projection.",
+    "possibilityAssessment": [
+      "Energie Cottbus holds the 42.99% blended model lead via 1.93 home lambda and Tolga Ciğerci's playmaking, while Osnabrück's high press offers a secondary away path (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals and BTTS Yes carry 68.5% and 68.7% model probability on 3.53 combined lambda and mutual 1.79+ xGA per match (Confidence: High, Value: Moderate)",
+      "A 1:2 away upset or Win-Draw half-time reversal emerges if Cottbus repeats its 75.0% lead-not-won pattern against Osnabrück's 91.7th-percentile press (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576252",
+      "league": "2. Bundesliga",
+      "homeTeam": "Energie Cottbus",
+      "awayTeam": "VfL Osnabrück",
+      "match_time": "17:30",
+      "match_highlight": "Osnabrück's high press meets Cottbus's 2.20 xGA/game home vulnerability.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576252,
+      "spf": {
+        "selection": "Home Win / Away Win",
+        "comment": "Covers both the 2:1 home model leader (42.99% win probability) and the 1:2 pressing upset path, as neither 1.79+ xGA defense reliably shuts down a relegation six-pointer."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.53 combined lambda, 68.5% model Over 2.5 probability, and Cottbus's 0.0% home clean-sheet rate across six league fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear strong scoring floors (85.5% home, 79.8% away) against defenses allowing 2.20 and 1.79 xGA per match, matching the 68.7% model baseline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:2"
+        ],
+        "comment": "2:1 reflects Cottbus's superior conversion and home lambda against Osnabrück's 1.79 xGA, while 1:2 captures Osnabrück's xG regression via high-press turnovers."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Matches the top two exact-total Poisson probabilities at 21.5% (3 goals) and 19.0% (4 goals) around a 3.53 expected goal total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Loss"
+        ],
+        "comment": "Both teams record high first-half draw rates (50.0% home for Cottbus, 46.2% overall for Osnabrück) before second-half fitness and transitions break the deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 05:41:53 UTC"
+}
