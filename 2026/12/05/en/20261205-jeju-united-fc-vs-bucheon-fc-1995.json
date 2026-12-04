@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647404,
+    "matchup": "Jeju United FC vs Bucheon FC 1995",
+    "home_team": "Jeju United FC",
+    "away_team": "Bucheon FC 1995",
+    "league": "K League 1",
+    "kickoff_utc": "2026-12-05 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-jeju-united-fc-vs-bucheon-fc-1995/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Jeju United FC vs Bucheon FC 1995: Expected Goals (xG), Suspensions & Match Intelligence",
+    "meta": {
+      "matchId": "1647404",
+      "league": "K League 1",
+      "matchup": "Jeju United FC vs Bucheon FC 1995",
+      "matchTime": "2026-12-05 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Jeju United FC's superior xGA prevention, seventh-place incentive, and Bucheon FC 1995's midfield suspension point toward a Home Win or Draw under 2.5 goals.",
+    "possibilityAssessment": [
+      "Jeju United FC win or draw led by a 1:0 clean-sheet script (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals backed by Jeju's 64.7% home under rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 draw hedge if Bucheon's Kim Min-jun capitalizes on transition space (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647404",
+      "league": "K League 1",
+      "homeTeam": "Jeju United FC",
+      "awayTeam": "Bucheon FC 1995",
+      "match_time": "05:00",
+      "match_highlight": "Jeju's home defense meets winless Bucheon without suspended Kazuki Takahashi.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647404,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Jeju's 1:0 home control edge over 13-game winless Bucheon alongside the 1:1 draw script driven by Jeju's 47.1% home draw rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Anchored by a 51.8% model Under 2.5 projection, Jeju's 64.7% home under rate, and four straight Jeju games with two or fewer goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Jeju's 1.20 xGA structure and 35.3% home clean-sheet rate confront a Bucheon attack hit by Takahashi's ban and Bassani's hamstring doubt."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Jeju's set-piece edge and home shutout history against Bucheon, while 1:1 covers home conversion friction."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Aligns with the 25.7% two-goal modal probability and narrow 1:0 or 1:1 final scores."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw 52.9% of venue-specific first halves before Jeju either break through late or stall into a stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 17:24:35 UTC"
+}
