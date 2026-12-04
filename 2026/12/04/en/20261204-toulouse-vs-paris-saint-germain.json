@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552844,
+    "matchup": "Toulouse vs Paris Saint Germain",
+    "home_team": "Toulouse",
+    "away_team": "Paris Saint Germain",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-04 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261204-toulouse-vs-paris-saint-germain/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Toulouse vs Paris Saint Germain: Expected Goals, Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1552844",
+      "league": "Ligue 1",
+      "matchup": "Toulouse vs Paris Saint Germain",
+      "matchTime": "2026-12-04 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Paris Saint Germain hold the decisive territorial and xG advantage against a depleted Toulouse backline, making Draw / Away Win alongside Over 2.5 and BTTS Yes the strongest analytical stance.",
+    "possibilityAssessment": [
+      "Draw / Away Win with Paris Saint Germain leading on 2.57 xG/match and unbeaten road form (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals backed by 3.41 lambda total and PSG's 85.7% away Over 2.5 rate (Confidence: High, Value: Moderate)",
+      "Both Teams To Score: Yes driven by PSG's 14.3% away clean-sheet rate and Toulouse's 1.77 xG/match output (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552844",
+      "league": "Ligue 1",
+      "homeTeam": "Toulouse",
+      "awayTeam": "Paris Saint Germain",
+      "match_time": "19:45",
+      "match_highlight": "Nicolaisen's knee absence exposes Toulouse's box against Dembélé and Mayulu.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552844,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both PSG's leading 1:2 away win projection and the 1:1 draw script, as flank absences and a looming Champions League tie temper a single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.41 lambda total, PSG's 2.57 xG per game, and 85.7% Over 2.5 frequency across PSG's seven away league fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Toulouse generate 1.77 xG/match against a PSG side with one clean sheet in seven road games, while Nicolaisen's absence weakens home box security."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Converges on PSG edging an open second half 1:2, with 1:1 serving as the top-density alternative if left-flank absences slow PSG's breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the top two Dixon-Coles total-goal outcomes (21.8% and 19.7%) corresponding directly to the 1:2 and 1:1 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Toulouse have never trailed at half-time in six home league games, pointing to a level interval before PSG's 72.2% second-half away scoring either wins or stalls."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 08:12:18 UTC"
+}
