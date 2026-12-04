@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550218,
+    "matchup": "Bologna vs AS Roma",
+    "home_team": "Bologna",
+    "away_team": "AS Roma",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-04 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261204-bologna-vs-as-roma/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bologna vs AS Roma Tactical Breakdown & Probabilistic Modeling: High Press vs Bologna's Right-Flank Void",
+    "meta": {
+      "matchId": "1550218",
+      "league": "Serie A",
+      "matchup": "Bologna vs AS Roma",
+      "matchTime": "2026-12-04 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AS Roma hold the stronger attacking baseline against a Bologna defense missing Emil Holm and without a home clean sheet, while Bologna's rest edge supports Draw / Away Win alongside Over 2.5 and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by AS Roma's 2.53 xG output and Bologna's Emil Holm absence, with the Draw covering Bologna's +46h rest edge (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by a 3.34 combined lambda and Bologna's 0.0% home clean-sheet rate (Confidence: Moderate, Value: High)",
+      "1:1 Scoring Draw contingency branch reflecting the highest single-scoreline Poisson density at 10.0% (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550218",
+      "league": "Serie A",
+      "homeTeam": "Bologna",
+      "awayTeam": "AS Roma",
+      "match_time": "19:45",
+      "match_highlight": "Unbeaten AS Roma attack faces Holm-less Bologna at Dall'Ara.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550218,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers AS Roma's 2.53 xG superiority in a 1:2 away win and the 1:1 draw branch given Bologna's 66.7% home unbeaten rate and +46h rest advantage over a single away call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.34 combined lambda, Roma's 76.9% Over 2.5 rate, and Bologna's 0.0% home clean-sheet rate align with the 64.9% Over 2.5 model projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bologna's 83.3% home BTTS rate and Roma's 1.34 xGA/match support both sides scoring, matching the 64.5% BTTS Yes baseline."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Roma's 1.98 away lambda and Holm's absence, while 1:1 captures the 10.0% modal Poisson draw under Bologna's rest edge."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.0%) and 2 goals (20.2%) represent the top two Poisson total-goal probabilities corresponding to 1:2 and 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Roma's 69.2% half-time lead rate and 100% away HT-lead conversion, while Draw-Draw covers Bologna's 61.5% HT draw tendency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 08:08:42 UTC"
+}
