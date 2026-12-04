@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556178,
+    "matchup": "Urawa vs Nagoya Grampus",
+    "home_team": "Urawa",
+    "away_team": "Nagoya Grampus",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-05 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-urawa-vs-nagoya-grampus/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Urawa vs Nagoya Grampus Tactical Breakdown & Prediction: Expected Goals (xG) & Keeper Contrast",
+    "meta": {
+      "matchId": "1556178",
+      "league": "J1 League",
+      "matchup": "Urawa vs Nagoya Grampus",
+      "matchTime": "2026-12-05 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "MatchMind AI projects Home Win / Draw led by a 2:1 Urawa victory alongside Over 2.5 goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction: Home Win / Draw backed by 71.9% combined Dixon-Coles probability (Confidence: Moderate, Value: Moderate)",
+      "Scoring direction: Over 2.5 goals and BTTS Yes supported by 2.87 combined lambda and mutual clean-sheet fragility (Confidence: Moderate, Value: Moderate)",
+      "Alternative outcome branch: 1:1 draw driven by Urawa's big-chance waste against D. Schmidt's shot-stopping (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556178",
+      "league": "J1 League",
+      "homeTeam": "Urawa",
+      "awayTeam": "Nagoya Grampus",
+      "match_time": "05:00",
+      "match_highlight": "Urawa home scoring streak collides with D. Schmidt shot-stopping.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556178,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Urawa's 2:1 home attacking edge and the 1:1 draw risk created by Urawa's 2.00 goals-conceded average, avoiding a single win call due to Urawa's recent winless dip and finishing waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.87 combined lambda, 54.7% Dixon-Coles probability, and Urawa's 85.7% home Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Urawa score in 100% of home matches against Nagoya's 11.1% away clean-sheet rate, while Urawa keep just 14.3% clean sheets at home."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Urawa's 1.60 xG home superiority and recent home H2H pattern, while 1:1 captures the 12.0% modal draw branch."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two (23.9%) and three (22.3%) represent the two highest individual Poisson goal buckets bridging 1:1 and 2:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw most halves in their venue roles (57.1% Urawa home, 66.7% Nagoya away), splitting between second-half home control and deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 17:08:39 UTC"
+}
