@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556172,
+    "matchup": "Cerezo Osaka vs Mito Hollyhock",
+    "home_team": "Cerezo Osaka",
+    "away_team": "Mito Hollyhock",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-05 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-cerezo-osaka-vs-mito-hollyhock/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cerezo Osaka vs Mito Hollyhock Prediction & Match Analysis: Can Mito's Set Pieces Crack Home Control?",
+    "meta": {
+      "matchId": "1556172",
+      "league": "J1 League",
+      "matchup": "Cerezo Osaka vs Mito Hollyhock",
+      "matchTime": "2026-12-05 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cerezo Osaka to avoid defeat (Home Win / Draw) leads the probabilistic outlook as superior home xG creation meets Mito Hollyhock's winless road clean-sheet record.",
+    "possibilityAssessment": [
+      "Home Win / Draw double chance led by Cerezo Osaka's 49.03% blended win probability and Mito's 0.0% away clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals paired with BTTS: Yes (1:1 / 2:1) driven by Mito's 0.87 xG/match ceiling and mutual defensive fragility (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Reversal contingency on Loss-Draw if Mito converts an early set piece before Cerezo rallies late (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556172",
+      "league": "J1 League",
+      "homeTeam": "Cerezo Osaka",
+      "awayTeam": "Mito Hollyhock",
+      "match_time": "06:00",
+      "match_highlight": "Cerezo home creation tests Mito's set-piece streak and road fragility.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556172,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Cerezo's 1.43 lambda and 75.0% home unbeaten record lead the 2:1 win script, while a Draw covers the 1:1 modal outcome because Cerezo wastes 55.6% of big chances against Mito's set-piece threat."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Discrete Dixon-Coles projections favor Under 2.5 at 53.6% as Mito's 0.87 xG/match road output and Cerezo's 55.6% big-chance waste cap scoring volume near 2–3 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Mito holds a 0.0% away clean-sheet rate against Cerezo's 1.16 xG/match, while Cerezo's 2.00 goals conceded/match and -3.6 GK goals prevented leave a clear scoring route for Mito."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 is the densest model outcome (13.2%) aligning Under 2.5 with mutual scoring, while 2:1 (9.0%) captures Cerezo's territorial superiority breaking through."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.1%) and 3 goals (21.5%) anchor the 2.53 total lambda distribution across both plausible 1:1 and 2:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Mito's 52.9% half-time draw rate and Cerezo's 36.8% first-half goal share point to a level interval before Cerezo's second-half surge decides either a home win or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 18:08:56 UTC"
+}
