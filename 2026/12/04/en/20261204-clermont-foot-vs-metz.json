@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552542,
+    "matchup": "Clermont Foot vs Metz",
+    "home_team": "Clermont Foot",
+    "away_team": "Metz",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-04 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261204-clermont-foot-vs-metz/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Clermont Foot vs Metz: Expected Goals (xG), Home Containment & Match Intelligence",
+    "meta": {
+      "matchId": "1552542",
+      "league": "Ligue 2",
+      "matchup": "Clermont Foot vs Metz",
+      "matchTime": "2026-12-04 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and venue splits align on Draw / Away Win with Under 2.5 Goals and Both Teams To Score (Yes), anchored by a 1:1 stalemate and a secondary 1:2 Metz victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win covering Clermont's home stalemate resistance and Metz's 39.67% win edge (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS Yes driven by 10 of 13 venue-split Unders and Metz's 7.7% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Reversal Loss-Draw contingency on Metz's 71.4% first-half away goal share (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552542",
+      "league": "Ligue 2",
+      "homeTeam": "Clermont Foot",
+      "awayTeam": "Metz",
+      "match_time": "19:00",
+      "match_highlight": "Savanier's playmaking tests Clermont's resilient home defense at Gabriel Montpied.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552542,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:1 home-containment stalemate and the 1:2 away-win script because Metz's 1.80 xGA road fragility weakens their single-win reliability while Clermont's 0.83 xG limits home win upside."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by 6 of 7 Clermont home matches and 4 of 6 Metz away matches finishing under 2.5 goals, keeping the 2-goal Poisson mode ahead of the 2.71 season lambda."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by Metz's 1.35 xG and 84.6% league BTTS rate colliding with a leaky 1.80 xGA away defense that has kept just one clean sheet in 13 matches."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 12.8% and reflects Clermont's 8 draws in 13 outings, while 1:2 covers Metz's second-half quality breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals is the modal Poisson count at 25.0% matching the 1:1 anchor, with 3 goals (22.1%) capturing the secondary 1:2 Metz victory."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Clermont's 85.7% home half-time draw rate sets up a level interval, splitting between full-time draw persistence and a late Metz winner."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 07:21:31 UTC"
+}
