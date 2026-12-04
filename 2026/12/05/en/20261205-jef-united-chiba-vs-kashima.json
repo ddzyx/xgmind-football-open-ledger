@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556173,
+    "matchup": "JEF United Chiba vs Kashima",
+    "home_team": "JEF United Chiba",
+    "away_team": "Kashima",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-05 04:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-jef-united-chiba-vs-kashima/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "JEF United Chiba vs Kashima Prediction & Match Analysis: Does 63-Hour Fatigue Blunt Away xG? — Preview",
+    "meta": {
+      "matchId": "1556173",
+      "league": "J1 League",
+      "matchup": "JEF United Chiba vs Kashima",
+      "matchTime": "2026-12-05 04:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kashima's superior attacking quality and JEF United Chiba's goalkeeping deficit point toward an open 1:2 away win, while severe away turnaround fatigue justifies retaining the Draw in a Draw / Away Win direction alongside Over 2.5 and BTTS Yes.",
+    "possibilityAssessment": [
+      "Primary Thesis: Draw / Away Win — Away attacking edge meets short-rest stalemate risk (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes — Combined 2.73 lambda and leaky away defense (Confidence: Moderate, Value: High)",
+      "Contingency Angle: HT/FT Win-Loss Reversal — Home fast start before second-half away recovery (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556173",
+      "league": "J1 League",
+      "homeTeam": "JEF United Chiba",
+      "awayTeam": "Kashima",
+      "match_time": "04:00",
+      "match_highlight": "Fresh Chiba test fatigued Kashima's leaky away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556173,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:2 away win driven by Kashima's 1.59 xG edge and the 1:1 draw script created by their 63-hour turnaround, as a single call would ignore documented away fatigue."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.73 combined lambda, 51.4% Over 2.5 model probability, and Kashima's 71.4% away Over 2.5 league rate against Chiba's 1.71 goals conceded per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear scoring thresholds with Kashima holding just a 14.3% away clean-sheet rate and Chiba carrying a 21.4% clean-sheet projection amid -7.3 GK goals prevented."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Kashima's frontline firepower against Chiba's leaky goal prevention, while 1:1 reflects the 12.5% modal Poisson scoreline under away travel fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the primary 1:2 Over 2.5 script, while two goals represent the 24.9% modal bucket tied to a fatigued 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Chiba's 50.0% home halftime draw rate and Kashima's 78.6% second-half away goal share favor a level interval before either a late Kashima winner or a 1:1 deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 16:08:25 UTC"
+}
