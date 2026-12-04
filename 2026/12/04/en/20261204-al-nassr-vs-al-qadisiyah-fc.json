@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603093,
+    "matchup": "Al-Nassr vs Al-Qadisiyah FC",
+    "home_team": "Al-Nassr",
+    "away_team": "Al-Qadisiyah FC",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-04 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261204-al-nassr-vs-al-qadisiyah-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Nassr vs Al-Qadisiyah FC Prediction & Match Analysis: Can Patched Hosts Contain Reijnders? — xG Preview",
+    "meta": {
+      "matchId": "1603093",
+      "league": "Pro League",
+      "matchup": "Al-Nassr vs Al-Qadisiyah FC",
+      "matchTime": "2026-12-04 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "With both sides level on 31 points and separated by 0.07 in statistical lambda, Al-Qadisiyah FC's 2.42 xG engine and 6-0-0 away record position Draw / Away Win as the strongest risk-adjusted 1X2 direction alongside Over 2.5 and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Al-Qadisiyah FC's superior attacking xG and second-half away acceleration (Confidence: Moderate, Value: High)",
+      "Over 2.5 total goals backed by 3.07 combined lambda and compressed 1.40 market expectancy (Confidence: High, Value: Moderate)",
+      "Both Teams To Score (Yes) driven by Al-Nassr's 100% league scoring consistency and both sides' high forward threat indices (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603093",
+      "league": "Pro League",
+      "homeTeam": "Al-Nassr",
+      "awayTeam": "Al-Qadisiyah FC",
+      "match_time": "17:30",
+      "match_highlight": "Al-Qadisiyah's 2.42 xG attack tests Al-Nassr's patched, injury-hit backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603093,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains Al-Qadisiyah FC's leading 1:2 away-win script alongside a 2:2 stalemate because Al-Nassr's 100% home scoring floor prevents ruling out a shared point."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.07 combined lambda, Al-Nassr's 5-of-6 home Over 2.5 record, and 1.40 Bet365 Over 2.5 pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Nassr have scored in all 13 league games while Al-Qadisiyah FC average 2.42 xG per match against an injury-depleted host defense."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Both scorelines sit inside Draw / Away Win while reflecting both clubs' strong scoring floors and compromised defensive clean-sheet protection."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Aligns directly with the 3.07 expected-goal baseline and Over 2.5 market consensus across two high-possession attacking setups."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs hold 50% half-time draw rates in tonight's venue roles before Al-Qadisiyah FC's 63.2% second-half away goal share drives the decisive phase."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 05:46:15 UTC"
+}
