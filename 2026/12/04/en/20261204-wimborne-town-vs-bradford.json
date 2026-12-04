@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649689,
+    "matchup": "Wimborne Town vs Bradford",
+    "home_team": "Wimborne Town",
+    "away_team": "Bradford",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-04 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261204-wimborne-town-vs-bradford/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Wimborne Town vs Bradford Prediction & Match Analysis: Can Non-League Grit Disrupt League One Firepower?",
+    "meta": {
+      "matchId": "1649689",
+      "league": "FA Cup",
+      "matchup": "Wimborne Town vs Bradford",
+      "matchTime": "2026-12-04 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bradford are projected to overcome Wimborne Town's compact home cup block for a controlled Away Win driven by superior League One attacking depth.",
+    "possibilityAssessment": [
+      "Bradford Away Win built on second-half territorial pressure and a 2.13 decayed goals-for rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored by Wimborne Town's 37.8% possession structure and three home FA Cup clean sheets (Confidence: Moderate, Value: High)",
+      "BTTS: No reflecting Wimborne Town's three scoreless outings in their last four matches against Bradford's EFL backline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "0:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649689",
+      "league": "FA Cup",
+      "homeTeam": "Wimborne Town",
+      "awayTeam": "Bradford",
+      "match_time": "19:30",
+      "match_highlight": "Bradford's League One firepower tests Wimborne's stubborn home cup defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649689,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "A four-tier quality gap and Bradford's 2.13 decayed goals-for average support a controlled 0:2 away victory once Wimborne's low block tires."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Wimborne's 100.0% home FA Cup under-2.5 rate, 37.8% possession, and Bradford's 71-hour turnaround favor a disciplined two-goal match."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Wimborne failed to score in three of their last four matches (0.81 decayed goals-for) and face an organized EFL defense led by Aden Baldwin."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "0:3"
+        ],
+        "comment": "Wimborne's compact opening-half resistance yields to Bradford's League One quality after the break for 0:2, with 0:3 possible if spaces open late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "A patient two-goal shutout leads the distribution, while Bradford's recent multi-goal cup and league outputs keep three goals as the secondary branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Wimborne have reached half-time level in four of five FA Cup ties before fading, though an early Bradford strike supports Loss-Loss as the secondary script."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 07:57:48 UTC"
+}
