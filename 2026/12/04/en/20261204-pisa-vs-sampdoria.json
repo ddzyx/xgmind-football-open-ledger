@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601641,
+    "matchup": "Pisa vs Sampdoria",
+    "home_team": "Pisa",
+    "away_team": "Sampdoria",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-04 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261204-pisa-vs-sampdoria/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Pisa vs Sampdoria: Expected Goals (xG), Defensive Gaps & Match Analysis",
+    "meta": {
+      "matchId": "1601641",
+      "league": "Serie B",
+      "matchup": "Pisa vs Sampdoria",
+      "matchTime": "2026-12-04 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Retain Pisa Home Win / Draw as the primary direction, projecting Pisa's superior 1.82 goal expectancy and set-piece pressure to edge a contest where both sides are likely to score.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw backed by Pisa's 1.77 xG/match and 50.55% model win rate against a depleted Sampdoria backline (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals driven by a 2.91 lambda_total and Pisa's 71.4% home Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: BTTS Yes and 1:1 Draw script reflecting Pisa's 0.0% home clean-sheet record and 61.9% big-chance waste rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601641",
+      "league": "Serie B",
+      "homeTeam": "Pisa",
+      "awayTeam": "Sampdoria",
+      "match_time": "19:30",
+      "match_highlight": "Pisa set-piece power tests Delli-Carri-less Sampdoria amid home shutout drought.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601641,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Pisa's 2:1 leading script built on 1.82 home lambda and Sampdoria's defensive absences, while retaining the 1:1 draw script because Pisa have zero clean sheets in seven home league games."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.91 lambda_total, 3.03 combined xG per match, and Pisa's 71.4% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Pisa have a 0.0% home clean-sheet rate (85.7% home BTTS), while Sampdoria hold just a 12.5% away clean-sheet rate without suspended Filippo Delli Carri."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Pisa's superior chance creation and set-piece edge against a weakened backline, while 1:1 captures the 11.3% modal Poisson draw if home finishing waste persists."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "The 2-goal (23.6%) and 3-goal (22.4%) Poisson buckets combine for 46.0% of the distribution and map directly onto the 1:1 and 2:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win mirrors Pisa's 57.1% home half-time draw rate and stronger second-half output, while Win-Draw covers Pisa's 50.0% home lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 07:50:39 UTC"
+}
