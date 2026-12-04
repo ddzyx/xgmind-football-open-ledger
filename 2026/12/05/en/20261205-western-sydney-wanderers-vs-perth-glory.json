@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593712,
+    "matchup": "Western Sydney Wanderers vs Perth Glory",
+    "home_team": "Western Sydney Wanderers",
+    "away_team": "Perth Glory",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-05 08:40:00",
+    "source_url": "https://xgmind.com/matches/20261205-western-sydney-wanderers-vs-perth-glory/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Western Sydney Wanderers vs Perth Glory Prediction: Can Wanderers' xG Edge Crack Depleted Glory?",
+    "meta": {
+      "matchId": "1593712",
+      "league": "A-League",
+      "matchup": "Western Sydney Wanderers vs Perth Glory",
+      "matchTime": "2026-12-05 08:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Western Sydney Wanderers are projected to secure a regulation-time Home Win driven by superior midfield playmaking and expected-goal dominance over an injury-depleted Perth Glory.",
+    "possibilityAssessment": [
+      "Home Win — Western Sydney Wanderers' 1.81 xG, 64.8 MF-OTI, and +54 Elo edge overpower Perth's six-player injury list (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & 2:1 Scoreline — 2.95 combined lambda and 100% home Over 2.5 / BTTS rate support a three-goal home win (Confidence: Moderate, Value: Moderate)",
+      "2:0 Clean-Sheet Hedge & Draw-Win Slow Burn — Covers a tight first half followed by a decisive second-half home shutout (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593712",
+      "league": "A-League",
+      "homeTeam": "Western Sydney Wanderers",
+      "awayTeam": "Perth Glory",
+      "match_time": "08:40",
+      "match_highlight": "Wanderers' midfield xG dominance tests injury-hit Glory's resilient away block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593712,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Western Sydney's +1.03 xG differential and decisive 64.8 MF-OTI creative advantage align cleanly with a 2:1 or 2:0 home victory over six-player-depleted Perth."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.95 lambda (56.6% Over 2.5 model probability) aligns with Western Sydney's 2.01 home attacking output and Perth's 1.61 xGA concession rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Western Sydney's 0% home clean-sheet rate and Anthony Pantazopoulos's absence leave transition space for Jaiden Kucharski despite Perth's midfield injuries (53.3% model BTTS Yes)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 balances Western Sydney's 2.01 home lambda with home defensive leaks, while 2:0 (10.6% Poisson peak) covers a clean sheet against depleted visitors."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 2:1 Over 2.5 trajectory, while 2 goals captures the 23.3% modal Poisson bucket via a 2:0 home shutout."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Western Sydney's 80% HT draw rate and Perth's 0% away first-half goal share favor Draw-Win, with Win-Win covering an early home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-04 21:08:04 UTC"
+}
