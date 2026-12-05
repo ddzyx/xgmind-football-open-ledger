@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576257,
+    "matchup": "1. FC Nürnberg vs VfL Bochum",
+    "home_team": "1. FC Nürnberg",
+    "away_team": "VfL Bochum",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-05 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-1-fc-nurnberg-vs-vfl-bochum/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "1. FC Nürnberg vs VfL Bochum Tactical Breakdown & Probabilistic Modeling: Zoma Void vs Bochum Fatigue",
+    "meta": {
+      "matchId": "1576257",
+      "league": "2. Bundesliga",
+      "matchup": "1. FC Nürnberg vs VfL Bochum",
+      "matchTime": "2026-12-05 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "1. FC Nürnberg's home territorial dominance and 122-hour recovery edge position the hosts to avoid defeat in an open, multi-goal contest despite losing top scorer Mohamed Alì Zoma.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by 1. FC Nürnberg's 1.86 xG/match and fresh legs versus VfL Bochum's 64-hour turnaround (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & Both Teams To Score (Yes) supported by 3.33 combined lambda and Nürnberg's 1.95 xGA/match (Confidence: Moderate, Value: High)",
+      "1:1 Draw hedge driven by Zoma's shoulder absence and Bochum's 38.5% set-piece goal share (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576257",
+      "league": "2. Bundesliga",
+      "homeTeam": "1. FC Nürnberg",
+      "awayTeam": "VfL Bochum",
+      "match_time": "12:00",
+      "match_highlight": "Nürnberg's 186h rest edge tests Zoma-less attack against Bochum fatigue.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576257,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the favored 2:1 home breakthrough driven by Nürnberg's 7.33 home shots on target and 122-hour rest edge, and the 1:1 draw risk created by Mohamed Alì Zoma's absence and Nürnberg's 1.95 xGA/match."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.33 combined lambda, 64.7% model probability, Nürnberg's 71.4% home Over 2.5 rate, and Bochum's 16.7% away clean-sheet frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear the scoring floor as Nürnberg score in 92.3% of league matches while conceding 1.95 xGA/match against Bochum's 1.49 xG and 38.5% set-piece threat (63.5% model BTTS)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Nürnberg's rest and conversion edge overpowering a tired Bochum back line without keeping a clean sheet, while 1:1 captures the modal Poisson risk if Zoma's absence blunts finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.0%) and 2 goals (20.3%) represent the two highest-probability buckets in the Poisson distribution, aligning directly with 2:1 and 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects Nürnberg's 53.8% half-time draw profile breaking late against Bochum's 64-hour Pokal fatigue, while Win-Draw covers an early home lead undone by Nürnberg's 33.3% home lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:16:33 UTC"
+}
