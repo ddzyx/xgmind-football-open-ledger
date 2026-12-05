@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556729,
+    "matchup": "ST Mirren vs Heart Of Midlothian",
+    "home_team": "ST Mirren",
+    "away_team": "Heart Of Midlothian",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-05 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-st-mirren-vs-heart-of-midlothian/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "ST Mirren vs Heart Of Midlothian Prediction & Match Analysis: Exploiting 2.06 xGA — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1556729",
+      "league": "Premiership",
+      "matchup": "ST Mirren vs Heart Of Midlothian",
+      "matchTime": "2026-12-05 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Heart Of Midlothian's 2.73-goals-per-match attack and intact playmaking core project to overpower ST Mirren's 2.06 xGA defense in a high-scoring Away Win featuring goals at both ends.",
+    "possibilityAssessment": [
+      "Away Win driven by Heart Of Midlothian's 2.54 away lambda and +0.55 xGA defensive prevention gap over ST Mirren (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes supported by 3.90 combined lambda and 74.3% home scoring expectancy against a depleted visiting defense (Confidence: High, Value: Moderate)",
+      "High-scoring 2:2 Draw contingency if ST Mirren convert early first-half transition pressure against Hearts' 14-day fixture load (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556729",
+      "league": "Premiership",
+      "homeTeam": "ST Mirren",
+      "awayTeam": "Heart Of Midlothian",
+      "match_time": "17:30",
+      "match_highlight": "Hearts' 2.73-goal attack tests ST Mirren's 2.06 xGA home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556729,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Anchored on the 1:2 and 1:3 projections, Hearts' 57.78% blended win probability and superior chance creation outweigh ST Mirren's leaky 2.06 xGA defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.90 combined lambda (74.7% Over 2.5 probability) and Hearts' 86.7% Premiership Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hearts have scored in all 15 league fixtures (92.1% scoring probability) while conceding 1.51 xGA with key defensive absences against ST Mirren's 74.3% home scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "1:2 (8.9%) and 1:3 (7.5%) top the Dixon-Coles distribution, capturing Hearts' clinical two-to-three-goal ceiling and ST Mirren's realistic home reply."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.0%) and 4 goals (19.5%) dominate the total-goals probability curve around a 3.90 lambda total."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Hearts lead at half-time in 57.1% of away league games against a host with 0% second-half recovery when behind, with Draw-Loss covering a tight opening 45 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 07:02:16 UTC"
+}
