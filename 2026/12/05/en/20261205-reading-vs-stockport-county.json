@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649683,
+    "matchup": "Reading vs Stockport County",
+    "home_team": "Reading",
+    "away_team": "Stockport County",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-reading-vs-stockport-county/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Reading vs Stockport County Prediction & Tactical Breakdown: Can Royals Breach League Leaders?",
+    "meta": {
+      "matchId": "1649683",
+      "league": "FA Cup",
+      "matchup": "Reading vs Stockport County",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Stockport County are projected to avoid defeat over 90 minutes in a competitive cup tie where superior league form and defensive solidity meet strong home shot volume.",
+    "possibilityAssessment": [
+      "Draw / Away Win leads behind Stockport County's 0.63 decayed goals conceded and League One leadership, while retaining the 90-minute Draw for Reading's home venue strength (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes align with a ~2.75 combined goal expectancy, Reading's 16.3 home shots per game, and Stockport's 1.94 league goals per match (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw contingency reflects Reading's +55 Elo home advantage and Stockport's 40.0% big-chance waste rate in tracked cup play (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649683",
+      "league": "FA Cup",
+      "homeTeam": "Reading",
+      "awayTeam": "Stockport County",
+      "match_time": "15:00",
+      "match_highlight": "Stockport's 0.63 decayed defense tests Reading's high home shot volume",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649683,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchors on Stockport County's 1:2 away win projection while retaining the 1:1 draw script because Reading's home shooting volume and +55 Elo home edge make a single away call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a ~2.75 combined goal expectancy, Reading's 1.72 decayed goals conceded, and Stockport's 1.94 League One goals per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Reading's 16.3 home shots per match and 40.0% set-piece dependency challenge Stockport's backline, while Stockport's attack faces a defense without a clean sheet in five games."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Stockport's second-half quality overcoming Reading's home scoring floor, while 1:1 reflects an Elo-balanced cup stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 1:2 away win trajectory, with 2 goals covering the tighter 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both possession-dominant sides should contest a level first half before Stockport's superior depth forces a second-half breakthrough or a 90-minute stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:18:32 UTC"
+}
