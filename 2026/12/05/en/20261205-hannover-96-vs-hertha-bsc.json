@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576254,
+    "matchup": "Hannover 96 vs Hertha BSC",
+    "home_team": "Hannover 96",
+    "away_team": "Hertha BSC",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-05 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-hannover-96-vs-hertha-bsc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hannover 96 vs Hertha BSC Prediction & Match Analysis: Can Hertha Overcome Midweek Fatigue?",
+    "meta": {
+      "matchId": "1576254",
+      "league": "2. Bundesliga",
+      "matchup": "Hannover 96 vs Hertha BSC",
+      "matchTime": "2026-12-05 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win stands as the balanced 1X2 direction, led by Hertha BSC's 1:2 away victory with Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Hertha BSC quality and second-half scoring depth (Confidence: Moderate, Value: High)",
+      "Over 2.5 and BTTS: Yes driven by 3.25 expected-goal volume and zero Hannover home clean sheets (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw-Draw hedge if Hertha's 95-hour cup turnaround stalls their late-game sharpness (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576254",
+      "league": "2. Bundesliga",
+      "homeTeam": "Hannover 96",
+      "awayTeam": "Hertha BSC",
+      "match_time": "19:30",
+      "match_highlight": "League-leading Hertha's high press tests striker-depleted Hannover on short rest.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576254,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Hertha BSC's leading 1:2 away win path against striker-depleted hosts and a fatigue-driven 1:1 draw, where a single call alone would ignore Hannover's 83.3% home unbeaten resilience."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.25 combined expected-goal volume (63.0% Over 2.5 probability) and Hertha's 76.9% league Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 63.8% BTTS probability, Hannover's 0.0% home clean-sheet rate, and both attacks clearing 74% scoring expectancy."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Hertha's second-half away superiority and Over 2.5, while 1:1 reflects the highest single Dixon-Coles density under midweek fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.0%) lead the probabilistic total-goal distribution and mirror the 1:2 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Hertha draw 57.1% of away first halves and score 66.7% of away goals after the break, making Draw-Loss primary and Draw-Draw the fatigue hedge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 07:38:46 UTC"
+}
