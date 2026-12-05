@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575555,
+    "matchup": "SC Braga vs Arouca",
+    "home_team": "SC Braga",
+    "away_team": "Arouca",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-05 20:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-sc-braga-vs-arouca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SC Braga vs Arouca Tactical Breakdown & Probabilistic Modeling: Can Braga Breach Arouca's Away Shell?",
+    "meta": {
+      "matchId": "1575555",
+      "league": "Primeira Liga",
+      "matchup": "SC Braga vs Arouca",
+      "matchTime": "2026-12-05 20:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SC Braga are projected to avoid defeat in a low-scoring contest where superior home chance creation meets Arouca's disciplined defensive shell.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by blended 76.8% unbeaten probability and 0.80 xG-to-xGA margin (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals supported by 2.05 blended lambda_total and 66.3% model probability (Confidence: Moderate, Value: Moderate)",
+      "Exact Scoreline 1:1 covering transition exposure from Braga's reshuffled full-back line (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575555",
+      "league": "Primeira Liga",
+      "homeTeam": "SC Braga",
+      "awayTeam": "Arouca",
+      "match_time": "20:30",
+      "match_highlight": "Braga's 1.50 xG attack tests Arouca's 7-clean-sheet defense amid backline absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575555,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Braga's 1:0 territorial breakthrough script and the 1:1 stalemate branch, because Braga's defensive absences and 72.7% big-chance waste rate leave a single home-win call exposed to an Arouca draw."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Blended 2.05 lambda_total (66.3% Under 2.5 probability) aligns with Braga's 0.70 xGA/match prevention and Arouca's 5-of-6 Under 2.5 away profile."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Arouca failed to score in 3 of 6 away league matches (58.5% model scoring chance) against a Braga defense suppressing opponents to 0.70 xGA/match (59.0% BTTS No)."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Top two Dixon-Coles matrix outcomes (14.4% and 13.9%), pairing a patient Braga shutout win with the draw branch if Arouca exploit Braga's missing full-backs once."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Highest nodes in the Poisson total-goals distribution (27.7% for 2 goals, 25.1% for 1 goal) consistent with a 2.05 lambda_total expectation."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw around 60% of half-times with under 30% first-half goal shares, making a level interval followed by a late Braga winner or shared points the main chronological fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:50:15 UTC"
+}
