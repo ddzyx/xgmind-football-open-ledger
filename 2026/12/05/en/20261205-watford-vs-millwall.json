@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563309,
+    "matchup": "Watford vs Millwall",
+    "home_team": "Watford",
+    "away_team": "Millwall",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-watford-vs-millwall/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Watford vs Millwall: Expected Goals (xG), Set-Piece Mismatches & Match Intelligence",
+    "meta": {
+      "matchId": "1563309",
+      "league": "Championship",
+      "matchup": "Watford vs Millwall",
+      "matchTime": "2026-12-05 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win captures Millwall's decisive underlying attacking and set-piece edge while respecting Watford's resilient home profile and Millwall's recent road finishing slump.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Millwall's 1.67 xG and 34.2% set-piece output (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 2.80 lambda_total and 77.8% Millwall away Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw hedge reflecting Watford's 66.7% home unbeaten record and Millwall's recent scoring drought (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563309",
+      "league": "Championship",
+      "homeTeam": "Watford",
+      "awayTeam": "Millwall",
+      "match_time": "12:30",
+      "match_highlight": "Millwall's 1.67 xG attack meets Watford's 1.81 xGA home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563309,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 Millwall win driven by a +0.71 xG/match gap and the 1:1 draw script given Millwall's five-match losing streak and Watford's 66.7% home unbeaten rate, making a single call too exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.80 lambda_total, 53.1% cumulative 3+ goal probability, and Millwall's 77.8% away Over 2.5 rate against Watford's 1.81 xGA defense."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold just a 22.2% season clean-sheet rate, with Watford scoring in 66.7% of home games and Millwall generating 1.67 xG per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 anchors Millwall's attacking and set-piece edge against leaky home prevention, while 1:1 covers the highest single-scoreline density (12.3%) if finishing struggles linger."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (24.4%) and 3 goals (22.2%) represent the two densest Poisson bins around lambda_total 2.80, framing the 1:1 and 1:2 core scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Watford's 55.6% home half-time draw rate and compact early setup point to a level interval before second-half quality decides between a Millwall breakthrough or shared points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:56:11 UTC"
+}
