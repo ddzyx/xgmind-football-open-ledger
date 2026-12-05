@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649675,
+    "matchup": "Colchester vs Mansfield Town",
+    "home_team": "Colchester",
+    "away_team": "Mansfield Town",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-colchester-vs-mansfield-town/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Colchester United vs Mansfield Town Tactical Breakdown & Probabilistic Modeling: Depleted Frontlines Clash",
+    "meta": {
+      "matchId": "1649675",
+      "league": "FA Cup",
+      "matchup": "Colchester vs Mansfield Town",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Regulation-time balance favors Colchester United avoiding defeat (Home Win / Draw), anchored on a 1:1 stalemate and Under 2.5 total goals.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw led by a 1:1 stalemate and secondary 2:1 home edge (Confidence: Moderate, Value: High)",
+      "Totals Angle: Under 2.5 goals supported by depleted attacks and compact cup game-management (Confidence: Moderate, Value: Moderate)",
+      "BTTS & Chronology: BTTS Yes alongside a Draw-Draw first-half-to-full-time script (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649675",
+      "league": "FA Cup",
+      "homeTeam": "Colchester",
+      "awayTeam": "Mansfield Town",
+      "match_time": "15:00",
+      "match_highlight": "Home unbeaten streak tests depleted Stags missing leading scorer Michael Smith.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649675,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the primary 1:1 stalemate and secondary 2:1 home win scripts, as neither injury-hit side justifies an outright single-outcome win call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Missing key attackers Michael Smith and Oscar Thorn alongside Mansfield's consecutive scoreless outings point toward two or fewer total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Colchester's 11.8% league clean-sheet rate and Mansfield's 1.47 goals conceded per game support both sides scoring once in a 1:1 script."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 reflects mutual attacking absences and recent H2H parity, while 2:1 captures late home pressure against a Knoyle-less defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals aligns directly with the 1:1 base case, with 3 goals covering the late-breakthrough 2:1 home scenario."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "A cautious opening half precedes either a balanced 1:1 draw or a second-half home breakthrough once visiting legs fade."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 05:24:24 UTC"
+}
