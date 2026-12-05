@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552840,
+    "matchup": "Monaco vs Angers",
+    "home_team": "Monaco",
+    "away_team": "Angers",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-05 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261205-monaco-vs-angers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Monaco vs Angers: Expected Goals (xG), Defensive Fragility & Match Intelligence",
+    "meta": {
+      "matchId": "1552840",
+      "league": "Ligue 1",
+      "matchup": "Monaco vs Angers",
+      "matchTime": "2026-12-05 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Monaco's wing-back progression and 1.97 home goal expectancy should overpower an Angers defense allowing 2.01 xGA per game in an open contest.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win — Monaco's wide creation through Vanderson and Jordan Teze targets an Angers defense conceding 2.33 goals per game with zero half-time comeback points (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals — A 2.97 combined lambda and 57.0% model probability align with 1.50 totals pricing against Angers' porous recent back line (Confidence: Moderate, Value: High)",
+      "Contingency Angle: BTTS: Yes — Monaco's 16.7% clean-sheet rate and Salisu's injury keep Angers' 37.0% set-piece route alive (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552840",
+      "league": "Ligue 1",
+      "homeTeam": "Monaco",
+      "awayTeam": "Angers",
+      "match_time": "19:45",
+      "match_highlight": "Monaco wide progression tests Angers' 2.01 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552840,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Monaco's 1.97 home lambda and wide progression exploit Angers' 2.33 goals-conceded rate toward a 2:1 or 2:0 home victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.97 combined lambda, 57.0% Over 2.5 model expectation, and Angers' 2.01 xGA/match support three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Monaco's 16.7% clean-sheet rate and Mohammed Salisu's absence offset Angers' uneven open-play output via set-piece threat."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Monaco's two-goal home expectancy alongside their 80% home BTTS frequency, with 2:0 covering Angers' 60% away blank rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the 2.97 combined lambda and Over 2.5 thesis, while two goals capture the 23.1% Poisson peak on a 2:0 shutout."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Monaco lead at half-time in 60% of home games while Angers lose 6 of 6 when trailing at the break; Win-Draw covers Monaco's 40% lead-erosion rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:14:35 UTC"
+}
