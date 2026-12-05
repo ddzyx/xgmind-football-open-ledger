@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649679,
+    "matchup": "Grimsby vs Oldham",
+    "home_team": "Grimsby",
+    "away_team": "Oldham",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-grimsby-vs-oldham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Grimsby Town vs Oldham Athletic Tactical Breakdown: Can Mariners Crack Latics Defense? — Preview",
+    "meta": {
+      "matchId": "1649679",
+      "league": "FA Cup",
+      "matchup": "Grimsby vs Oldham",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Grimsby Town are projected to defeat Oldham Athletic in regulation time at Blundell Park via superior attacking shot volume and midfield progression.",
+    "possibilityAssessment": [
+      "Grimsby Home Win via sustained box pressure against Oldham's 1.50 League Two goals conceded per match (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals driven by Grimsby's 1.92 decayed scoring rate and Oldham's recent away defensive collapses (Confidence: Moderate, Value: Moderate)",
+      "Grimsby 2:0 clean-sheet branch if Oldham's two-match league scoring drought persists on the road (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649679",
+      "league": "FA Cup",
+      "homeTeam": "Grimsby",
+      "awayTeam": "Oldham",
+      "match_time": "15:00",
+      "match_highlight": "Grimsby's high-volume attack targets Oldham's fragile road defense at Blundell Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649679,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Grimsby's 17.22 shots per match and 75.4 weighted form rating give them a clear decisive edge over 23rd-placed Oldham at Blundell Park."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.75 League Two-derived total lambda, Grimsby's 1.92 decayed scoring rate, and Oldham's 2.28 decayed concession rate support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Grimsby's ~27%–28% league clean-sheet rate and single shutout in their last five matches leave room for Oldham to score despite blunt away form."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Grimsby's attacking dominance alongside their regular defensive concessions, while 2:0 covers a clean-sheet shutout if Oldham remain blunt."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 2:1 script and 2.75 goal expectation, while two goals captures a controlled 2:0 home victory."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Oldham's compact early cup shape favors a level interval before Grimsby's bench breaks through, with Win-Win covering an early Mariners strike."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 05:31:30 UTC"
+}
