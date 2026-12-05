@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552249,
+    "matchup": "Sparta Rotterdam vs NEC Nijmegen",
+    "home_team": "Sparta Rotterdam",
+    "away_team": "NEC Nijmegen",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-05 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261205-sparta-rotterdam-vs-nec-nijmegen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sparta Rotterdam vs NEC Nijmegen Tactical Breakdown & Expected Goals (xG): Defensive Crisis at Het Kasteel",
+    "meta": {
+      "matchId": "1552249",
+      "league": "Eredivisie",
+      "matchup": "Sparta Rotterdam vs NEC Nijmegen",
+      "matchTime": "2026-12-05 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sparta Rotterdam is projected to avoid defeat in a high-scoring encounter led by a 2:2 draw and 2:1 home win scenario.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: High, Value: Moderate)",
+      "Goal-Fest 5+ Goals Tail Scenario (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:2",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552249",
+      "league": "Eredivisie",
+      "homeTeam": "Sparta Rotterdam",
+      "awayTeam": "NEC Nijmegen",
+      "match_time": "17:45",
+      "match_highlight": "Depleted NEC center-backs meet high-scoring Sparta in zero-clean-sheet clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552249,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the leading 2:2 stalemate and secondary 2:1 home win because NEC's center-back absences and 0% clean-sheet rate offset Sparta's home defensive leaks, making a single call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.73 total lambda, 72.0% Over 2.5 baseline probability, and 13 of 14 Sparta league matches clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold 0.0% clean-sheet rates across 14 Eredivisie matches while producing 1.92 and 1.76 xG per game with missing starting defenders and goalkeeper."
+      },
+      "score": {
+        "selection": [
+          "2:2",
+          "2:1"
+        ],
+        "comment": "Converges on two zero-clean-sheet defenses trading chances before Sparta's rest and home continuity tilt the secondary script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Reflects the top two exact-goal bands in the Poisson distribution (20.8% and 19.4%) aligned with 3.73 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Grounded in Sparta's 57.1% home half-time draw rate and NEC's 42.9% half-time draw tendency, branching between a 2:2 deadlock and a late 2:1 Sparta breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 07:12:32 UTC"
+}
