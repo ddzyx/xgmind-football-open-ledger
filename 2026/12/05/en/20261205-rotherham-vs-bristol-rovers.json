@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649685,
+    "matchup": "Rotherham vs Bristol Rovers",
+    "home_team": "Rotherham",
+    "away_team": "Bristol Rovers",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-rotherham-vs-bristol-rovers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rotherham vs Bristol Rovers Tactical Breakdown & Preview: Depleted Defense Meets Interim Transition",
+    "meta": {
+      "matchId": "1649685",
+      "league": "FA Cup",
+      "matchup": "Rotherham vs Bristol Rovers",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Home Win / Draw captures Rotherham's home Elo and Mullin-led attacking edge while covering the stalemate risk posed by their depleted backline.",
+    "possibilityAssessment": [
+      "Primary 1X2 thesis backing Home Win / Draw across Rotherham's home scoring power and a compact cup stalemate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by identical 28-goal League Two defensive concessions and a 2.86 combined lambda (Confidence: Moderate, Value: Moderate)",
+      "Secondary 1:1 Draw-Draw scenario reflecting Bristol Rovers' consecutive away clean sheets under interim management (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649685",
+      "league": "FA Cup",
+      "homeTeam": "Rotherham",
+      "awayTeam": "Bristol Rovers",
+      "match_time": "15:00",
+      "match_highlight": "Mullin tests Bristol Rovers' clean-sheet discipline against depleted Rotherham backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649685,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Rotherham home win backed by Elo and Mullin's finishing alongside a 1:1 draw driven by home defensive absences, as neither single result adequately isolates the narrow +0.05 lambda gap."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both League Two defenses concede over 1.55 goals per game for a 2.86 combined lambda, leaning toward 3 total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rotherham's 1.35 scoring rate meets Rovers' 1.56 concession rate while Rafferty and Otoo's absences compromise the hosts' 18.0% league clean-sheet floor."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Rotherham's home conversion edge over a porous Rovers defense, while 1:1 captures a compact road stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with a 2:1 home edge under a 2.86 lambda, with two goals representing the 1:1 containment branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Interim-led Bristol Rovers tend to keep first halves tight before second-half spaces decide between a Rotherham breakthrough or a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:26:39 UTC"
+}
