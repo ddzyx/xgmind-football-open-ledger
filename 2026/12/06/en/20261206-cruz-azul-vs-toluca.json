@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653455,
+    "matchup": "Cruz Azul vs Toluca",
+    "home_team": "Cruz Azul",
+    "away_team": "Toluca",
+    "league": "Liga MX",
+    "kickoff_utc": "2026-12-06 03:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-cruz-azul-vs-toluca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cruz Azul vs Toluca Prediction & Match Analysis: Can Depleted Toluca Survive? — xG & Score Preview",
+    "meta": {
+      "matchId": "1653455",
+      "league": "Liga MX",
+      "matchup": "Cruz Azul vs Toluca",
+      "matchTime": "2026-12-06 03:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cruz Azul are projected to defeat a heavily depleted Toluca side in regulation time at Estadio Banorte, anchored by a second-half breakthrough and a 2:0 home shutout.",
+    "possibilityAssessment": [
+      "Home Win — Cruz Azul field a full-strength attacking core against a Toluca squad missing nine players in Qatar (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS No — Toluca's gutted forward line compresses visitor scoring expectancy toward a 2:0 home win (Confidence: Moderate, Value: High)",
+      "2:1 Home Win Branch — Covers Cruz Azul's low home clean-sheet rate if Federico Viñas or a set piece steals one goal (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653455",
+      "league": "Liga MX",
+      "homeTeam": "Cruz Azul",
+      "awayTeam": "Toluca",
+      "match_time": "03:00",
+      "match_highlight": "Full-strength Cruz Azul host Toluca side missing nine players in Qatar.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653455,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Cruz Azul's intact attacking core and second-half home strength should overcome a Toluca lineup missing nine squad members, including four primary attackers and starting goalkeeper Luis García, in Qatar."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Although season-level xG totals exceed 3.5, Toluca's early departure of Paulinho, Alexis Vega, Helinho, and Nicolás Castro sharply lowers visitor scoring output alongside a defensive 2-1 aggregate protection plan."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Removing Toluca's four primary offensive catalysts drops their scoring floor below threshold against a dominant home side, offsetting Cruz Azul's modest 22.2% home clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 reflects Cruz Azul breaking down Toluca's depleted block and backup keeper while shutting out a weakened attack, whereas 2:1 covers a lone set-piece or transition reply."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two total goals align with a controlled 2:0 home victory, while three goals cover the alternative 2:1 or late 3:0 expansion once Toluca chase the tie."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Draw-Win aligns with Toluca's 50% away half-time draw rate and Cruz Azul's 100% conversion of home half-time draws into wins, while Win-Win covers an early home strike against backup goalkeeper Hugo González."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 15:38:54 UTC"
+}
