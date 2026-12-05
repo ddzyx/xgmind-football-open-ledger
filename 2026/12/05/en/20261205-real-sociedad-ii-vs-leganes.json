@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570055,
+    "matchup": "Real Sociedad II vs Leganes",
+    "home_team": "Real Sociedad II",
+    "away_team": "Leganes",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-05 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-real-sociedad-ii-vs-leganes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Real Sociedad II vs Leganes Prediction & Match Analysis: Senior Call-Ups Test Sanse Defense",
+    "meta": {
+      "matchId": "1570055",
+      "league": "Segunda División",
+      "matchup": "Real Sociedad II vs Leganes",
+      "matchTime": "2026-12-05 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Leganes is projected to win or draw against a depleted Real Sociedad II side in a contest leaning toward Over 2.5 goals and both teams scoring.",
+    "possibilityAssessment": [
+      "Draw / Away Win leaning toward a Leganes victory (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals backed by 2.75 total lambda and porous defenses (Confidence: Moderate, Value: Moderate)",
+      "1:1 draw contingency covering Leganes finishing waste and road scoring dips (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570055",
+      "league": "Segunda División",
+      "homeTeam": "Real Sociedad II",
+      "awayTeam": "Leganes",
+      "match_time": "13:00",
+      "match_highlight": "Senior call-ups weaken hosts against rested Leganes attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570055,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Leganes win driven by superior rested forwards against depleted hosts and a 1:1 draw if away finishing falters, avoiding a single away call due to Leganes's 25.0% away win rate and 66-hour turnaround."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.75 combined goal lambda, 51.9% Over 2.5 model probability, and defensive concessions of 1.88 and 1.56 goals per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses post low clean-sheet rates (12.5% home, 25.0% away) alongside a 56.0% baseline BTTS probability and returning home forwards."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Leganes's attacking edge over a reshuffled host midfield, while 1:1 captures the 12.6% modal Poisson draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 and 2 goals sit atop the assessed goal distribution (22.2% and 24.8%), directly matching the 1:2 and 1:1 scoreline scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss captures Leganes's 0.0% league lead-not-won rate against a host trailing at HT in 50.0% of home games, while Draw-Draw covers their shared 37.5% HT draw tendency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 01:16:51 UTC"
+}
