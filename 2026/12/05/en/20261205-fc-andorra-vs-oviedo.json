@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570047,
+    "matchup": "FC Andorra vs Oviedo",
+    "home_team": "FC Andorra",
+    "away_team": "Oviedo",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-05 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-fc-andorra-vs-oviedo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Andorra vs Oviedo Prediction & Match Analysis: Possession Edge vs Leaky Backline — xG Preview",
+    "meta": {
+      "matchId": "1570047",
+      "league": "Segunda División",
+      "matchup": "FC Andorra vs Oviedo",
+      "matchTime": "2026-12-05 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backing FC Andorra on the Home Win / Draw double-result trajectory (2:1 primary, 1:1 secondary) alongside Over 2.5 Goals and Both Teams To Score (Yes) reflects their 1.59 xG creation edge against injury-hit Oviedo while respecting home defensive leaks.",
+    "possibilityAssessment": [
+      "Home Win / Draw captures FC Andorra's 44.46% blended win expectancy and 25.43% draw cover against an Oviedo side missing four confirmed players (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals aligns with a 3.15 combined goal expectancy and both teams' high-scoring Segunda División trends (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) reflects Andorra's 13.3% clean-sheet rate with Jesús Owono suspended and Oviedo's 1.62 xGA per match without Dani Calvo (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570047",
+      "league": "Segunda División",
+      "homeTeam": "FC Andorra",
+      "awayTeam": "Oviedo",
+      "match_time": "17:30",
+      "match_highlight": "Andorra's 1.59 xG attack meets depleted Oviedo backline and home defensive leaks.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570047,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the leading FC Andorra victory (2:1, 44.46% blended probability) driven by 60.1% possession against four Oviedo absences and the Draw branch (1:1) given Andorra's 2.07 goals conceded per game and midweek extra-time load."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.15 combined goal expectancy, 61.0% Poisson Over 2.5 probability, and Oviedo's 7-of-8 away Over 2.5 record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides project over 70% to score as Andorra's 13.3% clean-sheet rate under Pau López meets Oviedo's 1.62 xGA/match defense missing Dani Calvo."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects the 1.91 vs 1.24 lambda advantage for FC Andorra, while 1:1 (highest single matrix density at 10.7%) covers home finishing waste and defensive vulnerability."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.8%) represent the two highest-density bands in the Poisson total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Win-Win covers all three of Andorra's league victories this season, while Loss-Draw tracks Oviedo's 62.5% away half-time lead rate followed by a second-half home equalizer."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 07:08:34 UTC"
+}
