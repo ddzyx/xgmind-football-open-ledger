@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603094,
+    "matchup": "Al Riyadh vs Al-Hazm",
+    "home_team": "Al Riyadh",
+    "away_team": "Al-Hazm",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-05 14:40:00",
+    "source_url": "https://xgmind.com/matches/20261205-al-riyadh-vs-al-hazm/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Riyadh vs Al-Hazm Tactical Breakdown & Probabilistic Modeling: xGA Fragility & Half-Time Splits",
+    "meta": {
+      "matchId": "1603094",
+      "league": "Pro League",
+      "matchup": "Al Riyadh vs Al-Hazm",
+      "matchTime": "2026-12-05 14:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Riyadh's 60.0% home win rate and second-half scoring surge favor Home Win / Draw alongside Over 2.5 and BTTS: Yes in a tight 2:1 or 1:1 battle.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Al Riyadh's 3W-0D-2L home platform and 100.0% home half-time draw conversion target Al-Hazm's 2.15 xGA/game road defense while covering the 12.8% 1:1 draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals — Combined 3.81 xGA/game, 60.0% home Over 2.5 frequency, and 66.7% away Over 2.5 rate support a three-goal 2:1 primary script (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Loss-Draw — Al-Hazm's 85.7% away first-half goal share paired with their 50.0% half-time lead-not-won rate creates a credible early-lead reversal path (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603094",
+      "league": "Pro League",
+      "homeTeam": "Al Riyadh",
+      "awayTeam": "Al-Hazm",
+      "match_time": "14:40",
+      "match_highlight": "Al Riyadh's second-half home surge confronts Al-Hazm's early press and leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603094,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Al Riyadh's 2:1 second-half home win script and the 1:1 draw script because Al-Hazm's superior 1.14 xG creation prevents a confident single home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.73 combined lambda, 51.4% Poisson Over 2.5 probability, and a porous 3.81 combined xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 56.0% Poisson BTTS probability, ~74% single-side scoring rates, and both clubs' sub-26% league clean-sheet frequencies."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Al Riyadh's late home surge against Al-Hazm's 2.15 xGA defense, while 1:1 captures the top 12.8% Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Venue Over 2.5 splits (60.0% home, 66.7% away) elevate 3 goals ahead of the tight 2-goal Poisson peak (24.9%)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Al Riyadh convert 100.0% of home half-time draws into wins while Al-Hazm have never won from a level half-time state."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 03:32:19 UTC"
+}
