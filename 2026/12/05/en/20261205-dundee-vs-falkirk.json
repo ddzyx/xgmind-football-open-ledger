@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556726,
+    "matchup": "Dundee vs Falkirk",
+    "home_team": "Dundee",
+    "away_team": "Falkirk",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-dundee-vs-falkirk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Dundee vs Falkirk Tactical Breakdown & Expected Goals (xG): Injury Crisis Meets Defensive Fragility",
+    "meta": {
+      "matchId": "1556726",
+      "league": "Premiership",
+      "matchup": "Dundee vs Falkirk",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dundee are projected to avoid defeat against an injury-depleted Falkirk side in an open match featuring goals at both ends.",
+    "possibilityAssessment": [
+      "Dundee Win or Draw via set-piece threat and intact front three facing Falkirk's 1.98 xGA defense (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals (3 Goals primary, 2 Goals secondary) supported by 3.10 lambda_total and defensive injuries on both sides (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes backed by 75% venue BTTS rates and depleted backlines (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556726",
+      "league": "Premiership",
+      "homeTeam": "Dundee",
+      "awayTeam": "Falkirk",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Falkirk visit fragile Dundee as key injuries reshape Dens Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556726,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home breakthrough against Falkirk's weakened 1.98 xGA defense and a 1:1 draw if Scott Bain limits Dundee while Murrell's absence caps Falkirk's ceiling, avoiding single-outcome reliance amid Dundee's own defensive losses."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.10 combined expected-goal baseline, 59.9% model Over 2.5 probability, and both sides conceding roughly 1.9 to 2.0 xGA per match with key defenders out."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides record 75.0% BTTS rates in tonight's home/away roles, Dundee keep only 12.5% clean sheets without Owen Bevan, and Falkirk allow 1.98 xGA per match without three defensive/midfield starters."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Dundee's intact attack exploiting Falkirk's depleted rearguard while conceding once without Bevan; 1:1 captures the high-frequency stalemate branch led by Falkirk's 11.3% baseline density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.2%) lead the quantitative goal distribution and map cleanly to the 2:1 and 1:1 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Win captures a tighter first half without Murrell followed by Dundee's second-half set-piece breakthrough; Loss-Draw accounts for Falkirk's 50.0% away half-time lead rate colliding with their 50.0% away lead-drop rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 04:11:45 UTC"
+}
