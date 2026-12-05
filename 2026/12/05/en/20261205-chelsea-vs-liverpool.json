@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557500,
+    "matchup": "Chelsea vs Liverpool",
+    "home_team": "Chelsea",
+    "away_team": "Liverpool",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-05 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-chelsea-vs-liverpool/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Chelsea vs Liverpool: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1557500",
+      "league": "Premier League",
+      "matchup": "Chelsea vs Liverpool",
+      "matchTime": "2026-12-05 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Liverpool's superior midfield progression and unbeaten away record give them the primary edge against an injury-hit Chelsea side, though short recovery windows and Stamford Bridge draw history warrant retaining the Draw alongside Away Win.",
+    "possibilityAssessment": [
+      "Draw / Away Win prioritizing Liverpool's 1.81 xG/g attack against Chelsea's depleted defense while covering the 1:1 stalemate branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS: Yes backed by 3.09 combined lambda and >75% single-side scoring projections for both clubs (Confidence: High, Value: Moderate)",
+      "1:1 draw contingency accounting for Liverpool's 65.6% big-chance waste rate and five High-fatigue starters (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557500",
+      "league": "Premier League",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Liverpool",
+      "match_time": "12:30",
+      "match_highlight": "Wirtz and Szoboszlai test Chelsea's makeshift Caicedo-Colwill center-back pairing.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557500,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains Liverpool's 1:2 road win script driven by Chelsea's defensive injuries alongside the 1:1 draw script given Liverpool's fatigue and recent head-to-head deadlocks, making a single call unnecessarily narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.09 combined lambda, Chelsea's 71.4% home Over 2.5 rate, and Liverpool's 100% away scoring record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 62.1% model probability as Chelsea's 14.3% home clean-sheet rate meets Liverpool's 33.3% away shutout rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Liverpool's midfield superiority over Chelsea's patched-up backline, while 1:1 covers the statistical mode and recent head-to-head pattern."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.3%) represent the two highest-density counts around the 3.09 total-goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Chelsea's 57.1% home half-time draw tendency before Liverpool's stronger second-half away scoring either breaks the deadlock or settles level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:38:05 UTC"
+}
