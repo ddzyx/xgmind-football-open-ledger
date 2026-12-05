@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647389,
+    "matchup": "Jeonbuk Motors vs Incheon United",
+    "home_team": "Jeonbuk Motors",
+    "away_team": "Incheon United",
+    "league": "K League 1",
+    "kickoff_utc": "2026-12-06 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-jeonbuk-motors-vs-incheon-united/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Jeonbuk Motors vs Incheon United Tactical Breakdown & Match Analysis: Can Rested Visitors Hold 5th?",
+    "meta": {
+      "matchId": "1647389",
+      "league": "K League 1",
+      "matchup": "Jeonbuk Motors vs Incheon United",
+      "matchTime": "2026-12-06 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Jeonbuk Motors are projected to avoid defeat in a competitive Round 38 finale leaning toward Over 2.5 goals and Both Teams To Score.",
+    "possibilityAssessment": [
+      "Jeonbuk Motors avoid defeat via home territorial pressure and set-piece threat while covering the draw script (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes supported by 2.71 combined lambda and aligned market pricing (Confidence: Moderate, Value: High)",
+      "Draw-Win and Draw-Draw HT/FT split built on 70.6% home and 83.3% away first-half stalemate rates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647389",
+      "league": "K League 1",
+      "homeTeam": "Jeonbuk Motors",
+      "awayTeam": "Incheon United",
+      "match_time": "05:00",
+      "match_highlight": "Jeonbuk's home xG volume meets Incheon's disciplined block and rest edge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647389,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 home territorial breakthrough and the 1:1 stalemate script, as Jeonbuk's 91-hour turnaround prevents relying solely on a single home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 2.71 combined lambda, Jeonbuk's 58.8% home Over 2.5 rate, and Incheon's 25.7% season clean-sheet ratio."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams average 1.27 goals per match with >74% model scoring expectancy against 1.38 home xGA and 25.7% away clean-sheet resilience."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Reflects Jeonbuk's second-half home set-piece push alongside the 12.8% modal draw if finishing wastefulness persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Captures the 2:1 decisive home margin as primary and the 1:1 two-goal containment stalemate as secondary."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Rooted in Jeonbuk's 70.6% home and Incheon's 83.3% away half-time draw rates before second-half acceleration settles the result."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 17:21:31 UTC"
+}
