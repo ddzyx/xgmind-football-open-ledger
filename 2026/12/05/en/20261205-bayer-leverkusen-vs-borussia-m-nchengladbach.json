@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575241,
+    "matchup": "Bayer Leverkusen vs Borussia Mönchengladbach",
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Borussia Mönchengladbach",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-05 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-bayer-leverkusen-vs-borussia-m-nchengladbach/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bayer Leverkusen vs Borussia Mönchengladbach Match Analysis: Can Tired Hosts Exploit Gladbach's xGA Flaws?",
+    "meta": {
+      "matchId": "1575241",
+      "league": "Bundesliga",
+      "matchup": "Bayer Leverkusen vs Borussia Mönchengladbach",
+      "matchTime": "2026-12-05 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bayer Leverkusen project to secure a high-scoring Bundesliga home win over Borussia Mönchengladbach on the strength of their superior BayArena xG output and goal-scoring depth.",
+    "possibilityAssessment": [
+      "Primary 1X2 Home Win supported by 70.38% blended model probability and 4.39 combined goal expectancy (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes backed by 81.4% Over probability and 67.0% both-teams-scoring projection (Confidence: High, Value: Moderate)",
+      "Second-half goal acceleration or Draw-Win half-time split covering host 69-hour post-cup leg heaviness (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575241",
+      "league": "Bundesliga",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "Borussia Mönchengladbach",
+      "match_time": "14:30",
+      "match_highlight": "Tired Leverkusen hosts attack depleted Gladbach defense in high-scoring BayArena derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575241,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored by the 3:1 primary scoreline, Leverkusen's 2.28 xG/match home superiority outweighs cup fatigue against winless-on-the-road Gladbach."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 4.39 combined goal expectancy, 90.9% home Over 2.5 rate, and 100% away Over 2.5 frequency for Gladbach."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Gladbach's 1.67 xG/match attack meets a fatigued host defense conceding 1.57 xGA/match without Medina and Andrich."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "2:1"
+        ],
+        "comment": "Both top-ranked Dixon-Coles scorelines reflect home dominance paired with a realistic visiting transition goal."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Four and three total goals occupy the highest Poisson density bands at 19.2% and 17.5% respectively."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Leverkusen's 60% home half-time lead rate leads, while Draw-Win covers early cup-fatigue resistance before second-half superiority tells."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:42:13 UTC"
+}
