@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601634,
+    "matchup": "Cesena vs Carrarese",
+    "home_team": "Cesena",
+    "away_team": "Carrarese",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-05 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-cesena-vs-carrarese/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cesena vs Carrarese Prediction & Match Analysis: Can Shpendi Unlock Carrarese's 1.08 xGA? — Preview",
+    "meta": {
+      "matchId": "1601634",
+      "league": "Serie B",
+      "matchup": "Cesena vs Carrarese",
+      "matchTime": "2026-12-05 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cesena are projected to win or draw at Dino Manuzzi in a tight, low-scoring Serie B encounter leaning toward Under 2.5 Goals.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Cesena lead at 43.37% blended model probability while the 28.40% Draw remains covered against a disciplined visiting 3-5-2 (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals: Supported by a 2.32 lambda_total, 59.1% model probability, and heavy big-chance wastage from both forward lines (Confidence: Moderate, Value: Moderate)",
+      "Scoreline 1:0 vs 1:1 with BTTS No: Balances a narrow home shutout victory against the modal stalemate branch (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601634",
+      "league": "Serie B",
+      "homeTeam": "Cesena",
+      "awayTeam": "Carrarese",
+      "match_time": "14:00",
+      "match_highlight": "Returning Shpendi tests Carrarese's 1.08 xGA defense without Bisoli.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601634,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a leading 1:0 Cesena victory driven by Shpendi's return and a 1:1 draw script given four home stalemates and midfield absences, avoiding single-call exposure."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.32 combined lambda, 59.1% Poisson Under 2.5 lean, and big-chance wastage above 67% for both sides point toward two or fewer goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Model BTTS No holds 52.7% support as Carrarese's 35.7% failed-to-score rate, 75.8% chance waste, and Bonfanti's absence lower their away scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Cesena's home edge with Shpendi back against Bonfanti-less visitors, while 1:1 captures the top raw Poisson draw branch."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.1%) and one goal (21.5%) represent the two highest-probability Poisson totals in a compact midfield battle."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win fits both clubs' ~70% second-half goal shares, while Win-Draw guards against Cesena's 50.0% half-time lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:12:55 UTC"
+}
