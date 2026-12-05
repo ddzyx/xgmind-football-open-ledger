@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575240,
+    "matchup": "RB Leipzig vs FSV Mainz 05",
+    "home_team": "RB Leipzig",
+    "away_team": "FSV Mainz 05",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-05 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-rb-leipzig-vs-fsv-mainz-05/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "RB Leipzig vs FSV Mainz 05 Prediction & Match Analysis: Can Tired Hosts Break Mainz? — xG Preview",
+    "meta": {
+      "matchId": "1575240",
+      "league": "Bundesliga",
+      "matchup": "RB Leipzig vs FSV Mainz 05",
+      "matchTime": "2026-12-05 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "RB Leipzig are projected to claim a Home Win in an open, multi-goal contest where FSV Mainz 05's road scoring threat prevents a comfortable shutout.",
+    "possibilityAssessment": [
+      "Home Win behind RB Leipzig's 5-for-5 home Bundesliga scoring dominance and superior attacking depth against Mainz's 1.92 xGA defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes anchored by a 4.71 combined lambda, 81.8% season Over 2.5 rates for both clubs, and Mainz's 100% away scoring streak (Confidence: High, Value: Moderate)",
+      "Margin containment at 3:1 or 2:1 rather than a 3+ goal rout due to Leipzig's 69-hour turnaround after 120 cup minutes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "5"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575240",
+      "league": "Bundesliga",
+      "homeTeam": "RB Leipzig",
+      "awayTeam": "FSV Mainz 05",
+      "match_time": "14:30",
+      "match_highlight": "Leipzig's perfect home attack meets fatigued legs and Mainz's set-piece threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575240,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "RB Leipzig's 3.43 home lambda, 68.23% blended model win probability, and Mainz's 2.09 goals-conceded rate support a 3:1 or 2:1 Home Win despite midweek cup rotation."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 4.71 lambda_total, 84.9% Poisson Over 2.5 probability, and 81.8% season Over 2.5 hit rates for both teams."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Mainz have scored in all five Bundesliga away matches and derive 33.5% of goals from set pieces, while tired Leipzig legs face a 70.1% BTTS Yes baseline."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "2:1"
+        ],
+        "comment": "3:1 (7.8%) and 2:1 (6.8%) top the Poisson matrix while capturing how Leipzig's 69-hour cup fatigue caps margin upside and concedes a road goal."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "5"
+        ],
+        "comment": "Four (18.5%) and five (17.4%) goals lead the integer Poisson distribution alongside the 4.71 expected-goal total."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Leipzig led at half-time in 80% of home league matches and won all five season half-time leads, with Draw-Win covering a slower rotated opening before second-half acceleration."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:38:49 UTC"
+}
