@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550225,
+    "matchup": "Napoli vs Lecce",
+    "home_team": "Napoli",
+    "away_team": "Lecce",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-05 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261205-napoli-vs-lecce/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Napoli vs Lecce Prediction & Match Analysis: Can Depleted Lecce Resist at Maradona? — xG Preview",
+    "meta": {
+      "matchId": "1550225",
+      "league": "Serie A",
+      "matchup": "Napoli vs Lecce",
+      "matchTime": "2026-12-05 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Napoli are projected to secure a controlled Home Win over Lecce led by a 2:1 scoreline and Over 2.5 total goals, driven by their 2.11 home goal expectancy against a visitors' defense conceding 2.08 goals per league match.",
+    "possibilityAssessment": [
+      "Home Win behind Napoli's 1.79 xG per match and flank superiority against Lecce's suspended right channel (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals with 3.04 combined lambda and Lecce allowing 13 goals in their last five Serie A games (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Reversal Win-Draw contingency if Napoli ease off before Club Brugge and concede from a set piece (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550225",
+      "league": "Serie A",
+      "homeTeam": "Napoli",
+      "awayTeam": "Lecce",
+      "match_time": "19:45",
+      "match_highlight": "Napoli's home xG edge meets Lecce's porous defense without suspended Veiga.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550225,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by the 2:1 and 2:0 home-win matrix, as Napoli's 1.79 xG creation and 100% home scoring consistency outclass a Lecce defense missing Danilo Veiga."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.04 combined lambda and 58.6% Over 2.5 baseline align with Lecce's 2.08 goals conceded per game and 69.2% season Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model BTTS sits at 53.7% as Lecce's 61.5% set-piece scoring dependency tests a Napoli spine missing Alex Meret and Alessandro Buongiorno."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Napoli's 2.11 home lambda paired with Lecce's dead-ball threat, while 2:0 captures the clean-sheet shutout branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Goal mass peaks at 2 (22.6%) and 3 (22.4%) around a 3.04 lambda_total, supporting three-goal and two-goal home-win scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Lecce have trailed at half-time in 69.2% of Serie A matches favoring Win-Win, while Napoli's 61.5% HT draw rate keeps Draw-Win as the key secondary branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:08:17 UTC"
+}
