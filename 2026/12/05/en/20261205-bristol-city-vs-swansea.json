@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563300,
+    "matchup": "Bristol City vs Swansea",
+    "home_team": "Bristol City",
+    "away_team": "Swansea",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-bristol-city-vs-swansea/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Bristol City vs Swansea: Expected Goals, Defensive Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1563300",
+      "league": "Championship",
+      "matchup": "Bristol City vs Swansea",
+      "matchTime": "2026-12-05 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backed by Swansea's 1.54 xG attacking edge against three confirmed Bristol City defensive absences, the primary direction is Draw / Away Win alongside Over 2.5 and Both Teams To Score: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures Swansea's clinical edge (63.5 FW-OTI) against a depleted host defense while respecting Swansea's 1.65 xGA away exposure (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals aligns with a 2.86 combined lambda and 88.9% Over 2.5 frequency across Swansea's nine away league matches (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes reflects Bristol City's 11.1% clean-sheet rate and Swansea's 22.2% away shutout rate (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563300",
+      "league": "Championship",
+      "homeTeam": "Bristol City",
+      "awayTeam": "Swansea",
+      "match_time": "12:30",
+      "match_highlight": "Swansea press meets depleted Bristol City backline at Ashton Gate.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563300,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:2 away win driven by Bristol City's defensive absences and the 1:1 draw script reflecting Swansea's 1.65 xGA road fragility and new coach transition, whereas a single Away Win would ignore Swansea's three straight away defeats."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.86 combined lambda, 54.5% baseline Over 2.5 probability, and 88.9% of Swansea's away matches clearing three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks project above a 74% scoring floor against Bristol City's 11.1% home clean-sheet rate and Swansea's 22.2% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Swansea's second-half away acceleration against depleted hosts, while 1:1 covers the modal statistical draw if Moussa Yeo sits out."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Concentrates around the 2.86 lambda_total where two-goal and three-goal outcomes hold the highest baseline density."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Swansea score 66.7% of away goals after half-time and convert 66.7% of away half-time draws into wins, with Draw-Draw covering a cagey stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:48:48 UTC"
+}
