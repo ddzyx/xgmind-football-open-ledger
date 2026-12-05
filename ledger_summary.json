@@ -1,0 +1,141 @@
+{
+  "updated_at_utc": "2026-12-05 10:20 UTC",
+  "terminal_url": "https://xgmind.com",
+  "telegram_url": "https://t.me/xgmind_ai",
+  "all_time": {
+    "total": 4677,
+    "hits_1x2": 3169,
+    "rate_1x2": 67.8,
+    "hits_ou": 2517,
+    "rate_ou": 53.8,
+    "hits_score": 926,
+    "rate_score": 19.8,
+    "hits_btts": 527,
+    "btts_total": 969,
+    "rate_btts": 54.4
+  },
+  "rolling_30d": {
+    "total": 2034,
+    "hits_1x2": 1414,
+    "rate_1x2": 69.5,
+    "hits_ou": 1086,
+    "rate_ou": 53.4,
+    "hits_score": 427,
+    "rate_score": 21.0,
+    "hits_btts": 527,
+    "btts_total": 969,
+    "rate_btts": 54.4
+  },
+  "recent_settled": [
+    {
+      "match_date": "2026-12-05",
+      "home_name": "V-varen Nagasaki",
+      "away_name": "Shimizu S-pulse",
+      "league_name": "J1 League",
+      "full_score": "2-2",
+      "hit_1x2": true,
+      "hit_ou": false,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261205-v-varen-nagasaki-vs-shimizu-s-pulse/"
+    },
+    {
+      "match_date": "2026-12-05",
+      "home_name": "Cerezo Osaka",
+      "away_name": "Mito Hollyhock",
+      "league_name": "J1 League",
+      "full_score": "1-1",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261205-cerezo-osaka-vs-mito-hollyhock/"
+    },
+    {
+      "match_date": "2026-12-05",
+      "home_name": "Jeju United FC",
+      "away_name": "Bucheon FC 1995",
+      "league_name": "K League 1",
+      "full_score": "3-0",
+      "hit_1x2": true,
+      "hit_ou": false,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261205-jeju-united-fc-vs-bucheon-fc-1995/"
+    },
+    {
+      "match_date": "2026-12-05",
+      "home_name": "Gimcheon Sangmu FC",
+      "away_name": "Pohang Steelers",
+      "league_name": "K League 1",
+      "full_score": "4-1",
+      "hit_1x2": false,
+      "hit_ou": false,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261205-gimcheon-sangmu-fc-vs-pohang-steelers/"
+    },
+    {
+      "match_date": "2026-12-05",
+      "home_name": "FC Anyang",
+      "away_name": "Gwangju FC",
+      "league_name": "K League 1",
+      "full_score": "1-0",
+      "hit_1x2": true,
+      "hit_ou": false,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261205-fc-anyang-vs-gwangju-fc/"
+    },
+    {
+      "match_date": "2026-12-05",
+      "home_name": "Tokyo Verdy",
+      "away_name": "Kyoto Sanga",
+      "league_name": "J1 League",
+      "full_score": "1-0",
+      "hit_1x2": false,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261205-tokyo-verdy-vs-kyoto-sanga/"
+    },
+    {
+      "match_date": "2026-12-05",
+      "home_name": "Urawa",
+      "away_name": "Nagoya Grampus",
+      "league_name": "J1 League",
+      "full_score": "0-0",
+      "hit_1x2": true,
+      "hit_ou": false,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261205-urawa-vs-nagoya-grampus/"
+    },
+    {
+      "match_date": "2026-12-05",
+      "home_name": "JEF United Chiba",
+      "away_name": "Kashima",
+      "league_name": "J1 League",
+      "full_score": "3-2",
+      "hit_1x2": false,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261205-jef-united-chiba-vs-kashima/"
+    },
+    {
+      "match_date": "2026-12-04",
+      "home_name": "Sporting CP",
+      "away_name": "Maritimo",
+      "league_name": "Primeira Liga",
+      "full_score": "3-2",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261204-sporting-cp-vs-maritimo/"
+    },
+    {
+      "match_date": "2026-12-04",
+      "home_name": "Sheffield Utd",
+      "away_name": "West Ham",
+      "league_name": "Championship",
+      "full_score": "1-1",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261204-sheffield-utd-vs-west-ham/"
+    }
+  ]
+}
