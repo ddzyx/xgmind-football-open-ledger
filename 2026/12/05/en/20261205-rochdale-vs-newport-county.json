@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649684,
+    "matchup": "Rochdale vs Newport County",
+    "home_team": "Rochdale",
+    "away_team": "Newport County",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-rochdale-vs-newport-county/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rochdale vs Newport County Tactical Breakdown & Match Analysis: Depleted Defence Meets Counter Threat",
+    "meta": {
+      "matchId": "1649684",
+      "league": "FA Cup",
+      "matchup": "Rochdale vs Newport County",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win anchored by Over 2.5 Goals and Both Teams To Score (Yes) reflects Rochdale's interim attacking lift colliding with severe defensive absences against Newport County's five-match multi-goal streak.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on a 2:2 primary stalemate and 1:2 away transition win (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes driven by Newport's 2.12 decayed goals for and 1.74 conceded against Rochdale's depleted back line (Confidence: High, Value: High)",
+      "Second-half fatigue hedge favoring Newport County late breakthroughs if Rochdale's thin defensive bench tires after 65 minutes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:2",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649684",
+      "league": "FA Cup",
+      "homeTeam": "Rochdale",
+      "awayTeam": "Newport County",
+      "match_time": "15:00",
+      "match_highlight": "Rochdale's depleted defence faces Newport County's relentless counter-attacking streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649684,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both a 2:2 score draw and a 1:2 Newport County win because Rochdale's home momentum offsets Newport's away fragility while nine home absentees make a single home win unsustainable."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by Newport's 2.12 decayed goals scored and 1.74 conceded alongside Rochdale's 1.78 League Two goals conceded per game and missing defensive core."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aligned with Newport's 59% League Two BTTS rate and five straight multi-goal games facing a patched-up Rochdale back line that has scored twice in three straight league ties."
+      },
+      "score": {
+        "selection": [
+          "2:2",
+          "1:2"
+        ],
+        "comment": "Primary 2:2 captures open two-way vulnerabilities at Spotland, while 1:2 covers Newport County capitalizing on second-half defensive fatigue."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Four and three total goals directly map the 2:2 and 1:2 high-event scripts implied by both sides' recent defensive concession rates."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Expects an even opening half before either a two-way second-half exchange ends level or Newport exploit Rochdale's thin bench late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:22:46 UTC"
+}
