@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552548,
+    "matchup": "Saint Etienne vs Nancy",
+    "home_team": "Saint Etienne",
+    "away_team": "Nancy",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-05 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261205-saint-etienne-vs-nancy/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Saint Etienne vs Nancy Prediction & Match Analysis: Can Home Fortress Overcome Boakye Absence? — xG Preview",
+    "meta": {
+      "matchId": "1552548",
+      "league": "Ligue 2",
+      "matchup": "Saint Etienne vs Nancy",
+      "matchTime": "2026-12-05 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Saint Etienne's 6W-0D-0L home record and 1.96 xG/match process point toward avoiding defeat against second-placed Nancy in a tight, Under 2.5 Ligue 2 summit clash.",
+    "possibilityAssessment": [
+      "Saint Etienne to win or draw (Home Win / Draw) covering both a narrow home breakthrough and a high-press stalemate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals driven by a 2.36 combined lambda and Nancy's 0.69 goals-conceded-per-game defense (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: No anchored by Saint Etienne's 66.7% home clean-sheet rate and Nancy's 66.7% big-chance waste rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552548",
+      "league": "Ligue 2",
+      "homeTeam": "Saint Etienne",
+      "awayTeam": "Nancy",
+      "match_time": "19:45",
+      "match_highlight": "Boakye's absence tests unbeaten home leaders against Ligue 2's stingiest defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552548,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Saint Etienne's 6W-0D-0L home dominance supports a narrow 1:0 victory, while Augustine Boakye's confirmed absence and Nancy's 0.69 GA/match defense require covering the 1:1 draw script."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.36 combined lambda, 58.0% model Under 2.5 probability, and Nancy's 9-of-13 Under 2.5 league record point to a controlled total beneath 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Saint Etienne have kept clean sheets in 4 of 6 home league games (66.7%) while Nancy waste 66.7% of big chances and failed to score in 33.3% of away trips."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "A 1:0 home win aligns with Boakye's absence against Nancy's 0.91 xGA/match wall, while 1:1 covers Nancy's 72.2% second-half scoring surge."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (26.9%) and one goal (21.0%) are the top two frequencies in the Poisson distribution, matching the tight 1:0 and 1:1 branches."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Nancy's 61.5% half-time draw rate and 27.8% first-half goal share favor a level opening period before Saint Etienne's 100% home Draw-Win conversion or a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:32:13 UTC"
+}
