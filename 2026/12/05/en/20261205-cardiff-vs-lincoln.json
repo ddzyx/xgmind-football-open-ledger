@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563302,
+    "matchup": "Cardiff vs Lincoln",
+    "home_team": "Cardiff",
+    "away_team": "Lincoln",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-cardiff-vs-lincoln/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cardiff vs Lincoln Prediction & Match Analysis: Can Depleted Bluebirds Hold Off Imps? — xG Preview",
+    "meta": {
+      "matchId": "1563302",
+      "league": "Championship",
+      "matchup": "Cardiff vs Lincoln",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Home Win / Draw leads the full-time projection as Cardiff's home attacking output meets a weakened defensive core, pointing toward 2:1 with 1:1 as the primary alternative.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 goals and BTTS Yes anchored by 3.53 combined lambda and Cardiff's 5.6% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 stalemate if Cardiff's 70.6% big-chance waste rate persists against Lincoln's compact block (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563302",
+      "league": "Championship",
+      "homeTeam": "Cardiff",
+      "awayTeam": "Lincoln",
+      "match_time": "15:00",
+      "match_highlight": "Moylan's home attack tests Lincoln against Cardiff's depleted backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563302,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Cardiff's 2:1 home-win script built on 1.91 xG alongside the 1:1 draw branch created by three confirmed centre-back absences, as a single home call would understate clean-sheet fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.53 combined lambda, 68.5% Dixon-Coles Over 2.5 probability, and Cardiff's 72.2% Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cardiff's 88.9% home scoring rate and 5.6% overall clean-sheet rate align with Lincoln's set-piece route to score."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Captures the top two Dixon-Coles densities (9.5% and 8.9%), pairing Cardiff's home attacking edge with Lincoln's set-piece threat."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Centers on the 21.5% three-goal peak while covering a two-goal stalemate branch given Lincoln's recent scoring drought."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Pairs Cardiff's 61.9% home first-half goal share and 44.4% half-time lead rate with Lincoln's 55.6% away half-time draw tendency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 04:22:39 UTC"
+}
