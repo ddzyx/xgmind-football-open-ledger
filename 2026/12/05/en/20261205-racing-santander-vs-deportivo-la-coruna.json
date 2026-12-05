@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570479,
+    "matchup": "Racing Santander vs Deportivo La Coruna",
+    "home_team": "Racing Santander",
+    "away_team": "Deportivo La Coruna",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-05 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-racing-santander-vs-deportivo-la-coruna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Racing Santander vs Deportivo La Coruna Prediction & Match Analysis: Can Racing Hold Firm? — xG Preview",
+    "meta": {
+      "matchId": "1570479",
+      "league": "La Liga",
+      "matchup": "Racing Santander vs Deportivo La Coruna",
+      "matchTime": "2026-12-05 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Racing Santander to avoid defeat via Home Win / Draw alongside Over 2.5 goals and Both Teams To Score: Yes in an open El Sardinero encounter.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Racing's 4W-2D-1L home record, 24h rest edge, and Deportivo's 42.9% league draw rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by 3.24 combined lambda, Racing's 7/7 home Over 2.5 record, and 0/14 clean sheets (Confidence: High, Value: Moderate)",
+      "1:1 Draw contingency covering Racing's confirmed wing absences of Andres Martin and Pablo Garcia against a compact 4-4-2 (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570479",
+      "league": "La Liga",
+      "homeTeam": "Racing Santander",
+      "awayTeam": "Deportivo La Coruna",
+      "match_time": "13:00",
+      "match_highlight": "Racing's home firepower tests leaky defense against Deportivo's road draw resilience.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570479,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Racing Santander's narrow 2:1 home winning edge while retaining the 1:1 draw branch given Racing's 0/14 clean sheets, confirmed wing injuries, and Deportivo's 42.9% league draw rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.24 combined lambda, 62.8% model Over 2.5 probability, and Racing Santander's 7-for-7 Over 2.5 record at El Sardinero."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Racing hold zero clean sheets in 14 league rounds (2.34 xGA/match) and Deportivo have kept just one shutout (7.1%), placing both sides' scoring expectations near 80%."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Racing's consistent 1-goal home winning margin and recent H2H history, while 1:1 captures the highest-density Poisson draw script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.1%) represent the top two probability buckets in the Poisson total-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Deportivo have drawn at half-time in 6 of 7 away league games (85.7%), pointing to a level interval before either Racing's 24h rest advantage breaks through or points are shared."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 01:08:33 UTC"
+}
