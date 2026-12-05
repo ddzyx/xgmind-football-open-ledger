@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556728,
+    "matchup": "Motherwell vs Kilmarnock",
+    "home_team": "Motherwell",
+    "away_team": "Kilmarnock",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-motherwell-vs-kilmarnock/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Motherwell vs Kilmarnock Prediction & Match Analysis: Can Depleted Hosts Exploit Kilmarnock's 2.04 xGA?",
+    "meta": {
+      "matchId": "1556728",
+      "league": "Premiership",
+      "matchup": "Motherwell vs Kilmarnock",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Motherwell hold the structural and defensive edge at Fir Park against bottom-placed Kilmarnock, though forward absences justify covering Home Win / Draw in an open, high-scoring contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Motherwell's 49.16% win projection and Kilmarnock's 2.04 xGA vulnerability, with Draw retained due to Said and Hendry absences (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals & BTTS Yes backed by 3.33 expected-goal volume and leaky defenses on both sides (Confidence: Moderate, Value: High)",
+      "1:1 stalemate contingency if interim coach Kris Doolan tightens Kilmarnock's block and Motherwell's depleted attack wastes big chances (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556728",
+      "league": "Premiership",
+      "homeTeam": "Motherwell",
+      "awayTeam": "Kilmarnock",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Motherwell attack tests Kilmarnock's 2.04 xGA under interim boss Doolan.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556728,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Motherwell's home control and Kilmarnock's 2.04 xGA turmoil favor a 2:1 home win, while covering the 1:1 draw script protects against Said and Hendry's confirmed absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.33 combined goal expectancy (64.7% Over 2.5 probability) aligns with Kilmarnock conceding 2.04 xGA and both attacks generating ~1.50 xG per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model BTTS sits at 65.7% as Motherwell (84.1% to score) face a 12.5% clean-sheet defense while Kilmarnock (77.5% to score) target Motherwell's 1.65 xGA."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Motherwell's superior control against a leaky defense without running up a margin; 1:1 is the 10.3% modal Poisson draw if finishing falters."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three (22.0%) and two (20.3%) total goals lead the Poisson distribution, matching the 2:1 primary and 1:1 secondary scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Motherwell convert 100% of half-time leads while Kilmarnock lose 100% when trailing at the break (Win-Win), whereas a cagey opening without Said and Hendry points to Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 04:15:30 UTC"
+}
