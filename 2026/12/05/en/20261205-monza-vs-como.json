@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550224,
+    "matchup": "Monza vs Como",
+    "home_team": "Monza",
+    "away_team": "Como",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-05 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-monza-vs-como/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Monza vs Como Prediction & Match Analysis: Can Como Overcome Away Leaks? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1550224",
+      "league": "Serie A",
+      "matchup": "Monza vs Como",
+      "matchTime": "2026-12-05 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads the matchup as Como's midfield superiority meets Monza's 2.23 goals-conceded vulnerability, while Como's 0.0% away clean-sheet record keeps a 1:1 draw firmly in play alongside a 1:2 away victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Como's 57.6 MF-OTI control with 1:2 primary and 1:1 secondary scorelines (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals driven by a 2.91 combined lambda and Monza's 84.6% Over 2.5 season rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes backed by Monza's 1.59 xG/game and Como's zero clean sheets in seven away Serie A matches (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550224",
+      "league": "Serie A",
+      "homeTeam": "Monza",
+      "awayTeam": "Como",
+      "match_time": "14:00",
+      "match_highlight": "Nico Paz tests Monza's leaky defense against Como's away clean-sheet drought.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550224,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Como's superior 1:2 winning script built on a 57.6 to 37.1 midfield edge while retaining the 1:1 draw because Como hold a 0.0% away clean-sheet rate on a 66-hour turnaround."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.91 combined lambda, 55.6% model Over 2.5 probability, and Monza conceding 2.23 goals per game across 13 league rounds."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Monza generate 1.59 xG per match against Como's seven-game away shutout drought, while Monza keep clean sheets in just 15.4% of league fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Como's attacking edge overcoming a Monza transition goal, while 1:1 represents the top Poisson density cell (12.0%) if road fatigue blunts Como."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 script and 2.91 lambda expectancy, with 2 goals covering the 23.6% modal Poisson bucket via 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Monza's 50.0% home half-time draw rate and Como's 66-hour turnaround point to a tight first half before Como either pull clear (Draw-Loss) or settle level (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:08:47 UTC"
+}
