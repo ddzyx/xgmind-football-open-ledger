@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563303,
+    "matchup": "Charlton vs Birmingham",
+    "home_team": "Charlton",
+    "away_team": "Birmingham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-charlton-vs-birmingham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Charlton Athletic vs Birmingham City: Expected Goals, Keeper Absence & Match Intelligence",
+    "meta": {
+      "matchId": "1563303",
+      "league": "Championship",
+      "matchup": "Charlton vs Birmingham",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Birmingham's superior attacking firepower tilts the balance toward Draw / Away Win, though goalkeeper James Beadle's suspension keeps Charlton's 1:1 home draw route firmly in play.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Birmingham's 1.78 xG per match leads the away-win route while 1:1 remains live (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: 2.72 combined lambda reinforced by Beadle and Coventry/Chalobah absences (Confidence: Moderate, Value: High)",
+      "1:1 Correct Score: Charlton's 77.8% home unbeaten rate supports a level stalemate hedge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563303",
+      "league": "Championship",
+      "homeTeam": "Charlton",
+      "awayTeam": "Birmingham",
+      "match_time": "15:00",
+      "match_highlight": "Beadle's suspension meets Charlton's midfield losses in tight Valley clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563303,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Birmingham's 1.78 xG edge supports the leading 1:2 away win, while Beadle's ban and Charlton's home resilience require covering the 1:1 draw rather than an exposed single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.72 combined lambda paired with Beadle's suspension and Charlton's missing central midfielders pushes scoring expectancy past 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Birmingham's 1.78 xG attack faces a depleted midfield shield, while Ryan Allsop replacing Beadle weakens Birmingham's 1.35 xGA clean-sheet floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Birmingham's attacking superiority and Beadle's absence, while 1:1 reflects Charlton's strong unbeaten record at The Valley."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 1:2 primary projection, with two goals covering the dense 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Charlton's 66.7% home half-time draw rate points to a level interval before Birmingham's attack either breaks through late or settles for 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 04:26:13 UTC"
+}
