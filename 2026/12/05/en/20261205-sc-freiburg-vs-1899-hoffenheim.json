@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575242,
+    "matchup": "SC Freiburg vs 1899 Hoffenheim",
+    "home_team": "SC Freiburg",
+    "away_team": "1899 Hoffenheim",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-05 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-sc-freiburg-vs-1899-hoffenheim/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling SC Freiburg vs 1899 Hoffenheim: Expected Goals, Defensive Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1575242",
+      "league": "Bundesliga",
+      "matchup": "SC Freiburg vs 1899 Hoffenheim",
+      "matchTime": "2026-12-05 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SC Freiburg are projected to defeat a severely depleted 1899 Hoffenheim side at Europa-Park-Stadion in an open Bundesliga contest featuring goals at both ends.",
+    "possibilityAssessment": [
+      "Home Win — SC Freiburg's 57.01% blended model projection and 4W-1D-1L home record align with full attacking availability against an opponent missing seven players (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes — A 3.23 combined goal expectancy aligns with Freiburg's 83.3% home Over 2.5 rate and Hoffenheim's 1.96 xG creation (Confidence: Moderate, Value: Moderate)",
+      "2:0 Home Win Hedge — If Hoffenheim's 75.7% big-chance wastefulness persists, Freiburg's 1.18 xGA structure can secure a two-goal shutout (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575242",
+      "league": "Bundesliga",
+      "homeTeam": "SC Freiburg",
+      "awayTeam": "1899 Hoffenheim",
+      "match_time": "14:30",
+      "match_highlight": "Freiburg's clinical attack targets Hoffenheim's backline missing seven players.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575242,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored by the 2:1 primary scoreline, SC Freiburg's unbroken 11-match scoring floor and home dominance overpower a Hoffenheim defense missing five defenders and two midfielders."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.23 combined lambda and 62.6% Over 2.5 model probability align with Freiburg's 83.3% home Over 2.5 rate and Hoffenheim's 2.00 goals conceded per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Freiburg's 88.7% scoring expectancy meets Hoffenheim's 0.0% away clean-sheet rate, while Hoffenheim's 1.96 xG output threatens a tired home side on 69 hours of rest."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 is the top matrix density (9.9%) blending home control with Hoffenheim's attacking volume, while 2:0 (9.4%) covers the hosts shutting out wasteful finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.2%) and two goals (21.1%) represent the two highest probability buckets in the 3.23-lambda Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Win-Win reflects Freiburg's 50.0% home half-time lead rate against an eroded defense, while Draw-Win covers a tighter opening 45 minutes followed by second-half separation."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:45:54 UTC"
+}
