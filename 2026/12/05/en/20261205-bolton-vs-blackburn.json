@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563299,
+    "matchup": "Bolton vs Blackburn",
+    "home_team": "Bolton",
+    "away_team": "Blackburn",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-bolton-vs-blackburn/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bolton vs Blackburn Prediction & Match Analysis: Can Rovers' Backup Keeper Hold? — xG Preview",
+    "meta": {
+      "matchId": "1563299",
+      "league": "Championship",
+      "matchup": "Bolton vs Blackburn",
+      "matchTime": "2026-12-05 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bolton are projected to avoid defeat in an open Championship derby where both sides are expected to score.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Bolton's home chance volume and Elo-blended model edge (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by 3.19 combined lambda and high xGA on both sides (Confidence: Moderate, Value: High)",
+      "1:1 Draw stalemate covering Blackburn's strong away draw persistence (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563299",
+      "league": "Championship",
+      "homeTeam": "Bolton",
+      "awayTeam": "Blackburn",
+      "match_time": "12:30",
+      "match_highlight": "Bolton's home attacking volume tests Blackburn's injury-hit backline and backup goalkeeper.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563299,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 Bolton victory driven by home xG superiority and the 1:1 stalemate reflecting Blackburn's away draw resilience, as Bolton's leaky defense makes a single home win too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.19 combined goal lambda, 61.8% Over 2.5 model probability, and both defenses allowing over 1.65 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 63.4% BTTS model projection, Bolton's 77.8% home BTTS rate, and Blackburn's 75.8% team-to-score expectancy against a host with one home clean sheet."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Bolton's single-goal home winning profile against a backup goalkeeper, while 1:1 captures Blackburn's frequent away draws."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the top two Dixon-Coles exact-total probabilities at 22.3% for 3 goals and 21.5% for 2 goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs stand level at half-time in 55.6% of their respective home and away matches before diverging toward a late Bolton breakthrough or a shared-points finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:45:11 UTC"
+}
