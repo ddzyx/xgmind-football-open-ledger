@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603090,
+    "matchup": "Al-Fayha vs Al-Fateh",
+    "home_team": "Al-Fayha",
+    "away_team": "Al-Fateh",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-05 12:15:00",
+    "source_url": "https://xgmind.com/matches/20261205-al-fayha-vs-al-fateh/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Fayha vs Al-Fateh Prediction & Match Analysis: Can Batna Exploit Zero Home Clean Sheets? — xG Preview",
+    "meta": {
+      "matchId": "1603090",
+      "league": "Pro League",
+      "matchup": "Al-Fayha vs Al-Fateh",
+      "matchTime": "2026-12-05 12:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Fateh are projected to avoid defeat behind superior underlying xG generation and midfield creation against Al-Fayha's winless home clean-sheet record, with an open three-goal script leading a 1:1 stalemate alternative.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals (Confidence: Moderate, Value: High)",
+      "BTTS: Yes with 1:1 finishing-waste stalemate contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603090",
+      "league": "Pro League",
+      "homeTeam": "Al-Fayha",
+      "awayTeam": "Al-Fateh",
+      "match_time": "12:15",
+      "match_highlight": "Mourad Batna tests Al-Fayha's zero-clean-sheet home defense in relegation battle.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603090,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Aligned with the 1:2 primary and 1:1 secondary scores, pairing an Al-Fateh victory driven by superior 1.21 xG and Mourad Batna's playmaking with a draw given Al-Fayha's 66.7% home unbeaten rate rather than relying on an isolated road win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.96 combined goal expectancy, both teams conceding above 2.00 xGA per game, and five of Al-Fayha's six home league fixtures clearing three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 60.2% baseline projection, Al-Fayha's 0.0% home clean-sheet rate across six matches, and Al-Fateh allowing 2.01 xGA with just one road shutout."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Al-Fateh's attacking xG edge against a porous home defense alongside an Al-Fayha set-piece reply, while 1:1 covers both sides' 81.0% big-chance waste trend."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 1:2 Over 2.5 primary script and Al-Fayha's high-scoring home profile, while two goals reflects the 23.3% modal Poisson density of a 1:1 draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw heavily before half-time (Al-Fateh 66.7% away HT draws, 0.0% away HT leads), framing a second-half fork between an Al-Fateh breakthrough and a shared stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:41:26 UTC"
+}
