@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557502,
+    "matchup": "Leeds vs Ipswich",
+    "home_team": "Leeds",
+    "away_team": "Ipswich",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-leeds-vs-ipswich/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Leeds United vs Ipswich Town: Expected Goals (xG), Palacios Absence & Match Intelligence",
+    "meta": {
+      "matchId": "1557502",
+      "league": "Premier League",
+      "matchup": "Leeds vs Ipswich",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Leeds United are projected to extend their unbeaten Elland Road run with a regulation-time victory against a defensively vulnerable Ipswich Town side missing Exequiel Palacios.",
+    "possibilityAssessment": [
+      "Primary Thesis: Leeds Home Win supported by superior xGA prevention, dead-ball output, and Ipswich's away fragility (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 goals and 2:1 projection anchored on a 3.16 combined lambda against zero Ipswich clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 2:0 home shutout branch if Ipswich's depleted midfield cannot beat James Trafford (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557502",
+      "league": "Premier League",
+      "homeTeam": "Leeds",
+      "awayTeam": "Ipswich",
+      "match_time": "15:00",
+      "match_highlight": "Leeds set-piece pressure tests winless-streak Ipswich without Palacios.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557502,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by both the 2:1 primary and 2:0 secondary scripts as Leeds pair unbeaten home resilience with Ipswich's 2.03 xGA/match fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.16 combined lambda, 61.2% model Over 2.5 probability, and Ipswich conceding 2.00 goals per league match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aligns with the 2:1 primary scoreline as Ipswich's zero clean sheets meet a fatigued host with 54.2% modeled BTTS Yes."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 unifies the Over 2.5 and BTTS Yes baseline, while 2:0 captures the shutout branch if Palacios' absence stalls Ipswich's attack."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two modeled total-goal bins at 22.3% (3 goals) and 21.6% (2 goals) within a 3.16 lambda environment."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Win-Win targets Ipswich's 57.1% away half-time trailing rate, while Draw-Win covers a slower opening due to Leeds' 67-hour turnaround."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 03:21:33 UTC"
+}
