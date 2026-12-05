@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552843,
+    "matchup": "Strasbourg vs Lorient",
+    "home_team": "Strasbourg",
+    "away_team": "Lorient",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-05 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261205-strasbourg-vs-lorient/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Strasbourg vs Lorient Prediction & Match Analysis: Can Depleted Hosts Hold Lorient? — xG Preview",
+    "meta": {
+      "matchId": "1552843",
+      "league": "Ligue 1",
+      "matchup": "Strasbourg vs Lorient",
+      "matchTime": "2026-12-05 19:45 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Model projections and verified defensive absences favor Lorient avoiding defeat via a Draw / Away Win outcome led by a 1:1 stalemate.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by +4.59% away model edge and Lorient's 66.7% away unbeaten rate (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS: Yes aligned with Lorient's 83.3% away Under 2.5 profile and Strasbourg's 0.0% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Away Win 1:2 contingency if Lorient's transitions exploit Strasbourg's reshuffled backline in the second half (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552843",
+      "league": "Ligue 1",
+      "homeTeam": "Strasbourg",
+      "awayTeam": "Lorient",
+      "match_time": "19:45",
+      "match_highlight": "Depleted Strasbourg backline tests Lorient's disciplined away defense.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1552843,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:1 stalemate and the 1:2 away transition win, as a single call would neglect either Lorient's 66.7% away clean-sheet resilience or Strasbourg's home creative floor."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both the 2.64 expected-goal total (50.8% Under 2.5) and Lorient's 83.3% away Under 2.5 rate suppress high-scoring variance."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Strasbourg's 0.0% clean-sheet rate and missing defenders raise Lorient's scoring floor, while Nanasi and Yassine sustain host goal threat (54.1% BTTS Yes)."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "Converges on the modal 1:1 stalemate (13.0%) with a 1:2 secondary branch if Strasbourg's improvised defense concedes twice late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Reflects the top two total-goal probabilities in the Poisson matrix (25.5% for 2 goals, 21.9% for 3 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Both sides show low first-half scoring shares at tonight's venues, projecting a level interval before either sharing points or Lorient striking late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:21:18 UTC"
+}
