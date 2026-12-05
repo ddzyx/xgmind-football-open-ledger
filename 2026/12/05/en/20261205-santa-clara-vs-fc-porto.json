@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575561,
+    "matchup": "Santa Clara vs FC Porto",
+    "home_team": "Santa Clara",
+    "away_team": "FC Porto",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-05 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-santa-clara-vs-fc-porto/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Santa Clara vs FC Porto Tactical Breakdown & Probabilistic Modeling: Low-Block Resistance vs 2.26 xG",
+    "meta": {
+      "matchId": "1575561",
+      "league": "Primeira Liga",
+      "matchup": "Santa Clara vs FC Porto",
+      "matchTime": "2026-12-05 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Porto holds a decisive midfield progression and defensive prevention advantage to secure an ordinary Away Win in a controlled low-scoring encounter.",
+    "possibilityAssessment": [
+      "Ordinary Away Win anchored by FC Porto's 2.26 xG output and Gabri Veiga's central playmaking (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by dual sub-1.0 xGA defenses and recent H2H tightness (Confidence: Moderate, Value: Moderate)",
+      "Goalless first-half stalemate hedge reflecting Santa Clara's unbeaten half-time record (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575561",
+      "league": "Primeira Liga",
+      "homeTeam": "Santa Clara",
+      "awayTeam": "FC Porto",
+      "match_time": "18:00",
+      "match_highlight": "Gabri Veiga's creativity tests Santa Clara's compact home low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575561,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "FC Porto's intact creative core, 12-0-0 league record, and 100% conversion of level away half-times point to a 0:1 or 0:2 victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.42 combined lambda, dual sub-1.0 xGA defensive baselines, and four consecutive Under 2.5 league H2Hs support a controlled total."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "FC Porto's 0.82 xGA and 58.3% clean-sheet rate should contain a Santa Clara attack missing 57.1% of its big chances."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:2"
+        ],
+        "comment": "Both 0:1 and 0:2 represent the highest-density Away Win outcomes within the Under 2.5 and BTTS No matrix."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals lead the Poisson distribution at 26.6%, with one goal at 20.3% matching the recent 1:0 league H2H script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "FC Porto split all six away league wins evenly between level and leading half-times, making a second-half breakthrough or early lead the twin winning paths."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 07:16:59 UTC"
+}
