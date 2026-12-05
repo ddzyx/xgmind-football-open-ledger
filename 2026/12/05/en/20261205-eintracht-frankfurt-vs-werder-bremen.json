@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575243,
+    "matchup": "Eintracht Frankfurt vs Werder Bremen",
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Werder Bremen",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-05 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-eintracht-frankfurt-vs-werder-bremen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Eintracht Frankfurt vs Werder Bremen: Expected Goals (xG), Injury Gaps & Preview",
+    "meta": {
+      "matchId": "1575243",
+      "league": "Bundesliga",
+      "matchup": "Eintracht Frankfurt vs Werder Bremen",
+      "matchTime": "2026-12-05 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Eintracht Frankfurt's home attacking profile justifies leading with the hosts on a Home Win / Draw trajectory alongside Over 2.5 goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Home Win / Draw — Frankfurt's intact home attack leads the 2:1 projection while Draw covers the 2:2 second-half parity branch (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Over 2.5 Goals & Both Teams To Score (Yes) — 3.58 combined lambda and sub-20% clean-sheet rates support an open exchange (Confidence: High, Value: Moderate)",
+      "Contingency Angle (Hedge / Upset): Bremen Second-Half Fightback (Win-Draw) — 190-hour rest and 83.3% second-half goal share threaten tired home legs late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575243",
+      "league": "Bundesliga",
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "Werder Bremen",
+      "match_time": "17:30",
+      "match_highlight": "Eintracht attack faces depleted Bremen after intense midweek cup win.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575243,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Frankfurt's 2:1 home edge over Bremen's depleted squad and the 2:2 draw branch driven by home fatigue and lead-protection fragility, where a single call would ignore Frankfurt's 66.7% home half-time lead drop rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.58 combined lambda (2.01 home, 1.57 away), 69.4% model Over 2.5 probability, and 72.7% Over 2.5 league frequency for both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 69.0% model BTTS rate, Frankfurt's 2.03 xGA/match defense, and Bremen's 0.0% away clean-sheet record."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Frankfurt's superior home finishing against Bremen's absences, while 2:2 captures Bremen's second-half comeback profile."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.3%) and four (19.1%) goals represent the two highest-density bands in the baseline Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Frankfurt score 62.5% of home goals before half-time while Bremen trail early on the road, making an early home lead holding (Win-Win) or pegged back late (Win-Draw) the sharpest half-time forks."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:13:58 UTC"
+}
