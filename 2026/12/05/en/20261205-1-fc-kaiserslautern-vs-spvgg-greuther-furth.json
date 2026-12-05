@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576255,
+    "matchup": "1. FC Kaiserslautern vs SpVgg Greuther Fürth",
+    "home_team": "1. FC Kaiserslautern",
+    "away_team": "SpVgg Greuther Fürth",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-05 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-1-fc-kaiserslautern-vs-spvgg-greuther-furth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "1. FC Kaiserslautern vs SpVgg Greuther Fürth Tactical Breakdown & Modeling: Sahin Loss & xG Flaws",
+    "meta": {
+      "matchId": "1576255",
+      "league": "2. Bundesliga",
+      "matchup": "1. FC Kaiserslautern vs SpVgg Greuther Fürth",
+      "matchTime": "2026-12-05 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "1. FC Kaiserslautern Win / Draw is the balanced full-time projection, leaning toward a 2:1 home victory with both teams scoring and Over 2.5 goals.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by 52.2% model home-win probability, 83.3% home unbeaten rate, and Furth's 0.0% away clean-sheet record alongside Draw coverage (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes supported by 2.74 combined lambda, 3.22 combined xGA per game, and Furth's 71.4% away Over 2.5 and BTTS rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw Stalemate reflecting Kaiserslautern's 71.4% big-chance waste ratio and Semih Sahin's creative absence if the hosts fail to break clear late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576255",
+      "league": "2. Bundesliga",
+      "homeTeam": "1. FC Kaiserslautern",
+      "awayTeam": "SpVgg Greuther Fürth",
+      "match_time": "12:00",
+      "match_highlight": "Fatigued Kaiserslautern test missing Sahin against Furth's winless road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576255,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home victory driven by Furth's 0% away clean-sheet record alongside a 1:1 draw script triggered by Sahin's absence and 67-hour cup fatigue, avoiding a brittle single-result call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.74 combined lambda (51.6% Over 2.5 baseline), 3.22 combined xGA per match, and Furth's 71.4% away Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kaiserslautern face a defense with zero away clean sheets in 7 trips while conceding 1.68 xGA per match to a Furth side scoring in 5 of 7 road games."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects the hosts' home attacking volume overriding Furth's fragile road defense despite conceding on transition, while 1:1 covers finishing waste without Sahin."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 2:1 Over 2.5 script and Furth's open away profile, while 2 goals captures the high-density 1:1 baseline branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw over half their first halves with heavily second-half goal shares, projecting a level interval before a decisive second-half home winner or shared stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:08:42 UTC"
+}
