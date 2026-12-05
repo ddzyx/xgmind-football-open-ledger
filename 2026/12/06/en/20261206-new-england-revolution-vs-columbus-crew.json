@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653974,
+    "matchup": "New England Revolution vs Columbus Crew",
+    "home_team": "New England Revolution",
+    "away_team": "Columbus Crew",
+    "league": "Major League Soccer",
+    "kickoff_utc": "2026-12-06 00:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-new-england-revolution-vs-columbus-crew/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "New England Revolution vs Columbus Crew Prediction & Match Analysis: Can Rested Crew Crack Boston Fortress?",
+    "meta": {
+      "matchId": "1653974",
+      "league": "Major League Soccer",
+      "matchup": "New England Revolution vs Columbus Crew",
+      "matchTime": "2026-12-06 00:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rested Columbus Crew hold the tactical and physical tools to avoid regulation defeat at Boston Stadium in a tight clash favoring 1:2 or 1:1.",
+    "possibilityAssessment": [
+      "Draw / Away Win behind Columbus Crew's 119-hour recovery edge and road scoring consistency (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by 2.82 combined lambda and 81.2% away Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "Half-Time Draw / Full-Time Columbus Crew (Draw-Loss) driven by second-half fatigue divergence (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653974",
+      "league": "Major League Soccer",
+      "homeTeam": "New England Revolution",
+      "awayTeam": "Columbus Crew",
+      "match_time": "00:30",
+      "match_highlight": "Rested Crew's road attack tests fatigued Revolution's Boston fortress.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653974,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Columbus Crew victory built on superior rest, Elo, and defensive prevention alongside a 1:1 stalemate reflecting New England's 82.4% home unbeaten rate, where a single call understates the tight knockout margin."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.82 goal expectancy, 53.5% model Over 2.5 probability, and Columbus's 81.2% away Over 2.5 rate point to at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "New England score in 82.4% of home games while Columbus scored in 15 of 16 away matches against a 20.0% home overall clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Columbus's second-half energy and Elo edge over tired hosts, while 1:1 retains the highest unadjusted statistical density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the Over 2.5 primary script (1:2) while 2 goals preserves the tight 1:1 knockout draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Tight first-half knockout caution gives way to either a second-half Columbus breakthrough (66.7% away draw-to-win rate) or a 90-minute stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 12:39:16 UTC"
+}
