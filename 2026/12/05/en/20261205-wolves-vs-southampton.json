@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563310,
+    "matchup": "Wolves vs Southampton",
+    "home_team": "Wolves",
+    "away_team": "Southampton",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-wolves-vs-southampton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Wolves vs Southampton Prediction & Match Analysis: Can Saints Crack Molineux Without Downes? — xG Preview",
+    "meta": {
+      "matchId": "1563310",
+      "league": "Championship",
+      "matchup": "Wolves vs Southampton",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wolves hold the strongest platform to claim three points at Molineux or share a scoring draw against a Flynn Downes-less Southampton side in an open contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on Wolves' 6W-2D-1L home record and Southampton's 11.1% away clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals supported by 2.90 combined lambda and central defensive absences for both clubs (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes backed by Southampton's 77.8% away BTTS frequency and Wolves' 100% home scoring run (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563310",
+      "league": "Championship",
+      "homeTeam": "Wolves",
+      "awayTeam": "Southampton",
+      "match_time": "15:00",
+      "match_highlight": "Downes' ban tests Southampton's leaky away defense against Wolves at Molineux.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563310,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Wolves' 0.88 xGA home control targets Downes-less Saints for 2:1, while Saints' 1.84 xG attack keeps 1:1 live amid Wolves' striker and centre-back absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.90 lambda, Wolves' 66.7% home Over 2.5 rate, and absences to Downes and Djiga favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wolves have scored in every home fixture while Southampton boast 1.84 xG/match and a 77.8% away BTTS rate with just one away clean sheet."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Wolves' home dominance against a weakened Southampton midfield; 1:1 covers Daniel Peretz holding Wolves to one goal."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total goal density concentrates sharply on 3 (22.4%) and 2 (23.7%) goals around the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Wolves hold 100% of half-time leads (Win-Win), while a cagey first half mirrors Wolves' 55.6% overall HT draw rate toward 1:1 (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 05:15:54 UTC"
+}
