@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649677,
+    "matchup": "Dover vs Leicester",
+    "home_team": "Dover",
+    "away_team": "Leicester",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 17:15:00",
+    "source_url": "https://xgmind.com/matches/20261205-dover-vs-leicester/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Dover Athletic vs Leicester City Tactical Breakdown & Probabilistic Modeling: Cup Rotation vs Home Tempo",
+    "meta": {
+      "matchId": "1649677",
+      "league": "FA Cup",
+      "matchup": "Dover vs Leicester",
+      "matchTime": "2026-12-05 17:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Favor Leicester City to avoid defeat in regulation time via Draw / Away Win, anchored by a 1:2 away victory with a 1:1 stalemate retained as the secondary cup-rotation script.",
+    "possibilityAssessment": [
+      "Leicester City's League One squad pedigree and second-half bench depth sustain a 1:2 away win, while confirmed heavy rotation justifies retaining the 1:1 draw (Confidence: Moderate, Value: Moderate)",
+      "Dover's recent scoring surge and Leicester's backup defensive setup support Over 2.5 goals and Both Teams To Score: Yes (Confidence: Moderate, Value: High)",
+      "Fast-starting home tempo against a reshuffled away backline creates first-half resistance or early-lead volatility before late fitness decides the tie (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649677",
+      "league": "FA Cup",
+      "homeTeam": "Dover",
+      "awayTeam": "Leicester",
+      "match_time": "17:15",
+      "match_highlight": "Dover's cup momentum tests rotated Leicester on short rest.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649677,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "A 1:2 Leicester win leads through League One depth, while confirmed rotation and Dover's 7.1-day rest justify formally covering the 1:1 draw rather than isolating a single outcome."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Dover's 3.12 goals per league match and Leicester's 2.82 League One average combine with rotated defensive vulnerability to favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Dover have scored in all four FA Cup ties and face a rotated away defense with a backup goalkeeper, while Leicester's EFL attackers should breach a hosts' rearguard prone to late concessions."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Both scorelines project Dover breaching a reshuffled Leicester backline, diverging on whether Leicester's second-half quality breaks through for 1:2 or settles at 1:1."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals reflects the primary 1:2 away-win script, while two goals covers the tighter 1:1 draw branch if home containment slows the second half."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "From Dover's perspective, a competitive level first half gives way either to Leicester's second-half acceleration (Draw-Loss) or a shared 1:1 stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:58:29 UTC"
+}
