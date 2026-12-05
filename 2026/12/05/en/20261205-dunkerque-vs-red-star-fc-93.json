@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552544,
+    "matchup": "Dunkerque vs RED Star FC 93",
+    "home_team": "Dunkerque",
+    "away_team": "RED Star FC 93",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-05 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-dunkerque-vs-red-star-fc-93/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Dunkerque vs RED Star FC 93: Expected Goals, High-Press Edge & Match Intelligence",
+    "meta": {
+      "matchId": "1552544",
+      "league": "Ligue 2",
+      "matchup": "Dunkerque vs RED Star FC 93",
+      "matchTime": "2026-12-05 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Model synthesis favors RED Star FC 93 to avoid defeat (Draw / Away Win, Away Win leading) alongside Over 2.5 Goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Draw / Away Win driven by RED Star's 39.56% composite win probability and 1.67 xG creation against 1.62 home xGA (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes backed by 2.91 total lambda, 55.6% Over 2.5 density, and 58.8% both-teams-to-score probability (Confidence: Moderate, Value: Moderate)",
+      "Correct Score 1:1 / Loss-Draw hedge covering RED Star's 64.0% big-chance waste and Dunkerque's 66.7% home half-time deficit recovery rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552544",
+      "league": "Ligue 2",
+      "homeTeam": "Dunkerque",
+      "awayTeam": "RED Star FC 93",
+      "match_time": "13:00",
+      "match_highlight": "RED Star's high press meets Dunkerque's late home surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552544,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers RED Star FC 93's superior 1.67 xG and 1.18 xGA edge (1:2) alongside the 1:1 draw branch caused by their 64.0% big-chance waste and 14.3% away clean-sheet rate, as a single Away Win leaves excessive finishing-variance exposure."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.91 goal lambda and 55.6% Poisson 3+ goal mass align with Dunkerque's 1.62 xGA/match and RED Star's 57.1% away Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 58.8% Poisson BTTS probability, Dunkerque's 7.7% season clean-sheet rate, and RED Star conceding in 6 of 7 away league fixtures (71.4% away BTTS)."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures RED Star's +0.49 xG differential overcoming a leaky home defense, while 1:1 reflects the modal 12.0% stalemate if away finishing variance persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals anchors the 55.6% Over 2.5 and 1:2 primary thesis, while 2 goals covers the 23.6% modal Poisson bucket via the 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Loss reflects RED Star's 57.1% away half-time draw rate converting late, while Loss-Draw covers an early away lead pegged back by Dunkerque's 66.7% home deficit recovery."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 01:12:33 UTC"
+}
