@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601638,
+    "matchup": "Mantova vs Ascoli",
+    "home_team": "Mantova",
+    "away_team": "Ascoli",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-05 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-mantova-vs-ascoli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Mantova vs Ascoli Prediction & Match Analysis: Can Home Press Exploit Ascoli's Defensive Absences?",
+    "meta": {
+      "matchId": "1601638",
+      "league": "Serie B",
+      "matchup": "Mantova vs Ascoli",
+      "matchTime": "2026-12-05 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Mantova are projected to win or draw against an Ascoli side hit by defensive suspensions, with a 2:1 home victory leading a goal-friendly contest.",
+    "possibilityAssessment": [
+      "Mantova Win or Draw led by Home Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by lambda_total 2.96 and Ascoli's depleted backline (Confidence: Moderate, Value: High)",
+      "1:1 Draw contingency via Samuele Vitale's form and Mantova's big-chance waste (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601638",
+      "league": "Serie B",
+      "homeTeam": "Mantova",
+      "awayTeam": "Ascoli",
+      "match_time": "14:00",
+      "match_highlight": "Mantova's league-leading press targets Ascoli's suspension-hit backline at Stadio Martelli.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601638,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Ascoli's confirmed defensive suspensions favor a 2:1 Mantova win, while Mantova's 70.3% big-chance waste keeps a 1:1 draw formally supported over a single home call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda_total of 2.96, Mantova's 1.58 xGA per game, and Ascoli's improvised backline align with the 56.8% Over 2.5 Poisson baseline."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks exceed 1.55 xG per game with >76% model scoring probabilities, and Ascoli's defensive absences lower clean-sheet resilience on both ends."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Mantova's pressing edge over Ascoli's patched-up defense, while 1:1 captures Mantova's finishing variance against Samuele Vitale."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 script lifted by Ascoli's absences, while 2 goals aligns with the 23.3% baseline peak and 1:1 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Mantova draw 71.4% of home first halves and Ascoli draw 57.1% overall at HT, making the second-half fork between home breakthrough and stalemate decisive."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:17:38 UTC"
+}
