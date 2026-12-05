@@ -1,59 +1,39 @@
-# XG Mind — Open Football Forecast Ledger & Audit
+# XG Mind AI — Open Football Forecast & Verification Ledger
 
-[![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
-[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,252-blue)](https://xgmind.com/performance/)
-[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
-[![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
+![Settled Matches](https://img.shields.io/badge/Settled%20Matches-4677-059669?style=flat-square) ![All-Time 1X2](https://img.shields.io/badge/All--Time%201X2-67.8%25-059669?style=flat-square) ![30-Day 1X2](https://img.shields.io/badge/30D%201X2-69.5%25-0284C7?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026-12-05%2010%3A20%20UTC-slate?style=flat-square)
 
-> **Compiled from pre-match timestamped briefings and post-match official results by [XG Mind](https://xgmind.com/).**
+Non-retrospective, pre-match timestamped football match intelligence archive powered by Poisson expected goals (xG) modeling and multivariable player ratings.
+Every fixture is published before kickoff and settled automatically against official full-time results—losses are never deleted or edited.
 
-This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
+## Live Verified Performance Summary
 
-- **Last Updated (UTC)**: 2026-12-04 22:30 UTC
-- **Total Settled Matches**: **4,252**
-- **Cumulative 1X2 Hit Rate**: **68.2%**
-- **Cumulative Over/Under 2.5 Hit Rate**: **53.7%**
-- **Cumulative Exact Score Hit Rate**: **20.1%**
+| Window | Settled Matches | 1X2 Direction | Over/Under 2.5 | BTTS (Tracked) | Exact Score |
+|---|---:|---:|---:|---:|---:|
+| **All-Time Public Ledger** | 4,677 | **67.8%** (3,169/4,677) | 53.8% | 54.4% (969) | 19.8% |
+| **Rolling 30 Days** | 2,034 | **69.5%** (1,414/2,034) | 53.4% | 54.4% (969) | 21.0% |
 
-## Monthly Verification Breakdown
+## Recent Settled Fixtures (Audit Sample)
 
-| Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
-| :--- | ---: | ---: | ---: | ---: |
-| 2026-12 | 116 | 73.3% | 56.9% | 25.9% |
-| 2026-11 | 2,058 | 69.6% | 53.5% | 20.6% |
-| 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
-| 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
+| Date (UTC) | Fixture | Competition | FT Score | 1X2 | O/U 2.5 | Exact Score | Report |
+|---|---|---|---|---|---|---|---|
+| 2026-12-05 | V-varen Nagasaki vs Shimizu S-pulse | J1 League | `2-2` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261205-v-varen-nagasaki-vs-shimizu-s-pulse/) |
+| 2026-12-05 | Cerezo Osaka vs Mito Hollyhock | J1 League | `1-1` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261205-cerezo-osaka-vs-mito-hollyhock/) |
+| 2026-12-05 | Jeju United FC vs Bucheon FC 1995 | K League 1 | `3-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261205-jeju-united-fc-vs-bucheon-fc-1995/) |
+| 2026-12-05 | Gimcheon Sangmu FC vs Pohang Steelers | K League 1 | `4-1` | MISS | MISS | MISS | [Audit](https://xgmind.com/matches/20261205-gimcheon-sangmu-fc-vs-pohang-steelers/) |
+| 2026-12-05 | FC Anyang vs Gwangju FC | K League 1 | `1-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261205-fc-anyang-vs-gwangju-fc/) |
+| 2026-12-05 | Tokyo Verdy vs Kyoto Sanga | J1 League | `1-0` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261205-tokyo-verdy-vs-kyoto-sanga/) |
+| 2026-12-05 | Urawa vs Nagoya Grampus | J1 League | `0-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261205-urawa-vs-nagoya-grampus/) |
+| 2026-12-05 | JEF United Chiba vs Kashima | J1 League | `3-2` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261205-jef-united-chiba-vs-kashima/) |
+| 2026-12-04 | Sporting CP vs Maritimo | Primeira Liga | `3-2` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261204-sporting-cp-vs-maritimo/) |
+| 2026-12-04 | Sheffield Utd vs West Ham | Championship | `1-1` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261204-sheffield-utd-vs-west-ham/) |
 
-## Latest 15 Settled Fixtures
+## Terminal & Open Research Links
 
-| Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
-| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| 2026-12-04 | Championship | Sheffield Utd vs West Ham | `1-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261204-sheffield-utd-vs-west-ham/) |
-| 2026-12-04 | La Liga | Alaves vs Espanyol | `2-2` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261204-alaves-vs-espanyol/) |
-| 2026-12-04 | FA Cup | Wycombe vs Milton Keynes Dons | `0-2` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261204-wycombe-vs-milton-keynes-dons/) |
-| 2026-12-04 | Ligue 1 | Toulouse vs Paris Saint Germain | `0-2` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261204-toulouse-vs-paris-saint-germain/) |
-| 2026-12-04 | Serie A | Bologna vs AS Roma | `1-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261204-bologna-vs-as-roma/) |
-| 2026-12-04 | FA Cup | Wimborne Town vs Bradford | `0-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261204-wimborne-town-vs-bradford/) |
-| 2026-12-04 | Serie B | Pisa vs Sampdoria | `2-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261204-pisa-vs-sampdoria/) |
-| 2026-12-04 | Bundesliga | Bayern München vs SC Paderborn 07 | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261204-bayern-m-nchen-vs-sc-paderborn-07/) |
-| 2026-12-04 | Ligue 2 | Montpellier vs Nantes | `1-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261204-montpellier-vs-nantes/) |
-| 2026-12-04 | Ligue 2 | Grenoble vs Guingamp | `1-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261204-grenoble-vs-guingamp/) |
-| 2026-12-04 | Ligue 2 | Dijon vs Sochaux | `0-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261204-dijon-vs-sochaux/) |
-| 2026-12-04 | Ligue 2 | Clermont Foot vs Metz | `0-3` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261204-clermont-foot-vs-metz/) |
-| 2026-12-04 | Ligue 2 | Boulogne vs PAU | `4-3` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261204-boulogne-vs-pau/) |
-| 2026-12-04 | Ligue 2 | Annecy vs Laval | `3-3` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261204-annecy-vs-laval/) |
-| 2026-12-04 | Eredivisie | Telstar vs Groningen | `1-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261204-telstar-vs-groningen/) |
+- **Full Public Track Record**: [https://xgmind.com/performance/](https://xgmind.com/performance/)
+- **Live Pre-Match Screener**: [https://xgmind.com/screener/](https://xgmind.com/screener/)
+- **Empirical Methodology & Audits**: [https://xgmind.com/blog/](https://xgmind.com/blog/)
+- **Open Datasets (Zenodo / Figshare / CSV)**: [https://xgmind.com/data/](https://xgmind.com/data/)
+- **Daily Top 3 Briefings (Telegram)**: [https://t.me/xgmind_ai](https://t.me/xgmind_ai)
 
-## Repository Files
-
-- [`ledger/settled_predictions.csv`](ledger/settled_predictions.csv) — Full settled verification ledger in UTF-8 CSV format.
-- [`ledger/summary.json`](ledger/summary.json) — Machine-readable summary metrics.
-- `YYYY/MM/DD/en/*.json` & `*.md` — Individual pre-match briefings and post-match settlements synced in real time.
-
-## Official Resources
-
-- **Live Terminal**: https://xgmind.com/
-- **Interactive Public Performance Ledger**: https://xgmind.com/performance/
-- **Quantitative Methodology & Poisson Modeling**: https://xgmind.com/methodology/
-- **Empirical Research Blog**: https://xgmind.com/blog/
-- **Public Read-Only MCP Endpoint**: `https://xgmind.com/mcp`
+---
+*Disclaimer: All reports and datasets are statistical research outputs for analytical purposes only, never financial or betting advice.*
