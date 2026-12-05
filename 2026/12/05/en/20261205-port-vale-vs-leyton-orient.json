@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649682,
+    "matchup": "Port Vale vs Leyton Orient",
+    "home_team": "Port Vale",
+    "away_team": "Leyton Orient",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-port-vale-vs-leyton-orient/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Port Vale vs Leyton Orient Prediction & Match Analysis: Can Vale Contain Orient Without Hall?",
+    "meta": {
+      "matchId": "1649682",
+      "league": "FA Cup",
+      "matchup": "Port Vale vs Leyton Orient",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Leyton Orient are projected to avoid defeat across 90 minutes (Draw / Away Win), leaning toward a 1:2 away win in an open FA Cup tie where both teams score.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by League One divisional edge and open scoring dynamics (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by both sides' 5-match goal surges and recent defensive concessions (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) anchored by Vale's 89% home scoring rate and Orient's 5-game conceding run (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649682",
+      "league": "FA Cup",
+      "homeTeam": "Port Vale",
+      "awayTeam": "Leyton Orient",
+      "match_time": "15:00",
+      "match_highlight": "Hall's suspension tests Port Vale's surging attack against League One Orient.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649682,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Orient win against Vale's depleted spine alongside a 1:1 draw given Vale's home scoring resilience, where a single call would ignore near-even Elo parity."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both clubs cleared 2.5 goals in nine of their combined last ten outings, with strong decayed goal outputs offsetting missing cross-tier xG."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Port Vale's 89% League Two home scoring rate meets an Orient side without a clean sheet in five games, while Connor Hall's ban boosts Orient's scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Orient's League One and set-piece edge over a thinned Vale defence; 1:1 reflects Vale Park territorial balance and recent tight head-to-heads."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 1:2 away-win projection, while two goals covers the tighter 1:1 regulation stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Three of the last four meetings were 0:0 at half-time, making a level interval before Orient's League One depth tells—or a 1:1 deadlock—most plausible."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 05:35:11 UTC"
+}
