@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557498,
+    "matchup": "Bournemouth vs Hull City",
+    "home_team": "Bournemouth",
+    "away_team": "Hull City",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-bournemouth-vs-hull-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Bournemouth vs Hull City: Expected Goals, Lineup Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1557498",
+      "league": "Premier League",
+      "matchup": "Bournemouth vs Hull City",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bournemouth project to secure a controlled home victory with a clean sheet against a heavily depleted Hull City side.",
+    "possibilityAssessment": [
+      "Home Win — Superior pressing intensity, 1.90 xG output, and returning creative starters overcome Hull's stripped spine (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No — Six of seven Bournemouth home matches stayed Under 2.5 and Hull lose top scorer McBurnie (Confidence: Moderate, Value: High)",
+      "1:0 Narrow Home Win / Draw-Win — Tzolakis's 79.4% save rate and Bournemouth's 68.1% chance waste delay the breakthrough (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557498",
+      "league": "Premier League",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Hull City",
+      "match_time": "15:00",
+      "match_highlight": "Bournemouth's high press targets Hull City without suspended top scorer McBurnie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557498,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Bournemouth's 1.90 xG home creation and restored attack control a Hull side missing McBurnie and central midfielders."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Bournemouth's 85.7% home Under 2.5 rate meets a Hull attack stripped of McBurnie and Gelhardt against Tzolakis's shot-stopping."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Bournemouth's 57.1% home clean-sheet rate collides with a Hull forward line missing McBurnie, Gelhardt, and Stroud."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "All three Bournemouth home wins came by 2+ goals, with 1:0 reflecting Tzolakis's resistance and home finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals anchors the controlled 2:0 baseline, with three goals capturing a 3:0 ceiling against Hull's patched-up defense."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Bournemouth's 66.7% first-half home goal share favors leading early, while Tzolakis's saves create a late-breakthrough Draw-Win branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 03:14:39 UTC"
+}
