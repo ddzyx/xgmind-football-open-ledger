@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593713,
+    "matchup": "Sydney vs Melbourne Victory",
+    "home_team": "Sydney",
+    "away_team": "Melbourne Victory",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-06 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-sydney-vs-melbourne-victory/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sydney vs Melbourne Victory Tactical Breakdown & Probabilistic Modeling: Flank Crisis Hits Victory",
+    "meta": {
+      "matchId": "1593713",
+      "league": "A-League",
+      "matchup": "Sydney vs Melbourne Victory",
+      "matchTime": "2026-12-06 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sydney hold a clear tactical and freshness edge for a Home Win at Allianz Stadium against a Melbourne Victory squad missing all three recognised full-backs and forward Charles Nduka.",
+    "possibilityAssessment": [
+      "Home Win — Sydney's 1.49 xG attack and 14.9-day rest target Victory's makeshift flanks and 92-hour turnaround (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals — Combined 2.59 lambda and Victory's 0.78 xG creation align with a controlled 2:0 or 1:0 script (Confidence: Moderate, Value: Moderate)",
+      "Second-Half Breakthrough — Late fatigue between 60' and 90' favours Sydney's second-half home scoring bias (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593713",
+      "league": "A-League",
+      "homeTeam": "Sydney",
+      "awayTeam": "Melbourne Victory",
+      "match_time": "06:00",
+      "match_highlight": "Fresh Sydney targets Victory's depleted full-back flanks at Allianz Stadium.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593713,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Sydney's 1.71 home lambda and flank threats exploit Victory's missing full-backs and post-Seoul fatigue toward a projected 2:0 victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.59 lambda, Victory's 0.78 xG creation without Nduka, and Sydney's 60.0% big-chance waste rate support Under 2.5 at 52.1% model probability."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sydney's 0.80 goals conceded per match and Victory's 0.78 xG output minus Nduka point narrowly toward a 51.5% home clean-sheet edge."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 reflects Sydney's wide dominance over improvised full-backs with a shutout, while 2:1 covers Victory's transition threat against Sydney's 1.63 xGA."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.7%) and 3 goals (21.7%) represent the two highest probability buckets around the 2.59 total lambda baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Victory's early pressing can hold a level half-time before 92-hour travel fatigue enables a second-half Sydney breakthrough, with Win-Win covering an early home goal."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 18:13:04 UTC"
+}
