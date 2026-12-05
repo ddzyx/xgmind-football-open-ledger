@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601639,
+    "matchup": "Modena vs Arezzo",
+    "home_team": "Modena",
+    "away_team": "Arezzo",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-05 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-modena-vs-arezzo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Modena vs Arezzo Prediction & Match Analysis: Can Arezzo Resist Home xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1601639",
+      "league": "Serie B",
+      "matchup": "Modena vs Arezzo",
+      "matchTime": "2026-12-05 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Modena's home territorial control and defensive shutout trend project a clean-sheet victory over Arezzo anchored on a 2:0 scoreline.",
+    "possibilityAssessment": [
+      "Home Win — Modena's home chance creation and clean-sheet compression support a controlled victory (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS: No — Two-goal shutout density aligns with Arezzo's 42.9% failed-to-score rate and Modena's 0.36 recent decayed goals conceded (Confidence: Moderate, Value: Moderate)",
+      "Draw-Win HT/FT — Patient first-half stalemate against Arezzo's 57.1% away half-time draw rate followed by second-half home breakthrough (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601639",
+      "league": "Serie B",
+      "homeTeam": "Modena",
+      "awayTeam": "Arezzo",
+      "match_time": "14:00",
+      "match_highlight": "Modena's 56.9% possession control tests Arezzo's fragile away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601639,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Modena's 1.56 xG/match, 71.4% home win rate, and intact attacking spine directly exploit Arezzo's 1.67 xGA defense toward a 2:0 or 1:0 victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Modena's 0.36 decayed goals conceded, Arezzo's 0.79 goals/match without Chierico, and a high-whistle referee favor a 2-goal ceiling over the 51.9% raw Over baseline."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Arezzo has failed to score in 42.9% of league games and its last two away trips, supporting Modena's 52.2% projected home clean-sheet probability (57.6% BTTS No)."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 (14.1%) and 1:0 (13.0%) lead the scoreline matrix, capturing Modena's home shutout profile against an attack missing Chierico and struggling with a 72.2% big-chance waste rate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 Goals (24.6%) leads the probability distribution for a controlled home shutout, while 3 Goals (22.2%) covers an early set-piece opener expanding into 3:0."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Arezzo's 57.1% away half-time draw rate and Modena's 35.7% first-half home goal share favor Draw-Win, while Win-Win covers an early lead Modena never surrenders (0.0% lead not won)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:21:10 UTC"
+}
