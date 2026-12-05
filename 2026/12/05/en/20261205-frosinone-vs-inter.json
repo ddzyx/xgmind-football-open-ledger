@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550220,
+    "matchup": "Frosinone vs Inter",
+    "home_team": "Frosinone",
+    "away_team": "Inter",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-05 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-frosinone-vs-inter/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Frosinone vs Inter: Expected Goals, Defensive Absences & Serie A Match Intelligence",
+    "meta": {
+      "matchId": "1550220",
+      "league": "Serie A",
+      "matchup": "Frosinone vs Inter",
+      "matchTime": "2026-12-05 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Inter project to leave PSC Arena unbeaten in an open, high-scoring contest driven by elite attacking firepower against Frosinone's porous home prevention.",
+    "possibilityAssessment": [
+      "Draw / Away Win retains Inter's 57.3% model win lead while covering the 2:2 road stalemate risk (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligns 4.21 combined expected goals with heavy market consensus on an open tactical tempo (Confidence: High, Value: Moderate)",
+      "BTTS Yes reflects Inter's 100% league scoring streak meeting Frosinone's high-volume home shot creation (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550220",
+      "league": "Serie A",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Inter",
+      "match_time": "17:00",
+      "match_highlight": "Frosinone's home press tests Inter's reshuffled backline without Bastoni and Calhanoglu.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550220,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "This pair covers Inter's primary 1:2 attacking superiority script alongside the 2:2 draw path, because confirmed absences to Bastoni, Calhanoglu, and Bisseck weaken a single away-win call against Frosinone's 6-0-1 home record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 4.21 lambda_total driven by Inter's 2.67 xG/match and Frosinone's 1.99 xGA/match strongly supports three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Inter's 0.0% failed-to-score rate meets Frosinone's 19.85 shots/match against an Inter defense missing Bastoni and Bisseck with a 33.3% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Both 1:2 (8.1%) and 2:2 (6.6%) sit atop the Poisson matrix and capture Inter's attacking edge alongside their road defensive vulnerability."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Model goal distribution peaks at 4 goals (19.4%) and 3 goals (18.5%), matching the 2:2 and 1:2 game scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Inter have won all six Serie A matches level at halftime with 61.5% of away goals coming after the break, while Frosinone's 57.1% home HT lead rate anchors the Win-Draw fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 05:11:46 UTC"
+}
