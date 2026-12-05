@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557503,
+    "matchup": "Manchester United vs Coventry",
+    "home_team": "Manchester United",
+    "away_team": "Coventry",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-manchester-united-vs-coventry/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Manchester United vs Coventry: Expected Goals (xG), Defensive Fragility & Match Analysis",
+    "meta": {
+      "matchId": "1557503",
+      "league": "Premier League",
+      "matchup": "Manchester United vs Coventry",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Manchester United's superior xG creation and Coventry's five away defeats in six favor Home Win / Draw alongside Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Home Win / Draw captures United's 1.72 xG edge over Coventry's 83.3% away loss rate while covering a 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligns with a 3.38 combined lambda and 65.6% Poisson Over probability against twin porous defenses (Confidence: High, Value: Moderate)",
+      "BTTS: Yes reflects United's 0.0% league clean-sheet record and 74.6% projected away scoring floor (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557503",
+      "league": "Premier League",
+      "homeTeam": "Manchester United",
+      "awayTeam": "Coventry",
+      "match_time": "15:00",
+      "match_highlight": "United's high xG creation meets Coventry's fragile road defense at Old Trafford.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557503,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the 2:1 home-win script driven by United's 1.72 xG and Coventry's 5-of-6 road losses while covering 1:1 because United have zero league clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.38 combined lambda, 65.6% Poisson Over 2.5 expectation, and mutual defensive allowances of 2.05 and 1.64 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 65.1% model probability as United have conceded in all 13 league games while Coventry keep clean sheets in only 16.7% of away outings."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects United's territorial edge minus a clean sheet, whereas 1:1 accounts for United's 68.8% big-chance waste and 66-hour fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals leads the Poisson total distribution at 21.9% ahead of two goals at 19.9%."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams score little early—United hold a 0.0% home HT lead rate and Coventry 0.0% first-half away goal share—shifting resolution into the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 03:28:20 UTC"
+}
