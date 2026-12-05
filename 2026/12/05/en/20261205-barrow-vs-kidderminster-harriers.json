@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649673,
+    "matchup": "Barrow vs Kidderminster Harriers",
+    "home_team": "Barrow",
+    "away_team": "Kidderminster Harriers",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-barrow-vs-kidderminster-harriers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Barrow vs Kidderminster Harriers Prediction & Match Analysis: Can Depleted Harriers Hold at Holker Street?",
+    "meta": {
+      "matchId": "1649673",
+      "league": "FA Cup",
+      "matchup": "Barrow vs Kidderminster Harriers",
+      "matchTime": "2026-12-05 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Barrow project to control territorial possession and secure a regulation-time Home Win at Holker Street as Kidderminster Harriers' injury-hit attack struggles to breach a settled home defense.",
+    "possibilityAssessment": [
+      "Barrow Home Win backed by 1.68 league goals per match and three straight FA Cup clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals and BTTS: No driven by Lewis Walker's long-term absence and Kidderminster's compact 40.0%-possession block (Confidence: Moderate, Value: High)",
+      "Goalless First-Half Stalemate risk if Barrow's 50.0% big-chance waste rate and potential cup rotation delay the breakthrough (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649673",
+      "league": "FA Cup",
+      "homeTeam": "Barrow",
+      "awayTeam": "Kidderminster Harriers",
+      "match_time": "20:00",
+      "match_highlight": "Barrow's FA Cup clean-sheet streak faces depleted Kidderminster counter-attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649673,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Superior National League scoring continuity, three consecutive FA Cup clean sheets, and Kidderminster's confirmed attacking absences concentrate probability on a 2:0 or 1:0 home victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "All three of Barrow's FA Cup ties ended Under 2.5, and Kidderminster's loss of nine-goal top scorer Lewis Walker pulls effective combined goal expectancy below 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Barrow carry four clean sheets in their last five matches across competitions against a Kidderminster frontline missing Lewis Walker, Callum Dolan, and Connor Mahoney."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "Barrow's patient second-half pressure projects to unlock Kidderminster's low block for a 2:0 shutout, with 1:0 covering a tighter cup margin if early chances are wasted."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Adjusted goal expectancy centers on two total goals from a controlled 2:0 win, with one total goal reflecting Barrow's recent 1:0 grinding victories."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Barrow drew at half-time in all three FA Cup ties before winning late in two, while Win-Win captures an early home breakthrough against depleted visitors."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:46:34 UTC"
+}
