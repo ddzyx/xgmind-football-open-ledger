@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552248,
+    "matchup": "Fortuna Sittard vs PEC Zwolle",
+    "home_team": "Fortuna Sittard",
+    "away_team": "PEC Zwolle",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-05 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-fortuna-sittard-vs-pec-zwolle/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fortuna Sittard vs PEC Zwolle Prediction & Match Analysis: Can Injury-Hit Hosts Survive High Press?",
+    "meta": {
+      "matchId": "1552248",
+      "league": "Eredivisie",
+      "matchup": "Fortuna Sittard vs PEC Zwolle",
+      "matchTime": "2026-12-05 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "PEC Zwolle avoiding defeat (Draw / Away Win) in a competitive, Over 2.5 contest represents the optimal risk-adjusted projection for this Eredivisie matchup.",
+    "possibilityAssessment": [
+      "Draw / Away Win — PEC Zwolle's superior xG/xGA balance and rest edge point to an away win as the leading trajectory while retaining the draw (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes — Dual 14.3% venue clean-sheet rates and Fortuna's depleted defensive spine favor at least three goals with both nets breached (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw Script — PEC Zwolle's 70.0% big-chance waste rate against Fortuna's 71.4% home half-time draw tendency keeps the modal 1:1 stalemate viable (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552248",
+      "league": "Eredivisie",
+      "homeTeam": "Fortuna Sittard",
+      "awayTeam": "PEC Zwolle",
+      "match_time": "20:00",
+      "match_highlight": "Fortuna's depleted spine faces rested PEC Zwolle's relentless high press.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552248,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both PEC Zwolle's late breakthrough (1:2) driven by superior xG and +76h rest and the balanced 1:1 stalemate, whereas a single away-win call would ignore both sides' 71.4% venue half-time draw patterns and Fortuna's clinical home finishing."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 2.66 baseline total lambda, 57.1% Over 2.5 venue rates for both teams, and Fortuna's confirmed absences of starting keeper M. Branderhorst, É. Michut, and Iván Márquez."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 54.4% baseline BTTS probability, 71.4% BTTS venue rates for both sides, and 14.3% clean-sheet rates in Fortuna's home and Zwolle's away fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Zwolle's pressing and rest edge exploiting backup keeper L. Koopmans after halftime, while 1:1 covers the modal Poisson stalemate if Zwolle wastes chances."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Centers on the 3-goal primary 1:2 trajectory while retaining the 2-goal modal Poisson count (25.4%) aligned with a 1:1 draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams have drawn 71.4% of first halves in tonight's home/away splits before Zwolle's freshness either breaks through late (Draw-Loss) or settles even (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:38:28 UTC"
+}
