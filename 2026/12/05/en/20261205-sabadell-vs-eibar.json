@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570056,
+    "matchup": "Sabadell vs Eibar",
+    "home_team": "Sabadell",
+    "away_team": "Eibar",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-05 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261205-sabadell-vs-eibar/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sabadell vs Eibar: Expected Goals, Left-Back Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1570056",
+      "league": "Segunda División",
+      "matchup": "Sabadell vs Eibar",
+      "matchTime": "2026-12-05 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sabadell are positioned to extend their unbeaten home sequence against an Eibar defense weakened at left-back, pointing toward a tight 1:1 draw or 2:1 home win.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570056",
+      "league": "Segunda División",
+      "homeTeam": "Sabadell",
+      "awayTeam": "Eibar",
+      "match_time": "15:15",
+      "match_highlight": "Sabadell high press targets Eibar's double left-back injury crisis.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570056,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the modal 1:1 stalemate and a 2:1 home pressing win, as Sabadell's finishing deficit without Gioacchini makes a single home-win call riskier than retaining the draw."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.48 combined lambda, 54.9% model Under 2.5 probability, and Sabadell's 75.0% season Under 2.5 record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Eibar have scored in 14 of 15 league games while Sabadell face a 1.43 xGA defense missing both Juan Bernat and Imanol García de Albéniz."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.3%, while 2:1 captures the home breakthrough if Sabadell convert pressing turnovers."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.4%) and three goals (21.3%) hold the top two shares of the full-match goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Sabadell reach half-time level in 62.5% of league games, while Eibar have zero Draw-Draw finishes across seven away trips."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:41:20 UTC"
+}
