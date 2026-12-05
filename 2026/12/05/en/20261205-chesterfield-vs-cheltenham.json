@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649674,
+    "matchup": "Chesterfield vs Cheltenham",
+    "home_team": "Chesterfield",
+    "away_team": "Cheltenham",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-chesterfield-vs-cheltenham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Chesterfield vs Cheltenham Prediction & Match Analysis: Can Depleted Robins Halt Five-Win Streak?",
+    "meta": {
+      "matchId": "1649674",
+      "league": "FA Cup",
+      "matchup": "Chesterfield vs Cheltenham",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Chesterfield are projected to claim a regulation-time FA Cup victory at Proact Stadium, capitalizing on five-match winning momentum and Cheltenham's confirmed defensive absences.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Chesterfield Home Win driven by positional creative superiority and visitor defensive injuries (Confidence: Moderate, Value: High)",
+      "Secondary Total Goals Angle: Under 2.5 Goals anchored by Chesterfield's three clean sheets in four league games and Cheltenham's recent scoring drought (Confidence: Moderate, Value: Moderate)",
+      "Contingency Script Angle: Late 2:1 margin via a Cheltenham set-piece conversion under strict officiating (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649674",
+      "league": "FA Cup",
+      "homeTeam": "Chesterfield",
+      "awayTeam": "Cheltenham",
+      "match_time": "15:00",
+      "match_highlight": "Five-win Chesterfield target Cheltenham's injury-hit defense in FA Cup Second Round.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649674,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Backed by a +19.7 FW-OTI edge, five straight wins, and Cheltenham missing both Jonathan Tomkinson and Joe Tomlinson, pointing toward a 2:0 home victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Chesterfield's 0.55 decayed goals conceded and 62.5% big-chance waste rate point toward a controlled 2:0 win against a Cheltenham side blanked three times in five outings."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Cheltenham's 48.8 FW-OTI and 1.02 decayed goals-for rate face a Chesterfield back line holding three clean sheets in their last four League Two matches."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 reflects Chesterfield's clean-sheet control and finishing ceiling, while 2:1 covers a dead-ball concession under strict officiating."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals capture the 2:0 base case, while three goals account for either a 3:0 rout or a 2:1 set-piece concession."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Chesterfield's fast home starts favor Win-Win, while Draw-Win covers early compact resistance before second-half superiority tells."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 05:19:48 UTC"
+}
