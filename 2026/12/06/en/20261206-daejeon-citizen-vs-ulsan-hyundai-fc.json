@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647387,
+    "matchup": "Daejeon Citizen vs Ulsan Hyundai FC",
+    "home_team": "Daejeon Citizen",
+    "away_team": "Ulsan Hyundai FC",
+    "league": "K League 1",
+    "kickoff_utc": "2026-12-06 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-daejeon-citizen-vs-ulsan-hyundai-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Daejeon Citizen vs Ulsan Hyundai FC Tactical Breakdown & Preview: Rest Deficit vs xG Edge",
+    "meta": {
+      "matchId": "1647387",
+      "league": "K League 1",
+      "matchup": "Daejeon Citizen vs Ulsan Hyundai FC",
+      "matchTime": "2026-12-06 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Ulsan Hyundai FC to avoid defeat (Draw / Away Win) in a high-scoring Round 38 finale clearing Over 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Draw / Away Win leaning toward Ulsan Hyundai FC behind superior season xG and 168-hour recovery (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals anchored by a 3.56 combined goal expectancy and sub-29% clean-sheet rates (Confidence: High, Value: Moderate)",
+      "Both Teams To Score (Yes) driven by >82% individual scoring probabilities on each side (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647387",
+      "league": "K League 1",
+      "homeTeam": "Daejeon Citizen",
+      "awayTeam": "Ulsan Hyundai FC",
+      "match_time": "05:00",
+      "match_highlight": "Rested Ulsan attack battles fatigued Daejeon for runner-up ACLE spot.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647387,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Derived from the 1:2 primary and 2:2 secondary scripts, covering Ulsan's xG and rest edge alongside Daejeon's 76.5% home unbeaten resilience where a single call overlooks either the draw stakes or hosts' fatigue."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.56 combined expected-goal anchor, 69.0% model Over 2.5 probability, and sub-30% clean-sheet rates for both clubs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks exceed 82% modeled scoring probability against defenses conceding 1.41 and 1.48 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Ulsan's second-half transition edge against a tiring host, while 2:2 covers Daejeon's late home scoring surge."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.4%) and 4 goals (19.0%) represent the two highest-probability bands in the 3.56-lambda scoring distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw around half of their venue first halves (52.9% Daejeon home, 47.1% Ulsan away) before Daejeon's mandatory second-half push forces either an away counter win or a level finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 17:13:08 UTC"
+}
