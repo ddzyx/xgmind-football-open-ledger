@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494820,
+    "matchup": "Aalesund vs Bodo/Glimt",
+    "home_team": "Aalesund",
+    "away_team": "Bodo/Glimt",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-aalesund-vs-bodo-glimt/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Aalesund vs Bodo/Glimt Prediction & Match Analysis: Keeper Crisis Meets Glimt's 2.81 xG Attack",
+    "meta": {
+      "matchId": "1494820",
+      "league": "Eliteserien",
+      "matchup": "Aalesund vs Bodo/Glimt",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "High",
+    "coreRecommendation": "Bodo/Glimt's 2.81 xG possession attack and 71.4% away win rate decisively outmatch an Aalesund side conceding 2.36 xGA per game while navigating a confirmed double goalkeeper injury crisis.",
+    "possibilityAssessment": [
+      "Away Win driven by Bodo/Glimt's elite wide overloads and Aalesund's emergency goalkeeping setup (Confidence: High, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by a 4.26 expected goal total and Aalesund's 100% home scoring streak (Confidence: High, Value: Moderate)",
+      "Narrow 1:2 Away Win contingency if emergency keeper Magnus Rugland Ree limits damage behind a deep counter-attacking block (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:3",
+        "1:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494820",
+      "league": "Eliteserien",
+      "homeTeam": "Aalesund",
+      "awayTeam": "Bodo/Glimt",
+      "match_time": "15:00",
+      "match_highlight": "Glimt's 2.81 xG attack tests Aalesund's emergency-loan goalkeeper.",
+      "ai_confidence": "High",
+      "fixtureId": 1494820,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Supported by a 72.20% blended win probability, 57.1% away multi-goal win rate, and Aalesund's 2.36 xGA vulnerability with both regular keepers out."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 4.26 combined lambda, 79.8% statistical Over 2.5 probability, and Aalesund's 78.6% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aalesund has scored in all 14 home league games (92.9% home BTTS) while Bodo/Glimt holds a 95.3% scoring projection and 42.9% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:3",
+          "1:2"
+        ],
+        "comment": "Top two matrix outcomes (8.1% and 8.0%) uniting Bodo/Glimt's 3.05 away goal expectancy with Aalesund's 1.21 home counter-attacking floor."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "The leading exact-total probabilities (19.4% and 18.2%) reflect high-tempo open play consistent with both sides' recent Eliteserien scoring trends."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Bodo/Glimt leads at half-time in 74.1% of league games with 100% conversion, while Aalesund's 57.1% home HT draw rate makes a second-half Glimt takeover the main fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 03:35:53 UTC"
+}
