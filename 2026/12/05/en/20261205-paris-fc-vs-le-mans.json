@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552841,
+    "matchup": "Paris FC vs Le Mans",
+    "home_team": "Paris FC",
+    "away_team": "Le Mans",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-05 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261205-paris-fc-vs-le-mans/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Paris FC vs Le Mans Prediction & Match Analysis: Can Home xG Break Le Mans's Defense? — Scoreline Preview",
+    "meta": {
+      "matchId": "1552841",
+      "league": "Ligue 1",
+      "matchup": "Paris FC vs Le Mans",
+      "matchTime": "2026-12-05 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Paris FC's unbeaten home possession structure and 1.85 xG output are projected to defeat a Le Mans side missing Adil Bourabaa and Djibril Sidibé in a multi-goal contest.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win backed by Paris FC's 5W-1D-0L Stade Jean-Bouin record and Le Mans's 0.0% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals driven by a 3.27 combined lambda and Paris FC's 83.3% home Over 2.5 frequency (Confidence: High, Value: Moderate)",
+      "Contingency Angle: Both Teams To Score Yes reflecting Le Mans's 83.3% season BTTS rate and counter-attacking threats Mafouta and Calodat (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552841",
+      "league": "Ligue 1",
+      "homeTeam": "Paris FC",
+      "awayTeam": "Le Mans",
+      "match_time": "19:45",
+      "match_highlight": "Unbeaten Paris FC attack targets winless Le Mans clean-sheet defense",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552841,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 2:1 primary scoreline where Paris FC's 1.85 xG and unbeaten home record overpower a Le Mans defense missing Bourabaa and Sidibé."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.27 combined lambda and 63.5% model probability align with Paris FC's 83.3% home Over 2.5 rate against Le Mans's 1.87 xGA."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Paris FC hold an 89.1% scoring projection against zero Le Mans clean sheets, while Le Mans have scored in 10 of 12 league matches (83.3% BTTS)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 is the top Dixon-Coles matrix outcome (9.8%), while 3:1 captures Paris FC's 50.0% home two-goal winning margin rate if Le Mans open up late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals lead the Poisson distribution at 22.1%, with two goals (20.8%) representing the secondary floor if Bourabaa's absence restricts visiting output."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Paris FC have won all four home matches in which they led at half-time (66.7% HT lead rate), while Draw-Win covers second-half acceleration (62.5% of home goals)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:18:21 UTC"
+}
