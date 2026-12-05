@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575559,
+    "matchup": "Nacional vs Benfica",
+    "home_team": "Nacional",
+    "away_team": "Benfica",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-05 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-nacional-vs-benfica/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Nacional vs Benfica Prediction & Match Analysis: Can Eagles Exploit Defensive Absences? — Scoreline Preview",
+    "meta": {
+      "matchId": "1575559",
+      "league": "Primeira Liga",
+      "matchup": "Nacional vs Benfica",
+      "matchTime": "2026-12-05 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Benfica to claim an ordinary regulation-time Away Win in Madeira, driven by superior chance creation and Nacional's defensive absences.",
+    "possibilityAssessment": [
+      "Away Win (Benfica) supported by 2.15 xG/game, 5-0-1 away league record, and Léo Santos's confirmed absence (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals supported by 3.54 combined lambda and Benfica's 6-for-6 away league Over 2.5 streak (Confidence: Moderate, Value: High)",
+      "Benfica 0:3 Clean-Sheet Margin if Benfica's 0.84 xGA defense shuts down Nacional's 38.9 FW-OTI attack (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575559",
+      "league": "Primeira Liga",
+      "homeTeam": "Nacional",
+      "awayTeam": "Benfica",
+      "match_time": "15:30",
+      "match_highlight": "Benfica's 2.15 xG attack targets Nacional's Léo Santos-less defense in Funchal.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575559,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Benfica's 71.4% blended win probability, 2.15 xG/match output, and Nacional's loss of Léo Santos support a single Away Win behind the 1:2 primary scoreline."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.54 combined lambda, 68.6% Over 2.5 model projection, and Benfica's 100% away Over 2.5 league record point clearly to three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Nacional have scored in 80% of home league fixtures and hold a 58.5% scoring projection against a Benfica side that conceded in three straight away matches across competitions."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:3"
+        ],
+        "comment": "1:2 balances Benfica's superiority with Nacional's home scoring resilience and rest edge, while 0:3 covers a clean-sheet shutout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.5%) and four (19.0%) goals sit atop the Poisson goal distribution around the 3.54 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Benfica lead at half-time in 66.7% of league games (Loss-Loss), while Draw-Loss covers a level interval before Benfica's 75% away second-half goal surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:48:09 UTC"
+}
