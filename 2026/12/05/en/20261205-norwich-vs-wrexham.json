@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563305,
+    "matchup": "Norwich vs Wrexham",
+    "home_team": "Norwich",
+    "away_team": "Wrexham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-norwich-vs-wrexham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Norwich vs Wrexham Prediction & Match Analysis: Can Wrexham's Block Hold? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1563305",
+      "league": "Championship",
+      "matchup": "Norwich vs Wrexham",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Norwich are projected to avoid defeat at Carrow Road, led by a narrow 2:1 victory against a Sheaf-less Wrexham midfield with a 1:1 stalemate retained as the key draw branch.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis — Home Win / Draw driven by Norwich's 1.63 xG attacking edge versus Wrexham's road defensive resilience (Confidence: Moderate, Value: Moderate)",
+      "Totals & BTTS Thesis — Over 2.5 Goals and BTTS Yes anchored by Norwich's 0% home clean-sheet record and 2:1 scoring convergence (Confidence: Moderate, Value: Moderate)",
+      "Alternative Score Thesis — 1:1 Draw / Under 2.5 contingency if Wrexham's 1.14 xGA back three contains Norwich without M. Touré (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563305",
+      "league": "Championship",
+      "homeTeam": "Norwich",
+      "awayTeam": "Wrexham",
+      "match_time": "15:00",
+      "match_highlight": "Norwich high press tests resilient Wrexham block amid key midfield absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563305,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchors on the leading 2:1 Norwich win and 1:1 draw scripts because Wrexham's 85.4th-percentile defense and Norwich's zero home clean sheets make a single-outcome call overly narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.65 combined lambda, Norwich's 66.7% home Over 2.5 rate, and Wrexham losing midfield anchor Ben Sheaf while regaining Nathan Broadhead."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Norwich carry an 80.0% scoring expectation yet have zero clean sheets in nine home games against Wrexham's 32.4% set-piece goal threat."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Norwich's +0.52 xG creation edge overcoming Wrexham's depleted midfield without shutting out the visitors, while 1:1 captures the 12.4% modal draw script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns directly with the 2:1 primary and 1:1 secondary scorelines across the peak 2-to-3 goal Poisson density band (47.3% combined)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Norwich have drawn 55.6% of home first halves before accelerating after the break, making a level interval leading into a home win or stalemate the primary paths."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 04:30:00 UTC"
+}
