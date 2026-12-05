@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552244,
+    "matchup": "AZ Alkmaar vs PSV Eindhoven",
+    "home_team": "AZ Alkmaar",
+    "away_team": "PSV Eindhoven",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-05 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-az-alkmaar-vs-psv-eindhoven/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AZ Alkmaar vs PSV Eindhoven Prediction & Match Analysis: Can PSV Cover Road Leaks? — xG Preview",
+    "meta": {
+      "matchId": "1552244",
+      "league": "Eredivisie",
+      "matchup": "AZ Alkmaar vs PSV Eindhoven",
+      "matchTime": "2026-12-05 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "PSV Eindhoven's league-leading 2.54 xG/match attack and +97 Elo edge tilt the fixture toward an away victory against five-absentee AZ Alkmaar, while PSV's zero away clean sheets justify retaining the Draw.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by PSV's 3.43 goals/game vs AZ's depleted midfield and PSV's 0-for-7 away clean-sheet record (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals driven by a 3.51 combined lambda and 100% Over 2.5 frequency across PSV's away league matches (Confidence: High, Value: Moderate)",
+      "BTTS Yes supported by PSV's zero failed-to-score matches and AZ's 77.2% scoring probability against PSV's weakened defensive shield (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552244",
+      "league": "Eredivisie",
+      "homeTeam": "AZ Alkmaar",
+      "awayTeam": "PSV Eindhoven",
+      "match_time": "19:00",
+      "match_highlight": "Depleted AZ host high-scoring PSV seeking first away league clean sheet.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552244,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers PSV's primary 1:2 attacking-superiority script alongside the 2:2 second-half stalemate script, as PSV's zero away clean sheets and missing defensive starters make a single Away Win call too exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.51 combined lambda, 68.1% model Over 2.5 probability, and PSV's 100% Over 2.5 away record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks exceed 2.20 xG/match while each defense posts just a 21.4% clean-sheet rate, with PSV conceding in all seven away league fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures PSV's clinical finishing edge (59.3% big-chance waste) and 9.1% matrix density, while 2:2 covers AZ's 70% second-half scoring surge against PSV's leaky road defense."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 Goals (21.5%) and 4 Goals (18.9%) represent the top upper-range Poisson peaks around the 3.51 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "PSV led at half-time in 13 of 14 league games (7 of 7 away), pointing to an early away lead that either holds (Loss-Loss) or is pegged back by AZ's late surge (Loss-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 07:24:38 UTC"
+}
