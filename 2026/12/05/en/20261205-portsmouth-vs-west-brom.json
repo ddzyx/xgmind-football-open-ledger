@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563306,
+    "matchup": "Portsmouth vs West Brom",
+    "home_team": "Portsmouth",
+    "away_team": "West Brom",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-portsmouth-vs-west-brom/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Portsmouth vs West Brom: Expected Goals (xG), Injury Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1563306",
+      "league": "Championship",
+      "matchup": "Portsmouth vs West Brom",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "West Brom's 1.83 xG per match creation advantage and nine-match unbeaten Championship form against a 14-injury Portsmouth squad support Draw / Away Win (led by an Away Win) paired with Under 2.5 Goals.",
+    "possibilityAssessment": [
+      "Draw / Away Win (West Brom led) — West Brom hold a +0.74 xG/match creation edge and 79.4 weighted form index against Portsmouth's depleted spine, while the Draw remains formally covered due to West Brom's 77.8% away half-time draw profile (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No — With Portsmouth missing Colby Bishop, Thomas Waddingham, Marko Milovanovic, and John Swift and West Brom missing Isaac Price, attenuated finishing power tilts the 2.55 baseline toward a 0:1 or 1:1 low-scoring match (Confidence: Moderate, Value: High)",
+      "Draw-Loss / Draw-Draw HT-FT Progression — West Brom have been level at half-time in 7 of 9 away matches while scoring 66.7% of road goals after the interval, projecting a tight opening half before late away pressure or a 1:1 finish (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563306",
+      "league": "Championship",
+      "homeTeam": "Portsmouth",
+      "awayTeam": "West Brom",
+      "match_time": "15:00",
+      "match_highlight": "Can depleted Portsmouth contain West Brom without Isaac Price?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563306,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Built around the 0:1 away-win and 1:1 draw scripts, retaining both avoids relying solely on a West Brom side missing Isaac Price while respecting Portsmouth's severe striker crisis."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Baseline 53.1% Under 2.5 expectancy is reinforced by the confirmed absences of Portsmouth's top three strikers plus Swift and West Brom's leading scorer Isaac Price."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Portsmouth's 1.09 xG/match attack loses Bishop, Waddingham, Milovanovic, and Swift, lowering their scoring floor below the 0:1 shutout threshold despite West Brom's 11.1% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects West Brom breaking down a tiring, injury-hit host after the interval, while 1:1 covers Portsmouth converting a Fratton Park set piece."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals leads the Poisson distribution (26.0%) and covers 1:1 or 0:2, while 1 goal captures the injury-compressed 0:1 outcome."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "West Brom have drawn 7 of 9 away first halves (77.8%) and score 66.7% of road goals after the break, pointing to a level half-time before a late away winner or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 04:38:31 UTC"
+}
