@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552251,
+    "matchup": "Willem II vs Feyenoord",
+    "home_team": "Willem II",
+    "away_team": "Feyenoord",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-05 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-willem-ii-vs-feyenoord/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Willem II vs Feyenoord Prediction & Match Analysis: Can Depleted Visitors Snap Slump? — xG Preview",
+    "meta": {
+      "matchId": "1552251",
+      "league": "Eredivisie",
+      "matchup": "Willem II vs Feyenoord",
+      "matchTime": "2026-12-05 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Feyenoord holds a decisive attacking, squad-quality, and physical recovery advantage to claim an ordinary away victory in an open, multi-goal Round 15 contest.",
+    "possibilityAssessment": [
+      "Feyenoord Away Win driven by 2.49 xG per match, 71.4% away win rate, and 54-hour rest advantage (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and Both Teams To Score Yes anchored by 4.11 total lambda and Feyenoord's five injured defenders (Confidence: Moderate, Value: Moderate)",
+      "Feyenoord Clean-Sheet Shutout 0:3 contingent on Willem II's 70.8% big-chance waste and cup fatigue blunting transitions (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:3",
+        "0:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552251",
+      "league": "Eredivisie",
+      "homeTeam": "Willem II",
+      "awayTeam": "Feyenoord",
+      "match_time": "15:30",
+      "match_highlight": "Feyenoord's 2.49 xG attack faces Willem II's fatigued, Hoogma-less backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552251,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Feyenoord's 71.4% away win rate and 2.49 xG creation project a 1:3 victory over a winless, cup-fatigued host."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 4.11 total lambda and Willem II's 3.07 goals conceded per match strongly favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Feyenoord has scored in all 14 league games while missing five defenders, supporting Willem II's 78.6% BTTS profile."
+      },
+      "score": {
+        "selection": [
+          "1:3",
+          "0:3"
+        ],
+        "comment": "1:3 balances Feyenoord's firepower against their defensive injuries, while 0:3 covers Willem II's finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Four goals (19.5%) and three goals (19.0%) represent the two highest probabilities in the scoring distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Feyenoord leads at half-time in 71.4% of away games, with Draw-Loss covering late fatigue after Willem II's cup tie."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:44:33 UTC"
+}
