@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557497,
+    "matchup": "Aston Villa vs Crystal Palace",
+    "home_team": "Aston Villa",
+    "away_team": "Crystal Palace",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-aston-villa-vs-crystal-palace/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Aston Villa vs Crystal Palace: Expected Goals (xG), Defensive Fragility & Match Intelligence",
+    "meta": {
+      "matchId": "1557497",
+      "league": "Premier League",
+      "matchup": "Aston Villa vs Crystal Palace",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Aston Villa's midfield progression and superior chance conversion carry enough edge to defeat a 20th-placed Crystal Palace side conceding 2.46 goals per match in an open, multi-goal contest.",
+    "possibilityAssessment": [
+      "Home Win behind Aston Villa's 2.31 goal expectancy and Palace's 7.7% clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals driven by 3.61 combined lambda and 69.9% baseline Over probability (Confidence: High, Value: Moderate)",
+      "HT/FT Win-Draw risk hedge reflecting Villa's 40.0% rate of dropping half-time leads (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557497",
+      "league": "Premier League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Crystal Palace",
+      "match_time": "15:00",
+      "match_highlight": "Villa's central creators target Palace's league-worst defense after 66-hour turnarounds.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557497,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Villa's 2:1 and 3:1 projected scorelines capitalize on Palace's 2.10 xGA per game and 71.4% away defeat rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.61 total lambda, 69.9% Over probability, and Palace's 69.2% Over 2.5 match rate support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Villa's 14.3% home clean-sheet rate and Palace's 7.7% overall shutout rate back both attacks to score."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 reflects Villa's 100% one-goal league win pattern, while 3:1 captures late expansion against depleted Palace defenders."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (21.2%) and four goals (19.1%) lead the Poisson goal-count distribution around 3.61 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Palace trail at half-time in 61.5% of league games (Win-Win), though Villa's 57.1% home HT draw rate supports Draw-Win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 03:07:40 UTC"
+}
