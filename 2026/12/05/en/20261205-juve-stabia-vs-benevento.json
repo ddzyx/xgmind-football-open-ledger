@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601637,
+    "matchup": "Juve Stabia vs Benevento",
+    "home_team": "Juve Stabia",
+    "away_team": "Benevento",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-05 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-juve-stabia-vs-benevento/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Juve Stabia vs Benevento Prediction & Match Analysis: Can Castori's Depleted Defense Hold? — xG Preview",
+    "meta": {
+      "matchId": "1601637",
+      "league": "Serie B",
+      "matchup": "Juve Stabia vs Benevento",
+      "matchTime": "2026-12-05 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Benevento to avoid defeat (Draw / Away Win) led by a 1:2 away breakthrough, paired with Over 2.5 goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Benevento (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes driven by defensive absences (Confidence: Moderate, Value: Moderate)",
+      "1:1 Tactical Stalemate alternative on away road inconsistency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601637",
+      "league": "Serie B",
+      "homeTeam": "Juve Stabia",
+      "awayTeam": "Benevento",
+      "match_time": "18:30",
+      "match_highlight": "Depleted Juve Stabia defense faces Benevento attack under new coach Castori.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601637,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both Benevento's superior xG breakthrough against a depleted host backline (1:2) and the tight derby stalemate branch (1:1), as Benevento's four away losses make a single away call overly exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Juve Stabia's four defensive/midfield absences and Benevento's 1.62 xG output push scoring expectancy past the 2.52 baseline lambda."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Juve Stabia's 21.4% clean-sheet rate falters without key defenders while Benevento's road defense misses Pierozzi and Dalle Mura, lifting both attacks above the 69%-74% baseline scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Benevento's late open-play quality exploiting a makeshift defense, while 1:1 reflects Castori's compact home setup meeting Benevento's road vulnerabilities."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 projection amid recent high-scoring games for both clubs, with 2 goals covering a tighter 1:1 derby script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Benevento have zero away half-time leads alongside a 66.7% away draw-then-win conversion rate, pointing to a level first half before second-half separation or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 07:21:14 UTC"
+}
