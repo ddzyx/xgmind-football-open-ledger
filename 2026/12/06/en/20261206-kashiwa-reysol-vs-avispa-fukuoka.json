@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556175,
+    "matchup": "Kashiwa Reysol vs Avispa Fukuoka",
+    "home_team": "Kashiwa Reysol",
+    "away_team": "Avispa Fukuoka",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-06 07:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-kashiwa-reysol-vs-avispa-fukuoka/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kashiwa Reysol vs Avispa Fukuoka Prediction & Match Analysis: Can Jofuku Halt Reysol xG? — Preview",
+    "meta": {
+      "matchId": "1556175",
+      "league": "J1 League",
+      "matchup": "Kashiwa Reysol vs Avispa Fukuoka",
+      "matchTime": "2026-12-06 07:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kashiwa Reysol hold a decisive structural and creative advantage to secure a controlled home victory with a clean sheet against winless travelers Avispa Fukuoka.",
+    "possibilityAssessment": [
+      "Home Win — Kashiwa Reysol carry a 59.39% blended win probability and superior midfield creation against Avispa's 0W-0D-8L away record (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 & BTTS: No — Avispa's 62.5% away failed-to-score rate and recent 0:1 road structure support a 2:0 or 1:0 home shutout (Confidence: Moderate, Value: Moderate)",
+      "Draw-Win HT/FT — Avispa's 50.0% away half-time draw rate pairs with Kashiwa's 64.7% second-half goal share if the deadlock holds until the interval (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556175",
+      "league": "J1 League",
+      "homeTeam": "Kashiwa Reysol",
+      "awayTeam": "Avispa Fukuoka",
+      "match_time": "07:00",
+      "match_highlight": "Kashiwa's creative midfield tests Avispa's winless away low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556175,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Kashiwa's 66.7% home win rate, full creative availability, and +168 Elo edge overwhelm an Avispa side with zero points and zero clean sheets across eight away league games."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Avispa's three-match away scoring drought and recent 0:1 road compression under Hiroshi Jofuku tilt an evenly balanced 2.5-goal expectation toward a 2:0 or 1:0 outcome."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Avispa have failed to score in 62.5% of their away league matches on just 0.96 xG per game, backing Kashiwa to keep a clean sheet alongside the 50.7% baseline No projection."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "Kashiwa's 1.83 home lambda and 44.4% home two-plus goal win rate anchor 2:0, while Avispa's tighter recent away margins keep 1:0 as the highest-density alternative."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.0%) is the modal peak for a controlled home shutout, while three goals (22.0%) covers a late third strike or consolation branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Kashiwa have converted all five home half-time leads into wins while Avispa trailed at half-time in half of their away trips and drew the other half before losing."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 19:08:25 UTC"
+}
