@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575244,
+    "matchup": "FC Augsburg vs 1. FC Köln",
+    "home_team": "FC Augsburg",
+    "away_team": "1. FC Köln",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-05 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-fc-augsburg-vs-1-fc-k-ln/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling FC Augsburg vs 1. FC Köln: Expected Goals (xG), Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1575244",
+      "league": "Bundesliga",
+      "matchup": "FC Augsburg vs 1. FC Köln",
+      "matchTime": "2026-12-05 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and squad availability converge on FC Augsburg securing a high-scoring Home Win against a defensively depleted 1. FC Köln.",
+    "possibilityAssessment": [
+      "Primary Thesis: FC Augsburg Home Win backed by 51.7% blended model support and a +4.22% market edge (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Goals and Both Teams To Score Yes driven by 3.94 combined expected goals and mutual center-back absences (Confidence: High, Value: Moderate)",
+      "Contingency Angle: Augsburg Half-Time Lead Pegged Back to a Win-Draw outcome given 66-hour rest and 50% lead-not-won rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575244",
+      "league": "Bundesliga",
+      "homeTeam": "FC Augsburg",
+      "awayTeam": "1. FC Köln",
+      "match_time": "14:30",
+      "match_highlight": "Augsburg's clinical transition attack tests Köln's freshly depleted central defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575244,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "FC Augsburg's 2.45 goals-per-game output and set-piece edge exploit a winless road Köln side missing Schmied, Skhiri, Hübers, and van den Berg."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.94 combined lambda total, 75.3% model probability, and Augsburg's 90.9% Over 2.5 league rate support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses sit at an 18.2% clean-sheet rate with multiple center-backs sidelined, matching a 71.9% modeled BTTS Yes expectation."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "Both 2:1 and 3:1 reflect Augsburg's home scoring superiority while accounting for Köln's counter-attacking scoring floor."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (19.8%) and four goals (19.5%) hold the highest probability density in the Poisson total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Augsburg leads at half-time in 66.7% of home games, making Win-Win primary with Win-Draw covering their 50% lead-erosion risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:48:59 UTC"
+}
