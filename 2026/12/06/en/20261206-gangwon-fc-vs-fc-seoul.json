@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647388,
+    "matchup": "Gangwon FC vs FC Seoul",
+    "home_team": "Gangwon FC",
+    "away_team": "FC Seoul",
+    "league": "K League 1",
+    "kickoff_utc": "2026-12-06 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-gangwon-fc-vs-fc-seoul/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gangwon FC vs FC Seoul Prediction & Match Analysis: Can Home Urgency Halt Seoul's xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1647388",
+      "league": "K League 1",
+      "matchup": "Gangwon FC vs FC Seoul",
+      "matchTime": "2026-12-06 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Retain Draw / Away Win as FC Seoul's superior 1.75 xG-per-match attack and 81.2% away unbeaten record outweigh Gangwon FC's final-day motivation.",
+    "possibilityAssessment": [
+      "FC Seoul avoid defeat via superior attacking creation (1.75 vs 1.43 xG/g, 59.8 vs 43.4 FW-OTI) and 91h vs 64h rest advantage (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals backed by 2.87 combined expected goals and Seoul's 62.5% away Over 2.5 frequency (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes supported by Gangwon's 76.5% home scoring rate and both sides' sub-32% venue clean-sheet rates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647388",
+      "league": "K League 1",
+      "homeTeam": "Gangwon FC",
+      "awayTeam": "FC Seoul",
+      "match_time": "05:00",
+      "match_highlight": "Champions FC Seoul's superior xG faces Gangwon's desperate ACL qualification push.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647388,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 away-quality script and the 1:1 home-draw branch, avoiding a risky single call given Seoul's post-title rotation uncertainty and Gangwon's 52.9% home draw rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.87 combined lambda, 54.7% model probability, and FC Seoul's 62.5% away Over 2.5 rate against a fatigued Gangwon backline."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both high-pressing attacks clear scoring thresholds regularly while Gangwon keep 29.4% home clean sheets and Seoul keep 31.2% away clean sheets."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Seoul's second-half fitness and xG edge, while 1:1 reflects the 11.9% statistical mode and Gangwon's stubborn home draw tendency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the 2.87 lambda total and recent open form, while two goals cover the tight 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Seoul tie 51.4% of first halves and convert 57.1% of away halftime draws into wins, while Gangwon hold 71.4% of home halftime draws to level finishes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 17:17:48 UTC"
+}
