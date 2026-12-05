@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601640,
+    "matchup": "Padova vs Vicenza Virtus",
+    "home_team": "Padova",
+    "away_team": "Vicenza Virtus",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-05 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261205-padova-vs-lr-vicenza/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Padova vs Vicenza Virtus: Expected Goals (xG), Coaching Resets & Match Intelligence",
+    "meta": {
+      "matchId": "1601640",
+      "league": "Serie B",
+      "matchup": "Padova vs Vicenza Virtus",
+      "matchTime": "2026-12-05 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Vicenza Virtus hold the tactical edge to avoid defeat at Stadio Comunale Euganeo in an open Serie B contest where both sides are projected to find the net.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Vicenza Virtus's 1.57 xG attacking floor and 38.5% set-piece share (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes driven by 3.21 combined lambda and 1.73 vs 2.35 xGA defenses (Confidence: Moderate, Value: High)",
+      "2 Total Goals (1:1 Draw) hedge if dual coaching debuts compress first-half tempo (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601640",
+      "league": "Serie B",
+      "homeTeam": "Padova",
+      "awayTeam": "Vicenza Virtus",
+      "match_time": "16:15",
+      "match_highlight": "Depleted Padova hosts Vicenza's high-xG attack in coaching debut clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601640,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:2 Vicenza victory behind superior 1.57 xG creation and the 1:1 draw branch given dual coaching debuts and Padova's depleted frontline."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.21 combined lambda, 62.2% baseline Over 2.5 rate, and Vicenza's 2.35 xGA per game (85.7% Over 2.5 away) favor at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Padova concede 1.73 xGA per game while Vicenza hold only a 7.1% clean-sheet rate, supporting the 64.1% baseline BTTS Yes expectancy."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Padova's home scoring floor meeting Vicenza's sharper xG without Artistico, while 1:1 covers the 10.8% baseline modal deadlock."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the top two Poisson total-goal buckets (22.2% for 3 goals, 21.3% for 2 goals) across the 1:2 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Reflects Vicenza's 57.1% away half-time draw rate and second-half scoring push alongside Padova's 75.0% home half-time lead-surrender rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:51:35 UTC"
+}
