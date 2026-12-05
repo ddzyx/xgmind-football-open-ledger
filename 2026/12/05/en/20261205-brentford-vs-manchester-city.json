@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557499,
+    "matchup": "Brentford vs Manchester City",
+    "home_team": "Brentford",
+    "away_team": "Manchester City",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-05 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-brentford-vs-manchester-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Brentford vs Manchester City Prediction: Can Bees' Home Press Expose City's Road Flaws? — xG Preview",
+    "meta": {
+      "matchId": "1557499",
+      "league": "Premier League",
+      "matchup": "Brentford vs Manchester City",
+      "matchTime": "2026-12-05 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Manchester City's second-half depth and cleared midfield against Brentford's injury-hit backline support Draw / Away Win with a 1:2 primary projection.",
+    "possibilityAssessment": [
+      "Draw / Away Win leaning toward a 1:2 Manchester City victory while covering the 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes driven by 3.22 combined lambda and 100% venue scoring rates for both sides (Confidence: High, Value: Moderate)",
+      "1:1 Scoreline & Half-Time Draw contingency if City rotate conservatively before Barcelona (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557499",
+      "league": "Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Manchester City",
+      "match_time": "20:00",
+      "match_highlight": "Injury-hit Brentford face full-strength Haaland, Anderson and City's second-half surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557499,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "The 1:2 away win and 1:1 draw scripts carry equal structural weight, making a single Away Win call overly exposed to Brentford's 85.7% home unbeaten record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.22 lambda, Brentford's 1.56 xGA per game without three defenders, and City's 83.3% away Over 2.5 rate strongly favor at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Brentford have scored in 100% of home matches and City in 100% of away trips against defenses keeping under 39% clean sheets."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "City's cleared attackers should eventually punish Brentford's 1.56 xGA defensive exposure for 1:2, with 1:1 capturing Brentford's resilient home containment branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.2%) and two goals (21.2%) lead the Poisson total-goals distribution and map cleanly onto the 1:2 and 1:1 scorelines."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Manchester City have been level at half-time in 50% of away league matches before accelerating late, pointing to Draw-Loss ahead of a Draw-Draw stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:24:28 UTC"
+}
