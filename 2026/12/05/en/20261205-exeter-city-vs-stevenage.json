@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649678,
+    "matchup": "Exeter City vs Stevenage",
+    "home_team": "Exeter City",
+    "away_team": "Stevenage",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-exeter-city-vs-stevenage/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Exeter City vs Stevenage Tactical Breakdown & Match Analysis: Defensive Crisis Tests Home Fortress",
+    "meta": {
+      "matchId": "1649678",
+      "league": "FA Cup",
+      "matchup": "Exeter City vs Stevenage",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Stevenage hold the structural edge against a depleted Exeter City spine, projecting a tight Under 2.5 contest anchored on Draw / Away Win.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Stevenage exploiting Exeter's missing centre-backs in a controlled 0:1 road result (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals backed by both teams' low league scoring outputs and missing creative midfielders (Confidence: Moderate, Value: Moderate)",
+      "Second-half set-piece or aerial duel deciding a narrow single-goal cup margin (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649678",
+      "league": "FA Cup",
+      "homeTeam": "Exeter City",
+      "awayTeam": "Stevenage",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Exeter back line faces returning Stevenage captain Piergianni.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649678,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 0:1 Stevenage win exploiting Exeter's missing centre-backs and a 1:1 stalemate given Stevenage's recent scoring drought without Dan Kemp, avoiding a single call under cup rotation uncertainty."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both clubs average low league goal volumes and enter without primary creative midfielders, supporting a 1-to-2 goal ceiling."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Exeter without Anthony Scully and Reece Cole face a Piergianni-reinforced League One defense that kept three clean sheets in its last four league matches."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "Projects Stevenage edging Exeter's makeshift back line 0:1, with 1:1 capturing the branch where Exeter's home possession forces one reply."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Tight tactical containment and recent scoring droughts concentrate goal expectancy on 1 or 2 total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Expects a cautious level first half before Stevenage either break through after the interval or both depleted attacks remain deadlocked."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 05:28:06 UTC"
+}
