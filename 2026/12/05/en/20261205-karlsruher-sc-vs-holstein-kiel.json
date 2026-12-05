@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576256,
+    "matchup": "Karlsruher SC vs Holstein Kiel",
+    "home_team": "Karlsruher SC",
+    "away_team": "Holstein Kiel",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-05 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-karlsruher-sc-vs-holstein-kiel/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Karlsruher SC vs Holstein Kiel Prediction & Match Analysis: Depleted Defense vs Road Woes — xG Preview",
+    "meta": {
+      "matchId": "1576256",
+      "league": "2. Bundesliga",
+      "matchup": "Karlsruher SC vs Holstein Kiel",
+      "matchTime": "2026-12-05 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Holstein Kiel are backed on Draw / Away Win in a high-scoring encounter projected for Over 2.5 goals and BTTS: Yes, anchored by a 1:2 away win and 1:1 draw.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by Kiel's 1.54 xG/game, 58.43% combined non-home-win model share, and KSC's 28 goals conceded (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 3.04 total lambda, 58.6% model probability, and KSC's 71.4% home Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "BTTS: Yes backed by 61.1% model probability, Kiel's 0.0% away clean-sheet rate, and KSC's 1.71 xGA/game (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576256",
+      "league": "2. Bundesliga",
+      "homeTeam": "Karlsruher SC",
+      "awayTeam": "Holstein Kiel",
+      "match_time": "12:00",
+      "match_highlight": "Trémoulet's meniscus surgery weakens Karlsruhe's backline against surging Kiel.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576256,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Kiel's 1:2 edge over a Trémoulet-less KSC defense and the 1:1 draw script if Kiel's 91-hour cup turnaround caps their second-half surge, avoiding a risky single away win given Kiel's 0W-1D-5L road record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.04 total lambda (58.6% model Over 2.5 probability), KSC's 71.4% home Over 2.5 rate, and combined 3.39 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks top 74% scoring expectancy while KSC allow 2.15 goals per game without Trémoulet and Kiel own a 0.0% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Kiel's attacking and set-piece edge against depleted hosts; 1:1 reflects the top baseline Poisson scoreline (11.5%) if midweek fatigue narrows Kiel's finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 Goals aligns with Over 2.5 and 3.04 total lambda, while 2 Goals (22.7% baseline density) covers the tight 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Kiel draw 66.7% of away first halves and score 64.3% of their goals after halftime, pointing to a level break before either a 1:2 Kiel win or 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:12:58 UTC"
+}
