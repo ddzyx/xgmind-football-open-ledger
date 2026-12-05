@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556177,
+    "matchup": "Sanfrecce Hiroshima vs Vissel Kobe",
+    "home_team": "Sanfrecce Hiroshima",
+    "away_team": "Vissel Kobe",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-06 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-sanfrecce-hiroshima-vs-vissel-kobe/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sanfrecce Hiroshima vs Vissel Kobe Prediction & Match Analysis: Can Home xG Overcome Defensive Injuries?",
+    "meta": {
+      "matchId": "1556177",
+      "league": "J1 League",
+      "matchup": "Sanfrecce Hiroshima vs Vissel Kobe",
+      "matchTime": "2026-12-06 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sanfrecce Hiroshima are projected to take at least a point via Home Win / Draw in an open, two-way scoring contest led by a 2:1 home breakthrough.",
+    "possibilityAssessment": [
+      "Sanfrecce Hiroshima Home Win / Draw led by 2:1 and 1:1 scripts (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals backed by 3.00 combined lambda total and 85.7% home Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score Yes driven by Hiroshima's 100% home scoring rate and Kobe's rested forward trio (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556177",
+      "league": "J1 League",
+      "homeTeam": "Sanfrecce Hiroshima",
+      "awayTeam": "Vissel Kobe",
+      "match_time": "05:00",
+      "match_highlight": "Skibbe returns to Hiroshima as high home xG tests depleted defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556177,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the primary 2:1 home breakthrough driven by Hiroshima's 1.99 home lambda and the 1:1 draw branch, as defensive injuries prevent relying solely on a single home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.00 combined lambda total (57.7% Over 2.5 probability) and Hiroshima's 85.7% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hiroshima have scored in 100% of home league fixtures while conceding seven goals in their last three matches against Kobe's clinical finishers."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on a 2:1 home edge via Hiroshima's rest and xG superiority, with 1:1 (10.5% top Poisson density) capturing Kobe's away resilience."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the two highest-density Poisson total-goal outcomes (22.4% for 3 goals and 22.9% for 2 goals) across the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Reflects both teams' heavy second-half scoring concentration (Draw-Win) alongside Hiroshima's 40.0% home rate of drawing from half-time leads (Win-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 17:09:02 UTC"
+}
