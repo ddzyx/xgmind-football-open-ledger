@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649687,
+    "matchup": "Shrewsbury vs Burton Albion",
+    "home_team": "Shrewsbury",
+    "away_team": "Burton Albion",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-shrewsbury-vs-burton-albion/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Shrewsbury vs Burton Albion Tactical Breakdown & Probabilistic Modeling: Possession vs Fragility",
+    "meta": {
+      "matchId": "1649687",
+      "league": "FA Cup",
+      "matchup": "Shrewsbury vs Burton Albion",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Burton Albion's League One Elo advantage and 62.0% possession profile favor Draw / Away Win in an open FA Cup tie where both defenses show recent vulnerability.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Draw / Away Win, led by Burton Albion exploiting Shrewsbury's 2.95 decayed goals conceded while covering a 90-minute draw (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & BTTS Angle: Over 2.5 Goals and BTTS Yes backed by Shrewsbury scoring in five straight games and nine of the clubs' last ten combined matches clearing 2.5 goals (Confidence: Moderate, Value: High)",
+      "Secondary Stalemate Script: 2:2 regulation draw if Burton's 50.0% big-chance waste rate or midfield fitness doubts allow Shrewsbury's home scoring streak to equalize late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649687",
+      "league": "FA Cup",
+      "homeTeam": "Shrewsbury",
+      "awayTeam": "Burton Albion",
+      "match_time": "15:00",
+      "match_highlight": "League One Burton test Shrewsbury's leaky defense in open cup clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649687,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Burton Albion's Elo and possession edge for a 1:2 away win alongside a 2:2 draw branch driven by both sides' 1.94+ decayed goals-against rates, avoiding an exposed single call amid cup fitness doubts."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Time-decayed conceding rates (2.95 home, 1.94 away) and nine Over 2.5 outcomes across the two teams' combined last ten matches support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Shrewsbury scored in five straight outings despite zero clean sheets, while Burton conceded 12 goals across their last five matches."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Burton's League One quality overcoming Shrewsbury's scoring floor, while 2:2 reflects Burton's 50.0% big-chance waste and road defensive leaks."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Recent match totals averaging 4.00 for Shrewsbury and 3.80 for Burton center the scoring distribution on three to four goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Shrewsbury's compact early home phase mirrors recent 0:0 half-times between these sides before Burton's depth breaks through or finishes level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:30:09 UTC"
+}
