@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552838,
+    "matchup": "Lille vs Auxerre",
+    "home_team": "Lille",
+    "away_team": "Auxerre",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-05 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261205-lille-vs-auxerre/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lille vs Auxerre Prediction & Match Analysis: Can Depleted Visitors Breach Home Wall? — xG Preview",
+    "meta": {
+      "matchId": "1552838",
+      "league": "Ligue 1",
+      "matchup": "Lille vs Auxerre",
+      "matchTime": "2026-12-05 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lille are projected to secure an ordinary full-time home victory over an injury- and suspension-hit Auxerre side while keeping a clean sheet.",
+    "possibilityAssessment": [
+      "Home Win — Lille capitalize on Auxerre's defensive injuries and missing creative core to control both halves (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: No — Multi-goal home output against a 2.25 GA/match defense pairs with a home shutout (Confidence: Moderate, Value: High)",
+      "2:0 Controlled Shutout — Covers Lille's 67.9% big-chance waste and potential tempo management before Stuttgart (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552838",
+      "league": "Ligue 1",
+      "homeTeam": "Lille",
+      "awayTeam": "Auxerre",
+      "match_time": "16:15",
+      "match_highlight": "Intact Lille attack meets Tuanzebe-less Auxerre defense stripped of top creators.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552838,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Lille's 3:0 primary projection reflects superior attacking availability against an Auxerre side missing eight confirmed players across spine and flank."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.91 combined lambda and Auxerre's 1.96 xGA/match without Axel Tuanzebe support at least three total goals led by Lille."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Lille's 50.0% home clean-sheet rate meets an Auxerre attack stripped of Romain Faivre, Danny Namaso, and Kevin Danois."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 captures Lille's multi-goal shutout ceiling against depleted visitors, while 2:0 covers home big-chance waste and midweek European rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Goal density clusters tightly around 2 and 3 goals, driven almost exclusively by Lille's home attacking output."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Lille lead half of their home matches and convert 100% of level intervals, while Auxerre have zero away comebacks from half-time deficits."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 05:08:21 UTC"
+}
