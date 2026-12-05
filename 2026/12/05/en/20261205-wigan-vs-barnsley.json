@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649688,
+    "matchup": "Wigan vs Barnsley",
+    "home_team": "Wigan",
+    "away_team": "Barnsley",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-wigan-vs-barnsley/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Wigan vs Barnsley Match Analysis & Preview: Can Barnsley's Fragile Defense Halt Wigan?",
+    "meta": {
+      "matchId": "1649688",
+      "league": "FA Cup",
+      "matchup": "Wigan vs Barnsley",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wigan's eight-match unbeaten momentum and clinical finishing support a Home Win / Draw trajectory, led by a 2:1 home victory in an Over 2.5 and BTTS: Yes cup tie.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw backed by Wigan's 64.0 vs 10.0 form gap, 1446 vs 1429 Elo edge, and Barnsley's 1.94 League One goals-against average (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 goals and BTTS: Yes driven by 2.64–2.76 combined goal expectancy and zero clean sheets across both clubs' last five matches (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 draw and Win-Draw half-time/full-time script if Wigan's defensive absences permit a late Barnsley equalizer (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649688",
+      "league": "FA Cup",
+      "homeTeam": "Wigan",
+      "awayTeam": "Barnsley",
+      "match_time": "15:00",
+      "match_highlight": "Unbeaten Wigan exploit Barnsley's leaky away defense in high-stakes cup tie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649688,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Wigan's primary 2:1 home superiority over bottom-placed Barnsley and the 1:1 draw script given Wigan's consecutive 1:1 results and missing full-backs."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.64 League One combined lambda (2.76 decayed form), Barnsley's 2.19 recent goals conceded per game, and seven of the clubs' last ten combined matches clearing 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by zero clean sheets in either club's last five matches, Wigan's defensive injuries (Fox, Barrett), and Barnsley's 1.94 League One goals conceded per match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 mirrors November's League One outcome via Wigan's attacking edge and Barnsley's leaky road defense, while 1:1 captures Wigan's recent draw pattern and Barnsley's returning midfield spark."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 2:1 open-cup trajectory, while 2 goals aligns with the secondary 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects a cautious first half before Barnsley's heavier 14-day load tells late on, whereas Win-Draw covers an early Wigan lead cancelled out after the interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:34:07 UTC"
+}
