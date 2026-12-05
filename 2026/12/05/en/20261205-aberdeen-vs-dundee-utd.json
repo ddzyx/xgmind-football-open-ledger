@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556724,
+    "matchup": "Aberdeen vs Dundee Utd",
+    "home_team": "Aberdeen",
+    "away_team": "Dundee Utd",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-aberdeen-vs-dundee-utd/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Aberdeen vs Dundee Utd: Expected Goals (xG), Rotation & Match Intelligence",
+    "meta": {
+      "matchId": "1556724",
+      "league": "Premiership",
+      "matchup": "Aberdeen vs Dundee Utd",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dundee Utd carry a slight attacking and midfield continuity edge at Pittodrie, supporting a Draw / Away Win direction in a high-scoring, both-teams-to-score matchup.",
+    "possibilityAssessment": [
+      "Draw / Away Win covers Dundee Utd's 38.39% blended win probability alongside the 26.08% draw outcome (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligns with a 3.17 combined lambda and Dundee Utd's 87.5% away Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes reflects 77.2% and 81.5% individual scoring probabilities against two sub-27% clean-sheet defenses (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556724",
+      "league": "Premiership",
+      "homeTeam": "Aberdeen",
+      "awayTeam": "Dundee Utd",
+      "match_time": "15:00",
+      "match_highlight": "Rotated Aberdeen midfield faces fast-starting Dundee Utd at leaky Pittodrie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556724,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Dundee Utd's superior xG and Aberdeen's midfield injuries favor an Away Win (1:2), while visiting defensive fragility warrants retaining the Draw (2:2) rather than a single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.17 combined lambda, 61.4% Over 2.5 model probability, and 87.5% away Over 2.5 rate for Dundee Utd point firmly toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses allow over 1.65 xGA per game with low clean-sheet rates (18.8% vs 26.7%), supporting a 63.5% BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Dundee Utd's attacking edge over a rotated home midfield, while 2:2 covers Aberdeen's second-half home push against a leaky visiting back line."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (22.3%) and 4 goals (17.7%) match the 3.17 total lambda and recent open scorelines produced by both clubs."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Dundee Utd score 71.4% of away goals before half-time to lead early (Loss-Loss), while Aberdeen's second-half home surge creates a secondary Loss-Draw fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 03:44:01 UTC"
+}
