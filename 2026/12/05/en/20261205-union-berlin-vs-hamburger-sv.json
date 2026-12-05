@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575245,
+    "matchup": "Union Berlin vs Hamburger SV",
+    "home_team": "Union Berlin",
+    "away_team": "Hamburger SV",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-05 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-union-berlin-vs-hamburger-sv/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Union Berlin vs Hamburger SV Prediction & Preview: Can Thorup Fix a 2.38 xGA Leak? — xG Analysis",
+    "meta": {
+      "matchId": "1575245",
+      "league": "Bundesliga",
+      "matchup": "Union Berlin vs Hamburger SV",
+      "matchTime": "2026-12-05 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Union Berlin's 68.2% set-piece reliance and HSV's 83.3% away defeat rate support a Home Win / Draw direction centered on 2:1 and 1:1.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw combining Union's 66.7% home unbeaten record with HSV's winless-in-five away vulnerability (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 and BTTS Yes backed by 4.22 combined xGA per game and 18.2% clean-sheet rates (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 Draw anchor reflecting Union's 50.0% home half-time deadlock rate and HSV's 72.7% big-chance waste (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575245",
+      "league": "Bundesliga",
+      "homeTeam": "Union Berlin",
+      "awayTeam": "Hamburger SV",
+      "match_time": "14:30",
+      "match_highlight": "Thorup debuts at home as depleted Union face winless-on-road HSV.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575245,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 home breakthrough and 1:1 draw scripts because Union score reliably at home while defensive absences prevent a single-win call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.81 combined lambda, 4.22 combined xGA per match, and Bet365's 1.80 Over 2.5 pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 57.2% Poisson expectancy as both clubs hold 18.2% clean-sheet rates and HSV have conceded in all six away matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Balances Union's set-piece edge over HSV's road vulnerability (2:1) against the 12.4% modal draw matrix outcome (1:1)."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Captures the top two Poisson goal counts (24.4% and 22.3%) spanning both the 1:1 stalemate and 2:1 home victory."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects HSV's 66.7% away half-time draw frequency and 0.0% away half-time lead rate before a decisive or deadlocked second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 02:52:40 UTC"
+}
