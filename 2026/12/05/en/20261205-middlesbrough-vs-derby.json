@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563304,
+    "matchup": "Middlesbrough vs Derby",
+    "home_team": "Middlesbrough",
+    "away_team": "Derby",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-05 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-middlesbrough-vs-derby/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Middlesbrough vs Derby Tactical Breakdown & Probabilistic Modeling: Left-Back Crisis vs xG Dominance",
+    "meta": {
+      "matchId": "1563304",
+      "league": "Championship",
+      "matchup": "Middlesbrough vs Derby",
+      "matchTime": "2026-12-05 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Middlesbrough hold a clear statistical and tactical path to a home victory driven by sustained territorial volume and superior final-third quality.",
+    "possibilityAssessment": [
+      "Middlesbrough Home Win anchored by a 70.39% blended model probability and 3.02 home expected-goal projection (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals supported by a 3.72 total lambda and Middlesbrough's 77.8% home Over 2.5 rate (Confidence: High, Value: High)",
+      "Both Teams To Score: No reflecting Derby's 0.70 away lambda against Middlesbrough's 0.94 xGA defensive baseline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563304",
+      "league": "Championship",
+      "homeTeam": "Middlesbrough",
+      "awayTeam": "Derby",
+      "match_time": "12:30",
+      "match_highlight": "Middlesbrough's 2.05 xG attack targets Derby's left-back injury crisis.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563304,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 3:0 primary scoreline projection as Middlesbrough's 2.05 xG engine overwhelms Derby's 2.22 xGA backline."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 71.8% Poisson probability, 3.72 combined lambda, and Middlesbrough scoring in all nine home league matches."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Derby's 44.4% season failed-to-score rate and three-game scoring drought favor Middlesbrough's 49.7% projected clean sheet."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "3:1"
+        ],
+        "comment": "3:0 captures one-sided Riverside shutout control, while 3:1 covers Middlesbrough's 66.7% home BTTS concession trend."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (20.8%) and four goals (19.3%) represent the two highest-density outcomes in the bivariate Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Derby trail at half-time in 55.6% of away matches, while Middlesbrough's second-half surge makes Draw-Win the secondary path."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 00:52:34 UTC"
+}
