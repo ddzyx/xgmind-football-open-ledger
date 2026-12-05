@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570057,
+    "matchup": "Tenerife vs Eldense",
+    "home_team": "Tenerife",
+    "away_team": "Eldense",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-05 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-tenerife-vs-eldense/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Tenerife vs Eldense Tactical Breakdown: Home Control vs Road Scoring Drought & xG Preview",
+    "meta": {
+      "matchId": "1570057",
+      "league": "Segunda División",
+      "matchup": "Tenerife vs Eldense",
+      "matchTime": "2026-12-05 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Tenerife Home Win / Draw alongside Under 2.5 goals and BTTS: No best captures the hosts' unbeaten home structure against a travel-shy Eldense attack.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Tenerife's 87.5% home unbeaten rate and 70.56% combined model probability outweigh Eldense's fragile road record (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS No: Sub-2.3 combined expected goals (2.23) and 87.5% home Under 2.5 frequency point to a tight match (Confidence: Moderate, Value: High)",
+      "1:1 Late-Equalizer Branch: Tenerife's central defensive gaps allow Roberto López a narrow late pathway to share points (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570057",
+      "league": "Segunda División",
+      "homeTeam": "Tenerife",
+      "awayTeam": "Eldense",
+      "match_time": "20:00",
+      "match_highlight": "Tenerife's unbeaten home defense meets Eldense's depleted, travel-shy attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570057,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 1:0 Tenerife home victory backed by an 87.5% unbeaten home record and a 1:1 draw driven by Tenerife's 40.0% home lead-erosion rate without José León and Jesús Álvarez."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 2.23 combined goal expectancy (61.5% Under 2.5 probability) and seven of Tenerife's eight home league games staying under three total goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Eldense has failed to score in 75.0% of its away league trips while Tenerife holds a 50.0% home clean-sheet rate, aligning with the 54.5% BTTS: No projection."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Pairs a disciplined 1:0 home win against Eldense's depleted offense with the high-density 1:1 draw branch if Tenerife's missing central spine concedes late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Targets the top two modal buckets in the goal distribution (27.4% for 2 goals and 22.7% for 1 goal) inside a sub-2.5 tactical script."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Reflects Tenerife's 62.5% home half-time lead rate holding for a win or slipping late due to a 40.0% home lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 08:42:24 UTC"
+}
