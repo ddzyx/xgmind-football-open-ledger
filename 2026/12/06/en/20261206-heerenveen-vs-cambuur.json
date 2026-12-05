@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552247,
+    "matchup": "Heerenveen vs Cambuur",
+    "home_team": "Heerenveen",
+    "away_team": "Cambuur",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-06 11:15:00",
+    "source_url": "https://xgmind.com/matches/20261206-heerenveen-vs-cambuur/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Heerenveen vs Cambuur: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1552247",
+      "league": "Eredivisie",
+      "matchup": "Heerenveen vs Cambuur",
+      "matchTime": "2026-12-06 11:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Heerenveen's superior second-half progression and home attacking depth keep them favored to avoid defeat, though Cambuur's road transition efficiency warrants covering the draw alongside high two-way goal expectancy.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552247",
+      "league": "Eredivisie",
+      "homeTeam": "Heerenveen",
+      "awayTeam": "Cambuur",
+      "match_time": "11:15",
+      "match_highlight": "Heerenveen's five-match surge meets Cambuur's away scoring streak without captain Willemsen.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552247,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home breakthrough driven by Heerenveen's second-half surge and a 1:1 draw fueled by Cambuur's 83.3% away unbeaten record, where a single home call would understate captain Willemsen's absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.19 combined lambda, Cambuur's 85.7% season Over 2.5 rate, and key center-back absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cambuur have scored in 100% of their six away league matches while keeping just 16.7% away clean sheets against Heerenveen's 2.07 goals per game."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Heerenveen's winning momentum and Cambuur's leaky away defense, while 1:1 captures the peak 11.0% Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the top two bins of the Poisson total-goals distribution at 22.3% (3 goals) and 21.5% (2 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Heerenveen draw 57.1% of home first halves before finishing strongly, whereas fast-starting Cambuur drop 42.9% of their half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 23:42:18 UTC"
+}
