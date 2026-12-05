@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494827,
+    "matchup": "Valerenga vs Rosenborg",
+    "home_team": "Valerenga",
+    "away_team": "Rosenborg",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-05 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-valerenga-vs-rosenborg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Valerenga vs Rosenborg Prediction & Match Analysis: High Press vs Midfield Bans — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1494827",
+      "league": "Eliteserien",
+      "matchup": "Valerenga vs Rosenborg",
+      "matchTime": "2026-12-05 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rosenborg hold the clearer statistical path to victory behind superior two-way expected goals, while their midfield suspension and road volatility justify pairing the draw with an away win.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Rosenborg's 1.99 xG attack and second-half road surge (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals anchored by a 3.62 combined lambda and Valerenga's 1.93 xGA defense (Confidence: High, Value: Moderate)",
+      "BTTS Yes and 2:2 high-scoring draw contingency if Valerenga exploit Svensson's absence (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494827",
+      "league": "Eliteserien",
+      "homeTeam": "Valerenga",
+      "awayTeam": "Rosenborg",
+      "match_time": "17:00",
+      "match_highlight": "Rosenborg's high press targets Valerenga's leaky backline without suspended Svensson.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494827,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains Rosenborg's 1:2 away-win trajectory and the 2:2 draw script because Jonas Svensson's suspension and a 6W-2D-6L road record leave a single away call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.62 combined lambda, 70.1% Poisson Over probability, and Valerenga's 69.2% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Valerenga have scored in 10 of 13 home league games (81.5% model score rate) against a Svensson-less Rosenborg, while the hosts hold just a 14.8% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Converges on Rosenborg's superior 1.99 xG vs 1.93 home xGA for 1:2, with 2:2 covering an open shootout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Matches the two highest Poisson goal-count probabilities (21.2% and 19.2%) around a 3.62 lambda_total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Rosenborg's 34.8% first-half away goal share and strong second-half acceleration after a level interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:54:50 UTC"
+}
