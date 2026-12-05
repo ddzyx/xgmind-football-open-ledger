@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556725,
+    "matchup": "Celtic vs ST Johnstone",
+    "home_team": "Celtic",
+    "away_team": "ST Johnstone",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-05 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261205-celtic-vs-st-johnstone/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Celtic vs St Johnstone: Expected Goals, Defensive Gaps & Match Analysis",
+    "meta": {
+      "matchId": "1556725",
+      "league": "Premiership",
+      "matchup": "Celtic vs ST Johnstone",
+      "matchTime": "2026-12-05 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Celtic's superior attacking creation and home control are projected to yield a home victory in an open, multi-goal Premiership contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win driven by Celtic's 2.54 home lambda and St Johnstone's 6.2% clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Total Goals & BTTS Axis: Over 2.5 Goals and BTTS Yes supported by a 3.68 combined lambda and St Johnstone's 18.8% failed-to-score rate (Confidence: Moderate, Value: High)",
+      "Margin Contingency: High fatigue on four Celtic starters and a 68.0% big-chance waste rate keep a one-goal 2:1 win ahead of a wider margin (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556725",
+      "league": "Premiership",
+      "homeTeam": "Celtic",
+      "awayTeam": "ST Johnstone",
+      "match_time": "15:00",
+      "match_highlight": "Celtic's 2.46 xG home press targets St Johnstone's 1.91 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556725,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Celtic's 67.42% model win probability and 75.0% home win rate cleanly anchor a single Home Win around the 2:1 and 3:1 scripts."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.68 combined goal lambda (71.1% Over 2.5 model probability) aligns with both sides hitting Over 2.5 in 62.5% of league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "St Johnstone's 68.0% scoring probability against Celtic's 31.2% clean-sheet rate complements Celtic's 92.1% scoring expectancy."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 (9.3%) leads the Dixon-Coles matrix under home fatigue constraints, with 3:1 (7.9%) capturing higher home finishing conversion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.0%) and 4 goals (19.3%) represent the two highest-density outcomes in the total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Celtic lead at half-time in 62.5% of home league fixtures and convert 100% of leads, with Draw-Win covering a level interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 03:47:36 UTC"
+}
