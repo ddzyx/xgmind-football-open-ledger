@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557505,
+    "matchup": "Nottingham Forest vs Brighton",
+    "home_team": "Nottingham Forest",
+    "away_team": "Brighton",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-05 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261205-nottingham-forest-vs-brighton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Nottingham Forest vs Brighton: Expected Goals, Dunk Absence & Match Analysis",
+    "meta": {
+      "matchId": "1557505",
+      "league": "Premier League",
+      "matchup": "Nottingham Forest vs Brighton",
+      "matchTime": "2026-12-05 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Nottingham Forest are projected to avoid defeat in an open City Ground encounter where defensive absences and transition volume favor both sides scoring.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Forest's 1.59 xG/g home output confronting a fatigued, Dunk-less Brighton back line conceding 1.46 xGA/g (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals backed by 3.01 blended lambda and sub-24% clean-sheet projections for both clubs (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw hedge capturing the 11.7% modal Poisson scoreline if Delap's suspension limits Forest's finishing ceiling (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557505",
+      "league": "Premier League",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Brighton",
+      "match_time": "17:30",
+      "match_highlight": "Gibbs-White tests a Dunk-less Brighton defense amid three-game road drought",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557505,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 home counter-attacking breakthrough and the modal 1:1 draw, as Brighton's missing core and 1.46 xGA/g make a single away call unsustainable."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.01 blended lambda, 57.9% model probability, and defensive vulnerabilities masked only by prior goalkeeper overperformance."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Forest have kept just one league clean sheet against Brighton's 2.13 xG/g, while Brighton's 1.46 xGA/g without Dunk exposes them at the City Ground."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Forest's City Ground edge over a tiring Brighton defense, while 1:1 covers the 11.7% modal stalemate if Delap's ban caps home finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Model goal density concentrates cleanly at 2 (22.9%) and 3 (22.4%) goals, aligning with a narrow 2:1 win or 1:1 share of the points."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Forest have drawn two-thirds of home first halves and Brighton score only 27.3% of away goals before the break, pushing the decisive swing into the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 06:08:06 UTC"
+}
