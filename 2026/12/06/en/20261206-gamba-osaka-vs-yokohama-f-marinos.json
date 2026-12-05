@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556174,
+    "matchup": "Gamba Osaka vs Yokohama F. Marinos",
+    "home_team": "Gamba Osaka",
+    "away_team": "Yokohama F. Marinos",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-06 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-gamba-osaka-vs-yokohama-f-marinos/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gamba Osaka vs Yokohama F. Marinos Prediction & Match Analysis: High Press vs Leaky Defense — xG Preview",
+    "meta": {
+      "matchId": "1556174",
+      "league": "J1 League",
+      "matchup": "Gamba Osaka vs Yokohama F. Marinos",
+      "matchTime": "2026-12-06 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "With Yokohama F. Marinos unbeaten in 15 of 17 league games yet drawing nine times, Draw / Away Win anchored on 1:1 and 1:2 best captures their pressing and rest advantage against Gamba Osaka's leaky home defense.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures both Marinos' 55.6% away stalemate tendency and their pressing edge over a fatigued Gamba backline (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals with a 2–3 goal band reflects Marinos' 66.7% away Under 2.5 profile and Gamba's 79.3% big-chance waste rate (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) leverages Gamba's 12.5% clean-sheet rate and Marinos' 1.46 xGA/match in a tight 1:1 or 1:2 finish (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556174",
+      "league": "J1 League",
+      "homeTeam": "Gamba Osaka",
+      "awayTeam": "Yokohama F. Marinos",
+      "match_time": "06:00",
+      "match_highlight": "Marinos high press tests fatigued Gamba build-up and leaky home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556174,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchors on the modal 1:1 draw while retaining the 1:2 away-win script because Marinos have lost just once in nine road games (88.9% unbeaten) yet draw 55.6% away, making a single-direction call too narrow."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 51.1% model edge, 25.6% peak density at two goals, Marinos' 66.7% away Under 2.5 rate, and Gamba's 57.1% home failed-to-score rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 54.1% model probability as Gamba's 12.5% clean-sheet rate (1.61 xGA/match) meets Marinos' 1.46 xGA/match and 72.5%–73.8% single-side scoring expectations."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.1% density given Marinos' draw frequency and lead-erosion rate, while 1:2 (8.3%) captures their late pressing and rest advantage."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Covers the top two Poisson goal counts (25.6% for 2 goals, 21.9% for 3 goals) around the 2.63 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Gamba's 57.1% home half-time draw rate and 22.2% first-half goal share point to a level interval before either a traded 1:1 finish or a late 1:2 Marinos winner."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-05 18:09:26 UTC"
+}
