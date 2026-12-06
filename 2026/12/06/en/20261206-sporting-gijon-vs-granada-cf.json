@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570053,
+    "matchup": "Sporting Gijon vs Granada CF",
+    "home_team": "Sporting Gijon",
+    "away_team": "Granada CF",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-06 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-sporting-gijon-vs-granada-cf/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sporting Gijon vs Granada CF: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1570053",
+      "league": "Segunda División",
+      "matchup": "Sporting Gijon vs Granada CF",
+      "matchTime": "2026-12-06 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Sporting Gijon to avoid defeat (Home Win / Draw) anchored by a 1:1 draw and 2:1 home win under 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — Sporting's +55 Elo home edge and Granada's confirmed losses of Alcaraz, Pampín, and Casadesús counterbalance Granada's superior season xG (Confidence: Moderate, Value: High)",
+      "Total Goals & BTTS Axis: Under 2.5 paired with BTTS: Yes — 2 (26.3%) and 3 (21.4%) goal scripts reflect compromised defenses on both sides alongside Sporting's finishing waste (Confidence: Moderate, Value: Moderate)",
+      "Late Reversal Contingency: Second-half Granada turnaround (Win-Loss) if Sporting miss early chances and Pacheta's 75%-second-half road scoring surge takes over (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570053",
+      "league": "Segunda División",
+      "homeTeam": "Sporting Gijon",
+      "awayTeam": "Granada CF",
+      "match_time": "17:30",
+      "match_highlight": "Sporting's home flank threat tests Granada's suspension-hit midfield and depleted backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570053,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchoring on the 1:1 stalemate and 2:1 home-win flank script captures both Sporting's +55 Elo home edge against Granada's depleted defense and the risk of Sporting's 61.3% big-chance waste leaving points shared."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 54.4% Under 2.5 probability aligned with lambda_total 2.50, Sporting's 62.5% Under 2.5 rate, and Granada's 53.3% Under 2.5 rate favors a controlled 1:1 outcome."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Granada's 1.63 xG/match and 86.7% scoring rate meet Sporting's 25.0% home clean-sheet rate, while Alcaraz, Pampín, and Casadesús's absences open Sporting's route to score."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "The 13.5% modal 1:1 scoreline reflects lambda 1.25 parity and mutual defensive gaps, with 2:1 covering Sporting exploiting Granada's improvised full-backs."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.3%) and three goals (21.4%) lead the Poisson total-goals distribution and map directly onto the 1:1 and 2:1 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Win-Win"
+        ],
+        "comment": "Draw-Draw covers a cautious first half evolving into a 1:1 stalemate, whereas Win-Win reflects Sporting's 57.1% home first-half goal share striking early against makeshift flanks."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 05:45:47 UTC"
+}
