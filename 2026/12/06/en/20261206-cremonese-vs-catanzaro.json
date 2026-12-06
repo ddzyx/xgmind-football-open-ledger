@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601635,
+    "matchup": "Cremonese vs Catanzaro",
+    "home_team": "Cremonese",
+    "away_team": "Catanzaro",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-06 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-cremonese-vs-catanzaro/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Cremonese vs Catanzaro: Expected Goals, Defensive Fragility & Match Intelligence",
+    "meta": {
+      "matchId": "1601635",
+      "league": "Serie B",
+      "matchup": "Cremonese vs Catanzaro",
+      "matchTime": "2026-12-06 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cremonese hold the primary statistical and matchup edge at Stadio Giovanni Zini, though home finishing inconsistency supports retaining the draw alongside a home win.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Cremonese's 1.79 vs 1.14 lambda edge and Catanzaro's zero away clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by 2.93 combined lambda expectancy and Catanzaro's 1.84 xGA per match (Confidence: Moderate, Value: High)",
+      "BTTS: Yes supported by Catanzaro's 78.6% seasonal BTTS rate and 35.7% set-piece goal dependency (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601635",
+      "league": "Serie B",
+      "homeTeam": "Cremonese",
+      "awayTeam": "Catanzaro",
+      "match_time": "14:00",
+      "match_highlight": "Bonazzoli returns to test Frosinini-less Catanzaro away defense",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601635,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchored by the 2:1 and 1:1 scripts: Cremonese's 1.79 lambda and Catanzaro's Frosinini ban favour a home win, while a 66.7% home blank rate warrants covering the draw rather than taking a single home call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.93 lambda expectancy (56.1% Over 2.5) meets Catanzaro's 1.84 xGA/match and 64.3% Over 2.5 league rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Catanzaro carry an 85.7% league scoring rate and 7.1% clean-sheet rate, aligning with a 57.2% model BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Catanzaro's recurring one-goal away losses while scoring; 1:1 captures Cremonese's big-chance waste stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals anchors the Over 2.5 majority trajectory (22.4%), while 2 goals (23.5%) covers the 1:1 draw scenario."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Catanzaro drew half-time in 5 of 8 away matches, collapsing in 3 of 5 second halves (Draw-Win) while holding 2 level (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 02:24:57 UTC"
+}
