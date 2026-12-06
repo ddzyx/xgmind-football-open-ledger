@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653975,
+    "matchup": "FC Dallas vs St. Louis City",
+    "home_team": "FC Dallas",
+    "away_team": "St. Louis City",
+    "league": "Major League Soccer",
+    "kickoff_utc": "2026-12-06 20:45:00",
+    "source_url": "https://xgmind.com/matches/20261206-fc-dallas-vs-st-louis-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Dallas vs St. Louis City Prediction & Match Analysis: Can Fresh Legs Crack City? — xG Preview",
+    "meta": {
+      "matchId": "1653975",
+      "league": "Major League Soccer",
+      "matchup": "FC Dallas vs St. Louis City",
+      "matchTime": "2026-12-06 20:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project FC Dallas to prevail or hold level inside a Home Win / Draw framework led by a 2:1 home breakthrough alongside Over 2.5 goals and Both Teams To Score: Yes.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Home Win / Draw — FC Dallas leads through its 10W-5D-2L Toyota Stadium record and +94-hour rest margin, while Draw retains the 90-minute knockout stalemate path (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Over 2.5 Total Goals & BTTS Yes — Supported by a 2.86 combined lambda, high season Over 2.5 rates (63.6% and 57.1%), and 1.67 / 1.62 market alignment (Confidence: Moderate, Value: High)",
+      "Contingency Angle (Hedge / Upset): Correct Score 1:1 — Covers the script where Alexandru Matan starts effectively and Roman Burki holds Dallas to one goal over 90 minutes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653975",
+      "league": "Major League Soccer",
+      "homeTeam": "FC Dallas",
+      "awayTeam": "St. Louis City",
+      "match_time": "20:45",
+      "match_highlight": "Rested FC Dallas hosts injury-hit St. Louis City in MLS quarterfinal.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653975,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the leading 2:1 home breakthrough driven by Dallas's 94-hour rest edge alongside the 1:1 knockout stalemate script, as single Home Win leaves unaddressed draw exposure against near-level season xG."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.86 combined lambda, Dallas's 63.6% Over 2.5 rate, and St. Louis's 17.6% away clean-sheet mark."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks project above-70% scoring probabilities (80.8% and 70.2%) against low clean-sheet rates (29.8% home, 19.2% away)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Dallas's second-half fitness edge over a tired St. Louis defense, while 1:1 covers the top baseline Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 2:1 Over 2.5 projection, while 2 goals captures the 24.0% baseline Poisson mode at 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Dallas enters half-time level in 47.1% of home games before accelerating in the second half against tired legs, with Draw-Draw covering a full 90-minute deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 09:08:51 UTC"
+}
