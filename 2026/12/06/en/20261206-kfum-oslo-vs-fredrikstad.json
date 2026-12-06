@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494822,
+    "matchup": "KFUM Oslo vs Fredrikstad",
+    "home_team": "KFUM Oslo",
+    "away_team": "Fredrikstad",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-06 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-kfum-oslo-vs-fredrikstad/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling KFUM Oslo vs Fredrikstad: Expected Goals (xG), Injury Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1494822",
+      "league": "Eliteserien",
+      "matchup": "KFUM Oslo vs Fredrikstad",
+      "matchTime": "2026-12-06 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Fredrikstad are projected to avoid defeat via Draw / Away Win in a high-chance encounter leaning toward Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win targeting Fredrikstad's set-piece edge against an injury-hit host (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes supported by 2.97 total lambda and leaky defenses (Confidence: Moderate, Value: Moderate)",
+      "Exact 1:1 Draw hedge if Bryan Fiabema misses out and Bilal Njie's absence caps tempo (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494822",
+      "league": "Eliteserien",
+      "homeTeam": "KFUM Oslo",
+      "awayTeam": "Fredrikstad",
+      "match_time": "16:00",
+      "match_highlight": "Depleted KFUM backline faces Fredrikstad's set-piece threat in Oslo.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494822,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a 1:2 Fredrikstad win exploiting KFUM's nine confirmed injuries and a 1:1 draw driven by Fredrikstad's 3W-3D-8L road record, whereas a single away call carries excessive road-defensive risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.97 total lambda, 57.0% baseline Over 2.5 probability, and combined defensive xGA of 2.00 and 1.91 per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs carry a 63.0% season BTTS rate with low clean-sheet rates (18.5% vs 14.8%) and confirmed defensive absences on each side."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Fredrikstad's personnel and set-piece edge against a weakened KFUM defense, while 1:1 captures the 11.7% modal stalemate if finishing falters."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 1:2 primary projection and 2.97 lambda, while two goals covers the 23.2% modal exact-total 1:1 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams show high half-time draw rates (35.7% home vs 42.9% away) before KFUM's thin bench either yields to Fredrikstad late or holds for a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 04:12:30 UTC"
+}
