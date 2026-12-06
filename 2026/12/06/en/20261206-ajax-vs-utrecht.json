@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552243,
+    "matchup": "Ajax vs Utrecht",
+    "home_team": "Ajax",
+    "away_team": "Utrecht",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-06 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-ajax-vs-utrecht/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Ajax vs Utrecht Prediction & Match Analysis: Can Ajax's Defense Hold? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1552243",
+      "league": "Eredivisie",
+      "matchup": "Ajax vs Utrecht",
+      "matchTime": "2026-12-06 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Ajax hold a decisive attacking edge at the Johan Cruijff Arena, warranting a Home Win / Draw call with Ajax victory leading inside a high-scoring match script.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Ajax's 56.47% blended win probability and 2.07 vs 1.49 xG differential against a leaky defense (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals backed by a 3.71 combined lambda, 71.6% model probability, and Utrecht's 7-for-7 away Over 2.5 record (Confidence: High, Value: High)",
+      "Both Teams To Score: Yes supported by 68.8% model probability as Utrecht's 0.0% clean-sheet rate meets Ajax's 1.52 xGA and defensive absences (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552243",
+      "league": "Eredivisie",
+      "homeTeam": "Ajax",
+      "awayTeam": "Utrecht",
+      "match_time": "13:30",
+      "match_highlight": "Ajax's elite attack faces Utrecht's porous defense amid left-flank absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552243,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchors on a 2:1 Ajax win via superior attacking creation while covering a 2:2 draw given Ajax's defensive absences and 42.9% home draw rate, as a single win call leaves the late-equalizer script exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.71 combined goal expectancy, 71.6% model probability, and Utrecht's 2.86 goals conceded per match strongly favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Ajax's 89.7% scoring expectancy faces Utrecht's 0.0% clean-sheet rate, while Utrecht's 1.93 goals per game test Ajax's 1.52 xGA without ter Stegen and Wijndal."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 is the modal model outcome (9.1%) reflecting Ajax's home edge without a clean sheet, while 2:2 (6.5%) covers late fatigue against Utrecht's transition pace."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (20.8%) and four goals (19.3%) capture 40.1% of the Poisson distribution around a 3.71 combined expected-goal total."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Ajax score 73.3% of home goals in the first half and lead 64.3% of league matches at the break, leaving Win-Win primary and Win-Draw as the main lead-erosion risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 01:41:58 UTC"
+}
