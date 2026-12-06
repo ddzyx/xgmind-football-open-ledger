@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552842,
+    "matchup": "Rennes vs Stade Brestois 29",
+    "home_team": "Rennes",
+    "away_team": "Stade Brestois 29",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-06 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261206-rennes-vs-stade-brestois-29/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rennes vs Stade Brestois 29 Prediction & Match Analysis: Can Brest Exploit Samba Absence? — xG Preview",
+    "meta": {
+      "matchId": "1552842",
+      "league": "Ligue 1",
+      "matchup": "Rennes vs Stade Brestois 29",
+      "matchTime": "2026-12-06 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads as the balanced projection, favoring Stade Brestois 29 to capitalize on Rennes' defensive absences while retaining draw coverage in an open, high-scoring Brittany derby.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Brest victory led on defensive stability and set-piece pressure, with draw retained for home attacking volume (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals: 3.85 combined lambda and Rennes' 83.3% seasonal Over 2.5 rate drive multi-goal expectations (Confidence: High, Value: Moderate)",
+      "Both Teams To Score: Yes alongside 2:2 high-scoring stalemate script covering Rennes' undefeated home scoring floor (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552842",
+      "league": "Ligue 1",
+      "homeTeam": "Rennes",
+      "awayTeam": "Stade Brestois 29",
+      "match_time": "16:15",
+      "match_highlight": "Brest set-piece efficiency targets Samba-less Rennes defense at Roazhon Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552842,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Backed by 1:2 primary and 2:2 secondary scripts, combining Brest's superior defensive prevention with Rennes' undefeated home scoring streak where a single away-win call ignores Brest's 50% away lead-erosion rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.85 combined xG lambda, 73.9% model Over 2.5 probability, and Rennes' 2.00 xG / 2.08 xGA open-play profile."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs boast a 0.0% failed-to-score rate in their respective home and away league splits, driving a 72.7% model BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 tops the Dixon-Coles matrix (8.3%) via Brest's away transition edge, while 2:2 (7.1%) captures Rennes' 2.00 xG home response."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (20.2%) and four (19.5%) goals lead the Poisson total-goal distribution given high two-way chance creation."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Brest leads at half-time in 66.7% of league games (65.0% first-half goal share), creating a primary Loss-Loss hold or a Loss-Draw second-half equalization."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 04:38:21 UTC"
+}
