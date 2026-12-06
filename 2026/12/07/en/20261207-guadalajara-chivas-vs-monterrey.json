@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653456,
+    "matchup": "Guadalajara Chivas vs Monterrey",
+    "home_team": "Guadalajara Chivas",
+    "away_team": "Monterrey",
+    "league": "Liga MX",
+    "kickoff_utc": "2026-12-07 02:07:00",
+    "source_url": "https://xgmind.com/matches/20261207-guadalajara-chivas-vs-monterrey/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Guadalajara Chivas vs Monterrey Prediction & Match Analysis: Can Rayados Unlock Akron? — xG Preview",
+    "meta": {
+      "matchId": "1653456",
+      "league": "Liga MX",
+      "matchup": "Guadalajara Chivas vs Monterrey",
+      "matchTime": "2026-12-07 02:07 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Guadalajara Chivas carry the stronger home defensive and xG structure to avoid defeat (Home Win / Draw) in a tight second leg projected Under 2.5 goals with BTTS: No.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — Chivas's 70% home win rate and 1.07 xGA edge lead, while Monterrey's 5-match clean-sheet streak and Chivas's tiebreaker leverage support covering the draw (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & BTTS Angle: Under 2.5 & BTTS: No — Supported by 60% venue Under 2.5 and BTTS: No rates for both clubs alongside Leg 1's 0:0 stalemate (Confidence: Moderate, Value: High)",
+      "Secondary Scoreline Hedge: 1:1 Draw — Protects against Monterrey's 29.4% set-piece scoring threat breaching Chivas once without overturning home progression (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653456",
+      "league": "Liga MX",
+      "homeTeam": "Guadalajara Chivas",
+      "awayTeam": "Monterrey",
+      "match_time": "02:07",
+      "match_highlight": "Chivas protect tiebreaker edge against Andrada-less Monterrey chasing a road goal.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653456,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchored on the 1:0 home win script via Chivas's Estadio Akron efficiency and Andrada's absence, while covering the 1:1 draw script because Chivas advance on a stalemate against Monterrey's five-game shutout run."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Blended model favors Under 2.5 (51.8%) and both clubs posted Under 2.5 in 60% of their last ten venue fixtures after a 0:0 first leg."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Despite a narrow 52.7% raw Poisson BTTS Yes baseline, 60% venue BTTS No rates for both teams, Monterrey's five straight clean sheets, and Chivas's 0.88 GA/match defense favor a shutout leg."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Chivas's 1.07 xGA defensive control breaking through late as Monterrey push forward, while 1:1 (12.9% top model score) covers a set-piece trade."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (25.7% modal Poisson bucket) and 1 goal capture the highest-density semi-final scripts under cautious first-half tempo and high chance waste."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Monterrey's 60% away half-time draw rate and a strict referee point to a level break before Chivas either strike late (Draw-Win) or manage a stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 14:38:02 UTC"
+}
