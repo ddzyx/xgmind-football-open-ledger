@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576258,
+    "matchup": "FC St. Pauli vs 1. FC Heidenheim",
+    "home_team": "FC St. Pauli",
+    "away_team": "1. FC Heidenheim",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-06 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-fc-st-pauli-vs-1-fc-heidenheim/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC St. Pauli vs 1. FC Heidenheim Prediction & Match Analysis: Home Press vs Set-Piece Threat — xG Preview",
+    "meta": {
+      "matchId": "1576258",
+      "league": "2. Bundesliga",
+      "matchup": "FC St. Pauli vs 1. FC Heidenheim",
+      "matchTime": "2026-12-06 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC St. Pauli is projected to avoid defeat with a Home Win lead against 1. FC Heidenheim in an open Over 2.5 and BTTS: Yes encounter.",
+    "possibilityAssessment": [
+      "Primary Thesis (1X2): Home Win / Draw — FC St. Pauli leads the victory path at home while retaining the draw branch against an active visiting set-piece offense (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Totals): Over 2.5 Goals — 3.27 combined expected-goal lambda and high road scoring volume support three or more total goals (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle (BTTS): Both Teams To Score: Yes — Zero failed-to-score rates in current home/away venue splits and key defensive absences favor goals at both ends (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576258",
+      "league": "2. Bundesliga",
+      "homeTeam": "FC St. Pauli",
+      "awayTeam": "1. FC Heidenheim",
+      "match_time": "12:30",
+      "match_highlight": "St. Pauli high press targets Heidenheim's depleted defense and set-piece threats.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576258,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the leading 2:1 home victory script exploiting Heidenheim's defensive absences alongside the 1:1 draw branch given St. Pauli's chance waste and Fujita's suspension, where a single call alone underweights Heidenheim's 2.19 xG attack."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.27 lambda, 3.85 combined xG per game, and Heidenheim's 83.3% away Over 2.5 rate project three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Neither team has failed to score in its current venue sample (0.0% FTS rate), while absences to Thomas Dähne, Jonas Föhrenbach, and Joel Chima Fujita weaken clean-sheet protection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects St. Pauli's home control against a compromised backline while conceding one set-piece or transition goal, with 1:1 capturing finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.1% probability) leads the total-goal distribution via the 2:1 script, with 2 goals (20.8%) covering the 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects St. Pauli's 75.0% second-half home goal share unlocking the game late, while Win-Draw covers an early home strike pegged back by Heidenheim's set-piece threat."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 00:45:26 UTC"
+}
