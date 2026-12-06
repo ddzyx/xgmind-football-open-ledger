@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653399,
+    "matchup": "Orgryte IS vs Varbergs BoIS FC",
+    "home_team": "Orgryte IS",
+    "away_team": "Varbergs BoIS FC",
+    "league": "Allsvenskan",
+    "kickoff_utc": "2026-12-06 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-orgryte-is-vs-varbergs-bois-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Orgryte IS vs Varbergs BoIS FC Prediction & Match Analysis: Can Set Pieces Break the Playoff Deadlock?",
+    "meta": {
+      "matchId": "1653399",
+      "league": "Allsvenskan",
+      "matchup": "Orgryte IS vs Varbergs BoIS FC",
+      "matchTime": "2026-12-06 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Orgryte IS is projected to avoid 90-minute defeat at Gamla Ullevi in a balanced playoff second leg led by a 1:1 stalemate and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on Gamla Ullevi unbeaten resilience and 1:1 aggregate equilibrium (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 & BTTS: Yes capturing mutual scoring floors against 67-hour turnaround caution (Confidence: Moderate, Value: Moderate)",
+      "Second-half 2:1 home breakthrough if Tobias Sana or a fit Viktor Ekblom unlocks late tired legs (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653399",
+      "league": "Allsvenskan",
+      "homeTeam": "Orgryte IS",
+      "awayTeam": "Varbergs BoIS FC",
+      "match_time": "13:00",
+      "match_highlight": "Playoff deadlock tests Orgryte home resilience against Varberg set pieces.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653399,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 1:1 playoff stalemate and a narrow 2:1 home edge at Gamla Ullevi, as neither single result alone captures the thin aggregate balance."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Two-goal 1:1 deadlock holds the slight edge due to 67-hour fatigue, extra-time risk management, and Orgryte's 57.1% home halftime-draw tendency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Orgryte scored and conceded in 85.7% of home league matches while Varberg scored in five straight games and thrives on set pieces."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "Reflects Orgryte's 50.0% home draw frequency as the primary script, with 2:1 covering a late second-half breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Anchored on a cagey 1:1 two-goal baseline with a three-goal 2:1 branch if a trailing team opens up late."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Orgryte drew the first half in 57.1% of home games and generates 60.9% of home goals after halftime, separating a steady stalemate from a late home winner."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 01:16:02 UTC"
+}
