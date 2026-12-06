@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575246,
+    "matchup": "FC Schalke 04 vs Borussia Dortmund",
+    "home_team": "FC Schalke 04",
+    "away_team": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-06 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-fc-schalke-04-vs-borussia-dortmund/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Schalke 04 vs Borussia Dortmund Prediction & Match Analysis: Can Tired BVB Crack Veltins-Arena?",
+    "meta": {
+      "matchId": "1575246",
+      "league": "Bundesliga",
+      "matchup": "FC Schalke 04 vs Borussia Dortmund",
+      "matchTime": "2026-12-06 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win led by Borussia Dortmund in a low-scoring Under 2.5 encounter (0:1 primary, 1:1 secondary) with BTTS: No.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Borussia Dortmund (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by 5/5 home Under 2.5 trends at VELTINS-Arena (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: No anchored by Schalke's zero-goal home record and BVB's 60% away shutout rate (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575246",
+      "league": "Bundesliga",
+      "homeTeam": "FC Schalke 04",
+      "awayTeam": "Borussia Dortmund",
+      "match_time": "14:30",
+      "match_highlight": "Tired Dortmund's second-half press tests winless Schalke's depleted home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575246,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Dortmund's second-half superiority over a depleted 2.13 xGA host alongside the 1:1 draw branch driven by BVB's 90-hour rest and Schalke's 60% home unbeaten record."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Calibrated 2.6 lambda total (51.8% Under 2.5 baseline), Schalke's 5-for-5 Under 2.5 home record, and Dortmund's 3-for-5 Under 2.5 away split outweigh inflated market pricing."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Schalke have failed to score in all five home Bundesliga matches (76.2% big-chance waste) while Dortmund hold a 60% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Dortmund's pattern of one-goal away victories against a scoreless host, while 1:1 captures the top Poisson draw branch if tired BVB legs concede once."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 Goals leads the Poisson distribution (25.7%) covering 1:1 and 0:2, with 1 Goal capturing the primary 0:1 road win script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams stand 60% level at half-time in their respective home/away splits with zero BVB away first-half goals, shifting the decisive fork into the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 02:38:21 UTC"
+}
