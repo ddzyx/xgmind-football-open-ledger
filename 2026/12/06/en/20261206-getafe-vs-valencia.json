@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570477,
+    "matchup": "Getafe vs Valencia",
+    "home_team": "Getafe",
+    "away_team": "Valencia",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-06 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-getafe-vs-valencia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Getafe vs Valencia: Expected Goals, Midfield Absences & Match Analysis",
+    "meta": {
+      "matchId": "1570477",
+      "league": "La Liga",
+      "matchup": "Getafe vs Valencia",
+      "matchTime": "2026-12-06 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backing Valencia to avoid defeat in a compressed, low-scoring Coliseum contest represents the most coherent alignment of underlying xG, Elo strength, and confirmed squad availability.",
+    "possibilityAssessment": [
+      "Draw / Away Win driven by Valencia's superior chance creation and Getafe's five-match scoring drought alongside home unbeaten resilience (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals anchored by a 1.90 combined lambda, 70.4% model expectation, and twin offensive limitations (Confidence: High, Value: Moderate)",
+      "BTTS: No supported by Getafe's 57.1% overall failed-to-score rate and Valencia's 50.0% away clean-sheet mark (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570477",
+      "league": "La Liga",
+      "homeTeam": "Getafe",
+      "awayTeam": "Valencia",
+      "match_time": "17:30",
+      "match_highlight": "Scoreless Getafe test Valencia's reshuffled midfield in a tense relegation battle.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570477,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Valencia's 0:1 road blueprint leads on superior Elo and midfield progression, while the Draw is retained for Getafe's 85.7% home unbeaten record and Guido Rodríguez's suspension."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 1.90 combined lambda, 70.4% Under 2.5 model probability, and 7 of 10 low-scoring H2H meetings point strongly toward a suppressed total."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Getafe's 0.68 xG/game and five-match scoreless run face a Valencia defence keeping clean sheets in 50.0% of away league matches."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:0"
+        ],
+        "comment": "A narrow 0:1 Valencia win captures their one-goal away trend, while 0:0 accounts for their 69.6% big-chance waste and Getafe's home compactness."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "One and two total goals combine for 54.8% of Poisson probability mass in a fixture governed by defensive caution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Four consecutive 0:0 half-times at Getafe in H2H and Getafe's 12.5% first-half goal share indicate a level break before either a late Valencia winner or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 05:38:30 UTC"
+}
