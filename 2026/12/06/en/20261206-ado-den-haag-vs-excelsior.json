@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552245,
+    "matchup": "ADO Den Haag vs Excelsior",
+    "home_team": "ADO Den Haag",
+    "away_team": "Excelsior",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-06 15:45:00",
+    "source_url": "https://xgmind.com/matches/20261206-ado-den-haag-vs-excelsior/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "ADO Den Haag vs Excelsior Prediction & Match Analysis: Can Leaky Hosts Resist? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1552245",
+      "league": "Eredivisie",
+      "matchup": "ADO Den Haag vs Excelsior",
+      "matchTime": "2026-12-06 15:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Excelsior's superior chance creation, set-piece efficiency, and 71.4% away unbeaten record favor Draw / Away Win, with a 1:2 away victory as the primary script.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: High)",
+      "1:1 Cup-Fatigue Draw Hedge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552245",
+      "league": "Eredivisie",
+      "homeTeam": "ADO Den Haag",
+      "awayTeam": "Excelsior",
+      "match_time": "15:45",
+      "match_highlight": "ADO's 100% home scoring streak meets Excelsior's 30.6% set-piece threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552245,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored on a 1:2 away win given Excelsior's xG and set-piece edge over ADO's zero clean sheets, while covering the 1:1 draw script due to Excelsior's 116-hour turnaround after 120 cup minutes."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.93 combined lambda, 56.1% model Over 2.5 probability, and identical 85.7% Over 2.5 rates across both teams' respective home and away league splits."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "ADO Den Haag has scored and conceded in 100% of home league matches (7/7), while Excelsior carries an 81.2% baseline scoring probability and 1.84 xGA per game."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Excelsior's clinical transition and dead-ball edge against a porous host, while 1:1 reflects the single densest Poisson matrix cell (11.8%) if midweek fatigue slows the visitors late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches our primary 1:2 Over 2.5 script (22.4% model density), while 2 goals (23.5%) covers the tighter 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Excelsior's 64.3% away first-half goal share against ADO's 85.7% home half-time deficit rate, while Draw-Draw covers a cautious opening from a cup-fatigued visitor."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 04:08:21 UTC"
+}
