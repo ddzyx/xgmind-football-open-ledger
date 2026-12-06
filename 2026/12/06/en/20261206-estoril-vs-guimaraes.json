@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575556,
+    "matchup": "Estoril vs Guimaraes",
+    "home_team": "Estoril",
+    "away_team": "Guimaraes",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-06 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-estoril-vs-guimaraes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Estoril vs Guimaraes Prediction & Match Analysis: Can Hosts Exploit Gustavo's Ban? — xG Preview",
+    "meta": {
+      "matchId": "1575556",
+      "league": "Primeira Liga",
+      "matchup": "Estoril vs Guimaraes",
+      "matchTime": "2026-12-06 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Guimaraes to avoid defeat in a tight, low-scoring encounter led by a 0:1 away victory with Draw coverage.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Guimaraes's 1.54 xG and 0.92 xGA baseline versus winless Estoril (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals supported by 55.9% Poisson probability, 60% venue Under rates, and Gustavo Silva's suspension (Confidence: Moderate, Value: High)",
+      "BTTS: No aligned with 0:1 primary scoreline and Estoril's 0.55 goals per match against Guimaraes's 0.92 xGA defense (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575556",
+      "league": "Primeira Liga",
+      "homeTeam": "Estoril",
+      "awayTeam": "Guimaraes",
+      "match_time": "18:00",
+      "match_highlight": "Suspended Gustavo Silva tests travel-shy Guimaraes against winless Estoril.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575556,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Guimaraes's 0:1 xG superiority and a 1:1 stalemate, as Gustavo Silva's suspension and a 0W-1D-4L road record make a single Away Win fragile."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.44 lambda total, 60% venue Under 2.5 rates for both clubs, and reduced finishing threat without Gustavo Silva."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Estoril average 0.55 goals per game with a 45.5% failed-to-score rate against Guimaraes's 0.92 xGA defense boosted by Toni Borevković's return."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 leads the Poisson matrix at 14.0% on Guimaraes's xGA advantage, while 1:1 captures the draw risk if the visitors misfire away."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals holds the modal 26.5% Poisson share, with one goal close behind given both sides' high big-chance waste rates."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Neither side has scored an early goal in the relevant venue splits, pointing to a level half-time before either an away breakthrough or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 06:07:56 UTC"
+}
