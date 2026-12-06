@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563301,
+    "matchup": "Burnley vs Preston",
+    "home_team": "Burnley",
+    "away_team": "Preston",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-06 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-burnley-vs-preston/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Burnley vs Preston: Expected Goals (xG), Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1563301",
+      "league": "Championship",
+      "matchup": "Burnley vs Preston",
+      "matchTime": "2026-12-06 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Burnley's baseline quality and Preston's central defensive absences support a Home Win / Draw projection leaning toward an open 2:1 breakthrough.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Burnley hold the 48.29% leading win probability against a reshuffled Preston defense while six Turf Moor draws require Draw retention (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes — Combined 3.17 expected goals and sub-17% clean-sheet rates project goals at both ends (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 Stalemate — Burnley's 75.8% big-chance wastefulness without Jacob Bruun Larsen could allow Preston's set-piece threat to force a draw (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563301",
+      "league": "Championship",
+      "homeTeam": "Burnley",
+      "awayTeam": "Preston",
+      "match_time": "12:00",
+      "match_highlight": "Winless at home Burnley face Preston missing centre-back Liam Lindsay.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563301,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Burnley's leading 2:1 win script against Preston's depleted backline alongside the 1:1 draw given Burnley's 0W-6D-3L home record, as a single Home Win overlooks persistent Turf Moor lead erosion."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.17 combined lambda, 61.4% Over 2.5 model probability, and both sides conceding 1.70+ xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 63.0% BTTS probability, Burnley's 1.89 xGA, Preston's 11.1% away clean-sheet rate, and 75%+ scoring probabilities for both attacks."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Burnley's 1.77 home lambda against Preston's reshuffled defense, while 1:1 captures the 10.9% modal draw risk."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.6%) represent the two highest-probability Poisson buckets and align directly with 2:1 and 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects Burnley's 60% second-half home scoring split, while Win-Draw covers their 83.3% overall lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 00:08:14 UTC"
+}
