@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494825,
+    "matchup": "Sarpsborg 08 FF vs Brann",
+    "home_team": "Sarpsborg 08 FF",
+    "away_team": "Brann",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-06 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-sarpsborg-08-ff-vs-brann/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sarpsborg 08 FF vs Brann Prediction & Match Analysis: Can Home xG Overcome 4-Game Slump?",
+    "meta": {
+      "matchId": "1494825",
+      "league": "Eliteserien",
+      "matchup": "Sarpsborg 08 FF vs Brann",
+      "matchTime": "2026-12-06 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Brann to avoid defeat (Draw / Away Win) in an open, high-scoring Round 29 contest shaped by depleted midfields and contrasting conversion efficiency.",
+    "possibilityAssessment": [
+      "Brann Avoid Defeat (Draw / Away Win) backed by +121 Elo edge, 55.7% vs 75.3% big-chance waste advantage, and S. Christiansen's suspension (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by 3.59 combined lambda, 14.3% venue clean-sheet rates, and J. L. Sørensen's midfield absence (Confidence: High, Value: Moderate)",
+      "Second-Half Surge / 2:2 Stalemate driven by Sarpsborg's 56.2% home first-half goal share meeting Brann's 60.8% second-half scoring split (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494825",
+      "league": "Eliteserien",
+      "homeTeam": "Sarpsborg 08 FF",
+      "awayTeam": "Brann",
+      "match_time": "13:30",
+      "match_highlight": "Depleted midfields collide as Sarpsborg seek safety against high-pressing Brann.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494825,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Brann's 1:2 away win on superior finishing and Elo edge alongside a 2:2 draw should Sarpsborg's 1.80 home xG punish J. L. Sørensen's absence, making a single call unnecessarily narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.59 lambda, 69.5% Poisson Over 2.5 probability, and 14.3% venue clean-sheet rates on both sides strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks top 1.80 xG per match against missing midfield shields, matching 69.3% BTTS model expectancy and nine BTTS results in ten H2H meetings."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Brann's clinical edge favours a 1:2 away win, while Sarpsborg's home xG volume keeps a 2:2 stalemate live."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (21.3%) and four goals (19.1%) represent the two highest-probability outcomes in the Poisson total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects a level half-time contest (42.9% home / 35.7% away HT draw rates) resolved either by Brann's 60.8% second-half surge or a 2:2 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 01:38:29 UTC"
+}
