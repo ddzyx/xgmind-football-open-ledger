@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570049,
+    "matchup": "Castellón vs Almeria",
+    "home_team": "Castellón",
+    "away_team": "Almeria",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-06 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261206-castellón-vs-almeria/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Castellón vs Almeria Prediction & Match Analysis: Can Leaders Breach Castalia? — xG Preview",
+    "meta": {
+      "matchId": "1570049",
+      "league": "Segunda División",
+      "matchup": "Castellón vs Almeria",
+      "matchTime": "2026-12-06 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Castellón are projected to protect their unbeaten Castalia home record via Home Win / Draw in a controlled, low-scoring clash led by a 1:0 host victory.",
+    "possibilityAssessment": [
+      "Castellón Home Win / Draw anchored by 1.79 xG vs 0.93 xGA and Almeria's depleted center-back rotation (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS: No driven by Castellón's 83.3% home clean-sheet rate and Almeria's 75.0% away Under 2.5 record (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw hedge capturing Castellón's 55.0% big-chance waste rate and Fran Castillo's creative absence against Sergio Arribas (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570049",
+      "league": "Segunda División",
+      "homeTeam": "Castellón",
+      "awayTeam": "Almeria",
+      "match_time": "15:15",
+      "match_highlight": "Castalia's unbeaten press tests Almeria's depleted center-back rotation.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570049,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Castellón's dominant Castalia winning script (1:0) alongside the stalemate script (1:1) created by Fran Castillo's absence and home big-chance waste, whereas a single win call leaves that conversion risk unguarded."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.49 lambda total, Castellón's 0.33 goals conceded per match, and Almeria's 75.0% away Under 2.5 rate."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Backed by Castellón's 83.3% home clean-sheet rate and Almeria's 25.0% away failed-to-score profile with Nico Melamed limited to bench fitness."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Pairs the highest-density 1:0 home control script (13.2%) with the 1:1 draw branch (12.0%) if Almeria convert a rare transition."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Reflects the 26.3% peak at 2 goals alongside the tight 1-goal low-scoring branch created by defensive solidity and missing creators."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Balances Castellón's 66.7% home half-time lead rate against Almeria's 50.0% away half-time draw tendency in a tight top-two clash."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 03:42:13 UTC"
+}
