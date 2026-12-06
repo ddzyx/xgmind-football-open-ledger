@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653411,
+    "matchup": "Rosario Central vs Boca Juniors",
+    "home_team": "Rosario Central",
+    "away_team": "Boca Juniors",
+    "league": "Liga Profesional Argentina",
+    "kickoff_utc": "2026-12-07 01:00:00",
+    "source_url": "https://xgmind.com/matches/20261207-rosario-central-vs-boca-juniors/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rosario Central vs Boca Juniors Tactical Breakdown & Probabilistic Modeling: Rest Gap & Goalkeeper Void",
+    "meta": {
+      "matchId": "1653411",
+      "league": "Liga Profesional Argentina",
+      "matchup": "Rosario Central vs Boca Juniors",
+      "matchTime": "2026-12-07 01:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Rosario Central to avoid regulation-time defeat alongside Under 2.5 goals and Both Teams To Score: No in a tight tactical semi-final.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Fresh legs and set-piece precision meet Boca Juniors' compact defensive structure across 90 minutes (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals (1 or 2 Total Goals): Low 1.70 combined lambda and dual possession control compress scoring volume (Confidence: High, Value: Moderate)",
+      "Both Teams To Score - No (1:0 Primary) with 1:1 Stalemate Hedge: Model and market BTTS-No alignment balanced against Boca's road scoring floor (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653411",
+      "league": "Liga Profesional Argentina",
+      "homeTeam": "Rosario Central",
+      "awayTeam": "Boca Juniors",
+      "match_time": "01:00",
+      "match_highlight": "Marchesin absence and 75-hour rest edge test Boca at Arroyito.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653411,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 1:0 home breakthrough and 1:1 stalemate scripts because Rosario Central's rest and goalkeeping edge are balanced by Boca's 86.7% away unbeaten mark, making a single outcome weaker."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 1.70 combined lambda, 75.7% Poisson Under 2.5 projection, and elite defensive xGA rates (0.74 home vs 0.57 away)."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Driven by a 66.6% Poisson BTTS-No probability, Boca's 53.1% league clean-sheet rate, and market BTTS-No pricing aligned with a 1:0 primary script."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Rosario Central's freshness and set-piece edge against a backup keeper, while 1:1 covers Boca's 93.3% away scoring consistency."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "1 goal (29.7%) and 2 goals (27.1%) represent the two highest-probability outcomes in the low-scoring semi-final distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "A cautious first half between two possession-dominant sides resolves either via Rosario Central's second-half stamina edge (Draw-Win) or a full-time stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 13:08:12 UTC"
+}
