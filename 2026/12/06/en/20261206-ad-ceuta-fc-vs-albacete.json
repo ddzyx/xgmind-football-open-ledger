@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570051,
+    "matchup": "AD Ceuta FC vs Albacete",
+    "home_team": "AD Ceuta FC",
+    "away_team": "Albacete",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-06 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-ad-ceuta-fc-vs-albacete/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling AD Ceuta FC vs Albacete: Expected Goals (xG), Squad Absences & Match Analysis",
+    "meta": {
+      "matchId": "1570051",
+      "league": "Segunda División",
+      "matchup": "AD Ceuta FC vs Albacete",
+      "matchTime": "2026-12-06 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AD Ceuta FC are projected to avoid defeat via Home Win / Draw, led by a 2:1 victory script alongside a 1:1 stalemate branch.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on AD Ceuta FC's 1.71 home lambda and 46.9% set-piece goal share (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes driven by 3.20 combined lambda and zero venue clean sheets for both clubs (Confidence: Moderate, Value: High)",
+      "1:1 Draw contingency reflecting 66.7% home and 73.3% away big-chance waste rates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570051",
+      "league": "Segunda División",
+      "homeTeam": "AD Ceuta FC",
+      "awayTeam": "Albacete",
+      "match_time": "17:30",
+      "match_highlight": "Ceuta's 1.46 xG edge tests depleted Albacete's win-shy away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570051,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Ceuta's 2:1 breakthrough against six-man-depleted Albacete and the 1:1 draw branch forced by Ceuta's zero clean sheets; a single win call is too exposed defensively."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.20 combined lambda and 3.54 combined xGA per match support three or more goals at the Alfonso Murube."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Neither team has kept a clean sheet in eight venue-specific league matches, aligning with a 64% BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Ceuta's superior xG and set-piece pressure against a depleted road defense, while 1:1 covers mutual big-chance waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "The Poisson distribution peaks at 3 goals (22.3%) and 2 goals (21.4%), matching the 2:1 and 1:1 scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Ceuta's 50% home half-time draw rate and Albacete's 0% HT-draw-to-win conversion point to a level interval before a 2H home push or 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 05:42:14 UTC"
+}
