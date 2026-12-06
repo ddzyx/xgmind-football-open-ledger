@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494826,
+    "matchup": "Tromso vs Start",
+    "home_team": "Tromso",
+    "away_team": "Start",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-06 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-tromso-vs-start/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Tromso vs Start Prediction & Match Analysis: Can Start's Leaky Away Defense Survive Alfheim?",
+    "meta": {
+      "matchId": "1494826",
+      "league": "Eliteserien",
+      "matchup": "Tromso vs Start",
+      "matchTime": "2026-12-06 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Tromso are projected to defeat Start at Alfheim in an open, multi-goal Round 29 contest.",
+    "possibilityAssessment": [
+      "Home Win backed by Tromso's 61.68% blended model win probability and 57.1% home win rate against a Start side carrying a 78.6% away loss rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes supported by a 3.32 combined goal lambda and Start's 78.6% away Over 2.5 and 71.4% away BTTS rates (Confidence: Moderate, Value: High)",
+      "HT/FT Win-Draw risk noted given Tromso's 40.0% overall half-time lead slippage rate and Start's set-piece urgency (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494826",
+      "league": "Eliteserien",
+      "homeTeam": "Tromso",
+      "awayTeam": "Start",
+      "match_time": "16:00",
+      "match_highlight": "Tromso's Alfheim attack targets Start's winless road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494826,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Tromso's 8-4-2 Alfheim record and +16.1 MF-OTI edge overwhelm a Start backline with zero away clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.32 combined lambda and Start's 78.6% away Over 2.5 frequency project three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Start's 71.4% away BTTS record and set-piece threat can breach a Tromso defense conceding in four of five."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 tops the Dixon-Coles matrix at 9.8%, while 3:1 covers late space as Start chase survival points."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals lead the Poisson distribution at 22.1%, with four goals covering open late-game transitions."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Tromso convert 83.3% of home half-time leads, while 64.6% second-half goal share backs a Draw-Win surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 04:19:41 UTC"
+}
