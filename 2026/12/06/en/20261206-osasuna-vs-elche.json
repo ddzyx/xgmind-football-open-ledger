@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570478,
+    "matchup": "Osasuna vs Elche",
+    "home_team": "Osasuna",
+    "away_team": "Elche",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-06 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-osasuna-vs-elche/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Osasuna vs Elche Prediction & Match Analysis: Can El Sadar Solidity Break Away Draw Trend?",
+    "meta": {
+      "matchId": "1570478",
+      "league": "La Liga",
+      "matchup": "Osasuna vs Elche",
+      "matchTime": "2026-12-06 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Home Win / Draw in a tight, Under 2.5 contest leaning toward a 1:0 Osasuna shutout ahead of a 1:1 stalemate.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Osasuna's El Sadar defensive discipline and Elche's travel unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals backed by seven consecutive Under 2.5 Osasuna home league games and missing creative starters (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Win-Draw reversal risk if 65-hour Cup fatigue erodes Osasuna's second-half midfield control (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570478",
+      "league": "La Liga",
+      "homeTeam": "Osasuna",
+      "awayTeam": "Elche",
+      "match_time": "13:00",
+      "match_highlight": "Osasuna's El Sadar clean-sheet discipline faces Elche's resilient away draw record.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570478,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 1:0 Osasuna home win driven by 57.1% home clean sheets alongside a 1:1 stalemate reflecting Elche's 85.7% away unbeaten run and Moi Gómez's late withdrawal, where a single call would ignore strong draw gravity."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Osasuna has stayed Under 2.5 in all seven home league fixtures while creative absences for both sides reinforce the market's Under 2.5 preference."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Osasuna's 57.1% home clean-sheet rate and Alejandro Catena's return meet an Elche attack missing suspended Facundo Buonanotte with Thomas Lemar doubtful."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 captures Osasuna's 1.38 xG edge and home clean-sheet pattern, while 1:1 covers Elche's road scoring persistence and seven draws in ten head-to-head meetings."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals is the modal 25.0% baseline total covering 1:1 and 2:0, while one goal reflects Osasuna's tight 1:0 home containment script."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Osasuna scores 66.7% of home goals before half-time for Win-Win, while Draw-Draw captures both sides' 100% rate of finishing level after tied intervals."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 01:08:51 UTC"
+}
