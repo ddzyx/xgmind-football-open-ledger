@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557504,
+    "matchup": "Newcastle vs Sunderland",
+    "home_team": "Newcastle",
+    "away_team": "Sunderland",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-06 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-newcastle-vs-sunderland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Newcastle vs Sunderland Prediction & Match Analysis: Can Depleted Black Cats Survive St James' Park?",
+    "meta": {
+      "matchId": "1557504",
+      "league": "Premier League",
+      "matchup": "Newcastle vs Sunderland",
+      "matchTime": "2026-12-06 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Newcastle are projected to secure a home Premier League victory over severely depleted Sunderland in a contest likely to feature goals at both ends.",
+    "possibilityAssessment": [
+      "Home Win — Intact wide attackers Harvey Barnes and Anthony Elanga exploit a Sunderland squad missing Granit Xhaka, Enzo Le Fée, Daniel Ballard, Brian Brobbey, and suspended Thomas Meunier (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & 2:1 Scoreline Trajectory — 2.80 total lambda and Newcastle's 71.4% home Over 2.5 rate meet Robin Roefs' -3.0 goals-prevented profile (Confidence: Moderate, Value: Moderate)",
+      "Sunderland Scoring-Floor Failure (2:0 Shutout Branch) — Missing key creators could starve Wilson Isidor against Lukáš Horníček (+6.7 goals prevented) if Sunderland sit deep (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557504",
+      "league": "Premier League",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Sunderland",
+      "match_time": "14:00",
+      "match_highlight": "Barnes targets Sunderland's depleted flanks while Newcastle chase first home shutout.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557504,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Newcastle's intact wing threat and +6.7 goalkeeping cushion outweigh their home defensive leaks against a Sunderland side missing seven key personnel and winless in seven away league matches."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.80 combined lambda, 53.1% model Over 2.5 probability, and Newcastle's 71.4% home Over 2.5 rate favor three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Newcastle have kept zero clean sheets in seven home league games (1.66 xGA/match) while Sunderland have scored in five of seven away matches (71.4% away BTTS rate), matching the 56.1% model projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "A 2:1 home win reconciles Newcastle's attacking advantage against depleted Sunderland with their 0.0% home clean-sheet rate, while 2:0 covers the branch where missing creators stall visitor scoring."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Exact goal densities peak at 2 goals (24.4%) and 3 goals (22.2%), directly mirroring the projected 2:0 and 2:1 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Sunderland have drawn at half-time in 57.1% of away league matches before fading late, while Newcastle's second-half acceleration drives either a Draw-Win breakthrough or a Win-Win hold if they strike early."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 02:18:20 UTC"
+}
