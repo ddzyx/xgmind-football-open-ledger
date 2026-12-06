@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649676,
+    "matchup": "Crewe vs Plymouth",
+    "home_team": "Crewe",
+    "away_team": "Plymouth",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-06 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261206-crewe-vs-plymouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Crewe Alexandra vs Plymouth Argyle Tactical Breakdown: Midfield Absences Test FA Cup Balance",
+    "meta": {
+      "matchId": "1649676",
+      "league": "FA Cup",
+      "matchup": "Crewe vs Plymouth",
+      "matchTime": "2026-12-06 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Crewe Alexandra are projected to avoid defeat in regulation time against an injury-hit Plymouth Argyle side in an open, both-teams-to-score FA Cup encounter.",
+    "possibilityAssessment": [
+      "Crewe Alexandra Home Win / Draw driven by 2.07 recent goal rate and Plymouth missing Harvey White (Confidence: Moderate, Value: High)",
+      "Over 2.5 Total Goals and BTTS: Yes backed by identical 2.83 league goal-per-match averages (Confidence: Moderate, Value: High)",
+      "1:1 Draw / Win-Draw contingency if Plymouth's League One forwards punish Crewe's depleted defense late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649676",
+      "league": "FA Cup",
+      "homeTeam": "Crewe",
+      "awayTeam": "Plymouth",
+      "match_time": "15:15",
+      "match_highlight": "Harvey White's absence tests Plymouth against Crewe's surging home attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649676,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Crewe win driven by home scoring form and a 1:1 draw given Crewe's 50% league draw rate and Plymouth's Elo edge."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both clubs average 2.83 goals per league match and enter without key defensive or midfield anchors."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Crewe's 2.07 recent scoring pace and Demetriou-less defense align with Plymouth's transition threat for goals at both ends."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Crewe's recent attacking edge and Round One cup precedent, while 1:1 covers both sides' high draw tendency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Derived 2.83 combined goal expectancy concentrates probability tightly around 3-goal and 2-goal regulation totals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win captures Crewe's second-half bench surge after a cautious start, while Win-Draw covers late Plymouth pressure on an early Crewe lead."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 03:45:51 UTC"
+}
