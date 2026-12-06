@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601633,
+    "matchup": "Avellino vs Sudtirol",
+    "home_team": "Avellino",
+    "away_team": "Sudtirol",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-06 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-avellino-vs-sudtirol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Avellino vs Sudtirol: Expected Goals, Squad Absences & Serie B Match Analysis",
+    "meta": {
+      "matchId": "1601633",
+      "league": "Serie B",
+      "matchup": "Avellino vs Sudtirol",
+      "matchTime": "2026-12-06 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Avellino hold the decisive attacking and home-margin edge against a Sudtirol defense without an away clean sheet, though missing starters in goal and midfield warrant pairing the home win with draw coverage inside an Under 2.5, BTTS No projection.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw driven by Avellino's 1.41 xG output and Sudtirol's 0.0% away clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Under 2.5 and BTTS No anchored by 53.6% Under 2.5 model probability and Sudtirol's 65.2% big-chance waste rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 Draw script if Sudtirol convert a set piece against backup keeper Tommaso Martinelli (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601633",
+      "league": "Serie B",
+      "homeTeam": "Avellino",
+      "awayTeam": "Sudtirol",
+      "match_time": "14:00",
+      "match_highlight": "Avellino's home attack tests Sudtirol's zero-shutout road defense despite missing starters.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601633,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Avellino's primary 2:0 home-control script while retaining the 1:1 draw branch triggered if absences to Iannarilli and Besaggio enable a Sudtirol set-piece equalizer."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 53.6% Under 2.5 Poisson density, 2.53 total lambda, and combined 64.3% season Under 2.5 frequency alongside Sudtirol's 65.2% big-chance waste rate."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Backed by 50.7% BTTS No model probability, Sudtirol's 1.13 xG and 33.3% away failed-to-score rate, and captain Fabian Tait's confirmed absence."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "2:0 reflects Avellino's 100% multi-goal home win pattern against Sudtirol's multi-goal away losses, while 1:1 captures Sudtirol's 42.9% season draw rate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.1%) leads the Poisson distribution cleanly ahead of 3 goals (21.5%) if Sudtirol breach the hosts on a restart."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win aligns with Avellino's 71.4% home half-time lead rate and Sudtirol's 50.0% away half-time deficit rate, with Draw-Draw covering a tight midfield stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 02:21:41 UTC"
+}
