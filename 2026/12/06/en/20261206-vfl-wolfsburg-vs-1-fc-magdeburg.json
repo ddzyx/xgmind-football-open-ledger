@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576259,
+    "matchup": "VfL Wolfsburg vs 1. FC Magdeburg",
+    "home_team": "VfL Wolfsburg",
+    "away_team": "1. FC Magdeburg",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-06 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-vfl-wolfsburg-vs-1-fc-magdeburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling VfL Wolfsburg vs 1. FC Magdeburg: Expected Goals, Key Absences & Match Analysis",
+    "meta": {
+      "matchId": "1576259",
+      "league": "2. Bundesliga",
+      "matchup": "VfL Wolfsburg vs 1. FC Magdeburg",
+      "matchTime": "2026-12-06 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "MatchMind AI projects VfL Wolfsburg to remain unbeaten at the Volkswagen Arena (Home Win / Draw), leaning toward a 2:1 home victory in a high-event match.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by 54.42% blended model home probability and 3.66 combined expected goals (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes supported by 70.8% Over 2.5 and 67.1% BTTS Poisson probabilities (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw contingency if Wolfsburg's 65.9% big-chance waste rate caps scoring without Robert Glatzel (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576259",
+      "league": "2. Bundesliga",
+      "homeTeam": "VfL Wolfsburg",
+      "awayTeam": "1. FC Magdeburg",
+      "match_time": "12:30",
+      "match_highlight": "Depleted Wolfsburg test unbeaten home fortress against clinical Magdeburg.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576259,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the leading 2:1 home victory script from Wolfsburg's 4W-2D-0L home record and 2.13 xG while covering the 1:1 draw risk caused by Glatzel's and Souza's absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.66 combined lambda, 70.8% Poisson Over 2.5 density, and both sides conceding over 1.50 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 67.1% BTTS projection as Wolfsburg's 90.1% scoring floor meets Magdeburg's 7.7% failed-to-score rate and 16.7% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Wolfsburg's superior home creation tempered by Souza's suspension, while 1:1 covers finishing regression without Glatzel."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Matches the top two buckets (21.0% and 19.2%) of the Poisson total-goal distribution under a 3.66 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Wolfsburg lead at half-time in 66.7% of home games, but a 42.9% season rate of dropping half-time leads makes Win-Draw the primary second-half fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 00:49:09 UTC"
+}
