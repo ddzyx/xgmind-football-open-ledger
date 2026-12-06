@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552839,
+    "matchup": "Marseille vs Nice",
+    "home_team": "Marseille",
+    "away_team": "Nice",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-06 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261206-marseille-vs-nice/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Marseille vs Nice Prediction & Match Analysis: Can Home Attack Outscore 2.28 xGA? — xG Preview",
+    "meta": {
+      "matchId": "1552839",
+      "league": "Ligue 1",
+      "matchup": "Marseille vs Nice",
+      "matchTime": "2026-12-06 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Target a decisive Vélodrome outcome (Home Win / Away Win, led by Marseille 2:1) alongside Over 2.5 Goals and BTTS Yes in a 3.80 expected-goal matchup.",
+    "possibilityAssessment": [
+      "Home Win / Away Win captures both high-scoring decisive scripts (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes backed by 3.80 lambda_total and 73.1% model probability (Confidence: High, Value: Moderate)",
+      "HT/FT Win-Loss second-half reversal hedge on Marseille's 33.3% home lead-lost rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552839",
+      "league": "Ligue 1",
+      "homeTeam": "Marseille",
+      "awayTeam": "Nice",
+      "match_time": "19:45",
+      "match_highlight": "Marseille's 2.28 xGA meets Nice's 15-goal five-match surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552839,
+      "spf": {
+        "selection": "Home Win / Away Win",
+        "comment": "Covers both the primary 2:1 home win script and 1:2 away transition upset because neither Marseille (0 draws in 12) nor Nice (0 draws in 5 away) plays for stalemates when both defenses leak chances."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.80 combined lambda, 73.1% model probability, and defensive absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Marseille have scored in all 6 home league games (86.1% score prob) while Nice's in-form attack faces a 2.28 xGA defense (84.0% score prob)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:2"
+        ],
+        "comment": "Top two decisive Poisson outcomes balancing Marseille's home firepower against Nice's transition potency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Highest-density total-goal counts (20.5% and 19.4%) under the 3.80 combined expected-goal profile."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Loss"
+        ],
+        "comment": "Marseille's fast home starts (50.0% HT lead rate) pair with either holding on or succumbing to their 33.3% home lead-lost vulnerability."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 08:11:13 UTC"
+}
