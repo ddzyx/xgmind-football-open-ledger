@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649672,
+    "matchup": "AFC Fylde vs Luton",
+    "home_team": "AFC Fylde",
+    "away_team": "Luton",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-06 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-afc-fylde-vs-luton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AFC Fylde vs Luton Prediction & Match Analysis: Can Depleted Fylde Halt Wilshere's Hatters?",
+    "meta": {
+      "matchId": "1649672",
+      "league": "FA Cup",
+      "matchup": "AFC Fylde vs Luton",
+      "matchTime": "2026-12-06 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project an Away Win for Luton Town via controlled two-goal superiority and defensive shutout discipline at Mill Farm.",
+    "possibilityAssessment": [
+      "Away Win for Luton Town backed by five straight multi-goal outings and League One squad depth (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored by Luton's 2-0 away blueprint and Fylde's consecutive scoreless home league defeats (Confidence: Moderate, Value: Moderate)",
+      "Second-half margin extension to 0:3 if Fylde tire against League One bench quality (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "0:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649672",
+      "league": "FA Cup",
+      "homeTeam": "AFC Fylde",
+      "awayTeam": "Luton",
+      "match_time": "14:30",
+      "match_highlight": "Luton firepower meets Fylde goalkeeping shortage at Mill Farm",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649672,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Luton's League One attacking continuity and Fylde's goalkeeping injuries support a controlled 0:2 away victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Luton's 2-0 game-management pattern and Fylde's back-to-back home league blanks point toward a two-goal contest."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Fylde failed to score in consecutive home league fixtures while Luton kept three clean sheets in their last five games."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "0:3"
+        ],
+        "comment": "A 0:2 shutout mirrors Luton's recent road template at Blackpool, with 0:3 covering late fatigue against a stretched Fylde defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals aligns with Luton's standard winning margin, while three goals covers a late breakaway finish."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Luton's fast-start profile favors leading by half-time, while Draw-Loss covers disciplined early home resistance before class tells late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 02:41:26 UTC"
+}
