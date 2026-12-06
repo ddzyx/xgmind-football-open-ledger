@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601636,
+    "matchup": "Virtus Entella vs Empoli",
+    "home_team": "Virtus Entella",
+    "away_team": "Empoli",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-06 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-virtus-entella-vs-empoli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Virtus Entella vs Empoli Prediction & Match Analysis: Can Saporiti Breach Chiavari? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1601636",
+      "league": "Serie B",
+      "matchup": "Virtus Entella vs Empoli",
+      "matchTime": "2026-12-06 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and tactical matchup profiles favor Virtus Entella to avoid defeat in a tight Serie B relegation clash where both sides hold clear routes onto the scoresheet.",
+    "possibilityAssessment": [
+      "Virtus Entella Home Win or Draw anchored by superior defensive prevention and Empoli's 11-match winless slide (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals paired with Both Teams To Score (Yes) driven by 71.4% venue BTTS rates and a 2.30 combined lambda (Confidence: Moderate, Value: High)",
+      "Second-half progression toward 1:1 or 2:1 following a balanced opening period between mirrored 3-5-2 setups (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601636",
+      "league": "Serie B",
+      "homeTeam": "Virtus Entella",
+      "awayTeam": "Empoli",
+      "match_time": "18:30",
+      "match_highlight": "Entella's 1.07 home-edge xGA meets Empoli's 1.61 xGA in relegation six-pointer.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601636,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Virtus Entella's leading 1X2 edge from superior xGA alongside a 1:1 draw script because Entella's 1-in-7 home win rate and 0% home clean sheets weaken a single win call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 2.30 combined lambda, 59.6% Poisson Under 2.5 probability, and Entella's 64.3% season Under 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Anchored by identical 71.4% venue BTTS rates across Entella's 0% home clean sheets and Empoli's 85.7% away scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "Pairs the modal BTTS-aligned stalemate (1:1) with Entella's primary home-win breakthrough script (2:1) against Empoli's 1.61 xGA."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Targets the 27.1% modal two-goal distribution first while retaining three goals (20.3%) for a 2:1 home decision."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects both teams' 42.9% venue half-time draw rates before diverging on whether Entella cracks Empoli's tired second-half block."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 06:42:31 UTC"
+}
