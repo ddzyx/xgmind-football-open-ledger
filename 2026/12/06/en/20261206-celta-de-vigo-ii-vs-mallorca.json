@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570050,
+    "matchup": "Celta de Vigo II vs Mallorca",
+    "home_team": "Celta de Vigo II",
+    "away_team": "Mallorca",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-06 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-celta-de-vigo-ii-vs-mallorca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Celta de Vigo II vs Mallorca Prediction & Preview: Can Mallorca's Defense Break Draw Run?",
+    "meta": {
+      "matchId": "1570050",
+      "league": "Segunda División",
+      "matchup": "Celta de Vigo II vs Mallorca",
+      "matchTime": "2026-12-06 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and structural defensive metrics point toward Mallorca avoiding defeat at Municipal de Balaídos in a low-scoring contest under 2.5 total goals.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Mallorca's 0.67 goals-conceded average, 57.1% away clean-sheet rate, and rested core starters against a host with zero home clean sheets (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS: No supported by a 2.28 total lambda, 60.1% model Under 2.5 probability, and Mallorca's 7-for-7 away Under 2.5 league trend (Confidence: Moderate, Value: High)",
+      "1:1 Score-Draw Contingency reflecting Celta de Vigo II's 87.5% home scoring frequency if Mallorca's 68.6% big-chance waste rate stalls another road victory (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570050",
+      "league": "Segunda División",
+      "homeTeam": "Celta de Vigo II",
+      "awayTeam": "Mallorca",
+      "match_time": "13:00",
+      "match_highlight": "Mallorca's elite away defense tests Celta II's zero-clean-sheet home record.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570050,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "This covers both a narrow 0:1 Mallorca shutout victory and a 1:1 stalemate, as a single Away Win call would overlook Mallorca's five consecutive draws and 57.1% away failed-to-score rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A restrained 2.28 combined lambda, Mallorca's 0.67 goals conceded per game, and seven straight Under 2.5 away league matches strongly anchor Under 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Mallorca combine a 57.1% away clean-sheet rate with a 57.1% away failed-to-score rate, aligning with the model's 54.1% BTTS-No projection."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Mallorca's rested defensive spine edging a leaky host, while 1:1 captures Celta II's 87.5% home scoring floor if Mallorca stall."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "The Poisson distribution peaks at 2 goals (27.2%) followed by 1 goal (22.0%), matching a tight tactical duel."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Mallorca sit level at half-time in 71.4% of away matches and score 72.2% of their goals after the break, making a second-half away breakthrough or sustained stalemate the primary paths."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 01:12:38 UTC"
+}
