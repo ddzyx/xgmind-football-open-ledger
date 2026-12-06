@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494821,
+    "matchup": "Ham-Kam vs Sandefjord",
+    "home_team": "Ham-Kam",
+    "away_team": "Sandefjord",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-06 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261206-ham-kam-vs-sandefjord/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Ham-Kam vs Sandefjord Tactical Breakdown & Probabilistic Modeling: Survival & Fragile Defenses",
+    "meta": {
+      "matchId": "1494821",
+      "league": "Eliteserien",
+      "matchup": "Ham-Kam vs Sandefjord",
+      "matchTime": "2026-12-06 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Home Win / Draw alongside Over 2.5 and BTTS Yes as two 1.94-plus xGA defenses collide in a Round 29 survival battle.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Ham-Kam's 68.44% combined model probability and 42.9% home win rate against Sandefjord's 53.8% away defeat rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals backed by a 3.20 combined lambda total, 62.0% quantitative probability, and 1.67 market support (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes driven by Sandefjord's 69.2% away BTTS frequency and 7.7% road clean-sheet rate alongside Ham-Kam's 1.99 xGA baseline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494821",
+      "league": "Eliteserien",
+      "homeTeam": "Ham-Kam",
+      "awayTeam": "Sandefjord",
+      "match_time": "18:15",
+      "match_highlight": "Injury-hit Sandefjord defense tests Ham-Kam attack missing Mohamed Ofkir.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494821,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the leading 2:1 home-win script against Sandefjord's depleted backline and the 1:1 draw branch given Ham-Kam's missing top attacker Mohamed Ofkir, whereas a single call would ignore realistic stalemate risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.20 lambda total, 1.99 and 1.94 xGA baselines, and 62.0% model probability support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear 75% single-side scoring expectancy while Sandefjord holds a 7.7% away clean-sheet rate and Ham-Kam concedes 1.99 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Ham-Kam's home advantage against three confirmed Sandefjord defensive absences, while 1:1 captures the top-density Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.4%) are the two highest-probability outcomes in the total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win targets Sandefjord's 61.5% away half-time deficit rate and Ham-Kam's 100% home lead retention, while Draw-Draw covers a cautious first half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 06:38:58 UTC"
+}
