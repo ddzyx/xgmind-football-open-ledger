@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550217,
+    "matchup": "AC Milan vs Parma",
+    "home_team": "AC Milan",
+    "away_team": "Parma",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-06 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261206-ac-milan-vs-parma/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling AC Milan vs Parma: Expected Goals (xG), Defensive Fragility & Match Intelligence",
+    "meta": {
+      "matchId": "1550217",
+      "league": "Serie A",
+      "matchup": "AC Milan vs Parma",
+      "matchTime": "2026-12-06 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AC Milan's superior shot-creation profile and San Siro attacking output point toward a decisive home victory with a clean sheet against a road-fragile Parma side.",
+    "possibilityAssessment": [
+      "Home Win — AC Milan control territory and exploit Parma's 2.04 xGA/game road defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 — Multi-goal home dominance backed by a 3.17 combined lambda and market support (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No — Parma's 50% away scoreless rate and 76.2% big-chance waste support a Milan shutout (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550217",
+      "league": "Serie A",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Parma",
+      "match_time": "19:45",
+      "match_highlight": "AC Milan's 57.7% possession attack targets Parma's 2.04 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550217,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Backed by a 2.39 home lambda, 5-from-6 San Siro wins, and Parma's 5-from-6 away loss record, AC Milan project to control all phases for a clean 3:0 or 2:0 victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.17 combined lambda, 61.4% Poisson Over 2.5 probability, and 83.3% Over 2.5 rates at both Milan's home and Parma's away venues support three or more goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Parma carry a 0.78 away lambda, failed to score in 3 of 6 road games, and waste 76.2% of big chances, aligning with the 1.67 BTTS No market lean."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects Milan's multi-goal home potency against Parma's 2.04 xGA defense, while 2:0 covers the 12.0% Poisson modal cell if Milan manage tempo late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Exactly 3 goals (22.3%) and 2 goals (21.5%) lead the Poisson total-goal distribution alongside the projected 3:0 and 2:0 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Milan have led at half-time in 5 of 6 home league fixtures (Win-Win), while Parma lost all three away games in which they reached the break level (Draw-Win)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 08:07:38 UTC"
+}
