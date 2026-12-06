@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552246,
+    "matchup": "GO Ahead Eagles vs Twente",
+    "home_team": "GO Ahead Eagles",
+    "away_team": "Twente",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-06 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-go-ahead-eagles-vs-twente/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling GO Ahead Eagles vs Twente: Expected Goals (xG), Defensive Absences & Match Analysis",
+    "meta": {
+      "matchId": "1552246",
+      "league": "Eredivisie",
+      "matchup": "GO Ahead Eagles vs Twente",
+      "matchTime": "2026-12-06 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Twente's intact attacking core and 2.51 xG per match output project an away victory, though confirmed absences to Lars Unnerstall and Ruud Nijstad warrant Draw / Away Win coverage alongside Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win — Twente lead on 2.43 attacking lambda and superior xG differential, with Draw retained for their depleted defensive spine and road workload (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes — 3.35 lambda_total and GO Ahead Eagles' 0% home clean-sheet rate meet a backup Twente goalkeeper and reshaped backline (Confidence: Moderate, Value: High)",
+      "Second-half home recovery (HT/FT Loss-Draw) if Twente's 89-hour road turnaround triggers late set-piece fatigue (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552246",
+      "league": "Eredivisie",
+      "homeTeam": "GO Ahead Eagles",
+      "awayTeam": "Twente",
+      "match_time": "13:30",
+      "match_highlight": "Twente's 2.51 xG attack tests Eagles despite Unnerstall and Nijstad absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552246,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Twente's dominant 1:2 winning path from superior xG creation alongside a 1:1 stalemate branch given Unnerstall and Nijstad's absences on a fourth straight road trip; a single Away Win call overlooks that defensive disruption against an 83.3% home-unbeaten host."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.35 combined lambda, a 65.0% Over 2.5 baseline, and GO Ahead Eagles' 71.4% Over 2.5 league rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Twente score at 91.2% baseline expectancy against a host with zero home clean sheets, while Unnerstall and Nijstad's absences raise GO Ahead Eagles' home scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Twente's 2.43 lambda outscoring a leaky host while conceding to set-piece pressure; 1:1 covers the fatigue-driven stalemate script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the top two integer peaks in the goal distribution (22.0% for 3 goals, 20.1% for 2 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Follows Twente's 57.1% away half-time draw tendency before either pulling away late or settling level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 01:45:51 UTC"
+}
