@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570474,
+    "matchup": "Athletic Club vs Real Madrid",
+    "home_team": "Athletic Club",
+    "away_team": "Real Madrid",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-06 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261206-athletic-club-vs-real-madrid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Athletic Club vs Real Madrid Prediction & Match Analysis: Can Terzic Contain Mbappe? — xG Preview",
+    "meta": {
+      "matchId": "1570474",
+      "league": "La Liga",
+      "matchup": "Athletic Club vs Real Madrid",
+      "matchTime": "2026-12-06 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Real Madrid are projected to secure an away victory at San Mamés in an open contest exceeding 2.5 total goals with both sides scoring.",
+    "possibilityAssessment": [
+      "Primary Thesis: Away Win driven by Real Madrid's 51.34% win probability and 2.47 xG-per-game attack (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Goals and BTTS Yes supported by a 2.95 total lambda and 58.5% BTTS expectancy (Confidence: Moderate, Value: High)",
+      "Contingency Angle: Controlled 0:2 Real Madrid shutout if Guruzeta's absence dulls Athletic Club's box finishing (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570474",
+      "league": "La Liga",
+      "homeTeam": "Athletic Club",
+      "awayTeam": "Real Madrid",
+      "match_time": "15:15",
+      "match_highlight": "Depleted Athletic Club backline faces returning Jude Bellingham and Kylian Mbappe.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570474,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Real Madrid hold a 51.34% model win probability with zero draws in 15 league matches and face an Athletic spine missing Vivian, Ruiz de Galarreta, and Guruzeta."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.95 combined lambda and Real Madrid's 87.5% away Over 2.5 frequency support at least three total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Real Madrid's 82.3% scoring probability meets Athletic's 70.5% home-scoring floor against a Madrid defense with a 33.3% clean-sheet rate and Konate out."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 captures Real Madrid's attacking edge alongside Athletic's wing transition threat, while 0:2 covers the clean-sheet shutout branch if Guruzeta's absence limits home conversion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total goal projections center on the two peak Poisson buckets of 3 goals (22.4%) and 2 goals (23.3%), tilted toward 3 by Real Madrid's 2.53 goals-per-game average."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Athletic draw 57.1% of home first halves before tiring late, while Loss-Loss reflects Real Madrid's 50.0% away half-time lead conversion rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 03:38:18 UTC"
+}
