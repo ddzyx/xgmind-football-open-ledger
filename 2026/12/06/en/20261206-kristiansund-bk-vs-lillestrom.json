@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494823,
+    "matchup": "Kristiansund BK vs Lillestrom",
+    "home_team": "Kristiansund BK",
+    "away_team": "Lillestrom",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-06 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-kristiansund-bk-vs-lillestrom/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Kristiansund BK vs Lillestrom: Expected Goals (xG), Suspension Flaws & Match Analysis",
+    "meta": {
+      "matchId": "1494823",
+      "league": "Eliteserien",
+      "matchup": "Kristiansund BK vs Lillestrom",
+      "matchTime": "2026-12-06 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lillestrom's superior attacking metrics and second-half conversion edge support a Draw / Away Win trajectory led by a 1:2 away victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Lillestrom leading via 1.72 xG/game and set-piece edge vs suspended Juliusson, with Draw retained on 1.77 away xGA/game) (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Combined lambda_total of 3.18 and >77% modeled scoring floors for both attacks) (Confidence: Moderate, Value: High)",
+      "2 Goals / 1:1 Draw Contingency (Pontus Dahlberg shot-stopping and post-Lyon fatigue capping away output) (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494823",
+      "league": "Eliteserien",
+      "homeTeam": "Kristiansund BK",
+      "awayTeam": "Lillestrom",
+      "match_time": "16:00",
+      "match_highlight": "Kristiansund missing suspended defender Juliusson against Lillestrom's second-half surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494823,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the leading 1:2 away win built on Lillestrom's xG and set-piece edge alongside the 1:1 draw branch driven by Lillestrom's 1.77 xGA/game and post-Europa League turnaround, where a single call would understate draw risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.18 lambda_total (61.6% model probability), Kristiansund's 2.07 xGA/game without suspended Juliusson, and 64.3% home Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 63.6% BTTS model probability, Kristiansund's 85.7% home scoring rate against Lillestrom's 1.77 xGA/game, and Kristiansund's 14.8% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Lillestrom's superior second-half attack exploiting Juliusson's suspension against a scoring host, while 1:1 covers the 11.0% modal draw if away fatigue curbs finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (21.5%) represent the top two probability buckets around the 3.18 combined lambda baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw 50.0% of their respective venue first halves before Lillestrom's 71.4% road Draw-Win rate drives Draw-Loss ahead of Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 04:16:04 UTC"
+}
