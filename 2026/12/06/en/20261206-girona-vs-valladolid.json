@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570054,
+    "matchup": "Girona vs Valladolid",
+    "home_team": "Girona",
+    "away_team": "Valladolid",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-06 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-girona-vs-valladolid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Girona vs Valladolid Prediction & Match Analysis: High Press vs Away Resilience — xG Preview",
+    "meta": {
+      "matchId": "1570054",
+      "league": "Segunda División",
+      "matchup": "Girona vs Valladolid",
+      "matchTime": "2026-12-06 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Girona's 53.55% model win probability, +143 Elo advantage, and 24-hour rest edge anchor a Home Win / Draw projection, with 2:1 leading over a 1:1 draw branch.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on Girona's 5W-2D-2L Montilivi record and Valladolid's 0% away clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals driven by a 3.04 combined goal-expectancy lambda and 58.6% model probability (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes backed by 59.6% Poisson expectancy and Valladolid's 75.0% away BTTS rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570054",
+      "league": "Segunda División",
+      "homeTeam": "Girona",
+      "awayTeam": "Valladolid",
+      "match_time": "20:00",
+      "match_highlight": "Girona's Montilivi press tests winless-clean-sheet Valladolid road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570054,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Built around a primary 2:1 Girona win and a 1:1 draw alternative, retaining both scripts because Valladolid's 50% away draw rate and 1.56 xG prevent a single Home Win call from capturing Girona's 1.34 xGA exposure."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.04 combined lambda (1.82 home, 1.22 away) and 3.00 combined xG per game push the aggregate 3+ goal probability to 58.6%."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Girona's 83.8% scoring expectancy meets Valladolid's 0.0% away clean-sheet rate, while Valladolid's 75.0% away BTTS rate exploits Girona's 25.0% clean-sheet frequency."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Girona's pressing and rest advantages over Trilli-less Valladolid, while 1:1 covers the top 11.2% Dixon-Coles cell if Girona miss Pishchur's box presence."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Exact 2-goal (22.6%) and 3-goal (22.4%) counts lead the Poisson distribution, bridging the 1:1 stalemate branch and the 2:1 Over 2.5 primary script."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Girona have led at half-time in 55.6% of home games without trailing once (Win-Win), whereas Valladolid's 62.5% away half-time draw rate frames Draw-Draw as the primary counter-script."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 08:18:48 UTC"
+}
