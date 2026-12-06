@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570475,
+    "matchup": "Atletico Madrid vs Real Betis",
+    "home_team": "Atletico Madrid",
+    "away_team": "Real Betis",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-06 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-atletico-madrid-vs-real-betis/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Atletico Madrid vs Real Betis: Expected Goals (xG), Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1570475",
+      "league": "La Liga",
+      "matchup": "Atletico Madrid vs Real Betis",
+      "matchTime": "2026-12-06 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atletico Madrid hold the decisive tactical and statistical platform to claim a Home Win in an open contest projected to clear Over 2.5 goals with Both Teams To Score.",
+    "possibilityAssessment": [
+      "Home Win — Atletico Madrid's possession dominance and second-half scoring surge should prevail over 90 minutes (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes — Combined lambda_total of 3.07 and Betis's 1.72 xGA support a 2:1 scoring exchange (Confidence: Moderate, Value: High)",
+      "2:0 Clean-Sheet Branch — If Lo Celso's absence blunts Betis's open-play threat, Atletico's 50% home shutout rate comes into focus (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570475",
+      "league": "La Liga",
+      "homeTeam": "Atletico Madrid",
+      "awayTeam": "Real Betis",
+      "match_time": "20:00",
+      "match_highlight": "Atletico's 1.76 xG attack targets Betis's 1.72 xGA road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570475,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Driven by the 2:1 primary scoreline, Atletico Madrid's 1.76 xG attack and second-half home surge outweigh Betis's 1.72 xGA defensive profile without Giovani Lo Celso."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.07 lambda_total, 59.2% model Over 2.5 probability, and Atletico's 73.3% league Over 2.5 rate strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "With Atletico scoring in 100% of home league games and Betis posting 1.53 xG plus 33.3% set-piece goal dependency against a 33.0% home clean-sheet projection, both sides should score."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 (9.9%) leads the Home Win Poisson matrix at lambda 1.96 vs 1.11, while 2:0 (8.9%) covers Atletico keeping a home clean sheet if Betis stall without Lo Celso."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals and 2 goals tie atop the Poisson total-goals distribution at 22.4% each, framing both the 2:1 primary script and 2:0 shutout alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Atletico have drawn 83.3% of home first halves and Betis 71.4% away before Atletico's second-half acceleration (Draw-Win), with Win-Win covering an early home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 08:14:16 UTC"
+}
