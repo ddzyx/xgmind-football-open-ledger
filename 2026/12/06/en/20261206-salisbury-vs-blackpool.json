@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649686,
+    "matchup": "Salisbury vs Blackpool",
+    "home_team": "Salisbury",
+    "away_team": "Blackpool",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-06 12:15:00",
+    "source_url": "https://xgmind.com/matches/20261206-salisbury-vs-blackpool/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Salisbury vs Blackpool Match Analysis & Tactical Breakdown: Keeper Ban Meets League One Injury Crisis",
+    "meta": {
+      "matchId": "1649686",
+      "league": "FA Cup",
+      "matchup": "Salisbury vs Blackpool",
+      "matchTime": "2026-12-06 12:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the most grounded 90-minute projection, led by a 1:1 stalemate with a 1:2 Blackpool win covering the hosts' goalkeeping suspension.",
+    "possibilityAssessment": [
+      "Draw / Away Win driven by 1:1 and 1:2 cup-tie scripts (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored by Blackpool's 0.34 decayed scoring rate and four-of-five Under 2.5 run (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes supported by Salisbury's 1.72 league goals per game against Blackpool's 1.59 GA/g and Will Henry's ban (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649686",
+      "league": "FA Cup",
+      "homeTeam": "Salisbury",
+      "awayTeam": "Blackpool",
+      "match_time": "12:15",
+      "match_highlight": "Salisbury's 19-game unbeaten run tests depleted Blackpool under new coach Binnion.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649686,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a 1:1 regulation deadlock mirroring Blackpool's Round One tie at Hornchurch and a 1:2 away win if League One attackers exploit backup keeper Zak Beard late, as neither side warrants single-result certainty."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Blackpool's 0.34 decayed goals-for average and four Under 2.5 results in five matches favor a tight two-goal ceiling despite the three-tier gap."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Salisbury's 1.72 league goals per game can breach Blackpool's 1.59 GA/g defence, while Will Henry's suspension exposes the home goal."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 reflects balanced scoring floors and Blackpool's regulation draw tendency, with 1:2 capturing late Tier 3 quality against a patched-up home backline."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals align with the primary 1:1 script, while three goals cover a late decisive breakthrough in a 1:2 contest."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "A cautious opening half under Travis Binnion projects a level interval before either holding 1:1 or breaking late in Blackpool's favor."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 00:38:16 UTC"
+}
