@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653410,
+    "matchup": "River Plate vs Independiente",
+    "home_team": "River Plate",
+    "away_team": "Independiente",
+    "league": "Liga Profesional Argentina",
+    "kickoff_utc": "2026-12-06 22:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-river-plate-vs-independiente/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "River Plate vs Independiente Tactical Breakdown & Probabilistic Modeling: Midfield Absences vs Low Block",
+    "meta": {
+      "matchId": "1653410",
+      "league": "Liga Profesional Argentina",
+      "matchup": "River Plate vs Independiente",
+      "matchTime": "2026-12-06 22:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "River Plate's 0.59 xGA defensive floor and superior home creative depth justify a Home Win / Draw projection in a tightly controlled Under 2.5 and BTTS: No semi-final.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — River Plate's territorial control and elite home suppression lead the 1:0 script, while the Draw covers a 0:0 low-block stalemate given the 1.70 total lambda (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Under 2.5 Goals — Supported by a 75.7% Poisson Under 2.5 projection, 8 of 10 H2Hs staying under three goals, and Independiente missing Arias and Ávila (Confidence: Moderate, Value: High)",
+      "Contingency Angle: BTTS: No — River Plate's 56.6% model clean-sheet rate and 1.67 market support align against an Independiente attack projecting 0.57 expected goals (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653410",
+      "league": "Liga Profesional Argentina",
+      "homeTeam": "River Plate",
+      "awayTeam": "Independiente",
+      "match_time": "22:00",
+      "match_highlight": "River's makeshift #5 tests Independiente's depleted low block at Monumental.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653410,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both River Plate's 1:0 territorial breakthrough and Independiente's 0:0 low-block penalty route, as a single win call overlooks a 30.44% model draw share amid River's holding-midfield absences."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 1.70 combined lambda produces a 75.7% Under 2.5 projection, reinforced by Bet365's 1.85 Under favoritism and eight of the last 10 head-to-heads finishing with two goals or fewer."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "River Plate's 0.59 xGA per game and 56.6% model clean-sheet projection align with Bet365's 1.67 BTTS: No price against an Independiente attack missing Arias and Ávila."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "0:0"
+        ],
+        "comment": "Top two exact densities in the Dixon-Coles matrix (20.1% and 18.9%), capturing River's clinical home squeeze versus Independiente's proven road containment."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Reflects the top two exact total-goal probabilities in the statistical model (29.9% and 27.0%), spanning the primary 1:0 breakthrough and the 2:0 late-sealing branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Independiente's 52.9% away half-time draw rate points to a cagey first 45 minutes before River either break through late (75.0% home HT-draw conversion) or get held to 90-minute stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 10:08:26 UTC"
+}
