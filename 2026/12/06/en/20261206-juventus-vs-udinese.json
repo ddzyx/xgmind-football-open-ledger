@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550222,
+    "matchup": "Juventus vs Udinese",
+    "home_team": "Juventus",
+    "away_team": "Udinese",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-06 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-juventus-vs-udinese/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Juventus vs Udinese Prediction & Match Analysis: Can Rested Udinese Breach Juve's xG Fortress?",
+    "meta": {
+      "matchId": "1550222",
+      "league": "Serie A",
+      "matchup": "Juventus vs Udinese",
+      "matchTime": "2026-12-06 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Juventus's 0.78 xGA home defensive structure and second-half control are projected to overcome midfield attrition for a clean-sheet victory over injury-hit Udinese.",
+    "possibilityAssessment": [
+      "Ordinary Home Win backed by superior defensive prevention and Udinese's second-half fragility (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals and BTTS No driven by both sides' confirmed attacking absences and Juventus's patient home tempo (Confidence: Moderate, Value: Moderate)",
+      "Draw-Draw stalemate contingency if Udinese's 173-hour rest advantage stalls Juventus's reshaped midfield (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550222",
+      "league": "Serie A",
+      "homeTeam": "Juventus",
+      "awayTeam": "Udinese",
+      "match_time": "17:00",
+      "match_highlight": "Patience vs fatigue as Juventus test Udinese's porous road defense",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550222,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Projected 2:0 and 1:0 outcomes reflect Juventus's 0.78 xGA home solidity exploiting Udinese's 2.04 xGA defense and zero wins from level half-times."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Absences to Yıldız, Kolo Muani, Locatelli, and Udinese's Davis on short host rest lower scoring expectations below 2.5 despite Udinese's 2.04 xGA."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Juventus's 46.2% overall and 66.7% home clean-sheet rates paired with Keinan Davis's confirmed absence match the 53.0% BTTS No baseline."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 (12.4%) and 1:0 (12.2%) lead the Dixon-Coles matrix and mirror Juventus's controlled home shutout profile against a depleted Udinese attack."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (24.7%) captures the primary 2:0 shutout script, while three goals (22.1%) covers late third-goal expansion against Udinese's 2.04 xGA backline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Juventus have turned three of four home half-time draws into wins while scoring just 9.1% of home goals before the break, with Win-Win covering an early set-piece strike."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 05:08:27 UTC"
+}
