@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575247,
+    "matchup": "SV Elversberg vs VfB Stuttgart",
+    "home_team": "SV Elversberg",
+    "away_team": "VfB Stuttgart",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-06 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-sv-elversberg-vs-vfb-stuttgart/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling SV Elversberg vs VfB Stuttgart: Expected Goals, Defensive Gaps & Match Analysis",
+    "meta": {
+      "matchId": "1575247",
+      "league": "Bundesliga",
+      "matchup": "SV Elversberg vs VfB Stuttgart",
+      "matchTime": "2026-12-06 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SV Elversberg hold the statistical and situational edge to win or draw at home in a high-scoring contest driven by mutual defensive concessions above 2.0 xGA per game.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Elversberg's 60% home win rate, 8.1-day rest edge, and set-piece punch target a 2.14 xGA Stuttgart defense missing Jeff Chabot (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Goals & BTTS: Yes — Total lambda of 3.73 and sub-30% clean-sheet rates support three or more goals with both teams scoring (Confidence: High, Value: Moderate)",
+      "Contingency Angle: 2:2 High-Scoring Draw — Stuttgart's 62.5% second-half away goal share creates late equalizer pressure if Elversberg lead early (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575247",
+      "league": "Bundesliga",
+      "homeTeam": "SV Elversberg",
+      "awayTeam": "VfB Stuttgart",
+      "match_time": "16:30",
+      "match_highlight": "Chabot-less Stuttgart defense meets Elversberg's fast-starting home attack and set pieces.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575247,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retaining Home Win / Draw covers Elversberg's 2:1 fast-start home win script and the 2:2 late-equalizer draw script, as a single call would ignore either Stuttgart's second-half firepower or their 2.14 xGA road vulnerability."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.73 total lambda, 72.0% Over 2.5 model projection, and both defenses allowing over 2.0 xGA per match support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Elversberg's 0% home clean-sheet rate meets Stuttgart's 1.99 xG attack, while Stuttgart's Chabot-less 2.14 xGA defense yields an 87.4% home scoring expectation."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Elversberg's single-goal home win margins and 2.07 lambda, while 2:2 captures Stuttgart's second-half scoring surge."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (20.8%) and four goals (19.4%) top the Poisson total-goal distribution ahead of lower-scoring outcomes."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Elversberg hold a 60% home half-time lead rate with three Win-Win results, while Draw-Draw covers a level first half ahead of traded second-half goals."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 04:45:05 UTC"
+}
