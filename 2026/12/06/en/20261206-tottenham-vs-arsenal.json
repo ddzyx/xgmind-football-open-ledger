@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557506,
+    "matchup": "Tottenham vs Arsenal",
+    "home_team": "Tottenham",
+    "away_team": "Arsenal",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-06 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-tottenham-vs-arsenal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Tottenham vs Arsenal: Expected Goals, Lineup Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1557506",
+      "league": "Premier League",
+      "matchup": "Tottenham vs Arsenal",
+      "matchTime": "2026-12-06 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win paired with Under 2.5 goals captures Arsenal's central midfield edge and Tottenham's depleted forward depth while respecting the visitors' recent draw trend.",
+    "possibilityAssessment": [
+      "Draw / Away Win leads on Arsenal's 1.73 xG, 0.91 xGA, and 214-point Elo edge while covering a stalemate after four straight Arsenal draws (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals exploits 63.1% quantitative support and identical 71.4% home/away Under 2.5 rates against even 1.91 market totals (Confidence: Moderate, Value: High)",
+      "HT/FT Loss-Draw covers Arsenal's 66.7% away half-time lead drop-off against Spurs' 50.0% home deficit recovery rate (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557506",
+      "league": "Premier League",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Arsenal",
+      "match_time": "16:30",
+      "match_highlight": "Depleted flanks test Arsenal's away clean-sheet discipline in North London.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557506,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a narrow 0:1 Arsenal shutout win and a 1:1 stalemate, as Saka's absence makes a single Away Win call more exposed than pairing both scripts."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined lambda sits at 2.17 with both sides posting 71.4% Under 2.5 venue splits and key wide attackers ruled out."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Tottenham's 38.5% failed-to-score rate and five missing attackers face Arsenal's 0.91 xGA defense and 57.1% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Arsenal's shutout control over depleted hosts, while 1:1 captures the top Poisson density if Spurs convert via set pieces."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.6%) and one goal (23.4%) lead the Poisson total-goal distribution under suppressed open-play tempo."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Loss mirrors Arsenal's 100% away Draw-to-Win conversion, while Loss-Draw covers their 66.7% away half-time lead erosion."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 04:41:31 UTC"
+}
