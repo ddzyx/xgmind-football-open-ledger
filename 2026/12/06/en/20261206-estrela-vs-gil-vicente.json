@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575557,
+    "matchup": "Estrela vs GIL Vicente",
+    "home_team": "Estrela",
+    "away_team": "GIL Vicente",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-06 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-estrela-vs-gil-vicente/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Estrela vs GIL Vicente Tactical Breakdown & Probabilistic Modeling: Transition Edge vs Zero Clean Sheets",
+    "meta": {
+      "matchId": "1575557",
+      "league": "Primeira Liga",
+      "matchup": "Estrela vs GIL Vicente",
+      "matchTime": "2026-12-06 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Draw / Away Win, led by GIL Vicente's superior 1.44 xG attack and 80.0% away unbeaten record exploiting Estrela's zero-clean-sheet defense.",
+    "possibilityAssessment": [
+      "Draw / Away Win leading with GIL Vicente to win via second-half transition superiority (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 2.71 combined lambda and 66.7% home / 60.0% away Over rates (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes & 1:1 Draw hedge capturing GIL Vicente's 60.0% away BTTS rate and defensive doubts (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575557",
+      "league": "Primeira Liga",
+      "homeTeam": "Estrela",
+      "awayTeam": "GIL Vicente",
+      "match_time": "15:30",
+      "match_highlight": "Estrela's zero-clean-sheet defense faces GIL Vicente's clinical away counter-attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575557,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a narrow 1:2 GIL Vicente victory and a 1:1 stalemate, as a single away call ignores Estrela's three-match home unbeaten H2H run and GIL Vicente's 1-goal road win margins."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.71 combined lambda, Estrela's 66.7% home Over 2.5 rate with zero clean sheets, and GIL Vicente's 60.0% away Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 53.8% model BTTS probability, Estrela's 0.0% clean-sheet rate across 12 rounds, and GIL Vicente conceding in 60.0% of away fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Converges on 1:2 as GIL Vicente convert their 1.62 away lambda against porous hosts, with 1:1 covering the tightest draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the 1:2 primary projection (3 goals) while retaining the 25.0% Poisson peak at 2 goals for a 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects low first-half goal shares for both teams at these venues before GIL Vicente's second-half edge decides a 1:2 win or finishes 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 03:49:15 UTC"
+}
