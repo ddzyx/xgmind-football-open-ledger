@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601642,
+    "matchup": "Hellas Verona vs Palermo",
+    "home_team": "Hellas Verona",
+    "away_team": "Palermo",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-06 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261206-hellas-verona-vs-palermo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Hellas Verona vs Palermo: Expected Goals (xG), Squad Absences & Tactical Preview",
+    "meta": {
+      "matchId": "1601642",
+      "league": "Serie B",
+      "matchup": "Hellas Verona vs Palermo",
+      "matchTime": "2026-12-06 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Hellas Verona to win or draw represents the strongest quantitative direction as superior underlying expected-goal balance meets a defensively depleted Palermo on the road.",
+    "possibilityAssessment": [
+      "Home Win / Draw driven by Verona's 1.87 vs 1.57 expected-goal edge and Palermo's three road draws (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes supported by a 3.44 total lambda and Palermo's 14-match scoring streak (Confidence: High, Value: Moderate)",
+      "2:2 high-scoring draw contingency if Palermo's counter-attacks capitalize on Verona's midfield absences (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601642",
+      "league": "Serie B",
+      "homeTeam": "Hellas Verona",
+      "awayTeam": "Palermo",
+      "match_time": "16:15",
+      "match_highlight": "Verona's high press meets Palermo's ruthless counter-attacking transitions at the Bentegodi.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601642,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Verona's 2:1 home breakthrough led by a +0.56 xG edge alongside the 1:1 draw script given Palermo's 42.9% road draw rate and unbeaten scoring streak, whereas either single call would overlook substantial two-way risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.44 total lambda, 66.8% model Over 2.5 probability, and 71.4% Over 2.5 frequency in Verona home and Palermo overall fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by Palermo's 0.0% failed-to-score rate across 14 games against Verona's 28.6% clean-sheet rate, paired with Verona's 1.69 xG attacking Palermo's 1.56 xGA without three defensive starters."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Verona's 1.87 vs 1.57 lambda edge in an open match, while 1:1 captures the top Poisson cell (9.9%) if Palermo's low-block transitions force a stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (21.8%) and 2 goals (19.4%) hold the top two exact total-goal model probabilities aligned with 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs draw 57.1% of half-times in tonight's venue splits with heavy second-half goal shares, pointing to level intervals before either a 2:1 home winner or 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 04:48:44 UTC"
+}
