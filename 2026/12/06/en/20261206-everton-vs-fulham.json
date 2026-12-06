@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557501,
+    "matchup": "Everton vs Fulham",
+    "home_team": "Everton",
+    "away_team": "Fulham",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-06 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-everton-vs-fulham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Everton vs Fulham: Expected Goals (xG), Tarkowski Ban & Match Intelligence",
+    "meta": {
+      "matchId": "1557501",
+      "league": "Premier League",
+      "matchup": "Everton vs Fulham",
+      "matchTime": "2026-12-06 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Home Win / Draw provides the most balanced full-time coverage as Everton's home platform and rest advantage clash with a reshuffled defense facing a steady Fulham scoring floor.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Everton's 42.99% aggregated model probability and 1:1 draw protection (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: Yes capturing 76.9% combined venue Under rates alongside both sides' leaky clean-sheet metrics (Confidence: Moderate, Value: High)",
+      "2:1 Home Win late set-piece branch exploiting Fulham's 66-hour turnaround and potential central defensive rotation (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557501",
+      "league": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Fulham",
+      "match_time": "14:00",
+      "match_highlight": "Tarkowski ban tests Everton defense against fatigued Fulham",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557501,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retaining Home Win / Draw covers both the 1:1 stalemate created by Tarkowski's absence and the 2:1 home win driven by Everton's 89-hour recovery edge, whereas a single call would ignore either high-frequency script."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Under 2.5 aligns with a 2.60 lambda total, 51.8% baseline probability, and 66.7% home / 85.7% away Under 2.5 venue trends alongside high big-chance waste."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses post sub-31% clean-sheet rates and face key center-back disruption while Everton score in 83.3% of home matches and Fulham score in 84.6% overall."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 (13.1% density) reflects Fulham's recurring road stalemate against a Tarkowski-less defense, with 2:1 (8.8%) capturing Everton's late set-piece edge."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.7%) and three goals (21.8%) dominate the Poisson distribution around a 2.60 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Everton's 66.7% home half-time draw rate and Fulham's 57.1% away half-time draw rate point to a level break before either Everton's rest edge breaks the deadlock or the 1:1 stalemate holds."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 02:14:59 UTC"
+}
