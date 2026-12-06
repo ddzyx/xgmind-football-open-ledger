@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649681,
+    "matchup": "Plymouth Parkway vs Barnet",
+    "home_team": "Plymouth Parkway",
+    "away_team": "Barnet",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-06 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-plymouth-parkway-vs-barnet/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Plymouth Parkway vs Barnet Prediction & Match Analysis: Can Hosts Exploit Barnet's Injury Crisis?",
+    "meta": {
+      "matchId": "1649681",
+      "league": "FA Cup",
+      "matchup": "Plymouth Parkway vs Barnet",
+      "matchTime": "2026-12-06 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Barnet's three-division superiority in midfield progression and second-half conditioning should secure an Away Win in a competitive tie where both sides score.",
+    "possibilityAssessment": [
+      "Primary Thesis: Away Win driven by Barnet's League Two attacking depth and second-half physical separation (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Total Goals supported by 1.92-2.02 decayed scoring averages and Barnet's defensive absences (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: BTTS Yes / 1:1 late-variance risk if Parkway's rested attack punishes Barnet's reshuffled backline early (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649681",
+      "league": "FA Cup",
+      "homeTeam": "Plymouth Parkway",
+      "awayTeam": "Barnet",
+      "match_time": "17:30",
+      "match_highlight": "League Two leaders test depleted backline at sold-out Bolitho Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649681,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Barnet's fourth-tier midfield control and finishing through Charlie Lakin and Jack Maskell should overcome seventh-tier resistance for a 1:2 or 1:3 away victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both sides average roughly two goals per match in recent form, while Barnet's defensive absences and Parkway's Step 3 defensive gaps elevate total goal expectancy above 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Parkway have scored in five straight matches and face a makeshift Barnet backline missing Danny Collinge and Nikola Tavares, while Barnet's Tier 4 attack holds strong scoring certainty."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "A 1:2 away win balances Parkway's rested home scoring threat against Barnet's second-half superiority, with 1:3 covering late transition pull-away spaces."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals reflect a tight 1:2 cup victory, while four goals capture a 1:3 away expansion once Plymouth Parkway chase the tie late."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Rested Parkway can hold level through a tight first half before Barnet's full-time conditioning decides the second, with Loss-Loss covering an early away breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 05:49:44 UTC"
+}
