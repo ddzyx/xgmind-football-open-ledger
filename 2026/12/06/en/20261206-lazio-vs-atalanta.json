@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550223,
+    "matchup": "Lazio vs Atalanta",
+    "home_team": "Lazio",
+    "away_team": "Atalanta",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-06 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-lazio-vs-atalanta/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lazio vs Atalanta Prediction & Match Analysis: Can Gattuso's Unbeaten Side Survive Defensive Absences?",
+    "meta": {
+      "matchId": "1550223",
+      "league": "Serie A",
+      "matchup": "Lazio vs Atalanta",
+      "matchTime": "2026-12-06 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Projecting Home Win / Draw led by Lazio's unbeaten home control alongside Over 2.5 Goals and BTTS: Yes as both defenses absorb confirmed starter absences.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: High, Value: Moderate)",
+      "Atalanta Second-Half Equalizer 1:1 (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550223",
+      "league": "Serie A",
+      "homeTeam": "Lazio",
+      "awayTeam": "Atalanta",
+      "match_time": "14:00",
+      "match_highlight": "Unbeaten Lazio target Carnesecchi-less Atalanta despite four defensive/midfield absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550223,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 2:1 Lazio victory against Atalanta's 1.92 xGA defense and the 1:1 draw script given Lazio's four defensive/midfield absences, where a single win call leaves the draw branch exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.38 combined lambda, 65.6% model Over 2.5 probability, and high Over 2.5 rates for both Lazio (69.2%) and Atalanta (76.9%)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by Lazio's 100% Serie A scoring record against backup goalkeeper Marco Sportiello and Atalanta's 1.68 xG attack facing a depleted Lazio backline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 (9.7%) reflects Lazio's home superiority and both sides' defensive absences, while 1:1 (9.2%) captures finishing regression and Atalanta's second-half away punch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (21.9%) and 2 goals (19.9%) represent the top two Poisson goal-count densities aligned with the 2:1 and 1:1 scoreline scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Lazio lead at half-time in 66.7% of home games and have never trailed at the break, while both of their season draws came after leading at half-time."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 02:07:53 UTC"
+}
