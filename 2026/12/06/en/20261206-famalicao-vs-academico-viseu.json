@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575558,
+    "matchup": "Famalicao vs Academico Viseu",
+    "home_team": "Famalicao",
+    "away_team": "Academico Viseu",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-06 20:30:00",
+    "source_url": "https://xgmind.com/matches/20261206-famalicao-vs-academico-viseu/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Famalicao vs Academico Viseu Prediction & Match Analysis: Does Correia's Ban Expose Viseu? — xG Preview",
+    "meta": {
+      "matchId": "1575558",
+      "league": "Primeira Liga",
+      "matchup": "Famalicao vs Academico Viseu",
+      "matchTime": "2026-12-06 20:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Famalicao hold the slight home edge against an Anthony Correia-less Academico Viseu defense, though weak home chance creation warrants pairing Home Win with Draw alongside Under 2.5 and BTTS Yes.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Famalicao's 1.32 xGA control and Viseu's suspended defensive organizer (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 & BTTS Yes aligned with 13.3% modal 1:1 scoreline and 1.80 market pricing on both legs (Confidence: Moderate, Value: Moderate)",
+      "2:1 home breakthrough if Sorriso and Famalicao's deeper bench crack Viseu's reshuffled back four after halftime (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575558",
+      "league": "Primeira Liga",
+      "homeTeam": "Famalicao",
+      "awayTeam": "Academico Viseu",
+      "match_time": "20:30",
+      "match_highlight": "Suspended Anthony Correia leaves Viseu's leaky defense facing home pressure.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575558,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow Famalicao win over Viseu's depleted 1.82 xGA defense and a 1:1 stalemate driven by Famalicao's 0.92 xG ceiling; a single home call would overlook Viseu's 3W-2D-0L away record."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.08 season xG, 53.4% model Under probability, and 1.80 market support favor a two-goal ceiling centered on 1:1."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Viseu have scored in all five away matches while conceding 1.82 xGA without Correia, giving both teams >71% scoring probabilities."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 is the 13.3% modal equilibrium, while 2:1 reflects a late home winner if Viseu's patched back line breaks under pressure."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.1%) and 3 goals (21.5%) represent the two highest-density outcomes in the Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Famalicao have drawn at half-time in all five home league games, placing the decisive fork on whether they break through after the interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 08:39:02 UTC"
+}
