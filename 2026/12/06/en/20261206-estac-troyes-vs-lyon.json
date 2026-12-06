@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552845,
+    "matchup": "Estac Troyes vs Lyon",
+    "home_team": "Estac Troyes",
+    "away_team": "Lyon",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-06 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261206-estac-troyes-vs-lyon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Estac Troyes vs Lyon Prediction & Match Analysis: Can Lyon's Attack Overcome Key Absences?",
+    "meta": {
+      "matchId": "1552845",
+      "league": "Ligue 1",
+      "matchup": "Estac Troyes vs Lyon",
+      "matchTime": "2026-12-06 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win under 2.5 total goals captures Lyon's defensive and wide-channel superiority while accounting for their confirmed attacking absences and 50.0% away failed-to-score rate.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by narrow Lyon victory (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals anchored by 2 and 3 goal bands (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by 1:1 modal draw script (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552845",
+      "league": "Ligue 1",
+      "homeTeam": "Estac Troyes",
+      "awayTeam": "Lyon",
+      "match_time": "14:00",
+      "match_highlight": "Depleted Lyon test Troyes's vulnerable flanks under new coach Carlos Vicens.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552845,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Lyon's narrow-win edge against Troyes's depleted full-backs (0:1) and a tight 1:1 stalemate created by Lyon's missing attackers, where an uncovered single away call carries excessive draw risk."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 52.3% model probability, Lyon's 83.3% away Under 2.5 rate, Openda and Šulc's confirmed absences, and high big-chance waste from both attacks."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams project above-69% individual scoring probabilities and show clean-sheet vulnerabilities from full-back and midfield absences, matching the 52.8% model baseline."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix (13.1%) via mutual big-chance waste and defensive gaps, while 0:1 (10.1%) covers Lyon's 50.0% away clean-sheet rate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.8%) and 3 goals (21.7%) represent the two highest-density bands around the 2.58 combined lambda expectation."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both venue splits show 50.0% first-half draws while Lyon score 75.0% of away goals after halftime, favoring a level interval before either a Lyon winner or a held draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-06 02:11:10 UTC"
+}
