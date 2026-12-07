@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1649680,
+    "matchup": "Guiseley AFC vs Notts County",
+    "home_team": "Guiseley AFC",
+    "away_team": "Notts County",
+    "league": "FA Cup",
+    "kickoff_utc": "2026-12-07 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261207-guiseley-afc-vs-notts-county/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Guiseley AFC vs Notts County Prediction & Match Analysis: Injury Crisis Tests Visitors — Scoreline Preview",
+    "meta": {
+      "matchId": "1649680",
+      "league": "FA Cup",
+      "matchup": "Guiseley AFC vs Notts County",
+      "matchTime": "2026-12-07 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Notts County are projected to avoid defeat in regulation time, with a tight 1:2 away victory leading a 1:1 stalemate branch under Draw / Away Win.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals with Both Teams To Score Yes (Confidence: Moderate, Value: Moderate)",
+      "Level Half-Time Containment Before Second-Half Opening (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1649680",
+      "league": "FA Cup",
+      "homeTeam": "Guiseley AFC",
+      "awayTeam": "Notts County",
+      "match_time": "19:30",
+      "match_highlight": "Depleted League One visitors test rested seventh-tier cup specialists at Nethermoor Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1649680,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covering both the leading 1:2 Notts County win and the 1:1 draw avoids overcommitting to a single call while the visitors miss key attackers and waste 66.7% of big chances."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Guiseley's 100% FA Cup scoring record and Notts County's defensive absences point toward three total goals in a 1:2 script."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Guiseley have scored in all six cup ties against a depleted backline with a -1.2 goals-prevented keeper, while Notts County's EFL progression should breach seventh-tier defense."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Notts County's second-half EFL tempo favors a 1:2 edge, while persistent finishing waste leaves a 1:1 draw firmly in play."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "The primary three-goal expectation aligns with 1:2, with two goals covering the tighter 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Rested Guiseley can keep the first half level before Notts County either pull away late for Draw-Loss or stall into Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 07:37:58 UTC"
+}
