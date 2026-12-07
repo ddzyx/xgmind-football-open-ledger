@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552547,
+    "matchup": "Rodez vs Reims",
+    "home_team": "Rodez",
+    "away_team": "Reims",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-07 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261207-rodez-vs-reims/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rodez vs Reims Prediction & Match Analysis: Can Suspended Hosts Contain Fofana? — xG Preview",
+    "meta": {
+      "matchId": "1552547",
+      "league": "Ligue 2",
+      "matchup": "Rodez vs Reims",
+      "matchTime": "2026-12-07 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Reims are backed to avoid defeat via a Draw / Away Win trajectory, led by an away victory in an open encounter featuring goals from both teams.",
+    "possibilityAssessment": [
+      "Draw / Away Win — Reims lead the full-time win probability behind Yaya Fofana while a Draw covers Rodez's counter-attacking transitions (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes — Combined 3.44 lambda_total and high xGA on both sides strongly support three or more goals with both teams scoring (Confidence: High, Value: Moderate)",
+      "1:1 / 2:2 Scoreline Draw — Reims's 50% away draw rate and 1.54 xGA/match leave a live path for Rodez to salvage a point at home (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552547",
+      "league": "Ligue 2",
+      "homeTeam": "Rodez",
+      "awayTeam": "Reims",
+      "match_time": "19:45",
+      "match_highlight": "Midfield suspensions test Rodez against Ligue 2 top scorer Yaya Fofana.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552547,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Reims hold the superior finishing core against Rodez's suspended midfield for an away win, while their 50% away draw rate and 1.54 xGA/match justify retaining the Draw over a single away call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.44 combined lambda_total, Rodez's 1.86 xGA/match, and Reims's 1.54 xGA/match align with 66.8% Over 2.5 model support."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rodez's 7.7% clean-sheet rate and Reims's 23.1% shutout rate support high single-side scoring floors for both attacks (67.6% BTTS model support)."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 expresses Reims's clinical edge over a depleted Rodez midfield, while 1:1 captures the top single-cell Poisson draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals leads the Poisson distribution at 21.8%, with two goals (19.4%) covering a tighter 1:1 draw script."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reims convert 100% of half-time leads into wins (Loss-Loss from home view) and draw 100% of away matches level at the interval (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 08:16:08 UTC"
+}
