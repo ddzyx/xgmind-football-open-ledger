@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556727,
+    "matchup": "Hibernian vs Rangers",
+    "home_team": "Hibernian",
+    "away_team": "Rangers",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-07 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261207-hibernian-vs-rangers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hibernian vs Rangers Prediction & Match Analysis: Can Depleted Hosts Halt 2.66 xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1556727",
+      "league": "Scottish Premiership",
+      "matchup": "Hibernian vs Rangers",
+      "matchTime": "2026-12-07 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Away Win (Rangers) is the primary full-time projection, anchored around a 1:2 scoreline and Over 2.5 goals as Hibernian cope without suspended captain Joe Newell.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Away Win driven by Rangers' 2.66 xG per match, unbeaten away record, and Hibernian's zero home clean sheets without suspended Joe Newell (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Over 2.5 Goals and BTTS Yes anchored by a 3.25 combined lambda and Hibernian's 75.0% home BTTS rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle (Hedge / Upset): 0:2 Rangers Clean-Sheet Control if doubtful forward Martin Boyle misses out and Hibernian's depleted midfield fails to supply transitions (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556727",
+      "league": "Scottish Premiership",
+      "homeTeam": "Hibernian",
+      "awayTeam": "Rangers",
+      "match_time": "20:00",
+      "match_highlight": "Suspended Newell and home defensive leaks test Hibs against Rangers' attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556727,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Rangers' 2.66 xG attacking dominance and unbeaten away record should overcome a Newell-less Hibernian backline with zero home clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.25 expected-goal lambda and Hibernian's 75.0% home Over 2.5 rate support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rangers' 0.0% failed-to-score rate meets Hibernian's 75.0% home BTTS frequency and 1.52 xG attacking baseline."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 reflects Rangers' one-goal away winning pattern against a scoring host, while 0:2 covers a shutout if Boyle sits out."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three and two goals represent the top two exact-total densities (22.2% and 20.9%) aligned with the 1:2 and 0:2 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Hibernian trailed at half-time in 87.5% of home games (Loss-Loss), while Rangers won 75.0% of drawn away halves (Draw-Loss)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 08:20:02 UTC"
+}
