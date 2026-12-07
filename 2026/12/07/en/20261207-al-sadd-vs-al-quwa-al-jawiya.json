@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630004,
+    "matchup": "Al Sadd vs Al Quwa Al Jawiya",
+    "home_team": "Al Sadd",
+    "away_team": "Al Quwa Al Jawiya",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-07 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261207-al-sadd-vs-al-quwa-al-jawiya/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Sadd vs Al Quwa Al Jawiya Prediction & Match Analysis: Can Afif Break Away Leaks? — Scoreline Preview",
+    "meta": {
+      "matchId": "1630004",
+      "league": "AFC Champions League Elite",
+      "matchup": "Al Sadd vs Al Quwa Al Jawiya",
+      "matchTime": "2026-12-07 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Sadd are projected to avoid defeat via Home Win / Draw, anchored by a 1:1 stalemate and a secondary 2:1 home breakthrough under 2.5 total goals with both sides scoring.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on 1:1 Draw and 2:1 Home Win as home creators target fragile away defense (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals with BTTS Yes driven by 2.49 total lambda and low clean-sheet rates for both clubs (Confidence: Moderate, Value: Moderate)",
+      "Second-half scoring surge led by Draw-Draw and Draw-Win progression against cautious first-half structures (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630004",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Al Sadd",
+      "awayTeam": "Al Quwa Al Jawiya",
+      "match_time": "18:15",
+      "match_highlight": "Al Sadd big-chance waste meets winless Iraqi road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630004,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the modal 1:1 Draw and 2:1 Home Win scripts because Al Quwa Al Jawiya's zero away clean sheets counter Al Sadd's continental finishing struggles, making a single result overly narrow."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by 2.49 total goal lambda, 54.6% Under 2.5 baseline probability, and cautious first-half scoring rates from both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 51.3% BTTS Yes expectancy, 20.0% continental clean-sheet rates each, and active scorers on both rosters."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.5% density while 2:1 captures Al Sadd's home breakthrough if conversion normalizes."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.3%) and 3 goals (21.3%) dominate the distribution around a balanced 2.49 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Both teams share a 60.0% half-time draw rate and 0.0% first-half lead rate, leaving full-time resolution to second-half execution."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 06:46:29 UTC"
+}
