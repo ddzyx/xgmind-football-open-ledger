@@ -1,0 +1,83 @@
+# Benevento vs Padova Prediction & Match Analysis: Can Depleted Padova Contain Home xG? — Scoreline Preview
+
+> **Competition**: Serie B
+> **Kickoff**: 2026-12-08 11:30 UTC
+> **Source**: [XG Mind AI — Predictive Football Terminal](https://xgmind.com)
+
+---
+
+At the heart of this Serie B Regular Season Round 16 contest at Stadio Ciro Vigorito lies a stark clash between home territorial control and a visiting defense strained by key absences. Eleventh-placed Benevento welcome fourteenth-placed Padova separated by just two points in the standings, yet underlying performance indicators point to a much wider structural divide. While Benevento arrive with three consecutive away setbacks, their unbeaten home resilience and chance-creation volume present a severe examination for a Padova side winless in five league outings and missing their primary defensive organizer through suspension. Using verified match tracking, Elo strength baselines, and updated squad availability as of the pre-match cutoff, XG Mind AI deconstructs the attacking matchups, goalkeeping resistance, and probabilistic scoreline trajectories shaping this midday encounter.
+
+📌 Benevento vs Padova: Match Intelligence Brief
+
+Fixture ID
+
+: 1601645
+
+Matchup
+
+: Benevento vs Padova
+
+Competition
+
+: Serie B, Regular Season - 16
+
+Kickoff Time
+
+: 2026-12-08 11:30 UTC
+
+Key Tactical Watchpoint
+
+: Whether Padova goalkeeper Alessandro Sorrentino (+4.2 goals prevented) can neutralize Benevento&#x27;s 1.59 xG per match attack despite a suspension-hit visiting backline.
+
+📊 1. Benevento Attacking Structure vs Padova Defensive Counter
+
+⚔️ Head-to-Head History: No Recent Competitive Meetings in Modern Seasons
+
+(No competitive meetings have occurred between Benevento and Padova in recent seasons within the covered match dataset; their only prior official encounters took place in Serie C1 during the 2004/05 campaign).
+
+Date
+
+Competition
+
+Home Team
+
+Score (HT)
+
+Away Team
+
+No recent meetings
+
+Serie B / Recent Seasons
+
+—
+
+N/A
+
+—
+
+📈 Team Form &amp; Tactical Style Breakdown: Territorial Pressure vs Reactive Resilience
+
+Home Team (Benevento):
+
+Antonio Floro Flores&#x27;s side sits 11th on 19 points (5W-4D-6L, 22 goals scored, 19 conceded) and presents a sharply bifurcated home-versus-away profile. Over their last five league fixtures, Benevento logged three away defeats—2:1 at Juve Stabia, 3:0 at Palermo, and 3:1 at Sampdoria—yet remained unbeaten at Stadio Ciro Vigorito with a 1:1 draw against Avellino and a ruthless 5:0 demolition of Empoli on November 24. Across eight home league matches this season, Benevento has avoided defeat in seven (3W-4D-1L), failed to score in zero of eight home outings, and seen both teams score in six of those eight fixtures (75.0%). Stylistically, the Giallorossi rank as a possession-dominant side averaging 54.2% ball control (87th league percentile) and 5.0 final-third possession recoveries per match, fueled by midfield hub Lorenzo Cherubini (74.3 OTI, 77.7 real OTI-xG, 4 big chances created, 3.5 line-breaking passes per 90) and forward focal point David Okereke (58.8 OTI, 83.5 overall score).
+
+Benevento&#x27;s sustained box penetration (1.59 xG per match) reliably generates high-value openings at home, even though a 66.7% big-chance waste rate and a 25.0% home clean-sheet rate frequently keep opponents alive.
+
+With striker Marco Tumminello returning to the squad alongside Francesco Salvemini and Matteo Maita, their home attacking ceiling remains intact.
+
+Away Team (Padova):
+
+Under coach Moreno Longo, 14th-placed Padova enters on 17 points (4W-5D-6L, 15 scored, 20 conceded) amidst a five-match winless stretch comprising three draws and two defeats (1:1 vs Vicenza Virtus, 0:3 at Modena, 1:2 vs Sampdoria, 1:1 at Arezzo, and 2:2 vs Empoli). On their travels, Padova has won twice, drawn twice, and lost three of seven road fixtures, finding the net in six of seven away matches (failing to score in just 14.3% of road games) while keeping clean sheets in two of seven (28.6%). Underlying numbers reveal a fragile defensive process masked by elite goalkeeping: Padova concedes 1.77 xGA per match against just 0.95 xG created, relying heavily on goalkeeper Alessandro Sorrentino (76.2% save rate, 4.3 saves per 90, and +4.2 goals prevented) to limit actual goals conceded to 1.33 per match.
+
+Without suspended center-back Alessandro Dellavalle—their top defensive ball-progressor at 85.7 DII and 9.6 line-breaking passes per 90—Padova&#x27;s low-block containment faces acute structural stress, while missing forwards strip transition depth around Luca Moro and Mattia Bortolussi.
+
+Marco Pompetti (5.9 line-breaking passes per 90) and Emanuele Zuelli must carry heavy progression loads while managing high fatigue flags on a 67-hour turnaround.
+
+🔍 Core Statistical Comparison: Benevento Controls Chance Creation While Padova Absorbs Pressure
+
+---
+
+*This match preview is generated by XG Mind AI quant model for sports analytical research.*
+
+👉 [Read Full Tactical Breakdown & Probability Matrix on XG Mind AI](https://xgmind.com/matches/20261208-benevento-vs-padova/)
