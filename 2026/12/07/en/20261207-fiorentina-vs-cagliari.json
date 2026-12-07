@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550219,
+    "matchup": "Fiorentina vs Cagliari",
+    "home_team": "Fiorentina",
+    "away_team": "Cagliari",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-07 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261207-fiorentina-vs-cagliari/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Fiorentina vs Cagliari: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1550219",
+      "league": "Serie A",
+      "matchup": "Fiorentina vs Cagliari",
+      "matchTime": "2026-12-07 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Fiorentina to avoid defeat via Home Win / Draw with Over 2.5 Goals and BTTS Yes as superior home xG creation meets mutual defensive absences.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Fiorentina's 1.54 xG creation against Mina-less Cagliari, hedged for 0W-3D-3L home form (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes driven by 2.83 total lambda, Fiorentina's 0% clean-sheet rate, and Cagliari's 1.73 xGA per game (Confidence: Moderate, Value: Moderate)",
+      "1:1 draw contingency if Elia Caprile's 75.3% save rate exploits Fiorentina's 68.0% big-chance waste (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550219",
+      "league": "Serie A",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Cagliari",
+      "match_time": "19:45",
+      "match_highlight": "Fiorentina midfield progression tests Mina-less Cagliari and goalkeeper Elia Caprile.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550219,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Fiorentina breakthrough built on 1.54 xG and Cagliari's defensive absences alongside a 1:1 stalemate given Fiorentina's 0W-3D-3L home record, as a single win call ignores their 0% clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.83 total lambda, 53.8% model Over 2.5 probability, Fiorentina's 84.6% season Over 2.5 rate, and key defensive absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Fiorentina have failed to keep a clean sheet in all 13 league games while Cagliari concede 1.73 xGA per match without Yerry Mina, aligning with a 56.0% BTTS baseline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Fiorentina's territorial edge overcoming a depleted Cagliari defense while conceding once; 1:1 covers Caprile's shot-stopping holding Fiorentina's finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals captures the primary 2:1 script supported by mutual defensive injuries, while 2 goals aligns with the 24.2% Poisson mode via a 1:1 draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams hold 0% half-time lead rates in tonight's venue roles, pointing to a level interval before Fiorentina's 70.6% second-half scoring share decides 2:1 or Caprile holds 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 08:08:56 UTC"
+}
