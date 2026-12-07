@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630003,
+    "matchup": "Al-Hilal Saudi FC vs Al Ain",
+    "home_team": "Al-Hilal Saudi FC",
+    "away_team": "Al Ain",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-07 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261207-al-hilal-saudi-fc-vs-al-ain/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Hilal Saudi FC vs Al Ain Tactical Breakdown & Preview: Summerville Void vs Unbeaten Leaders",
+    "meta": {
+      "matchId": "1630003",
+      "league": "AFC Champions League Elite",
+      "matchup": "Al-Hilal Saudi FC vs Al Ain",
+      "matchTime": "2026-12-07 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads this West Region clash as unbeaten group leaders Al Ain exploit Al-Hilal Saudi FC's wing absences toward a projected 1:2 road win or 1:1 stalemate.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Al Ain's 45.4% model win probability and Crysencio Summerville's confirmed absence (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes anchored by a 3.17 combined lambda and zero failed-to-score matches (Confidence: Moderate, Value: High)",
+      "1:1 Draw hedge if Al-Hilal's 56.7% possession limits transitions while missing wide penetration (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630003",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Al-Hilal Saudi FC",
+      "awayTeam": "Al Ain",
+      "match_time": "18:15",
+      "match_highlight": "Summerville's absence tests Al-Hilal against unbeaten Al Ain's lethal transition attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630003,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Al Ain's 1:2 transition victory as primary script alongside a 1:1 draw, as Al-Hilal's 100% home continental scoring floor prevents trusting a single away call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.17 combined lambda (61.4% Over 2.5 probability), Al Ain's 3.00 goals-per-game output, and zero failed-to-score matches for either club."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 63.1% BTTS model expectancy, 75.6% and 82.8% single-side scoring probabilities, and Al Ain's 0% away clean-sheet rate in ACL Elite."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Al Ain's second-half transition edge over a Summerville-less host, while 1:1 covers the top modal scoreline (10.9%) if Al-Hilal controls tempo."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.6%) represent the two highest-density bins in the goal distribution, directly mirroring the 1:2 and 1:1 score scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Al-Hilal's undefeated first-half record and 56.7% possession favor an even interval before Summerville's void and Al Ain's fresher bench decide the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 06:42:42 UTC"
+}
