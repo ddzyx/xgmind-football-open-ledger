@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575554,
+    "matchup": "Alverca vs Moreirense",
+    "home_team": "Alverca",
+    "away_team": "Moreirense",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-07 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261207-alverca-vs-moreirense/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Alverca vs Moreirense Prediction & Match Analysis: Life Without Chiquinho? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1575554",
+      "league": "Primeira Liga",
+      "matchup": "Alverca vs Moreirense",
+      "matchTime": "2026-12-07 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Alverca hold the slight edge to avoid defeat at home, though Chiquinho's suspension tilts this mutual defensive matchup toward a tight 1:1 draw or 2:1 home win.",
+    "possibilityAssessment": [
+      "Alverca Win or Draw leads on baseline xG superiority and squad depth despite a key home creative suspension (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals captures compressed attacking efficiency from Chiquinho's ban and Moreirense's 0.90 xG output (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes leverages identical 1.67 xGA averages and suspended starting center-backs on both sides (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575554",
+      "league": "Primeira Liga",
+      "homeTeam": "Alverca",
+      "awayTeam": "Moreirense",
+      "match_time": "20:15",
+      "match_highlight": "Suspended stars Chiquinho and Batista reshape tight Primeira Liga clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575554,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Alverca's 1.41 xG attack against a Batista-less defense supports a 2:1 home win, while Chiquinho's suspension and three home draws require retaining the 1:1 stalemate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Alverca's 66.7% home Under 2.5 rate, Chiquinho's suspension, and Moreirense's 0.90 xG/match point toward a controlled two-goal contest."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides concede 1.67 xGA per match with 8.3% clean-sheet rates and lose starting center-backs Yaya Bojang and Gilberto Batista to suspension."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 12.3% with Chiquinho out, while 2:1 (9.3%) covers Alverca exploiting Moreirense's second-half defensive drop-off."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two total goals (24.4%) anchors the 1:1 script, while three goals (22.2%) reflects the late-winner branch seen in both prior 2:1 meetings."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Low first-half home scoring for Alverca (33.3%) and Moreirense's 50% away half-time draw rate point to a level interval before a decisive second-half fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 08:37:55 UTC"
+}
