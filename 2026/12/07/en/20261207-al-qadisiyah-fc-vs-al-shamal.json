@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630000,
+    "matchup": "Al-Qadisiyah FC vs Al Shamal",
+    "home_team": "Al-Qadisiyah FC",
+    "away_team": "Al Shamal",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-07 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261207-al-qadisiyah-fc-vs-al-shamal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Qadisiyah FC vs Al Shamal Tactical Breakdown & Probabilistic Modeling: Can Control Hold Late Threat?",
+    "meta": {
+      "matchId": "1630000",
+      "league": "AFC Champions League Elite",
+      "matchup": "Al-Qadisiyah FC vs Al Shamal",
+      "matchTime": "2026-12-07 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Qadisiyah FC's tournament-leading midfield progression and 2.80 goals-per-match continental output support a regulation-time home win over an Al Shamal side yet to score away in the competition.",
+    "possibilityAssessment": [
+      "Al-Qadisiyah FC Home Win driven by 61.3% possession, line-breaking supply from Tijjani Reijnders and Musab Al Juwayr, and 87.1% scoring projection (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals centered on 2.97 combined goal expectancy, 57.0% baseline probability, and 80.0% home-team BTTS rate in the competition (Confidence: Moderate, Value: Moderate)",
+      "Al-Qadisiyah FC 2:0 shutout hedge if Koen Casteels' 78.8% save rate extends Al Shamal's road continental scoring drought (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630000",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Al-Qadisiyah FC",
+      "awayTeam": "Al Shamal",
+      "match_time": "16:00",
+      "match_highlight": "Al-Qadisiyah's 61.3% possession confronts Al Shamal's second-half counter surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630000,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "A single Home Win reflects Al-Qadisiyah FC's 63.0% win baseline, unbeaten continental form, and superior central progression against Al Shamal's zero-goal away record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined goal expectancy of 2.97, 57.0% Over 2.5 probability, and Al-Qadisiyah's 2.80 goals per continental game point toward at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Qadisiyah FC has conceded in four of five League Phase matches while Al Shamal brings 60.1% scoring probability via Bounedjah, Mahrez, and Collado."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 balances Al-Qadisiyah's open-play dominance with their 20.0% continental clean-sheet rate, while 2:0 covers a repeat of Al Shamal's away scoring blank."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 2.97 combined lambda and 2:1 primary script, while two goals covers the 23.1% Poisson mode via a 2:0 shutout."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Al Shamal has been level at half-time in 80.0% of League Phase matches before tiring late, while Win-Win covers an early home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 04:08:50 UTC"
+}
