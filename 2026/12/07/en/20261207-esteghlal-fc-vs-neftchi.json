@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630002,
+    "matchup": "Esteghlal FC vs Neftchi",
+    "home_team": "Esteghlal FC",
+    "away_team": "Neftchi",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-07 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261207-esteghlal-fc-vs-neftchi/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Esteghlal FC vs Neftchi Prediction & Match Analysis: Flank Absences vs Five-Man Injury Toll in Basra",
+    "meta": {
+      "matchId": "1630002",
+      "league": "AFC Champions League Elite",
+      "matchup": "Esteghlal FC vs Neftchi",
+      "matchTime": "2026-12-07 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Esteghlal FC's superior continental defensive structure and second-half attacking depth point toward a home-win-or-draw outcome in a competitive Basra clash where both sides are likely to score.",
+    "possibilityAssessment": [
+      "Esteghlal FC to win or draw via second-half territorial superiority and set-piece efficiency against a depleted Neftchi backline (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals driven by Neftchi's 1.80 goals conceded per continental match and Esteghlal's reshuffled defensive flanks (Confidence: Moderate, Value: Moderate)",
+      "Both teams to score (Yes) as Neftchi's unbroken five-match continental scoring run tests Esteghlal's improvised full-back pairings (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630002",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Esteghlal FC",
+      "awayTeam": "Neftchi",
+      "match_time": "18:15",
+      "match_highlight": "Reshuffled Esteghlal flanks confront injury-hit Neftchi in pivotal Basra clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630002,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Esteghlal FC's primary 2:1 winning script built on superior continental defense and Neftchi's five injuries, while retaining the 1:1 draw script given Esteghlal's confirmed flank absences on neutral ground."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.74 combined lambda (51.6% Over 2.5 baseline), Neftchi's 80% continental Over 2.5 rate, and defensive absences affecting both backlines."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Neftchi have scored in all five AFC Champions League Elite games (0% failed-to-score rate) while conceding 1.80 goals per game, and Esteghlal miss both Saleh Hardani and Hossein Goudarzi defensively."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Esteghlal's superior attacking expectancy breaking a porous Neftchi defense while conceding on the break, with 1:1 capturing the tight neutral-venue stalemate path."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Team-news defensive compromises nudge the 2.74 lambda distribution slightly toward 3 total goals (2:1) ahead of a tighter 2-goal branch (1:1)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams have reached half-time level in 60% of their continental fixtures and score over 70% of their goals after the break, pointing to a level interval before either an Esteghlal breakthrough or shared spoils."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 06:38:34 UTC"
+}
