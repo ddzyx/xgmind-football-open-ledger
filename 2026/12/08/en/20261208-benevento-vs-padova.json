@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601645,
+    "matchup": "Benevento vs Padova",
+    "home_team": "Benevento",
+    "away_team": "Padova",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-08 11:30:00",
+    "source_url": "https://xgmind.com/matches/20261208-benevento-vs-padova/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Benevento vs Padova Prediction & Match Analysis: Can Depleted Padova Contain Home xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1601645",
+      "league": "Serie B",
+      "matchup": "Benevento vs Padova",
+      "matchTime": "2026-12-08 11:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and confirmed squad lists point to a Benevento Home Win in an Over 2.5 and BTTS Yes contest anchored by a 2:1 primary scoreline.",
+    "possibilityAssessment": [
+      "Home Win behind Benevento's 1.59 xG per match home attack against Padova's 1.77 xGA per match defense without suspended center-back Alessandro Dellavalle (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes driven by 2.85 total lambda, Benevento's 75.0% home BTTS rate, and Stefano Scognamillo's defensive suspension (Confidence: Moderate, Value: Moderate)",
+      "2:0 shutout control contingency if Padova's missing forwards leave Luca Moro and Mattia Bortolussi isolated (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601645",
+      "league": "Serie B",
+      "homeTeam": "Benevento",
+      "awayTeam": "Padova",
+      "match_time": "11:30",
+      "match_highlight": "Benevento's home xG superiority tests depleted Padova and goalkeeper Alessandro Sorrentino.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601645,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Benevento's 87.5% home unbeaten rate and 1.96 home lambda exploit a Padova defense missing suspended leader Alessandro Dellavalle."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.85 lambda and defensive suspensions on both backlines support at least three goals led by a 2:1 script."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Benevento has scored in all 8 home matches while keeping only 25.0% home clean sheets, and Padova scored in 6 of 7 away fixtures."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects home attacking superiority paired with Scognamillo's suspension, while 2:0 covers Padova failing to convert without injured forwards."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 Over 2.5 projection, with 2 goals retaining the leading 2:0 baseline cluster."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Padova has trailed at half-time in 57.1% of away matches, while Benevento's 50.0% half-time lead drop rate makes Win-Draw the key risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 23:37:47 UTC"
+}
