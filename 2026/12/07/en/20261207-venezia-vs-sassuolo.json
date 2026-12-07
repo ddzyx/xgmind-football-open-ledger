@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550226,
+    "matchup": "Venezia vs Sassuolo",
+    "home_team": "Venezia",
+    "away_team": "Sassuolo",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-07 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261207-venezia-vs-sassuolo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Venezia vs Sassuolo Prediction & Match Analysis: Can Home xG Overcome Finishing Waste? — Scoreline Preview",
+    "meta": {
+      "matchId": "1550226",
+      "league": "Serie A",
+      "matchup": "Venezia vs Sassuolo",
+      "matchTime": "2026-12-07 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Venezia hold the slight edge to claim a 2:1 home result or share points in a 1:1 draw, with both teams projected to score in an Over 2.5 encounter.",
+    "possibilityAssessment": [
+      "Venezia avoid defeat led by home creation (1.42 xG/g) and a six-day rest edge against Sassuolo's winless road defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes align with 3.22 combined lambda and ~1.97 xGA/g defensive rates on both sides (Confidence: Moderate, Value: High)",
+      "Two-goal stalemate branch (1:1) remains viable if Venezia's 85.7% big-chance waste rate persists against Aro Murić (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550226",
+      "league": "Serie A",
+      "homeTeam": "Venezia",
+      "awayTeam": "Sassuolo",
+      "match_time": "17:30",
+      "match_highlight": "Rested Venezia test Sassuolo's winless, injury-hit away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550226,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the 2:1 home-win script driven by Venezia's 144-hour rest edge and Sassuolo's five absences alongside the 1:1 draw caused by Venezia's 85.7% big-chance waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.22 combined lambda, 62.4% Poisson Over 2.5 probability, and Sassuolo's 83.3% away Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Driven by 1.96 vs 1.98 xGA/g defensive leakage, Sassuolo's 0% away clean-sheet rate, and Domenico Berardi's return."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Primary 2:1 reflects Venezia's xG and rest edge over depleted Sassuolo; secondary 1:1 captures Venezia's persistent conversion deficit."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Peak Dixon-Coles goal densities at 3 goals (22.2%) and 2 goals (21.2%) align with our 2:1 and 1:1 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Venezia's 85.7% home HT draw rate points to a level interval before second-half fatigue decides between a 2:1 win or 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 05:38:20 UTC"
+}
