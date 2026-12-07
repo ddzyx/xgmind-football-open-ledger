@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1629999,
+    "matchup": "Pakhtakor vs Tractor Sazi",
+    "home_team": "Pakhtakor",
+    "away_team": "Tractor Sazi",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-07 13:45:00",
+    "source_url": "https://xgmind.com/matches/20261207-pakhtakor-vs-tractor-sazi/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Pakhtakor vs Tractor Sazi Tactical Breakdown & Preview: Can Home Form Overcome Continental Fragility?",
+    "meta": {
+      "matchId": "1629999",
+      "league": "AFC Champions League Elite",
+      "matchup": "Pakhtakor vs Tractor Sazi",
+      "matchTime": "2026-12-07 13:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Pakhtakor to win or draw (Home Win / Draw) with a 2:1 home victory leading over a 1:1 draw branch in a match projected for Over 2.5 goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw driven by Dixon-Coles 43.5% home win projection and 66.0 vs 29.1 recent form split (Confidence: Moderate, Value: High)",
+      "Total Goals & BTTS Angle: Over 2.5 Goals and BTTS Yes supported by 2.7 combined lambda and sub-21% clean-sheet rates for both clubs (Confidence: Moderate, Value: Moderate)",
+      "Scoreline & Chronology Hedge: 1:1 Draw-Draw stalemate branch backed by 12.7% modal scoreline density and Tractor Sazi's 100% Draw-Draw half-time conversion (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1629999",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Pakhtakor",
+      "awayTeam": "Tractor Sazi",
+      "match_time": "13:45",
+      "match_highlight": "Pakhtakor's home scoring surge meets Tractor Sazi's leaky road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1629999,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the leading 2:1 Pakhtakor home victory and the 1:1 draw branch because Pakhtakor's 16.7% continental clean-sheet rate and 0W-2D-3L League Phase record keep a stalemate live."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.7 combined goal lambda (50.6% Over 2.5), both teams conceding at least 2.0 goals per League Phase match, and Pakhtakor clearing 2.5 goals in four of their last five games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model assigns 54.9% BTTS probability as Pakhtakor's 77.7% scoring expectancy and Tractor Sazi's 69.9% scoring expectancy confront two defenses with 16.7% and 20.0% competition clean-sheet rates."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Pakhtakor's 1.5 home lambda against Tractor's 0.0% away clean-sheet rate, while the 12.7% modal 1:1 scoreline covers a compact defensive stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align directly with the primary 2:1 script and 50.6% Over 2.5 tail, while two goals represent the densest single integer bucket (25.1%) covering 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win exploits Tractor Sazi's 0.0% first-half goal share and 100% away half-time deficit rate, whereas Draw-Draw covers Tractor's 40.0% half-time draw rate converting 100% into full-time draws."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 02:38:36 UTC"
+}
