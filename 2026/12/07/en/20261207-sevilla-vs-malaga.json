@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570481,
+    "matchup": "Sevilla vs Malaga",
+    "home_team": "Sevilla",
+    "away_team": "Malaga",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-07 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261207-sevilla-vs-malaga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sevilla vs Malaga Tactical Breakdown & Probabilistic Modeling: High-Press vs Away Fragility",
+    "meta": {
+      "matchId": "1570481",
+      "league": "La Liga",
+      "matchup": "Sevilla vs Malaga",
+      "matchTime": "2026-12-07 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sevilla hold the decisive territorial and tactical edge to claim a controlled home victory over winless Malaga.",
+    "possibilityAssessment": [
+      "Home Win behind Sevilla's 92.5th-percentile pressing and 42.9% home shutout rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals and BTTS: No anchored by Malaga's 57.1% away failed-to-score rate (Confidence: Moderate, Value: High)",
+      "HT/FT Reversal Win-Draw contingency if Adrián Niño Heredia punishes an unkilled narrow lead (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570481",
+      "league": "La Liga",
+      "homeTeam": "Sevilla",
+      "awayTeam": "Malaga",
+      "match_time": "20:00",
+      "match_highlight": "Sevilla high press targets Malaga's injury-hit road build-up and 1.82 xGA.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570481,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Sevilla's rested midfield core and pressing intensity exploit Malaga's zero away clean sheets for a 2:0 or 1:0 victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Poisson probability (50.3% Under), 9 of 14 venue splits staying Under 2.5, and Malaga's 70.8% big-chance waste suppress total scoring."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Malaga have failed to score in 57.1% of away league matches and miss Rafita and C. Dotor against Sevilla's 42.9% home shutout rate."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 reflects Sevilla's 1.72 home lambda against Malaga's 1.82 xGA, with 1:0 covering a tighter low-block resistance."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals is the 25.3% modal Poisson bucket matching 2:0, while 3 goals (21.9%) captures late second-half expansion."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Sevilla draw 57.1% of home first halves before accelerating late, while Malaga trail at half-time in 57.1% of away fixtures."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 08:12:18 UTC"
+}
