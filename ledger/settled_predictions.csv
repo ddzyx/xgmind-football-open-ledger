@@ -1,5 +1,27 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-07,Premiership,Hibernian,Rangers,1-2,0-1,A,1,2.5,OVER,1,1,1,1,1,1,2026-12-07 08:20:02,https://xgmind.com/matches/20261207-hibernian-vs-rangers/
+2026-12-07,La Liga,Sevilla,Malaga,6-1,2-1,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-07 08:12:18,https://xgmind.com/matches/20261207-sevilla-vs-malaga/
+2026-12-07,Ligue 2,Rodez,Reims,0-1,0-1,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-07 08:16:07,https://xgmind.com/matches/20261207-rodez-vs-reims/
+2026-12-07,Serie A,Fiorentina,Cagliari,3-1,2-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-07 08:08:56,https://xgmind.com/matches/20261207-fiorentina-vs-cagliari/
+2026-12-07,FA Cup,Guiseley AFC,Notts County,2-4,0-3,A,1,2.5,OVER,1,0,0,0,0,1,2026-12-07 07:37:57,https://xgmind.com/matches/20261207-guiseley-afc-vs-notts-county/
+2026-12-07,AFC Champions League Elite,Al Sadd,Al Quwa Al Jawiya,6-1,5-1,H,1,2.5,OVER,0,0,0,0,0,1,2026-12-07 06:46:29,https://xgmind.com/matches/20261207-al-sadd-vs-al-quwa-al-jawiya/
+2026-12-07,AFC Champions League Elite,Al-Hilal Saudi FC,Al Ain,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-07 06:42:42,https://xgmind.com/matches/20261207-al-hilal-saudi-fc-vs-al-ain/
+2026-12-07,AFC Champions League Elite,Esteghlal FC,Neftchi,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-07 06:38:34,https://xgmind.com/matches/20261207-esteghlal-fc-vs-neftchi/
+2026-12-07,Segunda División,Cordoba,Las Palmas,4-1,0-0,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-07 05:41:53,https://xgmind.com/matches/20261207-cordoba-vs-las-palmas/
+2026-12-07,Serie A,Venezia,Sassuolo,2-1,0-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-07 05:38:20,https://xgmind.com/matches/20261207-venezia-vs-sassuolo/
+2026-12-07,AFC Champions League Elite,Al-Wasl FC,Al-Ittihad FC,4-2,2-0,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-07 04:11:52,https://xgmind.com/matches/20261207-al-wasl-fc-vs-al-ittihad-fc/
+2026-12-07,AFC Champions League Elite,Al-Qadisiyah FC,Al Shamal,3-2,2-0,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-07 04:08:50,https://xgmind.com/matches/20261207-al-qadisiyah-fc-vs-al-shamal/
+2026-12-07,Segunda División,Burgos,Cadiz,4-3,1-2,H,1,2.5,OVER,0,0,0,0,0,1,2026-12-07 03:38:30,https://xgmind.com/matches/20261207-burgos-vs-cadiz/
+2026-12-07,AFC Champions League Elite,Pakhtakor,Tractor Sazi,3-2,2-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-07 02:38:36,https://xgmind.com/matches/20261207-pakhtakor-vs-tractor-sazi/
+2026-12-07,Pro League,Abha,Al Kholood,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,,2026-10-19 03:22:29,https://xgmind.com/matches/20261019-abha-vs-al-kholood/
+2026-12-07,Liga MX,Guadalajara Chivas,Monterrey,1-1,1-1,D,1,2.5,UNDER,1,1,1,1,1,0,2026-12-06 14:38:02,https://xgmind.com/matches/20261207-guadalajara-chivas-vs-monterrey/
+2026-12-07,Liga Profesional Argentina,Rosario Central,Boca Juniors,2-0,1-0,H,1,2.5,UNDER,1,0,1,0,0,1,2026-12-06 13:08:12,https://xgmind.com/matches/20261207-rosario-central-vs-boca-juniors/
+2026-12-06,Major League Soccer,Vancouver Whitecaps,San Jose Earthquakes,4-2,1-2,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-06 11:38:00,https://xgmind.com/matches/20261206-vancouver-whitecaps-vs-san-jose-earthquakes/
+2026-12-06,Liga Profesional Argentina,River Plate,Independiente,6-1,2-0,H,1,2.5,OVER,0,0,0,0,0,0,2026-12-06 10:08:26,https://xgmind.com/matches/20261206-river-plate-vs-independiente/
+2026-12-06,Major League Soccer,FC Dallas,St. Louis City,0-2,0-0,A,0,2.5,UNDER,0,0,1,0,0,0,2026-12-06 09:08:51,https://xgmind.com/matches/20261206-fc-dallas-vs-st-louis-city/
+2026-12-06,Primeira Liga,Famalicao,Academico Viseu,3-1,1-0,H,1,2.5,OVER,0,0,0,0,0,1,2026-12-06 08:39:02,https://xgmind.com/matches/20261206-famalicao-vs-academico-viseu/
 2026-12-06,Segunda División,Girona,Valladolid,2-0,0-0,H,1,2.5,UNDER,0,0,1,0,0,0,2026-12-06 08:18:48,https://xgmind.com/matches/20261206-girona-vs-valladolid/
+2026-12-06,La Liga,Atletico Madrid,Real Betis,5-6,2-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-06 08:14:16,https://xgmind.com/matches/20261206-atletico-madrid-vs-real-betis/
 2026-12-06,Ligue 1,Marseille,Nice,1-0,0-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-12-06 08:11:13,https://xgmind.com/matches/20261206-marseille-vs-nice/
 2026-12-06,Serie A,AC Milan,Parma,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,1,2026-12-06 08:07:37,https://xgmind.com/matches/20261206-ac-milan-vs-parma/
 2026-12-06,Serie B,Virtus Entella,Empoli,1-1,0-0,D,1,2.5,UNDER,1,1,1,1,1,1,2026-12-06 06:42:30,https://xgmind.com/matches/20261206-virtus-entella-vs-empoli/
