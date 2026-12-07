@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570048,
+    "matchup": "Burgos vs Cadiz",
+    "home_team": "Burgos",
+    "away_team": "Cadiz",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-07 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261207-burgos-vs-cadiz/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Burgos vs Cadiz Prediction & Match Analysis: Can Home Edge Hold Without Vilarrasa?",
+    "meta": {
+      "matchId": "1570048",
+      "league": "Segunda División",
+      "matchup": "Burgos vs Cadiz",
+      "matchTime": "2026-12-07 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Burgos to avoid defeat at El Plantío via Home Win / Draw in a tight two-to-three-goal contest featuring goals from both sides.",
+    "possibilityAssessment": [
+      "Home Win / Draw covering Burgos's El Plantío win priority and a tight stalemate path (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals driven by a peak 2-goal distribution and finishing inefficiency (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes reflecting Cadiz's 85.7% away scoring rate against a depleted Burgos left flank (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570048",
+      "league": "Segunda División",
+      "homeTeam": "Burgos",
+      "awayTeam": "Cadiz",
+      "match_time": "15:15",
+      "match_highlight": "Home fortress meets Cadiz's shaky away defense amid Burgos flank absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570048,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both a 2:1 home recovery and a 1:1 draw because Burgos's El Plantío edge is tempered by missing David González and Ignasi Vilarrasa."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.58 combined lambda, 52.3% Under probability, and high big-chance waste on both sides favor a two-goal ceiling."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cadiz have scored in six of seven away games and face a Vilarrasa-less Burgos defense with just 33.3% home clean sheets, while Cadiz hold only 14.3% away shutouts."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 12.5% density, with 2:1 covering Burgos's narrow second-half winning script."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.8%) and three goals (21.7%) dominate the goal-count distribution around a 2.58 total expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Burgos have tied six of nine home first halves before winning four and drawing two, matching Cadiz's low first-half away scoring share."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 03:38:30 UTC"
+}
