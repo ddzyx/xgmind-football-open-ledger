@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570052,
+    "matchup": "Cordoba vs Las Palmas",
+    "home_team": "Cordoba",
+    "away_team": "Las Palmas",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-07 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261207-cordoba-vs-las-palmas/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cordoba vs Las Palmas Prediction & Match Analysis: Can Home Press Overcome Left-Back Ban? — xG Preview",
+    "meta": {
+      "matchId": "1570052",
+      "league": "Segunda División",
+      "matchup": "Cordoba vs Las Palmas",
+      "matchTime": "2026-12-07 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cordoba are projected to secure a home victory in an open, high-scoring contest driven by superior expected-goal creation and an eight-day preparation window against a seven-player depleted Las Palmas squad.",
+    "possibilityAssessment": [
+      "Home Win behind Cordoba's 2.24 home lambda and 5W-0D-2L home record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 3.53 lambda total and Cordoba's 81.2% season Over 2.5 rate (Confidence: High, Value: High)",
+      "BTTS: Yes as Cordoba's 1.75 xGA per game and Dani Tasende's suspension leave transition openings for Kirian Rodríguez and Manu Fuster (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570052",
+      "league": "Segunda División",
+      "homeTeam": "Cordoba",
+      "awayTeam": "Las Palmas",
+      "match_time": "17:30",
+      "match_highlight": "Cordoba's high press targets depleted Las Palmas despite Tasende's suspension.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570052,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Cordoba's 1.85 xG attacking volume, 71.4% home win rate, and 8-day rest edge outweigh Dani Tasende's suspension against a seven-absentee Las Palmas side."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.53 combined lambda total, 68.5% Over 2.5 model probability, and Cordoba's 81.2% Over 2.5 league rate strongly project three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cordoba hold an 89.4% scoring projection against depleted visiting defenders, while Cordoba's 1.75 xGA leaves Las Palmas at 72.5% to score."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 leads the Dixon-Coles matrix (9.5%) as home volume meets one visiting transition goal, with 3:1 (7.1%) capturing clinical home finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.5%) and 4 goals (19.0%) represent the two highest-probability Poisson buckets given both teams' open tactical approaches."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Cordoba have led at half-time in 71.4% of home games to anchor Win-Win, while Draw-Win covers Las Palmas holding level until the interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 05:41:53 UTC"
+}
