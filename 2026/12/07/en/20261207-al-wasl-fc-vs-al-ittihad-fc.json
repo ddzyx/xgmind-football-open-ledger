@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630001,
+    "matchup": "Al-Wasl FC vs Al-Ittihad FC",
+    "home_team": "Al-Wasl FC",
+    "away_team": "Al-Ittihad FC",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-07 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261207-al-wasl-fc-vs-al-ittihad-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Wasl FC vs Al-Ittihad FC Tactical Breakdown & Match Analysis: Goals Surge Meets Defensive Fragility",
+    "meta": {
+      "matchId": "1630001",
+      "league": "AFC Champions League Elite",
+      "matchup": "Al-Wasl FC vs Al-Ittihad FC",
+      "matchTime": "2026-12-07 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Wasl FC are projected to avoid defeat (Home Win / Draw), led by a Home Win in an open, high-scoring contest clearing Over 2.5 goals with Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Al-Wasl FC's 2.49 goal lambda, five-match winning run, and 24-hour rest edge against Al-Ittihad's 1.54 lambda (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes backed by a 4.03 combined lambda (76.6% Over 2.5, 72.4% BTTS Yes) and both clubs' 0.0% continental failed-to-score rates (Confidence: High, Value: High)",
+      "2:2 Draw contingency driven by Al-Wasl FC's 2.25 continental goals-conceded rate meeting Houssem Aouar and Youssef En-Nesyri on the break (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630001",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Al-Wasl FC",
+      "awayTeam": "Al-Ittihad FC",
+      "match_time": "16:00",
+      "match_highlight": "Al-Wasl's 2.75-goal surge tests Al-Ittihad's zero-clean-sheet continental road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630001,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Al-Wasl FC's leading Home Win script (2.49 lambda, 58.1% modeled win rate) and a 2:2 Draw, as a single call overlooks Al-Wasl's 2.25 GA/match and Al-Ittihad's unbeaten away continental run."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined goal expectancy of 4.03 (76.6% Over 2.5 probability) aligns with Al-Wasl's 100% Over 2.5 continental record and Al-Ittihad's 1.60 goals-conceded average."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 72.4% modeled BTTS probability as neither Al-Wasl (0.0% continental clean sheets) nor Al-Ittihad (0.0% away continental clean sheets) shuts down opponents."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 (8.5% density) captures Al-Wasl's superior scoring pace over Rajković's shot-stopping, while 2:2 (6.5%) covers Al-Ittihad's counter-attacking response."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Total goal probabilities peak at 4 goals (19.5%) and 3 goals (19.4%), consistent with a 4.03 combined lambda and both teams' open continental profiles."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win reflects Al-Wasl's 80.0% first-half home continental goal share, while Draw-Draw covers Al-Ittihad's 66.7% away half-time draw rate and second-half resilience."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-07 04:11:53 UTC"
+}
