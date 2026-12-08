@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635626,
+    "matchup": "Barcelona vs Manchester City",
+    "home_team": "Barcelona",
+    "away_team": "Manchester City",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-08 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-barcelona-vs-manchester-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Barcelona vs Manchester City Prediction: Can Flick's Injury-Hit Attack Unlock City? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1635626",
+      "league": "UEFA Champions League",
+      "matchup": "Barcelona vs Manchester City",
+      "matchTime": "2026-12-08 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Barcelona to win or draw alongside Over 2.5 Goals and Both Teams To Score (Yes) captures the home finishing edge and mutual defensive vulnerability in a projected 2:1 or 2:2 second-half contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw primary direction backed by 51.74% home and 23.35% draw model share (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes supported by 3.89 combined lambda and 20% clean-sheet rates (Confidence: High, Value: Moderate)",
+      "High-scoring 2:2 draw contingency if City's 61.9% possession and Haaland exploit Barcelona's high line (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635626",
+      "league": "UEFA Champions League",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Manchester City",
+      "match_time": "20:00",
+      "match_highlight": "Injury-hit Barcelona host high-fatigue City in a clash of second-half finishers.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635626,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 2:1 Barcelona home victory and the live 2:2 stalemate script, as Yamal and Pedri's absences prevent a single-direction win from fully isolating draw variance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.89 combined lambda, 74.5% model probability, and nine of ten combined UCL matches clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks hold a 0% failed-to-score rate in Europe against 20% clean-sheet floors, yielding a 71.3% model probability."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "Modal 2:1 reflects Barcelona's trimmed home edge, while 2:2 captures City's transition threat against a leaky home backline."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "The top two Poisson goal-count peaks (20.1% and 19.5%) align directly with open second-half scoring patterns."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Low first-half goal shares for both sides favor a level interval before second-half acceleration decides between a home win or draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:17:59 UTC"
+}
