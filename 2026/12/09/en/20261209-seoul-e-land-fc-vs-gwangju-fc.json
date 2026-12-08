@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654424,
+    "matchup": "Seoul E-Land FC vs Gwangju FC",
+    "home_team": "Seoul E-Land FC",
+    "away_team": "Gwangju FC",
+    "league": "K League 1",
+    "kickoff_utc": "2026-12-09 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-seoul-e-land-fc-vs-gwangju-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Seoul E-Land FC vs Gwangju FC Tactical Breakdown & Probabilistic Modeling: Rested Attack vs Depleted Flanks",
+    "meta": {
+      "matchId": "1654424",
+      "league": "K League 1",
+      "matchup": "Seoul E-Land FC vs Gwangju FC",
+      "matchTime": "2026-12-09 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Gwangju FC holds a slight Leg 1 edge via Draw / Away Win as its rested attackers test Seoul E-Land FC's depleted flanks in a high-event contest.",
+    "possibilityAssessment": [
+      "Rested Gwangju FC attackers exploit Seoul E-Land FC's missing wing-backs for a 1:2 away win while conceding to Euller (Confidence: Moderate, Value: Moderate)",
+      "Playoff Leg 1 caution and Gwangju FC's 44.4% away draw rate anchor a competitive 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals and BTTS Yes align with two clubs averaging over 3.05 total goals per game in 2026 regular-season play (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654424",
+      "league": "K League 1",
+      "homeTeam": "Seoul E-Land FC",
+      "awayTeam": "Gwangju FC",
+      "match_time": "10:00",
+      "match_highlight": "Gwangju's rested attack tests Seoul E-Land's depleted defensive flanks.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654424,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:2 Gwangju victory driven by rested attackers against depleted flanks and the 1:1 Leg 1 stalemate reflected in Gwangju's 44.4% away draw rate, whereas a single away call overlooks their 11.1% road win conversion."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both sides averaged over 3.05 total goals per regular-season game and Gwangju cleared 2.5 in 55.6% of away league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Gwangju's 16.7% away clean-sheet rate leaves space for Euller while Seoul E-Land's missing fullbacks expose them to rested visitors."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Balances Gwangju's fresh offensive firepower against depleted hosts with a realistic first-leg playoff stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Centers on a three-goal breakthrough matching both clubs' high-scoring regular-season averages while covering a tighter two-goal draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Projects a cagey opening half before either Gwangju's fresher legs break through late or the first-leg deadlock holds."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 22:08:33 UTC"
+}
