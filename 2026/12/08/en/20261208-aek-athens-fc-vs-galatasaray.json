@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635608,
+    "matchup": "AEK Athens FC vs Galatasaray",
+    "home_team": "AEK Athens FC",
+    "away_team": "Galatasaray",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-08 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-aek-athens-fc-vs-galatasaray/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AEK Athens FC vs Galatasaray Prediction & Match Analysis: Depleted Attacks vs Leaky Backlines — xG Preview",
+    "meta": {
+      "matchId": "1635608",
+      "league": "UEFA Champions League",
+      "matchup": "AEK Athens FC vs Galatasaray",
+      "matchTime": "2026-12-08 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and verified squad availability converge on Galatasaray avoiding defeat (Draw / Away Win) alongside Over 2.5 goals and BTTS: Yes in Athens.",
+    "possibilityAssessment": [
+      "Galatasaray Win or Draw (Draw / Away Win) led by a 1:2 away victory trajectory (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals & Both Teams To Score Yes backed by 2.99 lambda total and porous defenses (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency if missing forwards suppress finishing efficiency inside the box (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635608",
+      "league": "UEFA Champions League",
+      "homeTeam": "AEK Athens FC",
+      "awayTeam": "Galatasaray",
+      "match_time": "20:00",
+      "match_highlight": "Depleted attacks face 2.0-xGA defenses as Galatasaray chase four straight wins.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635608,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored by the 1:2 away win and 1:1 draw scripts, Draw / Away Win captures Galatasaray's Elo and depth edge while covering their 0.90 xG floor without Osimhen and Leão, where a single Away Win call would ignore AEK's home scoring persistence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.99 lambda total, 57.5% Over 2.5 baseline, and both clubs conceding 1.87 to 2.01 xGA per Champions League game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 60.0% model BTTS expectancy, Galatasaray's 0.0% League Phase failed-to-score rate, and AEK scoring in all three UCL home fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Galatasaray's midfield depth exploiting AEK's 2.01 xGA defense, while 1:1 covers reduced box finishing without Osimhen, Leão, and Koita."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 Over 2.5 trajectory, while 2 goals aligns with the 1:1 modal baseline draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs draw frequently at halftime (57.1% AEK, 80.0% Galatasaray) before diverging in the second half toward an away breakthrough or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:08:06 UTC"
+}
