@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563314,
+    "matchup": "QPR vs Wolves",
+    "home_team": "QPR",
+    "away_team": "Wolves",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-08 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261208-qpr-vs-wolves/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "QPR vs Wolves Prediction & Match Analysis: Can Depleted Hosts Hold Leaders? — xG Preview",
+    "meta": {
+      "matchId": "1563314",
+      "league": "Championship",
+      "matchup": "QPR vs Wolves",
+      "matchTime": "2026-12-08 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Projecting Draw / Away Win with Wolves (1:2) leading over a competitive 1:1 draw, supported by Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Wolves (1:2) with Draw (1:1) formally retained (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals driven by QPR's confirmed defensive absences and both sides' 55.6% venue Over 2.5 rates (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes backed by 66.7% venue BTTS records and 22.2% clean-sheet rates for both teams (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563314",
+      "league": "Championship",
+      "homeTeam": "QPR",
+      "awayTeam": "Wolves",
+      "match_time": "19:45",
+      "match_highlight": "Wolves' league-leading attack tests QPR's injury-hit defense at Loftus Road.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563314,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Wolves' narrow 1:2 away edge against QPR's depleted defense alongside a 1:1 stalemate reflecting QPR's 88.9% home unbeaten rate and Mané's absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "QPR's triple confirmed defensive injury blow lifts scoring expectancy above the static 2.48 baseline toward a 1:2 outcome."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams record a 66.7% BTTS rate and just 22.2% clean sheets in tonight's home/away venue splits, aligning with 1.62 and 1.86 season xG."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Wolves' superior xG/xGA edge against QPR's makeshift backline, while 1:1 covers QPR's home resilience and Wolves' road draw rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 1:2 projection after injury adjustments, with 2 goals retaining the static Poisson modal peak (26.4%)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Wolves have been level at half-time in 66.7% of away games, making a tight first half followed by either a late Wolves breakthrough or a shared draw the main fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:42:34 UTC"
+}
