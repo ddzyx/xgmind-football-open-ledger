@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630427,
+    "matchup": "Al Hussein vs Al Seeb",
+    "home_team": "Al Hussein",
+    "away_team": "Al Seeb",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-08 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-al-hussein-vs-al-seeb/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Hussein vs Al Seeb Tactical Breakdown & Probabilistic Modeling: Can Hosts Crack Omani Clean-Sheet Wall?",
+    "meta": {
+      "matchId": "1630427",
+      "league": "AFC Champions League Two",
+      "matchup": "Al Hussein vs Al Seeb",
+      "matchTime": "2026-12-08 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "MatchMind AI projects a disciplined Draw / Away Win outcome paired with Under 2.5 Goals and BTTS: No as Al Seeb's five-match shutout streak meets Al Hussein's continental scoring struggles.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by Al Seeb's 72.0 form index and five consecutive clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No backed by 2.04 combined lambda and Al Seeb's 0.0% group BTTS rate (Confidence: Moderate, Value: High)",
+      "Goalless 0:0 stalemate contingency driven by Al Seeb's 60.0% failed-to-score rate and point-protection incentive (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630427",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Al Hussein",
+      "awayTeam": "Al Seeb",
+      "match_time": "16:00",
+      "match_highlight": "Al Seeb's five-match shutout streak meets Al Hussein's urgent home attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630427,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covering both the 0:1 away counter and 0:0 stalemate accounts for Al Seeb's defensive discipline while respecting the balanced 34.1% / 31.8% / 34.1% baseline split that makes a single call weaker."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.04 combined lambda (66.6% Under 2.5 probability) aligns with Al Seeb's 80.0% Under 2.5 continental record and cautious tactical posture."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Model BTTS: No (58.4%) is reinforced by Al Seeb's 0.0% ACL Two BTTS rate, five straight shutouts, and Al Hussein's two recent scoreless group matches."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:0"
+        ],
+        "comment": "Both scorelines reflect Al Seeb's clean-sheet integrity and low-risk away setup, diverging between a late Omani transition winner and a conservative deadlock."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Total goals cluster around the 2-goal (27.7%) and 1-goal (25.2%) modes of the Dixon-Coles distribution under a controlled Under 2.5 game state."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides score predominantly in the second half (66.7% and 75.0%), favoring a level opening 45 minutes before either a late Al Seeb winner or a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 04:10:50 UTC"
+}
