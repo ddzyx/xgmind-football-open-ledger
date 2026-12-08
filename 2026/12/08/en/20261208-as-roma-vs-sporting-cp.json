@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635615,
+    "matchup": "AS Roma vs Sporting CP",
+    "home_team": "AS Roma",
+    "away_team": "Sporting CP",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-08 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-as-roma-vs-sporting-cp/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling AS Roma vs Sporting CP: Expected Goals, Lead Fragility & Tactical Preview",
+    "meta": {
+      "matchId": "1635615",
+      "league": "UEFA Champions League",
+      "matchup": "AS Roma vs Sporting CP",
+      "matchTime": "2026-12-08 20:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Model and tactical indicators support Sporting CP avoiding defeat (Draw / Away Win) in a high-scoring Champions League contest clearing Over 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by Sporting CP's 2.14 xG/match, 1.31 xGA/match, and 55.2% blended model share (Confidence: Moderate, Value: High)",
+      "Over 2.5 & BTTS: Yes backed by 3.47 lambda_total and 100% UCL scoring records for both sides (Confidence: High, Value: Moderate)",
+      "1:2 & 2:2 Scoreline Dispersion capturing Sporting's second-half breaks and Roma's 66.7% HT-lead drop rate (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635615",
+      "league": "UEFA Champions League",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Sporting CP",
+      "match_time": "20:00",
+      "match_highlight": "Roma's lead fragility meets Sporting's clinical away counter-attack.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1635615,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a clinical 1:2 Sporting CP away counter-attacking win and a 2:2 draw, as a single away call would ignore Roma's home scoring output while Roma's wing-back absences and 66.7% HT-lead drop rate rule out backing 1.53 home chalk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.47 total expected goals, a 67.4% Over 2.5 model projection, and 1.44 market pricing across two attacks averaging 2.40 and 2.00 UCL goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs have scored in all five Champions League matches (85.2% and 79.0% single-side scoring probabilities) against defenses projecting 21.0% and 14.8% clean-sheet rates."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Sporting's superior 2.14 xG/1.31 xGA profile punishing Roma's depleted flanks, while 2:2 covers a shared high-scoring stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals lead the Poisson distribution at 21.7% density, with four goals (18.8%) capturing the open second-half transition branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss mirrors Sporting's 60% half-time draw rate and second-half acceleration, while Win-Draw covers Roma starting fast before surrendering another lead."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:11:33 UTC"
+}
