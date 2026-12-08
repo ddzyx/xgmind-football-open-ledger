@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635744,
+    "matchup": "Viking vs Feyenoord",
+    "home_team": "Viking",
+    "away_team": "Feyenoord",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-08 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261208-viking-vs-feyenoord/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Viking vs Feyenoord: Expected Goals (xG), Defensive Absences & Match Analysis",
+    "meta": {
+      "matchId": "1635744",
+      "league": "UEFA Champions League",
+      "matchup": "Viking vs Feyenoord",
+      "matchTime": "2026-12-08 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Viking hold the clearer attacking edge against a five-defender-depleted Feyenoord backline, but Henrik Falchener's suspension keeps a score draw live under a Home Win / Draw, Over 2.5, and BTTS Yes thesis.",
+    "possibilityAssessment": [
+      "Viking Win / Draw covers the hosts' intact Zlatko Tripić-led attack against Feyenoord's depleted defense while guarding against Viking's 2.33 xGA per match concession rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes align with 2.94 combined lambda, 0% UCL clean-sheet records for both clubs, and 1.36 / 1.33 market pricing (Confidence: Moderate, Value: Moderate)",
+      "A 1:1 or 2:2 score-draw contingency emerges if Gjivai Zechiël and Luciano Valente exploit Viking's suspended defensive core while Anis Hadj Moussa's absence caps Feyenoord's ceiling (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635744",
+      "league": "UEFA Champions League",
+      "homeTeam": "Viking",
+      "awayTeam": "Feyenoord",
+      "match_time": "17:45",
+      "match_highlight": "Viking's intact attack exploits Feyenoord's five-defender absence and goalkeeping leaks.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635744,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Viking Win (2:1) leads via home firepower against Feyenoord's five missing defenders and absent top attacker, while Draw (1:1) covers Viking's 2.33 xGA vulnerability without suspended Henrik Falchener where a single win call leaves defensive risk unaddressed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.94 lambda, 56.3% model Over 2.5 probability, zero European clean sheets for either club, and 1.36 market pricing support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold 0.0% Champions League clean-sheet rates, and Viking's 2.33 xGA plus Falchener's ban give Feyenoord a scoring path even without Anis Hadj Moussa."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Viking's 1.76 lambda against a depleted backline with Timon Ernst at -5.1 goals prevented, while 1:1 captures the top Poisson draw anchor if Feyenoord's midfield slows transition tempo."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals anchors the primary 2:1 script above the 2.5 threshold, with 2 goals retaining the secondary 1:1 lower-scoring draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win matches Viking's 2-of-3 UCL home HT-draw pattern breaking open late against fatigued visitors, while Win-Draw covers Viking's 100% UCL lead-not-won rate without Falchener."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 06:07:54 UTC"
+}
