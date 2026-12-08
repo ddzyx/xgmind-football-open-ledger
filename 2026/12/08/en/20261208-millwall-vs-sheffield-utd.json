@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563313,
+    "matchup": "Millwall vs Sheffield Utd",
+    "home_team": "Millwall",
+    "away_team": "Sheffield Utd",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-08 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261208-millwall-vs-sheffield-utd/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Millwall vs Sheffield Utd Prediction & Match Analysis: Pressing Threat vs Depleted Defense — xG Preview",
+    "meta": {
+      "matchId": "1563313",
+      "league": "Championship",
+      "matchup": "Millwall vs Sheffield Utd",
+      "matchTime": "2026-12-08 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Analytical modeling favours Draw / Away Win, prioritizing a 1:2 Sheffield Utd victory alongside a 1:1 stalemate with Over 2.5 Goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis — Draw / Away Win: Supported by Sheffield Utd's 73.7% unbeaten rate, 95-hour recovery edge, and Millwall's 79-hour turnaround (Confidence: Moderate, Value: High)",
+      "Secondary Scoring Thesis — Over 2.5 Goals & BTTS Yes: Grounded in 2.82 total lambda, 57.2% BTTS baseline, and 22.2% venue clean-sheet rates for both clubs (Confidence: Moderate, Value: Moderate)",
+      "Contingency Thesis — 1:1 Draw & Half-Time Lead Erosion: Driven by Sheffield Utd's three straight 1:1 results and Millwall's 65.5% big-chance waste rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563313",
+      "league": "Championship",
+      "homeTeam": "Millwall",
+      "awayTeam": "Sheffield Utd",
+      "match_time": "19:45",
+      "match_highlight": "Sheffield Utd's restored spine tests Millwall's fatigued, injury-depleted defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563313,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:2 away victory driven by Sheffield Utd's high press and Millwall's backline absences and the 1:1 draw branch, as neither script alone cleanly dominates a tight 2.82-lambda contest."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.82 combined lambda (53.5% Over 2.5 baseline) and 66.7% Over 2.5 rates across both Millwall's home and Sheffield Utd's away league fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 57.2% BTTS baseline, 78.8% and 71.9% individual scoring probabilities, and 22.2% venue clean-sheet rates for both teams."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Converges on 1:2 via Millwall's 1.67 xG against 22.2% away clean sheets and Sheffield Utd's one-goal road win profile, with the 12.3% modal 1:1 draw as secondary branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns 3 Goals (22.3% baseline, matching 1:2 and 53.5% Over 2.5 distribution) ahead of the modal 2 Goals branch (24.3%, matching 1:1)."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Sheffield Utd's 76.9% away first-half goal share leading to a full-time away win (Loss-Loss), alongside their 44.4% away half-time draw rate holding for 1:1 (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:39:02 UTC"
+}
