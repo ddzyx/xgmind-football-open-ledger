@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630006,
+    "matchup": "Al-Ahli Jeddah vs Shabab Al Ahli Dubai",
+    "home_team": "Al-Ahli Jeddah",
+    "away_team": "Shabab Al Ahli Dubai",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-08 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261208-al-ahli-jeddah-vs-shabab-al-ahli-dubai/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Ahli Jeddah vs Shabab Al Ahli Dubai Prediction & Match Analysis: Can Home Press Crack Míchel's Block?",
+    "meta": {
+      "matchId": "1630006",
+      "league": "AFC Champions League Elite",
+      "matchup": "Al-Ahli Jeddah vs Shabab Al Ahli Dubai",
+      "matchTime": "2026-12-08 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Ahli Jeddah's superior chance creation and second-half pressing project a narrow 2:1 home victory, with a 1:1 stalemate retained as the primary draw contingency.",
+    "possibilityAssessment": [
+      "Primary 1X2 projection: Home Win / Draw backed by a 57.2% model win probability and 23.5% draw coverage (Confidence: Moderate, Value: High)",
+      "Secondary scoring angle: Over 2.5 Goals and Both Teams To Score (Yes) anchored by a 2.85 combined goal expectancy (Confidence: Moderate, Value: Moderate)",
+      "Contingency scenario: Under 2.5 Goals (1:1 stalemate) if finishing inefficiency caps home conversion against a compact visiting block (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630006",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Al-Ahli Jeddah",
+      "awayTeam": "Shabab Al Ahli Dubai",
+      "match_time": "18:15",
+      "match_highlight": "Al-Ahli's high press tests Míchel's newly installed Shabab Al Ahli block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630006,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Al-Ahli's leading 2:1 home breakthrough script alongside the 1:1 stalemate risk created by their 64.3% big-chance miss rate, where a single win call leaves finishing variance uncovered."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.85 combined goal expectancy (1.86 vs 0.99) and a 54.2% model Over 2.5 probability against a visiting defense conceding 1.60 continental goals per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Ahli hold an 84.4% scoring probability while keeping just a 20.0% continental clean-sheet rate, giving Shabab Al Ahli's 33.3% set-piece threat a clear route onto the scoresheet."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Al-Ahli's attacking superiority paired with their 20.0% clean-sheet rate, while 1:1 holds the top individual Poisson density (11.2%) if home finishing falters."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 2:1 script and 54.2% Over 2.5 projection, while 2 goals captures the 24.0% modal total density of a compressed 1:1 finish."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Al-Ahli have drawn 60.0% of continental first halves while scoring 62.5% of their goals after the interval, projecting either a late 2:1 breakthrough or a 1:1 deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 06:38:11 UTC"
+}
