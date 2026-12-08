@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563317,
+    "matchup": "West Ham vs Middlesbrough",
+    "home_team": "West Ham",
+    "away_team": "Middlesbrough",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-08 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-west-ham-vs-middlesbrough/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "West Ham vs Middlesbrough Prediction & Match Analysis: Can Injury-Hit Hammers Hold Boro? — xG Preview",
+    "meta": {
+      "matchId": "1563317",
+      "league": "Championship",
+      "matchup": "West Ham vs Middlesbrough",
+      "matchTime": "2026-12-08 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Middlesbrough to avoid defeat via Draw / Away Win alongside Over 2.5 Goals and BTTS Yes in a 1:2 or 1:1 contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win direction backed by visiting defensive structure and intact forward trio (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes supported by 3.14 combined lambda and sub-27% clean-sheet rates (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 compression to a 1:1 draw if midfield absences slow opening-half tempo (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563317",
+      "league": "Championship",
+      "homeTeam": "West Ham",
+      "awayTeam": "Middlesbrough",
+      "match_time": "20:00",
+      "match_highlight": "Bowen's absence tests West Ham against Lankshear and fourth-placed Middlesbrough.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563317,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a clinical 1:2 away win against a Bowen-less host and a 1:1 draw driven by West Ham's home scoring floor and Boro's away lead fragility; a single Away Win leaves out Middlesbrough's 60.0% road lead-erosion rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.14 goal expectancy (60.7% Over 2.5 probability) and low clean-sheet rates on both sides support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "West Ham have scored in 9 of 9 home league games while Lankshear (14.6 xGOT) faces a 26.3% clean-sheet defense (62.9% model BTTS Yes)."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Middlesbrough's defensive and finishing edge over a Bowen-less host, while 1:1 covers the top-density stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.9%) lead the Poisson total-goals distribution across open and compressed game states."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Loss captures a level first half before Boro's second-half breakthrough, while Loss-Draw reflects Boro's 55.6% away HT lead rate and 60.0% lead-not-won tendency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:59:15 UTC"
+}
