@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601651,
+    "matchup": "Sampdoria vs Modena",
+    "home_team": "Sampdoria",
+    "away_team": "Modena",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-08 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261208-sampdoria-vs-modena/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sampdoria vs Modena Prediction & Match Analysis: Can Depleted Hosts Breach Modena's Defense? — xG Preview",
+    "meta": {
+      "matchId": "1601651",
+      "league": "Serie B",
+      "matchup": "Sampdoria vs Modena",
+      "matchTime": "2026-12-08 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Modena's second-half acceleration and 0.81 xGA prevention profile project a disciplined away win over injury-depleted Sampdoria.",
+    "possibilityAssessment": [
+      "Away Win for Modena backed by superior xG/xGA differentials and intact core personnel (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & 0:2 Clean-Sheet Control supported by 2.46 combined lambda and host creative absences (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes / 1:2 Branch covering Sampdoria's 100% home league scoring streak if transitions click (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601651",
+      "league": "Serie B",
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Modena",
+      "match_time": "18:30",
+      "match_highlight": "Modena's 0.81 xGA defense visits injury-depleted Sampdoria at Marassi.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601651,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Driven by the primary 0:2 script, Modena's intact midfield core and 1.62 vs 0.81 xG-xGA balance outweigh a Sampdoria side missing Verschaeren and Cicconi."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.46 combined lambda, 55.4% Under 2.5 baseline, and Sampdoria's missing creative links point toward a two-goal ceiling."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Modena's 40.0% clean-sheet rate and four shutouts in five matches match well against Sampdoria's depleted open-play attack and zero set-piece goals."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:2"
+        ],
+        "comment": "Modena's recent multi-goal shutouts converge on 0:2, with 1:2 covering Sampdoria's 6-for-6 home scoring floor."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 Goals (26.5%) and 3 Goals (21.2%) lead the Poisson total-goals distribution around Modena's expected two-goal output."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Modena score 62.1% of goals in the second half while Sampdoria have lost four of five level half-times, making Draw-Loss primary and Loss-Loss secondary."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 06:41:27 UTC"
+}
