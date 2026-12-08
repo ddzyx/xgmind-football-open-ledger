@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601646,
+    "matchup": "Carrarese vs Pisa",
+    "home_team": "Carrarese",
+    "away_team": "Pisa",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-08 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-carrarese-vs-pisa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Carrarese vs Pisa Tactical Breakdown & Probabilistic Modeling: Set-Piece Threat vs Home Momentum",
+    "meta": {
+      "matchId": "1601646",
+      "league": "Serie B",
+      "matchup": "Carrarese vs Pisa",
+      "matchTime": "2026-12-08 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Carrarese holds a data-backed platform to avoid defeat at Stadio dei Marmi in a tight, two-way scoring contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals paired with BTTS: Yes centered on a 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "2:1 Home Win second-half breakthrough if Carrarese converts late chances (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601646",
+      "league": "Serie B",
+      "homeTeam": "Carrarese",
+      "awayTeam": "Pisa",
+      "match_time": "14:00",
+      "match_highlight": "Carrarese's four-match win streak tests Pisa's depleted flank and set-piece dominance.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601646,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 1:1 modal draw and 2:1 home victory because Carrarese's 38.69% home edge still faces Pisa's 41.7% set-piece threat, making a single call unnecessarily exposed."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 53.9% model probability, a 2.52 combined lambda, Carrarese's 74.3% big-chance waste rate, and Pisa's 57.1% Under 2.5 away rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Carrarese keeps clean sheets in just 12.5% of home games against Pisa's 1.74 xG, while Pisa concedes 1.20 xGA per game without Primasso and Angori."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.4%, while 2:1 captures Carrarese's second-half home surge if finishing improves."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.2%) and three goals (21.5%) represent nearly half of the Poisson distribution around a 2.52 expected-goal total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Carrarese's 22.2% home first-half goal share points to a level interval before second-half pressure decides between a 2:1 win or 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 02:08:02 UTC"
+}
