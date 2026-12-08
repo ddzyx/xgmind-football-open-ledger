@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563312,
+    "matchup": "Blackburn vs Norwich",
+    "home_team": "Blackburn",
+    "away_team": "Norwich",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-08 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261208-blackburn-vs-norwich/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Blackburn vs Norwich Prediction & Match Analysis: Can Ewood Park Grit Halt Norwich's xG Edge?",
+    "meta": {
+      "matchId": "1563312",
+      "league": "Championship",
+      "matchup": "Blackburn vs Norwich",
+      "matchTime": "2026-12-08 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Blackburn to avoid defeat via Home Win / Draw alongside Over 2.5 goals and both teams scoring in an open Ewood Park clash.",
+    "possibilityAssessment": [
+      "Blackburn Home Win / Draw driven by six wins in nine Ewood Park fixtures and Norwich's 10.5% clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes supported by a 3.06 combined lambda and 77.8% venue Over 2.5 rates for both clubs (Confidence: Moderate, Value: Moderate)",
+      "Norwich Away Win contingency if high-press turnovers exploit goalkeeper Balazs Toth's absence (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563312",
+      "league": "Championship",
+      "homeTeam": "Blackburn",
+      "awayTeam": "Norwich",
+      "match_time": "19:45",
+      "match_highlight": "Blackburn's 100% home scoring record tests Norwich's fragile 10.5% clean-sheet rate.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563312,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Backed by 2:1 and 1:1 scorelines, Home Win / Draw covers Blackburn's 66.7% Ewood Park win rate and Norwich's three consecutive 1:1 draws, where a single call would ignore strong draw equity."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.06 combined lambda, 59.0% model Over 2.5 probability, and 77.8% venue Over 2.5 splits for both clubs support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Blackburn have scored in all nine home league games against a Norwich defense with two clean sheets in 19, while Norwich average 1.64 xG against a Toth-less backline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Blackburn's clinical home finishing and 1-goal win tendency, while 1:1 covers the modal 11.5% Poisson outcome and Norwich's recent draw streak."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.5%) anchor the Poisson peak, capturing both the primary 2:1 home win and the 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs draw 42.1% of first halves, setting up either Blackburn's second-half home surge (66.7% Draw-then-Win home rate) or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:35:00 UTC"
+}
