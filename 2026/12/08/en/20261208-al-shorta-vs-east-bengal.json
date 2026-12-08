@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630428,
+    "matchup": "Al Shorta vs East Bengal",
+    "home_team": "Al Shorta",
+    "away_team": "East Bengal",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-08 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-al-shorta-vs-east-bengal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Shorta vs East Bengal Tactical Breakdown & Match Analysis: Injury Crisis Meets Home Control",
+    "meta": {
+      "matchId": "1630428",
+      "league": "AFC Champions League Two",
+      "matchup": "Al Shorta vs East Bengal",
+      "matchTime": "2026-12-08 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Shorta are projected to secure a clean-sheet Home Win over depleted East Bengal through second-half territorial control in Baghdad.",
+    "possibilityAssessment": [
+      "Al Shorta Home Win driven by 2:0 and 1:0 second-half breakthrough scripts against an improvised visiting backline (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals and BTTS: No anchored by Al Shorta's recent scoring caution and East Bengal's missing forward core (Confidence: Moderate, Value: Moderate)",
+      "Goalless Draw contingency if already-qualified Al Shorta extend their three-match scoring drought against an early low block (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630428",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Al Shorta",
+      "awayTeam": "East Bengal",
+      "match_time": "16:00",
+      "match_highlight": "Depleted East Bengal attack tests Al Shorta's home control in Baghdad.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630428,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Al Shorta's 1.59 home lambda and East Bengal's confirmed absence of Anwar Ali, Mohammed Rashid, Aké Arnaud Loba, and Chris Ikonomidis concentrate projection on a 2:0 or 1:0 Home Win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both clubs arrive off consecutive scoreless outings and East Bengal travel without key attackers, reinforcing the 53.4% baseline lean toward Under 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "With Aké Arnaud Loba, Chris Ikonomidis, and Mohammed Rashid ruled out after consecutive 0:1 losses, East Bengal's away scoring floor falls sharply below Al Shorta's home clean-sheet structure."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "A patient opening half gives way to second-half spaces as East Bengal chase qualification, converging on a 2:0 primary scoreline or a controlled 1:0 shutout."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals stands as the Poisson mode at 26.0% alongside a 1-goal attrition branch, reflecting restrained home output and limited visiting threat."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Al Shorta's 25% tracked first-half goal share favors a level interval before pulling clear late, with an early breakthrough Win-Win as the secondary path."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 04:14:17 UTC"
+}
