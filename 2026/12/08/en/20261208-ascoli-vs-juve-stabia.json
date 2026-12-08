@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601644,
+    "matchup": "Ascoli vs Juve Stabia",
+    "home_team": "Ascoli",
+    "away_team": "Juve Stabia",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-08 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261208-ascoli-vs-juve-stabia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Ascoli vs Juve Stabia Prediction & Match Analysis: Can Castori's 3-5-2 Halt Home Run? — xG Preview",
+    "meta": {
+      "matchId": "1601644",
+      "league": "Serie B",
+      "matchup": "Ascoli vs Juve Stabia",
+      "matchTime": "2026-12-08 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Ascoli to win or draw (Home Win / Draw) inside an Under 2.5 framework led by a 2:0 home victory.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Ascoli's unbeaten home scoring record and returning wide defenders favor a home victory, with a stalemate retained for Juve Stabia's compact 3-5-2 setup (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals — Three-quarters of Ascoli's home fixtures and both teams' low first-half goal shares point toward a controlled two-goal ceiling (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No — Terrence Douglas's confirmed absence and Juve Stabia's 77.8% big-chance waste support an Ascoli clean sheet if set pieces are contained (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601644",
+      "league": "Serie B",
+      "homeTeam": "Ascoli",
+      "awayTeam": "Juve Stabia",
+      "match_time": "16:15",
+      "match_highlight": "Ascoli's home control tests Castori's 3-5-2 and Douglas-depleted visitors.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601644,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Ascoli's 1.61 xG attack and returning full-backs lead toward a 2:0 home win, while a 1:1 draw is retained because Ascoli drew half of their home games and Elo separates the sides by just 14 points."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Six of eight Ascoli home games and five of eight Juve Stabia away matches stayed Under 2.5, matching the 50.3% model lean and slow first-half tempo."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Confirmed Out progressive defender Terrence Douglas and Juve Stabia's 77.8% big-chance waste tip the balance toward an Ascoli shutout against returning starters."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "2:0 reflects Ascoli's 1.69 home lambda and three two-goal home wins, while 1:1 covers the top-density Poisson stalemate if Juve Stabia convert a set piece."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals is the 25.3% model peak covering both 2:0 and 1:1, with three goals (21.9%) capturing a late 2:1 branch if dead balls breach Ascoli."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Low first-half goal shares (30.8% Ascoli home, 25.0% Juve Stabia) favor a level interval before Ascoli break through late or Castori's 3-5-2 holds a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 04:38:20 UTC"
+}
