@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563318,
+    "matchup": "Wrexham vs Charlton",
+    "home_team": "Wrexham",
+    "away_team": "Charlton",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-08 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261208-wrexham-vs-charlton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Wrexham vs Charlton Prediction & Match Analysis: Goalkeeper Crisis Threatens Addicks? — xG Preview",
+    "meta": {
+      "matchId": "1563318",
+      "league": "Championship",
+      "matchup": "Wrexham vs Charlton",
+      "matchTime": "2026-12-08 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wrexham are projected to capitalize on Charlton's goalkeeping disruption and poor away form to claim a disciplined, low-scoring Home Win.",
+    "possibilityAssessment": [
+      "Wrexham Home Win driven by 1.15 xGA containment and opponent debutant goalkeeper (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals anchored by 2.19 combined lambda and Wrexham's 68.4% Under rate (Confidence: High, Value: Moderate)",
+      "BTTS: No supported by Charlton's 44.4% away blank rate and Wrexham's H2H clean sheets (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563318",
+      "league": "Championship",
+      "homeTeam": "Wrexham",
+      "awayTeam": "Charlton",
+      "match_time": "19:45",
+      "match_highlight": "Debutant keeper Tiernan Brooks faces Wrexham's set-piece pressure tonight.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563318,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Wrexham's 100% home scoring record and 81.2th-percentile xGA prevention align cleanly for a 1:0 or 2:0 victory against a travel-sick Charlton side missing its top two goalkeepers."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.19 combined lambda, 62.5% model density, and Wrexham's five-match Under 2.5 streak point strongly toward a low-scoring contest."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Charlton's 44.4% away failed-to-score rate and three straight H2H shutouts by Wrexham support a one-sided scoring profile."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "2:0"
+        ],
+        "comment": "1:0 reflects Wrexham's recent one-goal scoring run and midfield absences, while 2:0 captures the upside against a debutant third-choice keeper."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "The Poisson total-goals distribution peaks at 2 goals (27.5%) and 1 goal (23.2%), matching both projected scorelines."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Charlton's 57.9% half-time draw rate favors a tight opening before Wrexham pull ahead, while Wrexham's 100% home HT-lead conversion keeps Win-Win live."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:52:09 UTC"
+}
