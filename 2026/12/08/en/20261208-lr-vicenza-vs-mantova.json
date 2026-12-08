@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601649,
+    "matchup": "Vicenza Virtus vs Mantova",
+    "home_team": "Vicenza Virtus",
+    "away_team": "Mantova",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-08 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-lr-vicenza-vs-mantova/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Vicenza Virtus vs Mantova Prediction & Match Analysis: Can Injury-Hit Mantova Hold? — xG Preview",
+    "meta": {
+      "matchId": "1601649",
+      "league": "Serie B",
+      "matchup": "Vicenza Virtus vs Mantova",
+      "matchTime": "2026-12-08 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Mantova's superior road chance creation while covering the stalemate through Draw / Away Win alongside Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: High)",
+      "Exact Score Coverage: 1:2 / 2:2 (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601649",
+      "league": "Serie B",
+      "homeTeam": "Vicenza Virtus",
+      "awayTeam": "Mantova",
+      "match_time": "14:00",
+      "match_highlight": "Mantova's 98.1st-percentile press targets Vicenza's zero-clean-sheet home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601649,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Mantova's 57.1% away win rate drives the 1:2 lead script, while verified visitor absences and Vicenza's set-piece floor merit retaining the 2:2 draw over a single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.61 total lambda expectancy and Vicenza's 2.35 xGA per match against Mantova's 1.61 xG per match yield a 69.9% Over 2.5 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Mantova have scored in all seven away matches against a host with zero home clean sheets, while Vicenza's 1.57 xG per match faces a depleted visitor backline."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Mantova's trimmed winning margin without Bragantini, while 2:2 covers the high-scoring draw branch if Tomasevic misses out."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 Goals (21.2%) and 4 Goals (19.1%) top the exact-total distribution on the back of a 3.61 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Mantova lead at half-time in 71.4% of away games while Vicenza never lead at home, creating a Loss-Loss primary script and a Loss-Draw second-half recovery fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 02:11:14 UTC"
+}
