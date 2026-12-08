@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635618,
+    "matchup": "Aston Villa vs Paris Saint Germain",
+    "home_team": "Aston Villa",
+    "away_team": "Paris Saint Germain",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-08 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-aston-villa-vs-paris-saint-germain/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Aston Villa vs Paris Saint Germain: Expected Goals (xG), Injury Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1635618",
+      "league": "UEFA Champions League",
+      "matchup": "Aston Villa vs Paris Saint Germain",
+      "matchTime": "2026-12-08 20:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Aston Villa are projected to avoid defeat at Villa Park in a high-scoring Champions League encounter where both attacks exploit defensive vulnerabilities.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Villa Park transition efficiency against PSG's 1.80 xGA European backline and +14.22% model edge (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals (4 or 3 Total Goals) driven by 4.18 combined lambda and 78.7% model probability (Confidence: High, Value: Moderate)",
+      "Both Teams To Score (Yes) backed by 90.0% home and 84.7% away scoring probabilities against 20.0% clean-sheet rates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635618",
+      "league": "UEFA Champions League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Paris Saint Germain",
+      "match_time": "20:00",
+      "match_highlight": "Villa's counter-attack tests PSG's porous defense despite key absences.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1635618,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 2:1 home counter-attacking victory and the 2:2 high-scoring stalemate against a fatigued home finish, avoiding the higher variance of an outright single home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 4.18 combined lambda, 78.7% model probability, and 100% Over 2.5 frequency across PSG's five Champions League matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 76.6% model probability as both clubs hold 20.0% European clean-sheet rates while clearing 84%+ single-side scoring expectations."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "Reflects the top two highest-density outcomes in the Dixon-Coles matrix (7.6% and 7.2%), pairing Villa's home transition edge with PSG's second-half equalizer threat."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Aligns directly with the 4.18 combined lambda and the top two exact-total model probabilities of 19.5% for 4 goals and 18.6% for 3 goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Follows the 1:1 half-time balance seen in two of three prior meetings before Villa's second-half transition edge either secures a win or levels out at 2:2."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:14:51 UTC"
+}
