@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635699,
+    "matchup": "Napoli vs Club Brugge KV",
+    "home_team": "Napoli",
+    "away_team": "Club Brugge KV",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-08 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-napoli-vs-club-brugge-kv/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Napoli vs Club Brugge KV: Expected Goals (xG), Injury Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1635699",
+      "league": "UEFA Champions League",
+      "matchup": "Napoli vs Club Brugge KV",
+      "matchTime": "2026-12-08 20:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "With Napoli's European defense leaking 2.49 xGA per match without its injured core spine, backing Club Brugge KV to avoid defeat in an open, both-teams-scoring contest offers the strongest analytical alignment.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Club Brugge's 2.27 xG per UCL match and Napoli's 2.49 xGA leakage (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes supported by 4.36 combined goal expectancy and 0.0% host UCL clean sheets (Confidence: High, Value: Moderate)",
+      "2:2 High-Scoring Stalemate if Kevin De Bruyne's return exposes Brugge's 2.89 xGA without Joel Ordonez (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635699",
+      "league": "UEFA Champions League",
+      "homeTeam": "Napoli",
+      "awayTeam": "Club Brugge KV",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Napoli spine faces Brugge's 2.27 xG European transition threat.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1635699,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Brugge road win built on superior UCL xG and Napoli's spine absences alongside a 2:2 draw if De Bruyne sparks the hosts against Brugge's leaky backline, as a single away call carries draw risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 4.36 total-goal expectancy, 81.0% Poisson Over 2.5 probability, and 9 of 10 combined UCL matches clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Driven by Napoli's 0.0% UCL clean-sheet rate and Brugge's 2.89 xGA per match, giving both attacks 88%+ scoring probability."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Converges on Brugge edging a depleted host backline 1:2, with 2:2 as the leading alternative if De Bruyne lifts Napoli's finishing."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Matches the top two exact-goal Poisson buckets (19.2% for 4 goals, 17.7% for 3 goals) and both projected scorelines."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Napoli's 60.0% UCL half-time draw rate meeting Brugge's 63.6% second-half goal share and 24-hour rest advantage."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:28:06 UTC"
+}
