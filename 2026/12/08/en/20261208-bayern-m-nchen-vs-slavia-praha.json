@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635633,
+    "matchup": "Bayern München vs Slavia Praha",
+    "home_team": "Bayern München",
+    "away_team": "Slavia Praha",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-08 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-bayern-m-nchen-vs-slavia-praha/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bayern München vs Slavia Praha Tactical Breakdown & Probabilistic Modeling: Injury Crisis vs xG Edge",
+    "meta": {
+      "matchId": "1635633",
+      "league": "UEFA Champions League",
+      "matchup": "Bayern München vs Slavia Praha",
+      "matchTime": "2026-12-08 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Bayern München to defeat Slavia Praha in regulation time through superior wide and central progression in a match projected to exceed 2.5 goals with both sides scoring.",
+    "possibilityAssessment": [
+      "Primary match direction projects a home victory driven by Olise, Díaz, and Kimmich exploiting Slavia's depleted backline (Confidence: Moderate, Value: Moderate)",
+      "Goal projections favor Over 2.5 and BTTS Yes as Bayern's 2.30 home lambda meets Slavia's 1.66 xG European threat against third-choice goalkeeper Sven Ulreich (Confidence: Moderate, Value: Moderate)",
+      "Alternative clean-sheet script yields a 2:0 home win if Slavia's 80.0% big-chance waste rate and missing striker Chorý prevent an away goal (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635633",
+      "league": "UEFA Champions League",
+      "homeTeam": "Bayern München",
+      "awayTeam": "Slavia Praha",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Bayern test Slavia's zero-shutout defense without suspended striker Chorý.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635633,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Bayern's 2.22 xG attack and midfield creators outmatch a winless Slavia side missing 10 players including Chorý, Provod, and Chaloupek."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.39 combined lambda, Bayern's 80% UCL Over 2.5 rate, and Slavia's 2.00 goals conceded per match strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Slavia's 0% UCL clean-sheet rate clashes with a Bayern side missing Neuer and likely starting third-choice Ulreich against a 1.66 xG European attack."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 is the peak Dixon-Coles outcome at 9.7% given Kane's absence, while 3:1 covers late second-half separation against Slavia's thin bench."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.9%) and 4 goals (18.5%) anchor the top density around a 3.39 expected-goal total and coherent 2:1 and 3:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Both sides show 60% UCL half-time draw rates before Slavia fade late, with Win-Win covering an early breakthrough by Olise and Díaz."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:20:59 UTC"
+}
