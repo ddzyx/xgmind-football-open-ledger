@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563311,
+    "matchup": "Birmingham vs Watford",
+    "home_team": "Birmingham",
+    "away_team": "Watford",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-08 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261208-birmingham-vs-watford/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Birmingham vs Watford Tactical Breakdown & Match Analysis: Can Watford Halt Road Scoring Drought?",
+    "meta": {
+      "matchId": "1563311",
+      "league": "Championship",
+      "matchup": "Birmingham vs Watford",
+      "matchTime": "2026-12-08 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and venue splits support a Birmingham Home Win paired with Over 2.5 goals and BTTS: No, led by a 3:0 scoreline.",
+    "possibilityAssessment": [
+      "Home Win behind Birmingham's 1.77 xG/match attack and 88.9% home unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligned with 3.07 lambda_total and 88.9% home Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Controlled 2:0 home victory if Watford maintain a compact first-half block before fading late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563311",
+      "league": "Championship",
+      "homeTeam": "Birmingham",
+      "awayTeam": "Watford",
+      "match_time": "20:00",
+      "match_highlight": "Beadle returns as Birmingham target Watford's winless away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563311,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Birmingham's 1.77 xG/match home output and 3:0 primary projection outweigh Watford's 0W-2D-7L away record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.07 lambda_total, 59.2% model Over probability, and 88.9% Birmingham home Over 2.5 rate support at least three goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "James Beadle's return meets a Watford attack with a 66.7% away failed-to-score rate and multiple forward doubts."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects Birmingham's home 3+ goal win pattern, while 2:0 covers a controlled clean-sheet alternative."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Exact totals of 3 (22.4%) and 2 (22.3%) co-lead the Poisson goal distribution around a 3.07 lambda_total."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Birmingham convert 100% of half-time leads into wins, while Watford's second-half endurance issues also support Draw-Win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-08 08:55:24 UTC"
+}
