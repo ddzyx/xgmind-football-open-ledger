@@ -1,4 +1,31 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-08,Championship,West Ham,Middlesbrough,0-2,0-1,A,1,2.5,UNDER,0,0,1,0,0,0,2026-12-08 08:59:15,https://xgmind.com/matches/20261208-west-ham-vs-middlesbrough/
+2026-12-08,Championship,Birmingham,Watford,3-3,2-0,D,0,2.5,OVER,1,0,0,0,0,0,2026-12-08 08:55:24,https://xgmind.com/matches/20261208-birmingham-vs-watford/
+2026-12-08,UEFA Champions League,Napoli,Club Brugge KV,2-1,1-1,H,0,2.5,OVER,1,0,1,0,0,1,2026-12-08 08:28:05,https://xgmind.com/matches/20261208-napoli-vs-club-brugge-kv/
+2026-12-08,UEFA Champions League,Manchester United,RB Leipzig,1-1,1-0,D,1,2.5,UNDER,0,0,0,1,0,1,2026-12-08 08:24:51,https://xgmind.com/matches/20261208-manchester-united-vs-rb-leipzig/
+2026-12-08,UEFA Champions League,Bayern München,Slavia Praha,3-5,1-3,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-08 08:20:59,https://xgmind.com/matches/20261208-bayern-m-nchen-vs-slavia-praha/
+2026-12-08,UEFA Champions League,Barcelona,Manchester City,2-1,1-0,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-08 08:17:58,https://xgmind.com/matches/20261208-barcelona-vs-manchester-city/
+2026-12-08,UEFA Champions League,Aston Villa,Paris Saint Germain,1-1,1-0,D,1,2.5,UNDER,0,0,0,0,0,1,2026-12-08 08:14:51,https://xgmind.com/matches/20261208-aston-villa-vs-paris-saint-germain/
+2026-12-08,UEFA Champions League,AS Roma,Sporting CP,0-0,0-0,D,1,2.5,UNDER,0,0,0,0,0,0,2026-12-08 08:11:32,https://xgmind.com/matches/20261208-as-roma-vs-sporting-cp/
+2026-12-08,UEFA Champions League,AEK Athens FC,Galatasaray,3-3,1-1,D,1,2.5,OVER,1,0,0,1,0,1,2026-12-08 08:08:05,https://xgmind.com/matches/20261208-aek-athens-fc-vs-galatasaray/
+2026-12-08,Championship,Wrexham,Charlton,2-0,0-0,H,1,2.5,UNDER,1,1,1,1,1,1,2026-12-08 08:52:09,https://xgmind.com/matches/20261208-wrexham-vs-charlton/
+2026-12-08,Championship,West Brom,Cardiff,1-1,1-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-12-08 08:49:04,https://xgmind.com/matches/20261208-west-brom-vs-cardiff/
+2026-12-08,Championship,Swansea,Bolton,1-2,0-1,A,0,2.5,OVER,1,0,1,0,0,1,2026-12-08 08:45:46,https://xgmind.com/matches/20261208-swansea-vs-bolton/
+2026-12-08,Championship,QPR,Wolves,0-1,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-08 08:42:34,https://xgmind.com/matches/20261208-qpr-vs-wolves/
+2026-12-08,Championship,Millwall,Sheffield Utd,2-2,1-0,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-08 08:39:02,https://xgmind.com/matches/20261208-millwall-vs-sheffield-utd/
+2026-12-08,Championship,Blackburn,Norwich,2-2,0-1,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-08 08:35:00,https://xgmind.com/matches/20261208-blackburn-vs-norwich/
+2026-12-08,Serie B,Sampdoria,Modena,1-0,0-0,H,0,2.5,UNDER,1,0,0,0,0,1,2026-12-08 06:41:27,https://xgmind.com/matches/20261208-sampdoria-vs-modena/
+2026-12-08,AFC Champions League Elite,Al-Ahli Jeddah,Shabab Al Ahli Dubai,4-0,1-0,H,1,2.5,OVER,1,0,0,0,0,0,2026-12-08 06:38:10,https://xgmind.com/matches/20261208-al-ahli-jeddah-vs-shabab-al-ahli-dubai/
+2026-12-08,UEFA Champions League,Villarreal,Sabah FA,4-2,2-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-08 06:10:38,https://xgmind.com/matches/20261208-villarreal-vs-sabah-fa/
+2026-12-08,UEFA Champions League,Viking,Feyenoord,3-2,2-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-08 06:07:54,https://xgmind.com/matches/20261208-viking-vs-feyenoord/
+2026-12-08,Serie B,Ascoli,Juve Stabia,3-3,1-1,D,1,2.5,OVER,0,0,0,1,0,0,2026-12-08 04:38:20,https://xgmind.com/matches/20261208-ascoli-vs-juve-stabia/
+2026-12-08,AFC Champions League Two,Al Shorta,East Bengal,3-0,0-0,H,1,2.5,OVER,0,0,0,1,0,1,2026-12-08 04:14:16,https://xgmind.com/matches/20261208-al-shorta-vs-east-bengal/
+2026-12-08,AFC Champions League Two,Al Hussein,Al Seeb,2-0,1-0,H,0,2.5,UNDER,1,0,1,0,0,1,2026-12-08 04:10:50,https://xgmind.com/matches/20261208-al-hussein-vs-al-seeb/
+2026-12-08,AFC Champions League Elite,Al-Gharafa,Al-Nassr,1-3,0-0,A,1,2.5,OVER,1,1,1,1,1,1,2026-12-08 04:07:44,https://xgmind.com/matches/20261208-al-gharafa-vs-al-nassr/
+2026-12-08,Serie B,Vicenza Virtus,Mantova,1-4,0-4,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-08 02:11:14,https://xgmind.com/matches/20261208-lr-vicenza-vs-mantova/
+2026-12-08,Serie B,Carrarese,Pisa,2-0,0-0,H,1,2.5,UNDER,1,0,1,1,0,0,2026-12-08 02:08:02,https://xgmind.com/matches/20261208-carrarese-vs-pisa/
+2026-12-08,Serie B,Benevento,Padova,3-1,1-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-07 23:37:47,https://xgmind.com/matches/20261208-benevento-vs-padova/
+2026-12-07,Primeira Liga,Alverca,Moreirense,4-2,2-0,H,1,2.5,OVER,0,0,0,0,0,1,2026-12-07 08:37:54,https://xgmind.com/matches/20261207-alverca-vs-moreirense/
 2026-12-07,Premiership,Hibernian,Rangers,1-2,0-1,A,1,2.5,OVER,1,1,1,1,1,1,2026-12-07 08:20:02,https://xgmind.com/matches/20261207-hibernian-vs-rangers/
 2026-12-07,La Liga,Sevilla,Malaga,6-1,2-1,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-07 08:12:18,https://xgmind.com/matches/20261207-sevilla-vs-malaga/
 2026-12-07,Ligue 2,Rodez,Reims,0-1,0-1,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-07 08:16:07,https://xgmind.com/matches/20261207-rodez-vs-reims/
