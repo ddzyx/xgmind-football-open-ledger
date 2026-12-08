@@ -1,59 +1,39 @@
-# XG Mind — Open Football Forecast Ledger & Audit
+# XG Mind AI — Open Football Forecast & Verification Ledger
 
-[![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
-[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,419-blue)](https://xgmind.com/performance/)
-[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
-[![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
+![Settled Matches](https://img.shields.io/badge/Settled%20Matches-4836-059669?style=flat-square) ![All-Time 1X2](https://img.shields.io/badge/All--Time%201X2-67.8%25-059669?style=flat-square) ![30-Day 1X2](https://img.shields.io/badge/30D%201X2-70.5%25-0284C7?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026-12-08%2007%3A04%20UTC-slate?style=flat-square)
 
-> **Compiled from pre-match timestamped briefings and post-match official results by [XG Mind](https://xgmind.com/).**
+Non-retrospective, pre-match timestamped football match intelligence archive powered by Poisson expected goals (xG) modeling and multivariable player ratings.
+Every fixture is published before kickoff and settled automatically against official full-time results—losses are never deleted or edited.
 
-This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
+## Live Verified Performance Summary
 
-- **Last Updated (UTC)**: 2026-12-07 22:30 UTC
-- **Total Settled Matches**: **4,419**
-- **Cumulative 1X2 Hit Rate**: **68.2%**
-- **Cumulative Over/Under 2.5 Hit Rate**: **54.0%**
-- **Cumulative Exact Score Hit Rate**: **20.2%**
+| Window | Settled Matches | 1X2 Direction | Over/Under 2.5 | BTTS (Tracked) | Exact Score |
+|---|---:|---:|---:|---:|---:|
+| **All-Time Public Ledger** | 4,836 | **67.8%** (3,279/4,836) | 54.1% | 55.5% (1,127) | 19.9% |
+| **Rolling 30 Days** | 1,836 | **70.5%** (1,295/1,836) | 54.2% | 55.5% (1,127) | 20.6% |
 
-## Monthly Verification Breakdown
+## Recent Settled Fixtures (Audit Sample)
 
-| Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
-| :--- | ---: | ---: | ---: | ---: |
-| 2026-12 | 283 | 70.7% | 59.7% | 23.0% |
-| 2026-11 | 2,058 | 69.6% | 53.5% | 20.6% |
-| 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
-| 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
+| Date (UTC) | Fixture | Competition | FT Score | 1X2 | O/U 2.5 | Exact Score | Report |
+|---|---|---|---|---|---|---|---|
+| 2026-12-07 | Alverca vs Moreirense | Primeira Liga | `4-2` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261207-alverca-vs-moreirense/) |
+| 2026-12-07 | Hibernian vs Rangers | Premiership | `1-2` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261207-hibernian-vs-rangers/) |
+| 2026-12-07 | Sevilla vs Malaga | La Liga | `6-1` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261207-sevilla-vs-malaga/) |
+| 2026-12-07 | Rodez vs Reims | Ligue 2 | `0-1` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261207-rodez-vs-reims/) |
+| 2026-12-07 | Fiorentina vs Cagliari | Serie A | `3-1` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261207-fiorentina-vs-cagliari/) |
+| 2026-12-07 | Guiseley AFC vs Notts County | FA Cup | `2-4` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261207-guiseley-afc-vs-notts-county/) |
+| 2026-12-07 | Al Sadd vs Al Quwa Al Jawiya | AFC Champions League Elite | `6-1` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261207-al-sadd-vs-al-quwa-al-jawiya/) |
+| 2026-12-07 | Al-Hilal Saudi FC vs Al Ain | AFC Champions League Elite | `1-0` | MISS | MISS | MISS | [Audit](https://xgmind.com/matches/20261207-al-hilal-saudi-fc-vs-al-ain/) |
+| 2026-12-07 | Esteghlal FC vs Neftchi | AFC Champions League Elite | `1-1` | HIT | MISS | HIT | [Audit](https://xgmind.com/matches/20261207-esteghlal-fc-vs-neftchi/) |
+| 2026-12-07 | Cordoba vs Las Palmas | Segunda División | `4-1` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261207-cordoba-vs-las-palmas/) |
 
-## Latest 15 Settled Fixtures
+## Terminal & Open Research Links
 
-| Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
-| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| 2026-12-07 | Premiership | Hibernian vs Rangers | `1-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261207-hibernian-vs-rangers/) |
-| 2026-12-07 | La Liga | Sevilla vs Malaga | `6-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261207-sevilla-vs-malaga/) |
-| 2026-12-07 | Ligue 2 | Rodez vs Reims | `0-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261207-rodez-vs-reims/) |
-| 2026-12-07 | Serie A | Fiorentina vs Cagliari | `3-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261207-fiorentina-vs-cagliari/) |
-| 2026-12-07 | FA Cup | Guiseley AFC vs Notts County | `2-4` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261207-guiseley-afc-vs-notts-county/) |
-| 2026-12-07 | AFC Champions League Elite | Al Sadd vs Al Quwa Al Jawiya | `6-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261207-al-sadd-vs-al-quwa-al-jawiya/) |
-| 2026-12-07 | AFC Champions League Elite | Al-Hilal Saudi FC vs Al Ain | `1-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261207-al-hilal-saudi-fc-vs-al-ain/) |
-| 2026-12-07 | AFC Champions League Elite | Esteghlal FC vs Neftchi | `1-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261207-esteghlal-fc-vs-neftchi/) |
-| 2026-12-07 | Segunda División | Cordoba vs Las Palmas | `4-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261207-cordoba-vs-las-palmas/) |
-| 2026-12-07 | Serie A | Venezia vs Sassuolo | `2-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261207-venezia-vs-sassuolo/) |
-| 2026-12-07 | AFC Champions League Elite | Al-Wasl FC vs Al-Ittihad FC | `4-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261207-al-wasl-fc-vs-al-ittihad-fc/) |
-| 2026-12-07 | AFC Champions League Elite | Al-Qadisiyah FC vs Al Shamal | `3-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261207-al-qadisiyah-fc-vs-al-shamal/) |
-| 2026-12-07 | Segunda División | Burgos vs Cadiz | `4-3` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261207-burgos-vs-cadiz/) |
-| 2026-12-07 | AFC Champions League Elite | Pakhtakor vs Tractor Sazi | `3-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261207-pakhtakor-vs-tractor-sazi/) |
-| 2026-12-07 | Pro League | Abha vs Al Kholood | `1-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261019-abha-vs-al-kholood/) |
+- **Full Public Track Record**: [https://xgmind.com/performance/](https://xgmind.com/performance/)
+- **Live Pre-Match Screener**: [https://xgmind.com/screener/](https://xgmind.com/screener/)
+- **Empirical Methodology & Audits**: [https://xgmind.com/blog/](https://xgmind.com/blog/)
+- **Open Datasets (Zenodo / Figshare / CSV)**: [https://xgmind.com/data/](https://xgmind.com/data/)
+- **Daily Top 3 Briefings (Telegram)**: [https://t.me/xgmind_ai](https://t.me/xgmind_ai)
 
-## Repository Files
-
-- [`ledger/settled_predictions.csv`](ledger/settled_predictions.csv) — Full settled verification ledger in UTF-8 CSV format.
-- [`ledger/summary.json`](ledger/summary.json) — Machine-readable summary metrics.
-- `YYYY/MM/DD/en/*.json` & `*.md` — Individual pre-match briefings and post-match settlements synced in real time.
-
-## Official Resources
-
-- **Live Terminal**: https://xgmind.com/
-- **Interactive Public Performance Ledger**: https://xgmind.com/performance/
-- **Quantitative Methodology & Poisson Modeling**: https://xgmind.com/methodology/
-- **Empirical Research Blog**: https://xgmind.com/blog/
-- **Public Read-Only MCP Endpoint**: `https://xgmind.com/mcp`
+---
+*Disclaimer: All reports and datasets are statistical research outputs for analytical purposes only, never financial or betting advice.*
