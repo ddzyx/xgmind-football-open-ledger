@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635706,
+    "matchup": "PSV Eindhoven vs Atletico Madrid",
+    "home_team": "PSV Eindhoven",
+    "away_team": "Atletico Madrid",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-09 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-psv-eindhoven-vs-atletico-madrid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "PSV Eindhoven vs Atletico Madrid Prediction & Tactical Breakdown: Expected Goals (xG) & Injury Impact",
+    "meta": {
+      "matchId": "1635706",
+      "league": "UEFA Champions League",
+      "matchup": "PSV Eindhoven vs Atletico Madrid",
+      "matchTime": "2026-12-09 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atletico Madrid is projected to avoid defeat in an open, both-teams-scoring contest at the Philips Stadion, led by an away win with the draw retained.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Draw / Away Win leaning toward an Atletico Madrid victory against a depleted PSV defense (Confidence: Moderate, Value: Moderate)",
+      "Totals & BTTS Angle: Over 2.5 Goals and BTTS Yes driven by 2.82 lambda_total and fragile clean-sheet floors (Confidence: High, Value: Moderate)",
+      "Contingency Angle: 1:1 Draw hedge if Matej Kovář's shot-stopping offsets PSV's finishing absences against tired visitors (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635706",
+      "league": "UEFA Champions League",
+      "homeTeam": "PSV Eindhoven",
+      "awayTeam": "Atletico Madrid",
+      "match_time": "20:00",
+      "match_highlight": "Atletico's creative midfield targets PSV's 2.11 xGA despite visiting fatigue.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635706,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Atletico Madrid's 1:2 creative edge over injury-hit PSV alongside a 1:1 stalemate script driven by visiting 72-hour fatigue and PSV's 1.64 home xG, avoiding an unsupported single-result risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 2.82 lambda_total, PSV's 2.11 Champions League xGA per match, and Atletico conceding eight goals across its last two domestic fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear 73% modeled scoring probability while neither side holds a clean sheet in its respective home or away Champions League sample."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Atletico's superior quality exploiting PSV's backline, while 1:1 reflects the densest baseline stalemate if Kovář excels."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Anchors the two highest-probability goal bands around 2.82 lambda_total, spanning the 1:2 primary win and 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Atletico's 72-hour turnaround and PSV's 25% first-half goal share point to a level opening half before Atletico pushes ahead or settles level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:24:57 UTC"
+}
