@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653412,
+    "matchup": "Palmeiras vs Toluca",
+    "home_team": "Palmeiras",
+    "away_team": "Toluca",
+    "league": "FIFA Intercontinental Cup",
+    "kickoff_utc": "2026-12-09 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-palmeiras-vs-toluca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Palmeiras vs Toluca Tactical Breakdown & Probabilistic Modeling: Left-Flank Absences vs Rested Attack",
+    "meta": {
+      "matchId": "1653412",
+      "league": "FIFA Intercontinental Cup",
+      "matchup": "Palmeiras vs Toluca",
+      "matchTime": "2026-12-09 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Projecting Palmeiras on the Home Win / Draw line alongside Over 2.5 and BTTS: Yes captures the South American champions' structural edge while insulating against left-flank depletion and post-final turnaround fatigue.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by a 2:1 Palmeiras victory or 1:1 regulation stalemate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by Toluca's rested wide creators targeting Arthur's flank and Palmeiras's strikers exploiting Marcel Ruíz's absence (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency if Palmeiras's 70-hour recovery limits second-half acceleration against a compact Toluca block (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653412",
+      "league": "FIFA Intercontinental Cup",
+      "homeTeam": "Palmeiras",
+      "awayTeam": "Toluca",
+      "match_time": "17:00",
+      "match_highlight": "Palmeiras's depleted left flank faces Toluca's rested Doha-acclimated attackers.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653412,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Palmeiras's superior defensive spine and finishing depth (2:1) alongside the 1:1 draw script created by their 70-hour turnaround and double left-back absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Toluca's 2.06 domestic goals scored and 1.46 decayed goals conceded per match align with Bet365's 1.85 Over pricing toward a three-goal contest."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rested Toluca forwards target backup left-back Arthur while José Manuel López and Vitor Roque exploit a Toluca midfield missing Marcel Ruíz."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Palmeiras edging an open clash late, while 1:1 accounts for cautious knockout pacing and post-final fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Both teams clearing their scoring floors centers total production at 3 goals, with a tighter 2-goal stalemate as the secondary branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Palmeiras's conservative knockout starts favor a level first half before second-half fitness and bench depth decide between a late win or extra time."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 05:08:15 UTC"
+}
