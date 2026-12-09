@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563320,
+    "matchup": "Lincoln vs Stoke City",
+    "home_team": "Lincoln",
+    "away_team": "Stoke City",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-09 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261209-lincoln-vs-stoke-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lincoln vs Stoke City Tactical Breakdown & Probabilistic Modeling: Can Sheehan Halt the Potters?",
+    "meta": {
+      "matchId": "1563320",
+      "league": "Championship",
+      "matchup": "Lincoln vs Stoke City",
+      "matchTime": "2026-12-09 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win anchored on Stoke City's goalkeeping and progression edge tempered by a 1:1 draw risk.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Stoke City's away execution and 1:1 draw protection (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals backed by 2.49 combined lambda and 2-goal modal density (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes driven by Stoke's 77.8% away BTTS rate and Lincoln's 1.24 xG/match (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563320",
+      "league": "Championship",
+      "homeTeam": "Lincoln",
+      "awayTeam": "Stoke City",
+      "match_time": "19:45",
+      "match_highlight": "Johansson vs Wickens goalkeeping gulf tests Alan Sheehan's Sincil Bank debut.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563320,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:1 modal stalemate driven by Stoke's 11.1% away clean-sheet rate and a 1:2 away win, as a single away call overlooks Stoke's negative xG balance and one-goal road margins."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.49 combined lambda, 54.6% Under 2.5 model probability, and 1.73 market alignment."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks exceed a 70% single-side scoring floor, reinforced by Stoke's 77.8% away BTTS rate and Lincoln's 1.24 xG/match."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 is the 13.5% modal convergence point, while 1:2 captures Stoke's streak of winning exclusively by one-goal margins on the road."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.3%) and three goals (21.3%) represent the two highest-probability bands around the 2.49 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss matches Stoke's 47.4% half-time lead rate and 0% lead-loss record, while Draw-Draw covers a compact opening half under Sheehan."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:37:54 UTC"
+}
