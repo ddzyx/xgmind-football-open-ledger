@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563319,
+    "matchup": "Derby vs Bristol City",
+    "home_team": "Derby",
+    "away_team": "Bristol City",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-09 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261209-derby-vs-bristol-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Derby vs Bristol City: Expected Goals (xG), Injury Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1563319",
+      "league": "Championship",
+      "matchup": "Derby vs Bristol City",
+      "matchTime": "2026-12-09 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win (Bristol City Win leading) paired with BTTS: Yes and Over 2.5 Goals is the primary quantitative trajectory at Pride Park.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Bristol City's superior xG balance, 42.1% set-piece output, and Derby's seven-player depletion, with Draw retained for recent away defensive lapses (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by two 10.5% clean-sheet defenses missing starting personnel and a 2.75 shared lambda total (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw / Under 2.5 Goals contingency if Jacob Widell Zetterström sustains his +4.1 goals-prevented form and both sides maintain 67.6%–69.2% big-chance waste rates (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563319",
+      "league": "Championship",
+      "homeTeam": "Derby",
+      "awayTeam": "Bristol City",
+      "match_time": "19:45",
+      "match_highlight": "Bristol City's set-piece edge targets Derby's seven-absentee defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563319,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "This covers both Bristol City's 1:2 structural win path against a depleted host and the 1:1 draw script created by the Robins' recent five-match defensive slump, where a single away-win call would ignore genuine concession risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Shared lambda_total of 2.75 (51.9% Over), Derby's 2.17 xGA/game with seven absentees, and Bristol City's 13 goals conceded in five matches push expectancy past 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides have kept clean sheets in just 10.5% of 19 league games, project above 71% single-side scoring probabilities, and enter without multiple starting defenders."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Bristol City's superior xG and set-piece edge against an injured Derby midfield, while 1:1 captures the modal Poisson stalemate if Zetterström and wastefulness stall the visitors."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 1:2 script and defensive absences, while two goals (24.8% Poisson peak) covers the 1:1 alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Bristol City drew at half-time in 66.7% of away matches before pushing harder after the break, pointing to a level interval splitting into either Draw-Loss or Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:31:46 UTC"
+}
