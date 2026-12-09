@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570010,
+    "matchup": "Granada CF vs Tenerife",
+    "home_team": "Granada CF",
+    "away_team": "Tenerife",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-09 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-granada-cf-vs-tenerife/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Granada CF vs Tenerife Tactical Breakdown & Probabilistic Modeling: Transition Asymmetry Without Gallego",
+    "meta": {
+      "matchId": "1570010",
+      "league": "Segunda División",
+      "matchup": "Granada CF vs Tenerife",
+      "matchTime": "2026-12-09 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Granada CF is projected to claim an ordinary full-time Home Win in a controlled, low-to-moderate scoring match shaped by second-half territorial acceleration.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win driven by second-half midfield control and superior home shot quality (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Under 2.5 and BTTS: No anchored by combined lambda total 2.49 and Tenerife's reduced penalty-box threat (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 late stalemate if Granada's big-chance waste persists on 74 hours' rest against Cervera's mid-block (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570010",
+      "league": "Segunda División",
+      "homeTeam": "Granada CF",
+      "awayTeam": "Tenerife",
+      "match_time": "20:00",
+      "match_highlight": "Granada's home solidity tests Tenerife without suspended striker Enric Gallego.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570010,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Granada's 1.63 xG creation and 71.4% home win rate outweigh Tenerife's 0% away clean-sheet record and Enric Gallego's suspension."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.49 combined lambda total, Granada's 0.34 recent decayed GA, and Tenerife's missing top striker support Under 2.5 (54.6% baseline)."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Granada's 43.8% clean-sheet rate and 87.5th-percentile xGA prevention meet a 0.98-xG Tenerife attack deprived of Enric Gallego."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "2:0"
+        ],
+        "comment": "1:0 reflects Cervera's compact early resistance against Granada's 60% big-chance waste, while 2:0 covers a late second-half cushion."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.3%) leads the Poisson distribution for a 2:0 win, while three goals (21.3%) covers a late 3:0 or 2:1 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Granada scores 76.9% of home goals after half-time (Draw-Win), while Tenerife trailed at HT in 57.1% of away trips (Win-Win)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:52:41 UTC"
+}
