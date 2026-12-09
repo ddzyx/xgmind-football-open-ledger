@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570003,
+    "matchup": "FC Andorra vs Mallorca",
+    "home_team": "FC Andorra",
+    "away_team": "Mallorca",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-09 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-fc-andorra-vs-mallorca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling FC Andorra vs Mallorca: Expected Goals (xG), Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1570003",
+      "league": "Segunda División",
+      "matchup": "FC Andorra vs Mallorca",
+      "matchTime": "2026-12-09 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Andorra are projected to avoid defeat (Home Win / Draw) in a tight, low-total Segunda División contest anchored by a 1:1 stalemate or narrow 1:0 home win.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: FC Andorra Home Win / Draw driven by 1.53 home xG and Mallorca's 62.5% away draw rate (Confidence: Moderate, Value: High)",
+      "Total Goals & Scoreline Value: Under 2.5 Goals anchored on 1:1 and 1:0 given Mallorca's 8-for-8 away Under 2.5 streak (Confidence: Moderate, Value: High)",
+      "BTTS Asymmetry Angle: BTTS Yes supported by Mallorca's 31.2% set-piece dependency against Andorra's 18.8% clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570003",
+      "league": "Segunda División",
+      "homeTeam": "FC Andorra",
+      "awayTeam": "Mallorca",
+      "match_time": "20:00",
+      "match_highlight": "Andorra's 1.53 xG possession attack tests Raíllo-less Mallorca defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570003,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the modal 1:1 stalemate (Mallorca's 5-of-8 road draw pattern) and a 1:0 home upset as Raíllo's absence weakens Mallorca, whereas a single call would ignore either Mallorca's road resilience or Andorra's 1.53 xG edge."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 52.6% baseline probability, 2.57 combined lambda, and Mallorca's 100% away Under 2.5 record across eight road league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 52.8% baseline BTTS probability as Andorra score in 87.5% of home games against a Raíllo-less back line while conceding 1.94 goals per match."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 (13.2%) reflects balanced second-half scoring exchange, while 1:0 (9.9%) captures Mallorca's 50% away failed-to-score rate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.9%) leads the Poisson distribution, with three goals (21.7%) as the secondary 2:1 branch if Andorra breach Mallorca twice."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Win-Win"
+        ],
+        "comment": "Draw-Draw aligns with Mallorca's 75% away half-time draw rate, while Win-Win tracks Andorra's 100% conversion of home half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:48:41 UTC"
+}
