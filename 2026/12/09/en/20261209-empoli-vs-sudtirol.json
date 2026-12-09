@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601648,
+    "matchup": "Empoli vs Sudtirol",
+    "home_team": "Empoli",
+    "away_team": "Sudtirol",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-09 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-empoli-vs-sudtirol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Empoli vs Sudtirol Tactical Breakdown & Probabilistic Modeling: Midfield Crisis Meets Road Fragility",
+    "meta": {
+      "matchId": "1601648",
+      "league": "Serie B",
+      "matchup": "Empoli vs Sudtirol",
+      "matchTime": "2026-12-09 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sudtirol is projected to avoid defeat (Draw / Away Win) in a competitive, capped-total Serie B encounter anchored on a 1:1 draw with Both Teams To Score.",
+    "possibilityAssessment": [
+      "Draw / Away Win remains the primary directional call as Empoli's depleted midfield spine faces Sudtirol's second-half resilience (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals aligns with a 2.46 combined lambda and 55.4% baseline probability despite dual defensive absences (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes capitalizes on Sudtirol's 0.0% away clean-sheet rate and Empoli's 1.63 xGA per match (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601648",
+      "league": "Serie B",
+      "homeTeam": "Empoli",
+      "awayTeam": "Sudtirol",
+      "match_time": "19:00",
+      "match_highlight": "Depleted Empoli midfield tests Sudtirol's winless away clean-sheet defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601648,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchors on the 1:1 modal draw script while covering a 1:2 Sudtirol victory because Empoli lacks its core midfield spine and Sudtirol has drawn 46.7% of its matches with only one road win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.46 combined lambda, a 55.4% model probability, Sudtirol's 73.3% Under 2.5 rate, and >63% big-chance waste on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sudtirol has conceded in all seven away fixtures (0.0% away clean sheets) while Empoli allows 1.63 xGA per game with a 13.3% shutout rate."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.6% density, while 1:2 captures Sudtirol's 77.8% second-half away scoring surge against a fatigued Empoli defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Matches the two highest bins in the Poisson total-goals distribution (26.5% for 2 goals, 21.2% for 3 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Reflects Sudtirol's 100% Draw-Draw conversion when level at half-time away alongside the secondary branch where Sudtirol breaks a half-time deadlock after the interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 07:16:18 UTC"
+}
