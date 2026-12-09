@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635740,
+    "matchup": "VfB Stuttgart vs Lille",
+    "home_team": "VfB Stuttgart",
+    "away_team": "Lille",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-09 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-vfb-stuttgart-vs-lille/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling VfB Stuttgart vs Lille: Expected Goals (xG), Defensive Absences & Match Analysis",
+    "meta": {
+      "matchId": "1635740",
+      "league": "UEFA Champions League",
+      "matchup": "VfB Stuttgart vs Lille",
+      "matchTime": "2026-12-09 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "VfB Stuttgart's superior European chance creation (1.85 xG per match) against Lille's leaky defense favors Home Win / Draw alongside Over 2.5 Goals and BTTS: Yes, anchored on a 2:1 primary projection.",
+    "possibilityAssessment": [
+      "Primary match direction projects VfB Stuttgart Home Win / Draw driven by home midfield progression and Lille's 2.20 goals conceded per game (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes project strongly as both sides miss key starting defenders in an open transition clash (Confidence: High, Value: Moderate)",
+      "Secondary 2:2 Draw contingency reflects Stuttgart's depleted backline and 75-hour turnaround allowing Lille to recover late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635740",
+      "league": "UEFA Champions League",
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "Lille",
+      "match_time": "20:00",
+      "match_highlight": "Stuttgart's depleted backline tests high-xG home dominance against counter-punching Lille.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635740,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Stuttgart's 2:1 home attacking-edge victory and the 2:2 draw branch created by their depleted backline, as a single win call leaves no cover for defensive absences and 78.9% big-chance wastefulness."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.88 baseline lambda total adjusted upward for defensive absences on both sides and Lille's 80% Over 2.5 Champions League rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses hold 20.0% Champions League clean-sheet rates with key defenders sidelined, elevating scoring floors for Stuttgart's 1.85 xG attack and Lille's transition forwards."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "Reflects Stuttgart's clear chance-creation edge overcoming Lille's 2.20 GA/match defense while accounting for Stuttgart's own backline absences."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Injury-adjusted goal expectancy clusters around 3 to 4 goals as open transitions outweigh both sides' 20% clean-sheet rates."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Accounts for Stuttgart's 71.4% first-half Champions League goal share taking an early lead, splitting between holding 2:1 or conceding a second-half equalizer for 2:2."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:28:47 UTC"
+}
