@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630434,
+    "matchup": "Al Wahda FC vs Nasaf",
+    "home_team": "Al Wahda FC",
+    "away_team": "Nasaf",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-09 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-al-wahda-fc-vs-nasaf/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Wahda FC vs Nasaf Prediction & Match Analysis: Can Qualified Hosts Hold Off Urgent Uzbek Visitors?",
+    "meta": {
+      "matchId": "1630434",
+      "league": "AFC Champions League Two",
+      "matchup": "Al Wahda FC vs Nasaf",
+      "matchTime": "2026-12-09 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Wahda FC hold the technical and set-piece edge to win or draw at home against an urgent Nasaf side in a contest where both teams are projected to score.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Al Wahda FC's 2.00 continental goals per game and set-piece threat lead the home win script, while Draw covers home rotation risk and Nasaf's five-match shutout streak (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes — Al Wahda FC's five-for-five Over 2.5 and BTTS record in Group A pairs with a 2.67 combined goal expectancy toward a 2:1 or 1:1 finish (Confidence: Moderate, Value: Moderate)",
+      "Second-Half Stalemate or Late Surge — Nasaf's second-half-exclusive Group A scoring profile makes Win-Draw the primary game-state deviation if home intensity drops after the break (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630434",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Al Wahda FC",
+      "awayTeam": "Nasaf",
+      "match_time": "16:00",
+      "match_highlight": "Group leaders Al Wahda balance rotation against urgent, shutout-minded Nasaf.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630434,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a narrow 2:1 Al Wahda FC victory built on set-piece quality and a 1:1 draw driven by home rotation and Nasaf's five-match clean-sheet run, whereas a single call would ignore clear motivational asymmetry."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.67 combined goal expectancy and Al Wahda FC's 100% Over 2.5 record across five Group A matches alongside Nasaf's second-half qualification push."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al Wahda FC have scored and conceded in all five Group A outings (0% clean sheets), while Nasaf enter on five straight scoring matches and high urgency."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Reflects Al Wahda FC's consistent one-goal continental winning margins alongside the raw Poisson matrix's top-ranked 1:1 draw scenario."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Balances Al Wahda FC's repeated 2:1 continental scripts with the baseline Poisson peak at 2 total goals against a compact Nasaf block."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Nasaf have trailed at half-time in three of five Group A games with zero first-half goals, while their second-half-only scoring pattern makes a Win-Draw recovery the key alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 04:19:52 UTC"
+}
