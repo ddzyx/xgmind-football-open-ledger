@@ -1,0 +1,83 @@
+# Al-Nahda vs Al Faisaly Prediction & Match Analysis: Can Home Compactness Blunt Ersan's Threat?
+
+> **Competition**: AFC Champions League Two
+> **Kickoff**: 2026-12-09 16:00 UTC
+> **Source**: [XG Mind AI — Predictive Football Terminal](https://xgmind.com)
+
+---
+
+At the heart of this contest lies a clash between contrasting continental trajectories as Al-Nahda host Al Faisaly in Group C of the AFC Champions League Two at the Sultan Qaboos Sports Complex in Muscat. With Al-Rayyan on 12 points and Al-Taawoun on 11 points already assured of the top two berths, both the Omani hosts and their Jordanian visitors enter Matchday 6 mathematically eliminated despite sitting atop their respective domestic tables. While Al Faisaly boast a 2:0 victory from October&#x27;s reverse fixture and significantly sharper group-stage scoring output, their porous away defensive record meets an Al-Nahda side that recently held Al Taawoun to a 0:0 stalemate. XG Mind AI synthesizes verified scoring-floor data, half-time tempo splits, and independent Poisson goal modeling to project the most realistic scorelines, total-goal boundaries, and full-time direction.
+
+📌 Al-Nahda vs Al Faisaly: Match Intelligence Brief
+
+Fixture ID
+
+: 1630432
+
+Matchup
+
+: Al-Nahda vs Al Faisaly
+
+Competition
+
+: AFC Champions League Two, Group Stage - 6 (Group C)
+
+Kickoff Time
+
+: 2026-12-09 16:00 UTC
+
+Key Tactical Watchpoint
+
+: Whether Al-Nahda&#x27;s second-half resilience and home scoring continuity can exploit an Al Faisaly backline that has conceded seven goals across two away group fixtures.
+
+📊 1. Al-Nahda Attacking Structure vs Al Faisaly Defensive Counter
+
+⚔️ Head-to-Head History: Al Faisaly Hold the Sole Group-Stage Edge
+
+Only one competitive meeting between these two clubs appears in the verified tournament record—the reverse Group C clash in Amman earlier this campaign, where Al Faisaly converted first-half control and late transition quality into a two-goal victory.
+
+Date
+
+Competition
+
+Home Team
+
+Score (HT)
+
+Away Team
+
+2026-10-14
+
+AFC Champions League Two
+
+Al Faisaly
+
+2:0 (1:0)
+
+Al-Nahda
+
+📈 Team Form &amp; Tactical Style Breakdown: Low-Tempo Home Resistance vs Second-Half Transition Bite
+
+Home Team (Al-Nahda):
+
+Under Scottish head coach Scott Calderwood, appointed in July 2026, Al-Nahda arrive in solid domestic rhythm at the top end of the Oman Professional League (13 points from an unbeaten 4W-1D-0L run), yet their continental campaign has produced zero victories across five Group C outings (0W-2D-3L, 2 goals scored, 9 conceded). Recent results across all competitions read DDLLL: a 1:1 league draw away to Sohar on December 4—in which Mohammed Al Ghafri struck a 12th-minute equalizer—followed a disciplined 0:0 draw at Al Taawoun on November 25, preceded by a 0:2 FA Cup loss to Al Seeb and back-to-back defeats against Al-Rayyan (0:2 away, 1:4 home).
+
+Al-Nahda&#x27;s defining continental signature is slow-starting containment paired with an acute final-third shortage, having failed to score in 3 of 5 group matches (60%) and registered 0% of their group goals before half-time.
+
+Still, in Muscat they found the net in both home group fixtures—Petrus Boumal&#x27;s 81st-minute equalizer in the 1:1 draw with Al Taawoun and Al Ghafri&#x27;s 59th-minute penalty in the 1:4 loss to Al-Rayyan—giving them a credible domestic-venue scoring floor alongside Jameel Al Yahmadi and Harib Al Saadi when opponents leave space in the second half.
+
+Away Team (Al Faisaly):
+
+Newly appointed Portuguese manager João Mota, who took charge in November 2026 following Tarek Mostafa&#x27;s departure, guided Al Faisaly to a morale-boosting 2:1 Jordanian Pro League derby triumph over Al Wihdat on December 4 via Ahmad Ersan&#x27;s 90+5&#x27; winner, keeping the Amman giants joint-top domestically on 18 points from 10 matches. Across their last five games in all competitions (WLLDL), however, continental and road consistency has remained uneven: a 0:2 away defeat at Al Arabi, a 0:1 home loss to Al-Rayyan, a 0:0 stalemate against Shabab Al Ordon, and a 1:3 away defeat at Al Taawoun. In AFC Champions League Two play, Al Faisaly have outscored Al-Nahda 6 goals to 2 (1.20 versus 0.40 per match), propelled by Ersan, Jean Charles Ahoua, and Saïdou Simporé, with two-thirds of those group strikes arriving after the interval.
+
+Yet Al Faisaly&#x27;s away defensive integrity in Group C is severely exposed, having lost both road fixtures while conceding seven goals (3:4 at Al-Rayyan and 1:3 at Al Taawoun) and failing to keep an away continental clean sheet.
+
+🔍 Core Statistical Comparison: Group C Finishing Gap Offset by Shared Defensive Leakage
+
+(Note: Competition-aligned expected goals, possession, shot counts, and corner averages are not supplied in the verified match package; season comparison below reflects verified AFC Champions League Two group-stage outputs after five matches each.)
+
+---
+
+*This match preview is generated by XG Mind AI quant model for sports analytical research.*
+
+👉 [Read Full Tactical Breakdown & Probability Matrix on XG Mind AI](https://xgmind.com/matches/20261209-al-nahda-vs-al-faisaly/)
