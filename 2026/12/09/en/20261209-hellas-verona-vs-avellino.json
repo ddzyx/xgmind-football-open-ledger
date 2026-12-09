@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601652,
+    "matchup": "Hellas Verona vs Avellino",
+    "home_team": "Hellas Verona",
+    "away_team": "Avellino",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-09 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-hellas-verona-vs-avellino/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hellas Verona vs Avellino Prediction & Match Analysis: Mosquera's xG vs Avellino's Road Record",
+    "meta": {
+      "matchId": "1601652",
+      "league": "Serie B",
+      "matchup": "Hellas Verona vs Avellino",
+      "matchTime": "2026-12-09 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Hellas Verona hold the stronger underlying xG and home structural edge to secure a Home Win or Draw against an Avellino side depleted by four confirmed squad absences.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Verona's 1.70 xG/match and 75.0% home unbeaten rate, balanced by Avellino's 100% away scoring floor (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and Both Teams To Score (Yes) anchored on 2.76 total lambda, Verona's 75.0% home Over 2.5 rate, and a 2:1 primary scoreline (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw contingency should Avellino's 71.4% away Under 2.5 profile and Martinelli's shot prevention offset Verona's second-half pressure (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601652",
+      "league": "Serie B",
+      "homeTeam": "Hellas Verona",
+      "awayTeam": "Avellino",
+      "match_time": "18:00",
+      "match_highlight": "Mosquera's home finishing meets Avellino's depleted defense and road scoring streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601652,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Verona's 2:1 xG-driven home victory and a 1:1 draw, as Avellino's 100% away scoring rate and Verona's recent two-goal concessions make a single outcome too fragile."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.76 total lambda, 52.1% Over 2.5 model probability, and Verona's 75.0% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides share a 66.7% season BTTS rate and 26.7% clean-sheet frequency, with Avellino scoring in all seven away league matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Verona's superior chance creation against a Simic-less away backline, while 1:1 covers the top 12.4% Poisson density cell."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 Over 2.5 trajectory, while 2 goals aligns with Avellino's tighter 71.4% away Under 2.5 trend."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams generate around 70% of venue goals in the second half, pointing to a level interval before a 2:1 home breakthrough or 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 06:15:34 UTC"
+}
