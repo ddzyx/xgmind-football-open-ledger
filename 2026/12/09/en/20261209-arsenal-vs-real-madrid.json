@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635610,
+    "matchup": "Arsenal vs Real Madrid",
+    "home_team": "Arsenal",
+    "away_team": "Real Madrid",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-09 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-arsenal-vs-real-madrid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Arsenal vs Real Madrid: Expected Goals (xG), Saka Absence & Match Analysis",
+    "meta": {
+      "matchId": "1635610",
+      "league": "UEFA Champions League",
+      "matchup": "Arsenal vs Real Madrid",
+      "matchTime": "2026-12-09 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win paired with Over 2.5 Goals and BTTS Yes is the primary projection as Real Madrid's 3.10 xG attack targets an Arsenal side weakened by confirmed midfield and right-flank absences.",
+    "possibilityAssessment": [
+      "Draw / Away Win — Real Madrid's 3.10 xG per game and second-half scoring surge exploit Arsenal's confirmed losses of Bukayo Saka and Martín Zubimendi (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes — Combined 3.87 model lambda and Real Madrid's 0% UCL clean-sheet rate support multi-goal output at both ends (Confidence: High, Value: Moderate)",
+      "2:2 Draw Contingency — Arsenal's Emirates ball control and five-match draw sequence can still offset Madrid's transition threat into a level shootout (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635610",
+      "league": "UEFA Champions League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Real Madrid",
+      "match_time": "20:00",
+      "match_highlight": "Saka-less Arsenal host Mourinho's 5-0-0 Real Madrid in high-xG showdown.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635610,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Real Madrid's 1:2 second-half transition victory and the 2:2 draw branch, as a single away call would understate Arsenal's unbeaten Emirates record and five-match draw streak."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.87 combined model lambda, 74.2% Over 2.5 projection, and Real Madrid's 5-for-5 Over 2.5 European scoring profile."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams have scored in all five UCL games this season, while Real Madrid hold a 0% clean-sheet rate against Arsenal's 2.35 xG per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Madrid's second-half efficiency edge without Zubimendi screening, while 2:2 covers Arsenal's recurring multi-goal stalemate profile."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.1%) and 4 goals (19.5%) represent the two densest nodes in the model's total-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Arsenal's 60% UCL half-time draw rate and Madrid's 27.8% first-half goal share point to a level interval before Madrid's late surge or a shared second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:08:21 UTC"
+}
