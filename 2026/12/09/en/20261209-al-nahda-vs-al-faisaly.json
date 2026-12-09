@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630432,
+    "matchup": "Al-Nahda vs Al Faisaly",
+    "home_team": "Al-Nahda",
+    "away_team": "Al Faisaly",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-09 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-al-nahda-vs-al-faisaly/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Nahda vs Al Faisaly Prediction & Match Analysis: Can Home Compactness Blunt Ersan's Threat?",
+    "meta": {
+      "matchId": "1630432",
+      "league": "AFC Champions League Two",
+      "matchup": "Al-Nahda vs Al Faisaly",
+      "matchTime": "2026-12-09 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win captures Al Faisaly's superior group-stage firepower and 2:0 head-to-head edge while covering a dead-rubber 1:1 stalemate driven by their winless away continental defense.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Al Faisaly's 43.4% aggregate win probability and 13.2% modal 1:1 scoreline (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals supported by a 2.51 combined lambda and Al-Nahda's 80% Under 2.5 group-stage record (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes backed by 100% BTTS across Al-Nahda's home and Al Faisaly's away Group C matches (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630432",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Al-Nahda",
+      "awayTeam": "Al Faisaly",
+      "match_time": "16:00",
+      "match_highlight": "Second-half Ersan threat tests Al-Nahda's dead-rubber home compactness.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630432,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 13.2% modal 1:1 draw script and the 1:2 away win branch, as Al Faisaly's 43.4% win edge is tempered by zero away Group C clean sheets while Al-Nahda lack the attacking punch for a home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined goal expectancy of 2.51 and Al-Nahda's 0.40 goals per group match tilt the 54.1% Poisson distribution toward a contained two-goal ceiling."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Nahda scored in both home Group C outings while Al Faisaly conceded seven goals in two away group fixtures, aligning with the 51.1% BTTS baseline."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 is the single highest-probability outcome at 13.2%, while 1:2 covers Al Faisaly's second-half attacking edge breaching a fragile host defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.2%) leads the Poisson total-goals distribution for a 1:1 finish, with three goals (21.4%) covering a 1:2 visitor breakthrough."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Al-Nahda have scored 0% of their Group C goals before half-time and drawn 60% of first halves, setting up either a late Al Faisaly winner or a shared draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 04:12:38 UTC"
+}
