@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635637,
+    "matchup": "Real Betis vs Como",
+    "home_team": "Real Betis",
+    "away_team": "Como",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-09 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261209-real-betis-vs-como/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Real Betis vs Como: Expected Goals, Lineup Absences & UCL Intelligence",
+    "meta": {
+      "matchId": "1635637",
+      "league": "UEFA Champions League",
+      "matchup": "Real Betis vs Como",
+      "matchTime": "2026-12-09 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Real Betis are projected to avoid defeat at Estadio de la Cartuja, combining home Champions League control and Isco's playmaking against a Como side missing Moise Kean and Luis Milla.",
+    "possibilityAssessment": [
+      "Real Betis Win or Draw driven by home UCL control and Como's forward/midfield absences, with Draw covering Betis's 69-hour rest deficit (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by 3.17 combined lambda, 61.4% Over 2.5 model probability, and 63.7% BTTS probability (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw Contingency reflecting the 11.1% modal Poisson scoreline if Betis fatigue slows second-half penetration (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635637",
+      "league": "UEFA Champions League",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Como",
+      "match_time": "17:45",
+      "match_highlight": "Isco leads Real Betis against injury-hit Como in UCL showdown.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635637,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Real Betis home breakthrough fueled by Isco and Abde Ezzalzouli alongside a 1:1 stalemate if Betis's 69-hour turnaround caps their late intensity, since neither side's fatigue/absence balance justifies excluding the draw or backing Como away."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.17 combined lambda, 61.4% Dixon-Coles Over 2.5 probability, and both sides' 100% UCL scoring consistency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 63.7% BTTS probability, 0.0% UCL failed-to-score rates for both clubs, and Como's 0.0% away European clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Betis's home edge and second-half scoring surge against depleted Como, while 1:1 captures the 11.1% modal Poisson draw risk."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.6%) lead the quantitative goal distribution around the 3.17 total lambda anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Real Betis have drawn 60% of UCL first halves (100% at home) and score 80% of their goals after the break, making Draw-Win primary and Draw-Draw the natural second-half draw fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 06:08:16 UTC"
+}
