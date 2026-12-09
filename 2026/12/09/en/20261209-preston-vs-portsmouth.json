@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563321,
+    "matchup": "Preston vs Portsmouth",
+    "home_team": "Preston",
+    "away_team": "Portsmouth",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-09 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261209-preston-vs-portsmouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Preston vs Portsmouth Prediction & Match Analysis: Can Pompey's Depleted Defense Hold? — xG Preview",
+    "meta": {
+      "matchId": "1563321",
+      "league": "Championship",
+      "matchup": "Preston vs Portsmouth",
+      "matchTime": "2026-12-09 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Preston are projected to win or draw (Home Win / Draw) in a tight Under 2.5 Championship contest led by 1:1 and 1:0 scorelines as their five-game unbeaten momentum tests Portsmouth's patched-up back line.",
+    "possibilityAssessment": [
+      "Preston Win or Draw (Home Win / Draw): The Dixon-Coles and Elo model assigns Preston a 65.45% combined unbeaten probability (+6.92% home edge over market pricing) as Alfie Devine's midfield progression targets a Pompey defense missing four central/left defenders (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals: Supported by 54.9% model probability, 1.73 market pricing, Portsmouth's 77.8% away Under 2.5 rate, and confirmed striker absences for Callum Lang and Colby Bishop (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes (1:1 Script): Preston's 10.5% clean-sheet rate and Jordan Thompson's midfield suspension preserve a single-goal avenue for Adrian Segecic and Pompey's 30.7% set-piece attack despite low overall scoring volume (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563321",
+      "league": "Championship",
+      "homeTeam": "Preston",
+      "awayTeam": "Portsmouth",
+      "match_time": "19:45",
+      "match_highlight": "Unbeaten Preston host injury-hit Portsmouth with only one fit centre-back.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563321,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 1:0 home win against Portsmouth's single-CB defense and the 1:1 stalemate reflecting Preston's recent draws without top scorer Callum Lang, avoiding a risky single call given Preston's 22.2% home win rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Lambda total of 2.48, a 54.9% model Under probability, Portsmouth's 77.8% away Under 2.5 rate, and absences to Callum Lang and Colby Bishop all suppress goal volume."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Preston's 1.32 xG/match can breach a depleted Portsmouth back line, while Preston's 10.5% clean-sheet rate and Thompson's ban give Adrian Segecic and set pieces a viable single-goal path."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.5% and matches three of Preston's last four results, while 1:0 (10.0%) captures a home clean sheet against Portsmouth's 44.4% away failed-to-score profile."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals peaks the distribution at 26.4% alongside the 1:1 primary script, while 1 goal (19.5%) aligns with a 1:0 home grind if Portsmouth blank again."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides show high away/home half-time draw rates and second-half scoring weights, splitting after the break between a late Preston breakthrough and a shared-points stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:41:24 UTC"
+}
