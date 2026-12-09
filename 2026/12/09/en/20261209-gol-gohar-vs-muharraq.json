@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630430,
+    "matchup": "Gol Gohar vs Muharraq",
+    "home_team": "Gol Gohar",
+    "away_team": "Muharraq",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-09 13:45:00",
+    "source_url": "https://xgmind.com/matches/20261209-gol-gohar-vs-muharraq/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gol Gohar vs Muharraq Tactical Breakdown & Probabilistic Modeling: Neutral-Ground Stalemate Test",
+    "meta": {
+      "matchId": "1630430",
+      "league": "AFC Champions League Two",
+      "matchup": "Gol Gohar vs Muharraq",
+      "matchTime": "2026-12-09 13:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Gol Gohar are projected to avoid defeat against a Bruno Santos-less Muharraq defense in a low-scoring Group B dead rubber dominated by Under 2.5 and BTTS: No dynamics.",
+    "possibilityAssessment": [
+      "Home Win / Draw combining a central stalemate with a narrow Gol Gohar breakthrough against Muharraq's suspended backline (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals anchored by a 1.82 lambda total and Gol Gohar's 100% continental Under 2.5 record (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No driven by Gol Gohar's 0-for-5 Group B scoring drought alongside two neutral-venue clean sheets (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630430",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Gol Gohar",
+      "awayTeam": "Muharraq",
+      "match_time": "13:45",
+      "match_highlight": "Suspended Bruno Santos weakens Muharraq against Gol Gohar's disciplined neutral-venue defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630430,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 0:0 neutral-ground stalemate and a 1:0 Gol Gohar breakthrough because Gol Gohar's 0-for-5 continental scoring record prevents ruling out the draw while Bruno Santos's suspension exposes Muharraq."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 1.82 goal-based lambda total, a 72.5% Dixon-Coles Under 2.5 baseline, and Gol Gohar's 5-for-5 Under 2.5 record in Group B."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Gol Gohar have failed to score in 100% of their Group B games while keeping clean sheets in both home-designated neutral outings, matching the 63.6% BTTS: No baseline."
+      },
+      "score": {
+        "selection": [
+          "0:0",
+          "1:0"
+        ],
+        "comment": "Anchors on 0:0 from Gol Gohar's two prior neutral-venue group draws, with 1:0 covering a late home winner against Muharraq's depleted backline."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Targets the top two Dixon-Coles goal-count buckets (28.1% for 1 goal and 27.5% for 2 goals) consistent with low-tempo dead-rubber containment."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Reflects Gol Gohar's 80% Group B half-time draw rate and the 0:0 interval in their October meeting, forking between a full-time stalemate and a second-half home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 02:11:50 UTC"
+}
