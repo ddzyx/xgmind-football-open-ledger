@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630431,
+    "matchup": "Khalidiya vs Al Kuwait",
+    "home_team": "Khalidiya",
+    "away_team": "Al Kuwait",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-09 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-khalidiya-vs-al-kuwait/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Khalidiya vs Al Kuwait Tactical Breakdown & Probabilistic Modeling: Can Al Kuwait Hold a Lead?",
+    "meta": {
+      "matchId": "1630431",
+      "league": "AFC Champions League Two",
+      "matchup": "Khalidiya vs Al Kuwait",
+      "matchTime": "2026-12-09 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Kuwait's continental scoring consistency and qualification urgency support a Draw / Away Win trajectory led by a 1:2 away victory, with Over 2.5 Goals and BTTS: Yes aligned to both defenses' 20% Group A clean-sheet rates.",
+    "possibilityAssessment": [
+      "Draw / Away Win driven by Al Kuwait's 1.8 Group A goals per match and live knockout stakes against an already-eliminated host (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 2.86 combined goal expectancy and four of Al Kuwait's five Group A fixtures clearing three or more goals (Confidence: Moderate, Value: High)",
+      "BTTS: Yes anchored in both sides keeping only one clean sheet in five continental matches and 73.3% / 78.6% single-side scoring expectations (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630431",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Khalidiya",
+      "awayTeam": "Al Kuwait",
+      "match_time": "16:00",
+      "match_highlight": "Urgent Al Kuwait attack tests eliminated Khalidiya's second-half resistance.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630431,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Al Kuwait's leading 1:2 win path driven by 1.8 goals per game and knockout stakes, plus the 1:1 draw branch from their 1.8 continental goals conceded per match, as a single away call underplays their half-time lead-protection lapses."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 2.86 combined lambda (54.5% Over 2.5 probability) and Al Kuwait averaging 3.60 total goals across five Group A matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 58.2% model probability as Al Kuwait scored in 5 of 5 Group A games while both clubs kept just one clean sheet in five outings."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with the Away Win, Over 2.5, and BTTS: Yes consensus, while 1:1 holds the top 12.2% single-cell density for the draw risk."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 Over 2.5 script (22.3%), while 2 goals captures the top 24.0% single bin via a tighter 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Al Kuwait's 80% Group A half-time lead rate and Khalidiya's 0% first-half goal share, while Draw-Draw covers a tighter opening half ending 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 04:08:57 UTC"
+}
