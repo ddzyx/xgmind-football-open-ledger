@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601643,
+    "matchup": "Arezzo vs Cesena",
+    "home_team": "Arezzo",
+    "away_team": "Cesena",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-09 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-arezzo-vs-cesena/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arezzo vs Cesena Tactical Breakdown & Probabilistic Modeling: Cesena's Defensive Losses Meet Home Grit",
+    "meta": {
+      "matchId": "1601643",
+      "league": "Serie B",
+      "matchup": "Arezzo vs Cesena",
+      "matchTime": "2026-12-09 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arezzo Win or Draw in an Under 2.5-goal contest represents the optimal risk-adjusted projection as Cesena travel without four defensive and midfield regulars.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on 1:1 and 1:0 (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals backed by 2.47 combined lambda and missing midfield creators (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes driven by Cesena's 13.3% clean-sheet rate against Shpendi's scoring threat (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Loss-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601643",
+      "league": "Serie B",
+      "homeTeam": "Arezzo",
+      "awayTeam": "Cesena",
+      "match_time": "19:00",
+      "match_highlight": "Depleted Cesena backline faces Arezzo's compact home structure",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601643,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 1:1 draw script against Cesena's 13.3% clean-sheet rate and a narrow 1:0 home win while Cesena miss Mangraviti, Frabotta, Bisoli, and Bohinen, making a single outcome too narrow."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.47 combined lambda (55.2% Under 2.5 baseline), Cesena's 71.4% away Under 2.5 rate, and Arezzo's 0.73 goals per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cesena keep clean sheets in just 13.3% of league matches and lose Mangraviti and Frabotta, while Shpendi's 8.0 xGOT threatens Arezzo's 1.65 xGA per game."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads the baseline matrix at 13.2% as both weakened defenses concede once, while 1:0 captures Arezzo's home shutout blueprint against a depleted midfield."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals represent the 26.4% modal expectation aligning with 1:1, with one goal (19.6%) covering a cagey 1:0 home grind."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Cesena lead at half-time in 57.1% of away games before dropping half their leads, while Arezzo score 72.7% of goals in the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 07:08:30 UTC"
+}
