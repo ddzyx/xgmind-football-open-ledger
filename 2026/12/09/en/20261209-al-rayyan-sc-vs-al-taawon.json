@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630433,
+    "matchup": "Al-Rayyan SC vs Al Taawon",
+    "home_team": "Al-Rayyan SC",
+    "away_team": "Al Taawon",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-09 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-al-rayyan-sc-vs-al-taawon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Rayyan SC vs Al Taawon Prediction & Match Analysis: Can Doha Hosts Solve Group C's Tightest Defense?",
+    "meta": {
+      "matchId": "1630433",
+      "league": "AFC Champions League Two",
+      "matchup": "Al-Rayyan SC vs Al Taawon",
+      "matchTime": "2026-12-09 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Rayyan SC's 2.40 Group C goals per match and 38.9% Poisson win projection anchor a Home Win / Draw direction alongside Over 2.5 goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Superior home attacking volume (2.40 GPG) leads the primary 2:1 projection while covering the high-density 1:1 stalemate branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals — Combined 2.74 goal lambda and Al-Rayyan SC's 1.59 time-decayed goals conceded support clearing three total goals at 51.6% cumulative probability (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes — 75.8% home and 73.3% away scoring probabilities align with both clubs' recurring defensive concessions (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630433",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Al-Rayyan SC",
+      "awayTeam": "Al Taawon",
+      "match_time": "16:00",
+      "match_highlight": "Al-Rayyan's Group C firepower tests Al Taawon's unbeaten continental defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630433,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Al-Rayyan SC's 2:1 home attacking edge alongside the 1:1 stalemate script where a point clinches Group C and a single call would overlook Al Taawon's unbeaten record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.74 combined Poisson lambda, 51.6% cumulative 3+ goal probability, and Al-Rayyan SC's 3.60 average total goals per Group C match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 75.8% home and 73.3% away Poisson scoring probabilities, Al-Rayyan SC's 0.0% Group C failed-to-score rate, and their 1.59 time-decayed goals conceded."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Al-Rayyan SC's superior home firepower overcoming Al Taawon's defense with one transition concession, while 1:1 captures the 12.7% modal stalemate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (24.8%) and 3 goals (22.1%) represent the two densest Poisson totals, bridging the 1:1 draw branch and the 2:1 Over 2.5 home victory."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Al Taawon has never trailed at half-time in five Group C fixtures, pointing toward a level opening 45 minutes before Al-Rayyan SC pushes for 2:1 or settles at 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 04:16:24 UTC"
+}
