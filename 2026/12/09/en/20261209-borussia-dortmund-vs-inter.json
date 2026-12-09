@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635650,
+    "matchup": "Borussia Dortmund vs Inter",
+    "home_team": "Borussia Dortmund",
+    "away_team": "Inter",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-09 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-borussia-dortmund-vs-inter/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Borussia Dortmund vs Inter Prediction & Match Analysis: Defensive Absences Shape UCL Clash — xG Preview",
+    "meta": {
+      "matchId": "1635650",
+      "league": "UEFA Champions League",
+      "matchup": "Borussia Dortmund vs Inter",
+      "matchTime": "2026-12-09 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Decisive attacking quality and depleted backlines on both sides point toward a Home Win / Away Win split anchored by Over 2.5 goals and Both Teams To Score.",
+    "possibilityAssessment": [
+      "Home Win / Away Win primary direction favoring Dortmund slightly at Signal Iduna Park while covering Inter's attacking firepower over a stalemate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes driven by 3.66 combined lambda and mutual defensive absences (Confidence: High, Value: Moderate)",
+      "High-scoring 2:2 draw contingency if late finishing parity offsets Matchday 6 top-eight urgency (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635650",
+      "league": "UEFA Champions League",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Inter",
+      "match_time": "20:00",
+      "match_highlight": "Depleted backlines collide as twin 2.20 xG attacks chase top-eight points.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635650,
+      "spf": {
+        "selection": "Home Win / Away Win",
+        "comment": "Both 2:1 and 1:2 scripts outrank the draw because missing defensive starters and 0.0% UCL Draw-Draw conversion favor a second-half winner over a stalemate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.66 combined lambda backed by 2.20 and 2.19 xG per match alongside missing starting defenders supports a 70.8% Over 2.5 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Dortmund's 0.0% UCL clean-sheet rate and Inter's 1.89 xGA without Bastoni and Carlos Augusto support a 68.8% Both Teams To Score outlook."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:2"
+        ],
+        "comment": "2:1 reflects Dortmund targeting Inter's weakened left channel at home, while 1:2 captures Inter's 80.2 forward OTI punishing Anton's absence."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.0%) and four (19.2%) total goals sit atop the Poisson distribution given both sides' open defensive xGA profiles."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Loss"
+        ],
+        "comment": "Dortmund's 80% UCL half-time draw rate and Inter's 70% second-half scoring share point to a level interval before a decisive second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:11:35 UTC"
+}
