@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635732,
+    "matchup": "Slovan Bratislava vs Shakhtar Donetsk",
+    "home_team": "Slovan Bratislava",
+    "away_team": "Shakhtar Donetsk",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-09 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261209-slovan-bratislava-vs-shakhtar-donetsk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Slovan Bratislava vs Shakhtar Donetsk Prediction & Match Analysis: Can Depleted Hosts Hold?",
+    "meta": {
+      "matchId": "1635732",
+      "league": "UEFA Champions League",
+      "matchup": "Slovan Bratislava vs Shakhtar Donetsk",
+      "matchTime": "2026-12-09 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Draw / Away Win led by Shakhtar Donetsk under 2.5 total goals with BTTS: No, balancing the visitors' 1.10-vs-3.18 xGA structural edge against both teams' confirmed attacking absences.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Draw / Away Win led by Shakhtar Donetsk behind superior midfield possession and Elo baseline while covering a low-scoring stalemate (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Under 2.5 Total Goals supported by four Shakhtar League Stage Unders and Slovan's depleted attack (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle (Hedge / Upset): 1:1 Draw Contingency if Shakhtar's 85.7% big-chance waste rate meets their 0.0% Champions League clean-sheet record (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635732",
+      "league": "UEFA Champions League",
+      "homeTeam": "Slovan Bratislava",
+      "awayTeam": "Shakhtar Donetsk",
+      "match_time": "17:45",
+      "match_highlight": "Shakhtar's 52.9% control tests Slovan's 3.18 xGA defense without Šporar.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635732,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains Shakhtar's dominant structural win script (0:2) alongside a 1:1 draw hedge because the visitors' four attacking injuries and one-goal-in-five run make a single away call vulnerable to finishing variance."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 50.8% Under baseline, Shakhtar's four Under 2.5 League Stage outings, and Andraž Šporar's confirmed absence further lowering Slovan's 0.54 xG ceiling."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Slovan have failed to score in four straight Champions League games (0.54 xG) and lose captain Andraž Šporar against a 1.10 xGA Shakhtar defense."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:1"
+        ],
+        "comment": "0:2 captures Shakhtar's quality edge over Slovan's 3.18 xGA backline without Šporar, while 1:1 covers Shakhtar's 0.0% Champions League clean-sheet rate and chance waste."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals leads the Poisson distribution (25.4%) and fits both 0:2 and 1:1, with 1 goal (0:1) covering a tighter stalemate given both attacks' absences."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Shakhtar drew four of five Champions League first halves (80%) before games opened late, making a level break followed by either an away breakthrough or stalemate most plausible."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 06:11:54 UTC"
+}
