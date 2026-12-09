@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635676,
+    "matchup": "Lask Linz vs Fenerbahçe",
+    "home_team": "Lask Linz",
+    "away_team": "Fenerbahçe",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-09 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-lask-linz-vs-fenerbah-e/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lask Linz vs Fenerbahçe Prediction & Match Analysis: Can Home Press Expose Away Flaws? — xG Preview",
+    "meta": {
+      "matchId": "1635676",
+      "league": "UEFA Champions League",
+      "matchup": "Lask Linz vs Fenerbahçe",
+      "matchTime": "2026-12-09 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Lask Linz to avoid defeat in an open, multi-goal contest where both attacks exploit structural defensive absences.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Lask Linz's high-pressing home output and 2.08 goal expectancy project a narrow win or high-scoring draw (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 — Combined 3.54 statistical lambda and mutual defensive vulnerability support three or more goals (Confidence: High, Value: Moderate)",
+      "Contingency Angle: Both Teams To Score (Yes) — Missing defensive starters and sub-25% clean-sheet rates leave both goalkeepers exposed (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635676",
+      "league": "UEFA Champions League",
+      "homeTeam": "Lask Linz",
+      "awayTeam": "Fenerbahçe",
+      "match_time": "20:00",
+      "match_highlight": "Lask Linz's intense final-third press tests Marco Asensio-less Fenerbahçe's leaky road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635676,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Lask Linz's leading 2:1 home pressing victory and the 2:2 draw branch driven by Fenerbahçe's road resilience, as a single home call leaves too much exposure to goalkeeper uncertainty and the visitors' Elo edge."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.54 combined goal expectancy (68.6% Over 2.5 probability) as both sides hold just a 20.0% League Stage clean-sheet rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Lask Linz project an 87.5% scoring probability at home while Fenerbahçe have failed to score in only one of 11 Champions League matches against a defense missing Andrés Andrade."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "Reflects Lask Linz's 2.08 expected-goal edge in a narrow home victory alongside the recurring 2:2 road scoring pattern shown by Fenerbahçe."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (21.5%) and four goals (19.0%) sit atop the Poisson distribution behind a 3.54 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Fenerbahçe's 60.0% away halftime draw rate points toward a level interval before Lask Linz's second-half surge either wins it or splits a four-goal draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:14:56 UTC"
+}
