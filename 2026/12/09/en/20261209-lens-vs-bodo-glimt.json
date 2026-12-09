@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1635680,
+    "matchup": "Lens vs Bodo/Glimt",
+    "home_team": "Lens",
+    "away_team": "Bodo/Glimt",
+    "league": "UEFA Champions League",
+    "kickoff_utc": "2026-12-09 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-lens-vs-bodo-glimt/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lens vs Bodo/Glimt Prediction & Match Analysis: Can Hosts Plug a 19-Goal Bleed? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1635680",
+      "league": "UEFA Champions League",
+      "matchup": "Lens vs Bodo/Glimt",
+      "matchTime": "2026-12-09 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bodo/Glimt's 1.17 xGA structure and line-breaking transitions face a Lens side leaking 2.38 xGA and missing Odsonne Edouard, favoring Draw / Away Win alongside BTTS Yes and Over 2.5.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Bodo/Glimt's defensive edge and transition pace against Lens's porous back line (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes supported by a 3.12 lambda total and zero clean sheets for Lens in UCL or Bodo/Glimt away in Europe (Confidence: Moderate, Value: High)",
+      "1:1 Draw contingency reflecting Bodo/Glimt's missing midfielder Hakon Evjen and the 11.3% modal Poisson scoreline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1635680",
+      "league": "UEFA Champions League",
+      "homeTeam": "Lens",
+      "awayTeam": "Bodo/Glimt",
+      "match_time": "20:00",
+      "match_highlight": "Bodo/Glimt transitions test Lens's 19-goal European defensive bleed",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1635680,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 away transition win against Lens's 2.38 xGA press and a 1:1 draw given Evjen's absence and Lens's home xG volume, where a single outcome would understate the 26.2% draw risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.12 lambda total, 60.3% model probability, and Lens conceding 3.80 goals per UCL match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams clear 78% scoring expectancy against defenses holding 0% clean sheets in Lens's UCL ties and Bodo/Glimt's away European trips."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Pairs the top non-draw Over 2.5 script (1:2) with the 11.3% modal Poisson draw (1:1)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two cells in the Poisson total-goal distribution at 22.4% and 22.0%."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Aligns Bodo/Glimt's 62.5% half-time draw tendency with second-half forks between a transition winner and a stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 08:18:29 UTC"
+}
