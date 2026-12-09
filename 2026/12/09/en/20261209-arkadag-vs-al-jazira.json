@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1630429,
+    "matchup": "Arkadag vs Al-Jazira",
+    "home_team": "Arkadag",
+    "away_team": "Al-Jazira",
+    "league": "AFC Champions League Two",
+    "kickoff_utc": "2026-12-09 13:45:00",
+    "source_url": "https://xgmind.com/matches/20261209-arkadag-vs-al-jazira/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arkadag vs Al-Jazira Tactical Breakdown & Probabilistic Modeling: Can Rested Hosts Hold Group Leaders?",
+    "meta": {
+      "matchId": "1630429",
+      "league": "AFC Champions League Two",
+      "matchup": "Arkadag vs Al-Jazira",
+      "matchTime": "2026-12-09 13:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Jazira's superior group-stage scoring balance and second-half quality favor an away win or draw in a tight, low-scoring Group B finale.",
+    "possibilityAssessment": [
+      "Thesis 1: Draw / Away Win — Al-Jazira control territory and carry a 1.24 to 1.01 goal-expectancy edge while needing only a point to top Group B (Confidence: Moderate, Value: Moderate)",
+      "Thesis 2: Under 2.5 Goals & BTTS: No — Two disciplined defenses conceding 0.80 and 0.60 goals per match support a 0:1 or 1:1 finish (Confidence: Moderate, Value: High)",
+      "Thesis 3: Slow-Burn Home Edge Contingency — Arkadag's 191-hour rest advantage and three home clean sheets make a late 1:0 home upset the primary risk path (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1630429",
+      "league": "AFC Champions League Two",
+      "homeTeam": "Arkadag",
+      "awayTeam": "Al-Jazira",
+      "match_time": "13:45",
+      "match_highlight": "Rested Arkadag low block tests Al-Jazira after interval.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1630429,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Al-Jazira's 40.8% away-win projection leads the 0:1 core script, while their need for just a point alongside Arkadag's home resilience justifies formal Draw coverage over a single away call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A compressed 2.25 total-goal expectancy and Group B defensive records of 0.80 and 0.60 goals conceded per match strongly favor Under 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Arkadag's 66.7% clean-sheet rate, Al-Jazira's 60.0% shutout frequency, and a 54.2% model probability for BTTS No align behind at least one side failing to score."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Al-Jazira's second-half attacking edge breaking a tight 5-4-1 block, while 1:1 covers the highest-density draw path if Arkadag's rest edge tells late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (27.3%) and 1 goal (22.4%) lead the goal-count distribution and map directly onto the 1:1 and 0:1 scoreline scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides score 80-90% of their continental goals after the interval, projecting a level half-time before either an Al-Jazira breakthrough or a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 02:07:56 UTC"
+}
