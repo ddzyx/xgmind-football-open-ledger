@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601647,
+    "matchup": "Catanzaro vs Virtus Entella",
+    "home_team": "Catanzaro",
+    "away_team": "Virtus Entella",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-09 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261209-catanzaro-vs-virtus-entella/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Catanzaro vs Virtus Entella Prediction & Match Analysis: Home Surge Meets Injury-Hit Block — xG Preview",
+    "meta": {
+      "matchId": "1601647",
+      "league": "Serie B",
+      "matchup": "Catanzaro vs Virtus Entella",
+      "matchTime": "2026-12-09 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Catanzaro's home scoring consistency and set-piece edge support a Home Win or Draw direction in a tightly contested Serie B encounter.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601647",
+      "league": "Serie B",
+      "homeTeam": "Catanzaro",
+      "awayTeam": "Virtus Entella",
+      "match_time": "19:00",
+      "match_highlight": "Home set-piece threat meets injury-hit Entella's compact 1.09 xGA block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601647,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Catanzaro's surging home form and set-piece edge (2:1) alongside a 1:1 stalemate driven by Entella's 1.09 xGA structure and Catanzaro's 1.84 xGA concession rate, avoiding an overconfident single win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.51 total lambda, 54.1% Under 2.5 baseline probability, and Virtus Entella's 71.4% away Under 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Catanzaro holds an 80.0% season BTTS rate with just one clean sheet in 15 matches, while Entella has kept only one clean sheet all season."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 is the modal 13.4% Poisson equilibrium reflecting mutual clean-sheet fragility and tight totals, with 2:1 capturing Catanzaro's second-half set-piece breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Aligns with the model's top two exact-total densities at 26.2% (2 goals) and 21.4% (3 goals) around a 2.51 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Catanzaro has drawn 53.3% of first halves overall and won both level home intervals, while Entella has held 66.7% of level half-times to draws."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-09 07:12:28 UTC"
+}
