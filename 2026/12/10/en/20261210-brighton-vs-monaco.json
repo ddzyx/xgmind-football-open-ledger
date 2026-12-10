@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636394,
+    "matchup": "Brighton vs Monaco",
+    "home_team": "Brighton",
+    "away_team": "Monaco",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-brighton-vs-monaco/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Brighton vs Monaco Prediction & Match Analysis: Can Dunk-Less Seagulls Crack Monaco? — xG Preview",
+    "meta": {
+      "matchId": "1636394",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Brighton vs Monaco",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Brighton's 2.57 xG/match territorial dominance at the Amex favors a Home Win or Draw in a controlled Under 2.5 contest led by a 2:0 scoreline.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw driven by Brighton's 53.62% model probability and 6/6 European clean sheets, retaining the Draw for finishing variance (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Under 2.5 Goals (2-to-3 Goal Corridor) supported by Brighton's 0.47 xGA/match and 71.4% big-chance waste rate against Monaco's mid-block (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: Draw (1:1) Hedge if Lewis Dunk's absence concedes one transition opening to Balogun while Brighton's domestic drought lingers (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636394",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Brighton",
+      "awayTeam": "Monaco",
+      "match_time": "20:00",
+      "match_highlight": "Dunk-less Brighton's 71% possession tests Monaco's unbeaten European away attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636394,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Brighton's leading 2:0 home-control script while retaining the 1:1 draw script because Dunk's absence and Brighton's 71.4% big-chance waste rate prevent a single win call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Anchored by 2.65 total lambda, 50.6% Under 2.5 probability, Brighton's 0.47 xGA/match, and four straight domestic blanks."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Backed by Brighton's 6 clean sheets in 6 Conference League matches, Verbruggen's +6.6 goals prevented, and Monaco missing Golovin and Fati."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "2:0 reflects Brighton's 25.0 shots/match home siege and European shutout record, while 1:1 captures the top Poisson density if Monaco breach a Dunk-less backline."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Matches the top two Dixon-Coles goal probabilities (25.4% for 2 goals, 21.9% for 3 goals) across controlled 2:0/1:1 and 2:1 branches."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Monaco's zero half-time deficit rate and Brighton's recent scoring drought point to a level interval before Brighton break through or stay deadlocked."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:44:42 UTC"
+}
