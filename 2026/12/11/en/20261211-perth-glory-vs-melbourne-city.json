@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593715,
+    "matchup": "Perth Glory vs Melbourne City",
+    "home_team": "Perth Glory",
+    "away_team": "Melbourne City",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-11 10:45:00",
+    "source_url": "https://xgmind.com/matches/20261211-perth-glory-vs-melbourne-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Perth Glory vs Melbourne City: Expected Goals (xG), Squad Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1593715",
+      "league": "A-League",
+      "matchup": "Perth Glory vs Melbourne City",
+      "matchTime": "2026-12-11 10:45 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Perth Glory is projected to avoid defeat against a depleted, road-winless Melbourne City side in an open home contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Perth Glory Win leads on home efficiency and City's attacking absences, with the Draw retained for City's set-piece recovery threat (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes — Home attacking output meets City's zero-percent clean-sheet record and 50% dead-ball dependency (Confidence: Moderate, Value: High)",
+      "HT/FT Win-Draw (1:1) — Perth leverages fast home starts before City's 14.1-day rest edge forces a second-half equalizer (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593715",
+      "league": "A-League",
+      "homeTeam": "Perth Glory",
+      "awayTeam": "Melbourne City",
+      "match_time": "10:45",
+      "match_highlight": "Perth's returning wingers test winless-away City missing Mabil and MacNicol.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1593715,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Built around a primary 2:1 Perth Glory victory and secondary 1:1 draw, this pair captures Perth's HBF Park edge over Mabil-less City while respecting City's rest and set-piece recovery threat where a single call would leave late-equalizer variance uncovered."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.58 combined lambda, 100% home Over 2.5 rate for Perth, City's zero-percent clean-sheet record, and eight of ten Over 2.5 head-to-head meetings align with Over 2.5 pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Perth's 79.2% scoring expectation targets City's 0.0% league clean-sheet rate, while City's 50.0% set-piece share faces a Perth backline allowing 1.52 xGA per match without Sam Sutton."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Perth's home attacking edge against City's leaky road defense with one City dead-ball response, while 1:1 covers the top Poisson baseline branch if Perth's thinned midfield tires late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals fits the 2:1 primary home script on a 2.58 lambda, while two goals covers the 25.8% Poisson baseline peak if missing midfield playmakers slow second-half tempo."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Win-Win mirrors Perth's two-for-two home half-time leads against City's 60% half-time deficit rate, while Win-Draw captures City's 66.7% second-half deficit-recovery profile."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 23:08:26 UTC"
+}
