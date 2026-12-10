@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636237,
+    "matchup": "Bournemouth vs Plzen",
+    "home_team": "Bournemouth",
+    "away_team": "Plzen",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-bournemouth-vs-plzen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bournemouth vs Plzen Tactical Breakdown & Probabilistic Modeling: Rotation Risk vs Czech Transition",
+    "meta": {
+      "matchId": "1636237",
+      "league": "UEFA Europa League",
+      "matchup": "Bournemouth vs Plzen",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bournemouth's 100% Europa League record, superior squad depth, and Plzen's loss of Vaclav Jemelka support an ordinary Home Win despite defensive rotation.",
+    "possibilityAssessment": [
+      "Primary 1X2 Home Win supported by 68.2% goal-model probability and €738.8M vs €48.9M squad depth (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes backed by 3.12 total lambda, Diakite suspension, and Jemelka absence (Confidence: Moderate, Value: Moderate)",
+      "2:0 Home Shutout secondary branch if Plzen's 72.7% big-chance waste rate stalls their counter-attacks (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636237",
+      "league": "UEFA Europa League",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Plzen",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Bournemouth backline without Diakite faces Plzen's direct transition.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636237,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Bournemouth's 5-0-0 UEL pedigree and elite depth project a 2:1 or 2:0 victory over Jemelka-less Plzen."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.12 combined lambda, 100% home UEL Over 2.5 rate, and defensive absences favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Diakite's suspension and Bournemouth rotation boost Plzen's 58.1% scoring chance against a weakened host defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects rotated defensive concession outweighed by Bournemouth class; 2:0 covers Plzen's high big-chance wastefulness."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4% baseline) leads the distribution alongside 2 goals (21.9%) if Plzen fail to convert transitions."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Rotated Bournemouth often accelerate after half-time (61.5% second-half UEL goals), with early control offering the Win-Win alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:17:54 UTC"
+}
