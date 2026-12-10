@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603122,
+    "matchup": "Al-Nassr vs Al-Hilal Saudi FC",
+    "home_team": "Al-Nassr",
+    "away_team": "Al-Hilal Saudi FC",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-10 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-al-nassr-vs-al-hilal-saudi-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Al-Nassr vs Al-Hilal Saudi FC: Expected Goals (xG), Fatigue & Match Analysis",
+    "meta": {
+      "matchId": "1603122",
+      "league": "Pro League",
+      "matchup": "Al-Nassr vs Al-Hilal Saudi FC",
+      "matchTime": "2026-12-10 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Hilal Saudi FC are projected to avoid defeat in a high-tempo Riyadh derby shaped by their 3.43 xG attacking edge and 21-hour recovery advantage, with both teams likely to score.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by an Al-Hilal breakthrough behind superior xG creation and fresher legs (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals driven by a 3.28 combined lambda and Al-Hilal's 83.3% away Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes backed by Al-Nassr's 0.0% league failed-to-score rate and Al-Hilal's 1.07 xGA/match (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603122",
+      "league": "Pro League",
+      "homeTeam": "Al-Nassr",
+      "awayTeam": "Al-Hilal Saudi FC",
+      "match_time": "17:00",
+      "match_highlight": "Al-Hilal's 3.43 xG attack tests fatigued unbeaten hosts.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603122,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Al-Hilal's superior xG and 70h rest edge (1:2) alongside Al-Nassr's 7-0-0 home resistance (1:1), as single away win underweights the hosts' unbeaten home record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.28 combined lambda, 63.7% model probability, and both sides exceeding 69% Over 2.5 rates in Pro League play."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Nassr have scored in all 14 league matches against Al-Hilal's 1.07 xGA/match, while Al-Hilal project an 84.1% scoring probability."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Al-Hilal's second-half stamina and xG edge; 1:1 reflects the top Poisson modal scoreline and Al-Nassr's 0.79 home xGA resistance."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Top two exact-goal probabilities in the Dixon-Coles matrix (22.1% and 20.7%), spanning the 1:2 primary and 1:1 secondary scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Neither side has trailed at half-time at tonight's venue role, making a level interval followed by either an Al-Hilal breakthrough or 1:1 stalemate most plausible."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 05:18:57 UTC"
+}
