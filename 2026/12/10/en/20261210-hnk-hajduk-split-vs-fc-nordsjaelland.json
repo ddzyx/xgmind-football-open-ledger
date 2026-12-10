@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636418,
+    "matchup": "HNK Hajduk Split vs FC Nordsjaelland",
+    "home_team": "HNK Hajduk Split",
+    "away_team": "FC Nordsjaelland",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-hnk-hajduk-split-vs-fc-nordsjaelland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "HNK Hajduk Split vs FC Nordsjaelland Tactical Breakdown: Can Poljud Offset Livaja Absence?",
+    "meta": {
+      "matchId": "1636418",
+      "league": "UEFA Europa Conference League",
+      "matchup": "HNK Hajduk Split vs FC Nordsjaelland",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "With Marko Livaja confirmed out, HNK Hajduk Split's Poljud resilience points toward a tight, Under 2.5-leaning encounter where FC Nordsjaelland hold strong grounds to avoid defeat.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on 1:1 stalemate and 0:1 road upset as Livaja's absence caps Split's scoring ceiling (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals backed by 55.4% Poisson baseline and Nordsjaelland's 80.0% away European Under 2.5 trend (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes reflecting Nordsjaelland's 20.0% away clean-sheet rate and Hajduk's missing first-choice keeper Ivušić (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636418",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "HNK Hajduk Split",
+      "awayTeam": "FC Nordsjaelland",
+      "match_time": "20:00",
+      "match_highlight": "Livaja's absence tests Hajduk's Poljud record against Nordsjaelland's transition threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636418,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:1 Poljud stalemate and a 0:1 away win because Livaja's confirmed absence leaves Hajduk too blunt in Europe to support a single home call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.46 goal-expectancy total, Hajduk's 0.75 League Stage goals per game, and Nordsjaelland's 80.0% away European Under 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Nordsjaelland's 20.0% away European clean-sheet rate and 1.75 League Stage goals conceded allow Hajduk a home scoring floor despite missing Livaja."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.2% as both defenses show flaws, while 0:1 captures Hajduk extending their scoreless European run."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals leads the distribution at 26.5%, with 1 goal gaining weight from Livaja's absence and Nordsjaelland's low-scoring domestic spell."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Hajduk's 0% first-half concessions across five European ties point to a level break before either a 1:1 trade or a 0:1 Danish winner."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:52:18 UTC"
+}
