@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636451,
+    "matchup": "Mjallby AIF vs Pafos",
+    "home_team": "Mjallby AIF",
+    "away_team": "Pafos",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-mjallby-aif-vs-pafos/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Mjallby AIF vs Pafos Prediction & Match Analysis: Can Home Defense Shut Out Depleted Pafos? — xG Preview",
+    "meta": {
+      "matchId": "1636451",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Mjallby AIF vs Pafos",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Mjallby AIF to claim a regulation-time Home Win with a clean sheet as their 2.64 goal expectancy exploits Pafos's 3.23 xGA per match and six injured squad absences.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win — Superior European expected-goal output, 11.2 days rest, and a 100% home Conference League clean-sheet record overwhelm a fatigued and depleted visiting midfield (Confidence: High, Value: High)",
+      "Secondary Angle: Over 2.5 Goals & BTTS: No (3:0 Scoreline) — One-sided attacking volume clears the 2.5 threshold while visiting attacking absences preserve a Swedish shutout (Confidence: Moderate, Value: High)",
+      "Contingency Angle: 2:0 Home Win Consolidation — Doubt over Jacob Bergstrom and Mjallby's 73.3% big-chance waste rate could cap the margin at their exact previous home winning scoreline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636451",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Mjallby AIF",
+      "awayTeam": "Pafos",
+      "match_time": "20:00",
+      "match_highlight": "Rested Mjallby targets third home clean sheet against depleted Pafos.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636451,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Backed by 2.64 vs 0.78 lambdas and two 2:0 home UECL wins, Mjallby holds clear structural and personnel superiority for a 3:0 or 2:0 victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.42 combined lambda and 66.4% model probability support Over 2.5 as Mjallby faces a Pafos defense leaking 3.23 xGA per match."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Mjallby's 100% home UECL clean-sheet record meets a Pafos attack missing Vlad Dragomir, Bruno Felipe, Jaja, and Moumi Ngamaleu."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects Pafos conceding three goals in both prior UECL away trips, while 2:0 covers Mjallby's exact scoreline from both home wins if Bergstrom misses out."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals is the modal 21.8% Poisson outcome from a 3.42 combined lambda, with two goals at 19.5% covering conservative home finishing."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Mjallby drew at half-time in both home UECL wins before breaking clear after the interval, while Pafos trailed at the break in 40% of tracked European games."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:59:28 UTC"
+}
