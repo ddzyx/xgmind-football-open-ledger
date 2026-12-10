@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636377,
+    "matchup": "Aarhus vs Twente",
+    "home_team": "Aarhus",
+    "away_team": "Twente",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-aarhus-vs-twente/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Aarhus vs Twente: Expected Goals (xG), Injury Crisis & Match Preview",
+    "meta": {
+      "matchId": "1636377",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Aarhus vs Twente",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Aarhus is projected to avoid defeat (Home Win / Draw, leaning 2:1) as Twente travels without five regular starters across attack and defense.",
+    "possibilityAssessment": [
+      "Aarhus Home Win or Draw driven by superior recovery and Twente's multi-line injury absences (Confidence: Moderate, Value: High)",
+      "Over 2.5 Total Goals and BTTS: Yes supported by Aarhus's 1.80 xGA exposure and Twente's makeshift back four (Confidence: Moderate, Value: Moderate)",
+      "Second-half Aarhus surge capitalizing on Twente's high squad fatigue and 102-hour turnaround (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636377",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Aarhus",
+      "awayTeam": "Twente",
+      "match_time": "20:00",
+      "match_highlight": "Injury-ravaged Twente visit unbeaten Aarhus in pivotal Conference League clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636377,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Aarhus exploiting Twente's depleted flanks for a 2:1 win alongside a 1:1 stalemate if Twente's midfield controls possession, as an outright single call overlooks Twente's remaining creative quality."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Five consecutive Over 2.5 outings for Aarhus and compromised defensive units on both sides support a three-goal 2:1 expectation."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aarhus's 1.80 xGA per game without Tingager and Twente's 0% away European clean-sheet rate missing Unnerstall and four defenders favor goals at both ends."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Aarhus punishing Twente's emergency backline late, while 1:1 protects against a possession-heavy deadlock."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Both the Dixon-Coles distribution (22.3% for 3 goals, 21.4% for 2 goals) and projected match scripts center on 2 to 3 goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Aarhus's slow first-half European starts point to a level opening half before either breaking through late against fatigued visitors or sharing points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:41:44 UTC"
+}
