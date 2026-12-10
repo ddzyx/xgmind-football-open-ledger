@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636417,
+    "matchup": "Getafe vs Inter Club d'Escaldes",
+    "home_team": "Getafe",
+    "away_team": "Inter Club d'Escaldes",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-getafe-vs-inter-club-d-escaldes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Getafe vs Inter Club d'Escaldes Prediction & Match Analysis: Can Depleted Blues Break Drought? — xG Preview",
+    "meta": {
+      "matchId": "1636417",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Getafe vs Inter Club d'Escaldes",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Getafe's superior expected-goal creation against Inter Club d'Escaldes's 2.23 xGA defense supports a Home Win / Draw projection with Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 Call: Home Win / Draw — Getafe lead on 1.92 vs 1.17 expected goals, with the Draw retained for squad depletion (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Angle: Over 2.5 Goals & BTTS: Yes — 3.09 combined lambda and dual defensive exposure support a 2:1 exchange (Confidence: Moderate, Value: High)",
+      "Stalemate Contingency: 2 Goals (1:1) — protects against Getafe's 85.7% big-chance waste rate keeping the host attack to one goal (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636417",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Getafe",
+      "awayTeam": "Inter Club d'Escaldes",
+      "match_time": "17:45",
+      "match_highlight": "Depleted Getafe chase overdue home win against vulnerable Inter backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636417,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Aligned with the 2:1 primary and 1:1 secondary scripts, retaining Home Win for Getafe's 1.56 vs 2.23 xGA edge while covering the Draw because a single win call ignores their five-game goal drought and ~15-man fit squad."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.09 combined lambda and 59.7% model probability favor Over 2.5 as Getafe's 1.56 xG attack meets Inter's 2.23 xGA defense alongside Getafe's zero UECL clean sheets."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Inter have scored in six of seven UECL ties against a Getafe backline with zero clean sheets in six matches and key defensive absences, supporting BTTS: Yes at 59.4%."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Getafe's superior chance creation breaking through with a conceded goal, while 1:1 covers persistent finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.2%) lead the Poisson total distribution around a 3.09 expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides record just 28.6% first-half goal shares in relevant European ties, pointing to a level interval before second-half separation or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:51:33 UTC"
+}
