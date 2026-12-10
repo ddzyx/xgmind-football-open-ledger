@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636209,
+    "matchup": "AC Milan vs Sunderland",
+    "home_team": "AC Milan",
+    "away_team": "Sunderland",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-ac-milan-vs-sunderland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AC Milan vs Sunderland Prediction & Match Analysis: Can Depleted Rossoneri Handle Black Cats' Press?",
+    "meta": {
+      "matchId": "1636209",
+      "league": "UEFA Europa League",
+      "matchup": "AC Milan vs Sunderland",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AC Milan's superior shot-stopping, finishing efficiency, and second-half bench depth favor a narrow 2:1 victory, with the draw covered under Home Win / Draw.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw anchored by AC Milan's 111-point Elo edge and Sunderland's travel absences (Confidence: Moderate, Value: Moderate)",
+      "Scoring Environment: Over 2.5 Goals and BTTS Yes backed by 20.0% European clean-sheet rates on both sides (Confidence: Moderate, Value: Moderate)",
+      "Containment Contingency: 1:1 Draw driven by AC Milan's Napoli-related rotation and slow first-half scoring tempo (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636209",
+      "league": "UEFA Europa League",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Sunderland",
+      "match_time": "20:00",
+      "match_highlight": "Depleted AC Milan face injury-hit Sunderland at San Siro.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636209,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 2:1 AC Milan win powered by bench depth and a 1:1 draw if Rossoneri rotation stalls, as heavy absences on both sides weaken a single-outcome call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.4 total lambda and both clubs' 20.0% UEL clean-sheet rates with depleted backlines."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Milan concede 1.88 UEL xGA/match while Sunderland allow goals in 80% of European games with Roefs at -1.9 goals prevented."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Milan's finishing edge against a tiring Sunderland; 1:1 covers Milan's rotation and slow starts."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals leads the Poisson distribution at 21.9%, with two goals (19.8%) capturing the tight stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides score 75-80% of UEL goals after halftime, pointing to a level break before Milan's bench or containment decides it."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:07:52 UTC"
+}
