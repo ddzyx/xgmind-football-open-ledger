@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636433,
+    "matchup": "Kairat Almaty vs Universitatea Craiova",
+    "home_team": "Kairat Almaty",
+    "away_team": "Universitatea Craiova",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261210-kairat-almaty-vs-universitatea-craiova/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kairat Almaty vs Universitatea Craiova Prediction & Match Analysis: Absences & xG Scoreline Preview",
+    "meta": {
+      "matchId": "1636433",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Kairat Almaty vs Universitatea Craiova",
+      "matchTime": "2026-12-10 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kairat Almaty are projected to avoid defeat in a low-to-moderate scoring tie where both sides breach fragile backlines.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by a 1:1 deadlock and late home breakthrough branch (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals supported by winter conditions, Kairat's compact block, and visiting finishing waste (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by shared 25.0% European clean-sheet rates and >1.60 xGA allowed per match (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636433",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Kairat Almaty",
+      "awayTeam": "Universitatea Craiova",
+      "match_time": "15:30",
+      "match_highlight": "Rested Kairat test Craiova's depleted defense in freezing Almaty.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636433,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the modal 1:1 stalemate and a late 2:1 home win as Craiova tire without suspended Screciu, whereas a single call leaves either the visitors' 1.44 xG floor or late fatigue unhedged."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by market totals pricing (1.73), Kairat's 75% Under 2.5 UECL rate, cold Almaty conditions, and Craiova's 71.4% big-chance waste despite a 2.83 raw lambda."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kairat have scored in all four UECL games against a Craiova defense missing Screciu and Roux, while Kairat's 1.88 xGA leaves room for Baiaram and Elisor to convert."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 reflects the 12.4% Poisson mode and mutual 25.0% clean-sheet rates, while 2:1 captures Kairat's 14-day rest edge punishing late visiting fatigue."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Matches the top two Poisson goal buckets (24.2% for 2, 22.3% for 3), balancing a tight 1:1 Under 2.5 baseline with a 2:1 late-breakthrough branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Both sides average under 40% possession and point to a level first half before either staying deadlocked at 1:1 or tipping to Kairat late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 03:38:18 UTC"
+}
