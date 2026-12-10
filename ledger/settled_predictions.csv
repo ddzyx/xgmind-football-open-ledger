@@ -1,4 +1,43 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-10,UEFA Europa Conference League,FC Thun,Gent,2-3,2-2,A,0,2.5,OVER,0,0,0,0,0,1,2026-12-10 09:08:04,https://xgmind.com/matches/20261210-fc-thun-vs-gent/
+2026-12-10,UEFA Europa Conference League,St. Truiden,Ajax,2-0,0-0,H,1,2.5,UNDER,0,0,1,1,0,0,2026-12-10 09:03:13,https://xgmind.com/matches/20261210-st-truiden-vs-ajax/
+2026-12-10,UEFA Europa Conference League,Mjallby AIF,Pafos,0-1,0-1,A,0,2.5,UNDER,0,0,0,0,0,1,2026-12-10 08:59:28,https://xgmind.com/matches/20261210-mjallby-aif-vs-pafos/
+2026-12-10,UEFA Europa Conference League,Heart Of Midlothian,Borac Banja Luka,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-10 08:55:38,https://xgmind.com/matches/20261210-heart-of-midlothian-vs-borac-banja-luka/
+2026-12-10,UEFA Europa Conference League,HNK Hajduk Split,FC Nordsjaelland,0-4,0-2,A,1,2.5,OVER,0,0,0,0,0,0,2026-12-10 08:52:18,https://xgmind.com/matches/20261210-hnk-hajduk-split-vs-fc-nordsjaelland/
+2026-12-10,UEFA Europa Conference League,Egnatia Rrogozhinë,Kauno Žalgiris,3-1,1-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-10 08:48:28,https://xgmind.com/matches/20261210-egnatia-rrogozhin-vs-kauno-algiris/
+2026-12-10,UEFA Europa Conference League,Brighton,Monaco,2-2,1-0,D,1,2.5,OVER,0,0,0,0,0,0,2026-12-10 08:44:42,https://xgmind.com/matches/20261210-brighton-vs-monaco/
+2026-12-10,UEFA Europa Conference League,Aarhus,Twente,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-10 08:41:44,https://xgmind.com/matches/20261210-aarhus-vs-twente/
+2026-12-10,UEFA Europa League,Red Bull Salzburg,Sparta Praha,1-0,1-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-12-10 08:38:40,https://xgmind.com/matches/20261210-red-bull-salzburg-vs-sparta-praha/
+2026-12-10,UEFA Europa League,Real Sociedad,Torreense,3-2,0-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-10 08:30:42,https://xgmind.com/matches/20261210-real-sociedad-vs-torreense/
+2026-12-10,UEFA Europa League,Lyon,Union St. Gilloise,2-2,1-1,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-10 08:27:40,https://xgmind.com/matches/20261210-lyon-vs-union-st-gilloise/
+2026-12-10,UEFA Europa League,Levski Sofia,Lillestrom,3-3,1-1,D,1,2.5,OVER,0,0,0,1,0,0,2026-12-10 08:24:40,https://xgmind.com/matches/20261210-levski-sofia-vs-lillestrom/
+2026-12-10,UEFA Europa League,Lech Poznan,Ferencvarosi TC,2-1,1-1,H,0,2.5,OVER,1,0,1,0,0,1,2026-12-10 08:20:59,https://xgmind.com/matches/20261210-lech-poznan-vs-ferencvarosi-tc/
+2026-12-10,UEFA Europa League,Bournemouth,Plzen,2-3,2-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-10 08:17:54,https://xgmind.com/matches/20261210-bournemouth-vs-plzen/
+2026-12-10,UEFA Europa League,Benfica,OFI,6-1,3-0,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-10 08:14:49,https://xgmind.com/matches/20261210-benfica-vs-ofi/
+2026-12-10,UEFA Europa League,Bayer Leverkusen,Beşiktaş,4-0,1-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-10 08:10:56,https://xgmind.com/matches/20261210-bayer-leverkusen-vs-besiktas/
+2026-12-10,UEFA Europa League,AC Milan,Sunderland,3-0,3-0,H,1,2.5,OVER,1,0,1,0,0,0,2026-12-10 08:07:52,https://xgmind.com/matches/20261210-ac-milan-vs-sunderland/
+2026-12-10,UEFA Europa Conference League,Trabzonspor,FK Jablonec,2-0,1-0,H,1,2.5,UNDER,1,1,1,1,1,1,2026-12-10 07:11:50,https://xgmind.com/matches/20261210-trabzonspor-vs-fk-jablonec/
+2026-12-10,UEFA Europa Conference League,Riga,Atalanta,1-6,0-2,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-10 07:08:18,https://xgmind.com/matches/20261210-riga-vs-atalanta/
+2026-12-10,UEFA Europa Conference League,Lincoln Red Imps FC,FC Midtjylland,0-4,0-1,A,1,2.5,OVER,1,0,0,1,0,0,2026-12-10 07:02:03,https://xgmind.com/matches/20261210-lincoln-red-imps-fc-vs-fc-midtjylland/
+2026-12-10,UEFA Europa Conference League,KuPS,CSKA Sofia,0-1,0-1,A,1,2.5,UNDER,0,0,0,0,0,0,2026-12-10 06:58:00,https://xgmind.com/matches/20261210-kups-vs-cska-sofia/
+2026-12-10,UEFA Europa Conference League,Saburtalo,FK Crvena Zvezda,0-1,0-0,A,0,2.5,UNDER,1,0,0,0,0,0,2026-12-10 06:54:58,https://xgmind.com/matches/20261210-saburtalo-vs-fk-crvena-zvezda/
+2026-12-10,UEFA Europa Conference League,Getafe,Inter Club d'Escaldes,4-1,0-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-10 06:51:33,https://xgmind.com/matches/20261210-getafe-vs-inter-club-d-escaldes/
+2026-12-10,UEFA Europa Conference League,SC Freiburg,Panathinaikos,2-1,0-1,H,0,2.5,OVER,1,0,1,0,0,1,2026-12-10 06:48:12,https://xgmind.com/matches/20261210-sc-freiburg-vs-panathinaikos/
+2026-12-10,UEFA Europa Conference League,FC Copenhagen,FC Lugano,1-1,1-1,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-10 06:44:54,https://xgmind.com/matches/20261210-fc-copenhagen-vs-fc-lugano/
+2026-12-10,UEFA Europa Conference League,Brann,SC Braga,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-10 06:41:41,https://xgmind.com/matches/20261210-brann-vs-sc-braga/
+2026-12-10,UEFA Europa League,Rennes,Dinamo Zagreb,2-1,0-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-10 06:37:54,https://xgmind.com/matches/20261210-rennes-vs-dinamo-zagreb/
+2026-12-10,UEFA Europa League,Omonia Nicosia,Celtic,2-3,2-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-10 06:31:53,https://xgmind.com/matches/20261210-omonia-nicosia-vs-celtic/
+2026-12-10,UEFA Europa League,Marseille,Celta Vigo,1-1,0-0,D,1,2.5,UNDER,1,1,1,1,1,0,2026-12-10 06:28:18,https://xgmind.com/matches/20261210-marseille-vs-celta-vigo/
+2026-12-10,UEFA Europa League,Jagiellonia,Crystal Palace,2-2,2-1,D,1,2.5,OVER,1,0,0,1,0,1,2026-12-10 06:25:14,https://xgmind.com/matches/20261210-jagiellonia-vs-crystal-palace/
+2026-12-10,UEFA Europa League,Hapoel Beer Sheva,Juventus,1-5,0-3,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-10 06:21:42,https://xgmind.com/matches/20261210-hapoel-beer-sheva-vs-juventus/
+2026-12-10,UEFA Europa League,Celje,Olympiakos Piraeus,1-1,1-0,D,1,2.5,UNDER,0,1,1,0,0,1,2026-12-10 06:18:40,https://xgmind.com/matches/20261210-celje-vs-olympiakos-piraeus/
+2026-12-10,UEFA Europa League,AZ Alkmaar,Sturm Graz,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-10 06:15:45,https://xgmind.com/matches/20261210-az-alkmaar-vs-sturm-graz/
+2026-12-10,UEFA Europa League,Ararat-Armenia,NEC Nijmegen,2-3,2-1,A,1,2.5,OVER,1,0,0,0,0,1,2026-12-10 06:11:43,https://xgmind.com/matches/20261210-ararat-armenia-vs-nec-nijmegen/
+2026-12-10,UEFA Europa League,Anderlecht,1899 Hoffenheim,1-4,0-3,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-10 06:08:31,https://xgmind.com/matches/20261210-anderlecht-vs-1899-hoffenheim/
+2026-12-10,Pro League,Al Diriyah,Al-Fayha,1-1,1-1,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-10 05:37:57,https://xgmind.com/matches/20261210-al-diriyah-vs-al-fayha/
+2026-12-10,UEFA Europa Conference League,Kairat Almaty,Universitatea Craiova,0-3,0-2,A,0,2.5,OVER,0,0,1,0,0,0,2026-12-10 03:38:18,https://xgmind.com/matches/20261210-kairat-almaty-vs-universitatea-craiova/
+2026-12-10,Pro League,Al-Faisaly FC,Al Khaleej Saihat,3-1,2-0,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-10 03:08:02,https://xgmind.com/matches/20261210-al-faisaly-fc-vs-al-khaleej-saihat/
+2026-12-10,Pro League,Abha,Al Riyadh,0-0,0-0,D,1,2.5,UNDER,1,0,0,1,0,0,2026-12-10 00:37:35,https://xgmind.com/matches/20261210-abha-vs-al-riyadh/
 2026-12-09,Segunda División,Granada CF,Tenerife,0-2,0-1,A,0,2.5,UNDER,1,0,1,0,0,1,2026-12-09 08:52:41,https://xgmind.com/matches/20261209-granada-cf-vs-tenerife/
 2026-12-09,Segunda División,FC Andorra,Mallorca,1-0,1-0,H,1,2.5,UNDER,1,1,0,1,0,0,2026-12-09 08:48:41,https://xgmind.com/matches/20261209-fc-andorra-vs-mallorca/
 2026-12-09,Championship,Southampton,Burnley,1-1,0-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-12-09 08:44:36,https://xgmind.com/matches/20261209-southampton-vs-burnley/
