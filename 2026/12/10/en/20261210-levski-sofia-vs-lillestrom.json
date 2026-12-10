@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636284,
+    "matchup": "Levski Sofia vs Lillestrom",
+    "home_team": "Levski Sofia",
+    "away_team": "Lillestrom",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-levski-sofia-vs-lillestrom/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Levski Sofia vs Lillestrom Prediction & Match Analysis: Can Home Grit Break Away Deadlock? — xG Preview",
+    "meta": {
+      "matchId": "1636284",
+      "league": "UEFA Europa League",
+      "matchup": "Levski Sofia vs Lillestrom",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Levski Sofia are projected to avoid defeat in a low-scoring contest anchored by Under 2.5 goals and a tight 1:0 home win or 1:1 stalemate.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Levski Sofia's 46.46% hybrid win probability and 0.80 UEL goals-conceded rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals backed by 53.9% model probability, 62.5%/75.0% big-chance waste, and BTTS: No lean (Confidence: Moderate, Value: Moderate)",
+      "Contingency 1:1 draw branch if doubtful creator Felix Va clears fitness checks against Levski's 1.46 xGA (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636284",
+      "league": "UEFA Europa League",
+      "homeTeam": "Levski Sofia",
+      "awayTeam": "Lillestrom",
+      "match_time": "20:00",
+      "match_highlight": "Levski home patience tests Dahlberg and Lillestrom's unbeaten European away block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636284,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Levski Sofia's 1:0 home edge over Garnas-less Lillestrom and the 1:1 draw risk from Dahlberg's 75.3% save rate and Levski's 1.00 xG ceiling."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 53.9% Poisson Under 2.5 probability, 2.52 lambda_total, and 80.0% home / 66.7% away Under 2.5 rates in Europe."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Lillestrom's 66.7% European failed-to-score rate, Gulbrandsen and Bassi absences, and doubtful Felix Va depress visitor scoring against Levski's 0.80 GA/match."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Levski's narrow home breakthrough without Kirilov; 1:1 covers the 13.0% Poisson mode if Lillestrom convert a transition."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (26.2% modal probability) and 1 goal (19.0%) capture the constrained Under 2.5 distribution after forward absences."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs carry 0.0% first-half goal shares in relevant home/away European splits, pointing to a level half before a 1:0 or stalemate finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:24:41 UTC"
+}
