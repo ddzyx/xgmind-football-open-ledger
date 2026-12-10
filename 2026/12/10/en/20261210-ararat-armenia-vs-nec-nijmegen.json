@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636216,
+    "matchup": "Ararat-Armenia vs NEC Nijmegen",
+    "home_team": "Ararat-Armenia",
+    "away_team": "NEC Nijmegen",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-ararat-armenia-vs-nec-nijmegen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Ararat-Armenia vs NEC Nijmegen Prediction: Can Depleted Dutch Defense Hold? — xG Match Analysis",
+    "meta": {
+      "matchId": "1636216",
+      "league": "UEFA Europa League",
+      "matchup": "Ararat-Armenia vs NEC Nijmegen",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "NEC Nijmegen hold a clear attacking and quality edge over winless Ararat-Armenia, but five confirmed visiting defensive absences make covering Draw alongside Away Win alongside Over 2.5 and BTTS Yes the most disciplined projection.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by NEC Nijmegen's 1.89 xG attacking volume and Ararat-Armenia's 75.0% big-chance waste rate, balanced by visiting defensive shortages (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 3.95 combined expected-goal baseline and both sides conceding above 2.15 xGA per Europa League match (Confidence: High, Value: Moderate)",
+      "Both Teams To Score: Yes supported by Ararat-Armenia's 50.0% set-piece goal share meeting NEC's 0.0% European clean-sheet rate (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636216",
+      "league": "UEFA Europa League",
+      "homeTeam": "Ararat-Armenia",
+      "awayTeam": "NEC Nijmegen",
+      "match_time": "17:45",
+      "match_highlight": "NEC's potent attack visits Yerevan with five defenders ruled out.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636216,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains Away Win (1:2) as the leading script from NEC's superior chance creation alongside Draw (2:2) because a single away call underprices NEC's five confirmed defensive absences and 0% European clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined expected goals of 3.95 (75.4% Over 2.5 probability) and mutual xGA exceeding 2.15 per match point strongly toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "NEC average 1.89 xG against a host conceding 3.20 goals per match, while NEC's 0.0% clean-sheet rate and five defensive absences offer Ararat-Armenia clear set-piece and transition routes."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 reflects NEC's second-half quality edging a conceded goal, while 2:2 captures the primary draw risk if visiting defensive shortages are exposed twice."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (19.8%) and four (19.5%) goals lead the Poisson goal-count distribution and align directly with our 1:2 and 2:2 game scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss captures NEC's 72.7% second-half goal share breaking a tight first half, while Win-Draw covers an early host strike before a visiting second-half equalizer."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:11:44 UTC"
+}
