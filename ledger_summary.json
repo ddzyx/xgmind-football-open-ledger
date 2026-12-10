@@ -1,141 +1,141 @@
 {
-  "updated_at_utc": "2026-12-09 07:00 UTC",
+  "updated_at_utc": "2026-12-10 07:01 UTC",
   "terminal_url": "https://xgmind.com",
   "telegram_url": "https://t.me/xgmind_ai",
   "all_time": {
-    "total": 4862,
-    "hits_1x2": 3298,
+    "total": 4890,
+    "hits_1x2": 3315,
     "rate_1x2": 67.8,
-    "hits_ou": 2634,
+    "hits_ou": 2650,
     "rate_ou": 54.2,
-    "hits_score": 963,
-    "rate_score": 19.8,
-    "hits_btts": 645,
-    "btts_total": 1153,
-    "rate_btts": 55.9
+    "hits_score": 971,
+    "rate_score": 19.9,
+    "hits_btts": 662,
+    "btts_total": 1181,
+    "rate_btts": 56.1
   },
   "rolling_30d": {
-    "total": 1703,
-    "hits_1x2": 1203,
+    "total": 1719,
+    "hits_1x2": 1213,
     "rate_1x2": 70.6,
-    "hits_ou": 930,
-    "rate_ou": 54.6,
-    "hits_score": 351,
-    "rate_score": 20.6,
-    "hits_btts": 645,
-    "btts_total": 1153,
-    "rate_btts": 55.9
+    "hits_ou": 941,
+    "rate_ou": 54.7,
+    "hits_score": 355,
+    "rate_score": 20.7,
+    "hits_btts": 662,
+    "btts_total": 1181,
+    "rate_btts": 56.1
   },
   "recent_settled": [
     {
-      "match_date": "2026-12-08",
-      "home_name": "West Ham",
-      "away_name": "Middlesbrough",
-      "league_name": "Championship",
+      "match_date": "2026-12-09",
+      "home_name": "Granada CF",
+      "away_name": "Tenerife",
+      "league_name": "Segunda División",
       "full_score": "0-2",
+      "hit_1x2": false,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261209-granada-cf-vs-tenerife/"
+    },
+    {
+      "match_date": "2026-12-09",
+      "home_name": "FC Andorra",
+      "away_name": "Mallorca",
+      "league_name": "Segunda División",
+      "full_score": "1-0",
       "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261209-fc-andorra-vs-mallorca/"
+    },
+    {
+      "match_date": "2026-12-09",
+      "home_name": "Southampton",
+      "away_name": "Burnley",
+      "league_name": "Championship",
+      "full_score": "1-1",
+      "hit_1x2": false,
       "hit_ou": false,
       "hit_score": false,
-      "url": "https://xgmind.com/matches/20261208-west-ham-vs-middlesbrough/"
+      "url": "https://xgmind.com/matches/20261209-southampton-vs-burnley/"
     },
     {
-      "match_date": "2026-12-08",
-      "home_name": "Birmingham",
-      "away_name": "Watford",
-      "league_name": "Championship",
-      "full_score": "3-3",
-      "hit_1x2": false,
-      "hit_ou": true,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261208-birmingham-vs-watford/"
-    },
-    {
-      "match_date": "2026-12-08",
-      "home_name": "Napoli",
-      "away_name": "Club Brugge KV",
+      "match_date": "2026-12-09",
+      "home_name": "VfB Stuttgart",
+      "away_name": "Lille",
       "league_name": "UEFA Champions League",
-      "full_score": "2-1",
+      "full_score": "0-1",
       "hit_1x2": false,
-      "hit_ou": true,
+      "hit_ou": false,
       "hit_score": false,
-      "url": "https://xgmind.com/matches/20261208-napoli-vs-club-brugge-kv/"
+      "url": "https://xgmind.com/matches/20261209-vfb-stuttgart-vs-lille/"
     },
     {
-      "match_date": "2026-12-08",
-      "home_name": "Manchester United",
-      "away_name": "RB Leipzig",
+      "match_date": "2026-12-09",
+      "home_name": "PSV Eindhoven",
+      "away_name": "Atletico Madrid",
       "league_name": "UEFA Champions League",
       "full_score": "1-1",
       "hit_1x2": true,
       "hit_ou": false,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261208-manchester-united-vs-rb-leipzig/"
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261209-psv-eindhoven-vs-atletico-madrid/"
     },
     {
-      "match_date": "2026-12-08",
-      "home_name": "Bayern München",
-      "away_name": "Slavia Praha",
+      "match_date": "2026-12-09",
+      "home_name": "Liverpool",
+      "away_name": "FC Porto",
       "league_name": "UEFA Champions League",
-      "full_score": "3-5",
+      "full_score": "1-2",
       "hit_1x2": false,
       "hit_ou": true,
       "hit_score": false,
-      "url": "https://xgmind.com/matches/20261208-bayern-m-nchen-vs-slavia-praha/"
+      "url": "https://xgmind.com/matches/20261209-liverpool-vs-fc-porto/"
     },
     {
-      "match_date": "2026-12-08",
-      "home_name": "Barcelona",
-      "away_name": "Manchester City",
+      "match_date": "2026-12-09",
+      "home_name": "Lens",
+      "away_name": "Bodo/Glimt",
+      "league_name": "UEFA Champions League",
+      "full_score": "4-0",
+      "hit_1x2": false,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261209-lens-vs-bodo-glimt/"
+    },
+    {
+      "match_date": "2026-12-09",
+      "home_name": "Lask Linz",
+      "away_name": "Fenerbahçe",
+      "league_name": "UEFA Champions League",
+      "full_score": "2-2",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261209-lask-linz-vs-fenerbah-e/"
+    },
+    {
+      "match_date": "2026-12-09",
+      "home_name": "Borussia Dortmund",
+      "away_name": "Inter",
       "league_name": "UEFA Champions League",
       "full_score": "2-1",
       "hit_1x2": true,
       "hit_ou": true,
       "hit_score": true,
-      "url": "https://xgmind.com/matches/20261208-barcelona-vs-manchester-city/"
+      "url": "https://xgmind.com/matches/20261209-borussia-dortmund-vs-inter/"
     },
     {
-      "match_date": "2026-12-08",
-      "home_name": "Aston Villa",
-      "away_name": "Paris Saint Germain",
+      "match_date": "2026-12-09",
+      "home_name": "Arsenal",
+      "away_name": "Real Madrid",
       "league_name": "UEFA Champions League",
-      "full_score": "1-1",
-      "hit_1x2": true,
-      "hit_ou": false,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261208-aston-villa-vs-paris-saint-germain/"
-    },
-    {
-      "match_date": "2026-12-08",
-      "home_name": "AS Roma",
-      "away_name": "Sporting CP",
-      "league_name": "UEFA Champions League",
-      "full_score": "0-0",
-      "hit_1x2": true,
-      "hit_ou": false,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261208-as-roma-vs-sporting-cp/"
-    },
-    {
-      "match_date": "2026-12-08",
-      "home_name": "AEK Athens FC",
-      "away_name": "Galatasaray",
-      "league_name": "UEFA Champions League",
-      "full_score": "3-3",
+      "full_score": "2-4",
       "hit_1x2": true,
       "hit_ou": true,
       "hit_score": false,
-      "url": "https://xgmind.com/matches/20261208-aek-athens-fc-vs-galatasaray/"
-    },
-    {
-      "match_date": "2026-12-08",
-      "home_name": "Wrexham",
-      "away_name": "Charlton",
-      "league_name": "Championship",
-      "full_score": "2-0",
-      "hit_1x2": true,
-      "hit_ou": true,
-      "hit_score": true,
-      "url": "https://xgmind.com/matches/20261208-wrexham-vs-charlton/"
+      "url": "https://xgmind.com/matches/20261209-arsenal-vs-real-madrid/"
     }
   ]
 }
