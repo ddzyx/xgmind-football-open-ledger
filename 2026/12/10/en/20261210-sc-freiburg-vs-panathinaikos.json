@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636409,
+    "matchup": "SC Freiburg vs Panathinaikos",
+    "home_team": "SC Freiburg",
+    "away_team": "Panathinaikos",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-sc-freiburg-vs-panathinaikos/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SC Freiburg vs Panathinaikos Prediction & Match Analysis: Can Set Pieces Halt 2.81 xG? — Scoreline",
+    "meta": {
+      "matchId": "1636409",
+      "league": "UEFA Europa Conference League",
+      "matchup": "SC Freiburg vs Panathinaikos",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Panathinaikos's superior expected-goal profile and Freiburg's confirmed creative absences support a Draw / Away Win trajectory led by a 1:2 away victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Panathinaikos's 2.81 xG, 0.84 xGA, and 7-of-8 unbeaten European record meet a Freiburg side missing Derry Scherhant (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & Both Teams To Score (Yes): Combined 3.24 lambda expectancy and zero clean sheets across Panathinaikos's eight European fixtures anchor a three-plus goal shootout (Confidence: High, Value: Moderate)",
+      "1:1 Full-Time Draw & First-Half Equilibrium: Freiburg's compact mid-block and rest cushion could compress scoring into a shared stalemate if open-play efficiency dips (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636409",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "SC Freiburg",
+      "awayTeam": "Panathinaikos",
+      "match_time": "17:45",
+      "match_highlight": "Panathinaikos's 2.81 xG attacks Scherhant-less Freiburg's set-piece reliance.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636409,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:2 away win driven by Panathinaikos's 2.81 xG superiority and the 1:1 draw branch, as a single away call leaves too much exposure to Freiburg's home set-piece threat."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.24 goal expectancy, 62.8% Over 2.5 model probability, and high Conference League Over 2.5 rates for both clubs point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Panathinaikos have scored and conceded in all eight European ties while Freiburg hold zero home European clean sheets, yielding a 64.7% BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns the 3-goal Over 2.5 projection with Panathinaikos's higher 1.70 lambda, while 1:1 covers the top-density 10.8% Poisson draw scenario."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.2%) and two goals (21.1%) represent the top two Poisson total-goal buckets around a 3.24 combined expectation."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Panathinaikos led at half-time in all three European away matches (Loss-Loss from Freiburg's view), while Freiburg's 50% interval-draw rate supports Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:48:12 UTC"
+}
