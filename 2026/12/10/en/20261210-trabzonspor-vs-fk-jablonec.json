@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636477,
+    "matchup": "Trabzonspor vs FK Jablonec",
+    "home_team": "Trabzonspor",
+    "away_team": "FK Jablonec",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-trabzonspor-vs-fk-jablonec/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Trabzonspor vs FK Jablonec Tactical Breakdown & Probabilistic Modeling: Possession Control vs Away Fragility",
+    "meta": {
+      "matchId": "1636477",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Trabzonspor vs FK Jablonec",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Trabzonspor projects to secure a controlled home victory over FK Jablonec by exploiting the visitors' winless away clean-sheet record and Martin Cedidla's absence while managing tempo ahead of Sunday's domestic derby.",
+    "possibilityAssessment": [
+      "Trabzonspor secures a Home Win by leveraging 57.0% possession control and Mohamed Salah's final-third threat against a Cedidla-less defense (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS No holds behind Trabzonspor's 0.55 decayed goals conceded and Jablonec's absence of Kevin-Prince Milla (Confidence: Moderate, Value: Moderate)",
+      "Trabzonspor edges a 2:1 victory if Garang Kuol or S. Alioum converts an away transition counter before home firepower settles the tie (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636477",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Trabzonspor",
+      "awayTeam": "FK Jablonec",
+      "match_time": "17:45",
+      "match_highlight": "Salah and Onuachu target Jablonec's Cedidla-less backline lacking an away clean sheet.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636477,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 54.4% home-win model baseline, 2.00 UECL goals per game, and Jablonec's 0% away clean-sheet rate without Martin Cedidla, driving a projected 2:0 victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 50.6% Under 2.5 statistical edge, Trabzonspor's three clean sheets in four competitive matches, 54.5% big-chance waste, and pre-derby lead management."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Trabzonspor's 0.55 decayed goals-against form under André Onana and 57.0% ball control confront a Jablonec attack missing injured forward Kevin-Prince Milla."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "Primary 2:0 reflects controlled home dominance and shutout defense, while 2:1 covers Jablonec's 80% away European scoring tendency and single-goal defeat pattern."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.4%) and three goals (21.9%) represent the two highest-density outcomes in the Dixon-Coles distribution around a 2.65 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Jablonec drew the first half in 60% of away European ties before losing all three after the break, while Trabzonspor scores 62.5% of its UECL goals in the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 07:11:50 UTC"
+}
