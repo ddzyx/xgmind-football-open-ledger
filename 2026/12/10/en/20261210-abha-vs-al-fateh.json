@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603116,
+    "matchup": "Abha vs Al-Fateh",
+    "home_team": "Abha",
+    "away_team": "Al-Fateh",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-10 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-abha-vs-al-fateh/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Abha vs Al-Fateh: Expected Goals, Defensive Fragility & Match Intelligence",
+    "meta": {
+      "matchId": "1603116",
+      "league": "Pro League",
+      "matchup": "Abha vs Al-Fateh",
+      "matchTime": "2026-12-10 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Abha's home margin resistance and set-piece efficiency align with Al-Fateh's 2.01 xGA road vulnerability to favor a tight Home Win / Draw outcome under 2.5 goals.",
+    "possibilityAssessment": [
+      "Draw-led stalemate at 1:1 driven by identical 57.1% venue BTTS rates and Abha's 71.4% home half-time draw tendency (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals anchored by a 2.44 combined lambda and six of Abha's seven home league games staying below three goals (Confidence: Moderate, Value: High)",
+      "Narrow 1:0 Abha home breakthrough triggered by second-half set-piece pressure if Al-Fateh's 42.9% away scoreless rate recurs (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603116",
+      "league": "Pro League",
+      "homeTeam": "Abha",
+      "awayTeam": "Al-Fateh",
+      "match_time": "17:00",
+      "match_highlight": "Abha set-piece threat meets Al-Fateh's 2.01 xGA away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603116,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the modal 1:1 Draw script alongside a narrow 1:0 Home Win because Al-Fateh's 14.3% away win rate and leaky defense undermine an away call while Abha remain winless in 14."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.44 lambda_total, 55.9% Under 2.5 model probability, and six of Abha's seven home matches finishing under three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both Abha at home (0% clean sheets) and Al-Fateh away (14.3% clean sheets) concede reliably while clearing 70% modeled scoring probabilities."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.6% on balanced 1.23 vs 1.21 lambdas, with 1:0 (10.1%) covering a late Abha set-piece breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Exactly 2 goals tops the distribution at 26.6% in line with 1:1, while 3 goals (21.1%) captures late-game transitional stretching."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Abha draw 71.4% of home first halves and Al-Fateh 57.1% away, splitting after the break between a shared stalemate or an Abha second-half surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 05:08:57 UTC"
+}
