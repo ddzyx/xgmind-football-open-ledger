@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636472,
+    "matchup": "FC Thun vs Gent",
+    "home_team": "FC Thun",
+    "away_team": "Gent",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-fc-thun-vs-gent/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Thun vs Gent Tactical Breakdown & Probabilistic Modeling: Defensive Absences Shape Tight Duel",
+    "meta": {
+      "matchId": "1636472",
+      "league": "UEFA Europa Conference League",
+      "matchup": "FC Thun vs Gent",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Thun are projected to avoid defeat against a Gent side missing defensive leader Christian Burgess, with a tight 1:1 stalemate leading ahead of a narrow 1:0 home win under 2.5 total goals.",
+    "possibilityAssessment": [
+      "Home Win / Draw captures the modal 1:1 draw and Thun's 1:0 home breakthrough against Gent's depleted backline (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals aligns with 2.46 combined lambda, Gent's 88.9% European Under 2.5 rate, and severe finishing waste on both sides (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) reflects Thun's 0% clean-sheet record and four absences colliding with Gent's loss of Christian Burgess (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636472",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "FC Thun",
+      "awayTeam": "Gent",
+      "match_time": "20:00",
+      "match_highlight": "Christian Burgess's confirmed absence tests Gent's away defense against Brighton Labeau.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636472,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 1:1 stalemate from Gent's 55.6% European draw rate and Thun's 1:0 home win against a Burgess-less defense, avoiding a single call given Thun's own 1.90 xGA."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 2.46 combined lambda (55.4% Under 2.5), Gent's 88.9% European Under 2.5 frequency, and mutual big-chance waste."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses carry confirmed starter absences, giving Thun's Labeau-Fehr axis (71.6% scoring expectancy) and Gent's Araújo (69.9%) clear paths to trade one goal."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 is the top Poisson outcome (13.6%) between two 1.2+ xG teams with leaky backlines, while 1:0 (10.1%) captures Gent's 60% away failed-to-score risk."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (26.5%) leads the distribution via 1:1, with 1 goal (19.7%) covering a narrow shutout if Gent's away bluntness persists."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Gent convert 75% of level half-times into full-time draws, while Thun's urgency at home creates a second-half 1:0 breakthrough fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 09:08:05 UTC"
+}
