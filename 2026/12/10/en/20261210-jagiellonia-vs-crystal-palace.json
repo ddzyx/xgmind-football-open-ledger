@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636271,
+    "matchup": "Jagiellonia vs Crystal Palace",
+    "home_team": "Jagiellonia",
+    "away_team": "Crystal Palace",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-jagiellonia-vs-crystal-palace/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Jagiellonia vs Crystal Palace Tactical Breakdown & Probabilistic Modeling: High Press vs Depleted Flanks",
+    "meta": {
+      "matchId": "1636271",
+      "league": "UEFA Europa League",
+      "matchup": "Jagiellonia vs Crystal Palace",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling favors Crystal Palace to avoid defeat in an open, multi-goal contest against Jagiellonia, led by a 1:2 away edge alongside a live 1:1 draw path.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by a 194-point Elo advantage and 1.96 away xG per game (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes supported by a 3.14 combined lambda and both defenses exceeding 1.54 xGA per match (Confidence: Moderate, Value: High)",
+      "1:1 draw hedge driven by Crystal Palace's 66.7% big-chance waste rate and high defensive fatigue load (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636271",
+      "league": "UEFA Europa League",
+      "homeTeam": "Jagiellonia",
+      "awayTeam": "Crystal Palace",
+      "match_time": "17:45",
+      "match_highlight": "Crystal Palace's depleted flanks test Jagiellonia's resilient home European rhythm.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636271,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "This compound selection covers both Crystal Palace's class-driven 1:2 away win script and the 1:1 stalemate branch created by key away flank absences, whereas an outright away call overlooks Palace's 1.66 xGA vulnerability."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A combined lambda_total of 3.14 and mutual defensive fragility above 1.54 xGA per Europa League match support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Crystal Palace's 0% European failed-to-score rate meets two leaky backlines holding 11.1% and 20.0% clean-sheet rates, sustaining a 63.0% BTTS Yes expectancy."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Crystal Palace's second-half quality and rest edge overcoming an exposed defense, while 1:1 reflects the modal baseline outcome if missing creators blunt Palace's finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3% baseline probability) and 2 goals (21.9%) represent the two highest-density bands around the 3.14 total-goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss captures Jagiellonia's early containment before Palace's second-half surge, while Win-Draw covers a fast Polish start pegged back by Palace's comeback resilience."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:25:14 UTC"
+}
