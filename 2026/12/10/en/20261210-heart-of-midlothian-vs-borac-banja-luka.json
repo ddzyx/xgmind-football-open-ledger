@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636422,
+    "matchup": "Heart Of Midlothian vs Borac Banja Luka",
+    "home_team": "Heart Of Midlothian",
+    "away_team": "Borac Banja Luka",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-heart-of-midlothian-vs-borac-banja-luka/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Heart of Midlothian vs Borac Banja Luka Prediction & Match Analysis: Borac Bans vs Hearts xG",
+    "meta": {
+      "matchId": "1636422",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Heart Of Midlothian vs Borac Banja Luka",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Heart Of Midlothian to win or draw against a suspension-hit Borac Banja Luka defense in an open, high-chance contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 projection favors Home Win / Draw, anchored by Hearts' 1.74 home lambda against Borac's depleted back four (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes align with a 3.00 combined lambda and zero European clean sheets for Hearts this season (Confidence: Moderate, Value: Moderate)",
+      "Secondary 1:1 draw branch covers Hearts' 77.8% big-chance waste rate and left-sided defensive injuries (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636422",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Heart Of Midlothian",
+      "awayTeam": "Borac Banja Luka",
+      "match_time": "20:00",
+      "match_highlight": "Borac defensive suspensions meet Hearts' hot attack at Tynecastle Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636422,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Hearts' primary 2:1 victory script over a suspension-hit Borac back line alongside the 1:1 draw risk driven by Hearts' 0% European clean-sheet rate, avoiding a single win call due to left-sided defensive absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.00 combined lambda, 57.7% Dixon-Coles Over 2.5 probability, and both sides conceding 1.65+ xGA per League Stage match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hearts carry a 0% European clean-sheet rate while Borac concede 2.26 xGA/match with two suspended defenders and score in 88.9% of European ties."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Hearts' home attacking superiority overcoming defensive leakage, while 1:1 captures the top Poisson cell if Hearts' big-chance waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Targets the 3-goal primary outcome matching a 2:1 scoreline while covering the 2-goal branch led by a 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects Borac's conservative away starts fading late, while Win-Draw captures Hearts' tendency to concede after taking European half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:55:38 UTC"
+}
