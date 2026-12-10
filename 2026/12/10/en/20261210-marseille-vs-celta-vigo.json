@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636297,
+    "matchup": "Marseille vs Celta Vigo",
+    "home_team": "Marseille",
+    "away_team": "Celta Vigo",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-marseille-vs-celta-vigo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Marseille vs Celta Vigo Prediction & Match Analysis: Empty Velodrome Test — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1636297",
+      "league": "UEFA Europa League",
+      "matchup": "Marseille vs Celta Vigo",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Marseille's defensive momentum and Celta Vigo's key midfield and attacking absences point toward a controlled Home Win or Draw under 2.5 goals.",
+    "possibilityAssessment": [
+      "Marseille Win or Draw driven by three straight clean sheets and Celta's five-match slump (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals anchored by a 2.34 expected-goal lambda and 58.5% model density (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No contingency backed by Jeffrey de Lange's shot-stopping surplus and Celta's depleted forward line (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636297",
+      "league": "UEFA Europa League",
+      "homeTeam": "Marseille",
+      "awayTeam": "Celta Vigo",
+      "match_time": "17:45",
+      "match_highlight": "Empty Velodrome tests Marseille's defense against depleted Celta Vigo.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636297,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Marseille's 1:0 victory path against injury-hit Celta while covering a 1:1 stalemate given Marseille's 75.0% big-chance waste and behind-closed-doors venue."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.34 combined lambda, 58.5% Poisson Under 2.5 probability, and Marseille's 0.60 UEL goals-per-game conversion."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Marseille's three consecutive clean sheets and de Lange's +9.1 goals prevented meet a Celta attack missing Iago Aspas and Miguel Román."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Reflects Marseille's back-to-back 1:0 wins as the primary outcome, with 1:1 capturing the modal Poisson draw risk if Marseille misfires."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Covers the 27.0% Poisson mode for 2 goals (2:0 or 1:1) alongside the 21.2% probability for a 1:0 single-goal margin."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Aligns with Celta's 100% away UEL half-time draw rate followed by either a late Marseille breakthrough or a shared-points stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:28:18 UTC"
+}
