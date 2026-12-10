@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636313,
+    "matchup": "Omonia Nicosia vs Celtic",
+    "home_team": "Omonia Nicosia",
+    "away_team": "Celtic",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-omonia-nicosia-vs-celtic/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Omonia Nicosia vs Celtic Prediction & Match Analysis: Can Celtic Break Home Resilience? — xG Preview",
+    "meta": {
+      "matchId": "1636313",
+      "league": "UEFA Europa League",
+      "matchup": "Omonia Nicosia vs Celtic",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Blended Poisson-Elo modeling and shared European home resilience favor Omonia Nicosia to avoid defeat against a Celtic side carrying zero clean sheets and zero half-time leads across five league-phase fixtures.",
+    "possibilityAssessment": [
+      "Home Win / Draw supported by 66.22% blended model probability and +10.34% market divergence against away favouritism (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes aligned with 3.11 combined lambda and 100% BTTS/Over 2.5 rate in Celtic's Europa League campaign (Confidence: Moderate, Value: Moderate)",
+      "Celtic second-half surge contingency driven by a 51-hour rest advantage and 75.0% second-half goal distribution (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636313",
+      "league": "UEFA Europa League",
+      "homeTeam": "Omonia Nicosia",
+      "awayTeam": "Celtic",
+      "match_time": "17:45",
+      "match_highlight": "Omonia's unbeaten home scoring run tests Celtic's winless European clean-sheet record.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636313,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Omonia's 2:1 home-control script (39.98% model win share) and the high-density 1:1 draw branch (26.24%), as Celtic's 51-hour rest edge makes excluding the draw unnecessarily narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.11 combined lambda, 60.1% Over 2.5 Poisson expectancy, and two defenses conceding 1.83 and 1.57 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear the scoring gate (80.6% home, 77.0% away) against 0% Celtic European clean sheets and missing defensive starters on both sides."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects the leading Home Win and Over 2.5 synthesis, while 1:1 carries the highest standalone Poisson density (11.3%) if Celtic stay level late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.1%) lead the exact-total Poisson distribution around the 3.11 expected-goal anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win captures Omonia's 57.1% home first-half scoring bias against 0/5 Celtic HT leads, while Draw-Draw covers the balanced 1:1 stalemate fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:31:53 UTC"
+}
