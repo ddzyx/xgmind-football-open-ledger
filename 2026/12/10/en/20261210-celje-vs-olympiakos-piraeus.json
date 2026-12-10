@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636240,
+    "matchup": "Celje vs Olympiakos Piraeus",
+    "home_team": "Celje",
+    "away_team": "Olympiakos Piraeus",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-celje-vs-olympiakos-piraeus/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Celje vs Olympiakos Piraeus Tactical Breakdown & Preview: Depleted Attack vs 2.31 xGA Defense",
+    "meta": {
+      "matchId": "1636240",
+      "league": "UEFA Europa League",
+      "matchup": "Celje vs Olympiakos Piraeus",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Olympiakos Piraeus are projected to win or draw (Draw / Away Win) behind a primary 1:2 away victory, as Kostas Fortounis and Jota Silva exploit Celje's 2.31 xGA defense while away absences keep a 1:1 stalemate viable.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Draw / Away Win led by Olympiakos Piraeus's 1.64 xG and 0.95 xGA edge over Celje (Confidence: Moderate, Value: Moderate)",
+      "Totals & BTTS Thesis: Over 2.5 goals and BTTS Yes driven by 2.80 combined goal expectancy and Santiago Hezze's midfield absence (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Contingency Thesis: Draw-Loss primary and Draw-Draw secondary, with Loss-Draw flagged as a high-volatility reversal path (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636240",
+      "league": "UEFA Europa League",
+      "homeTeam": "Celje",
+      "awayTeam": "Olympiakos Piraeus",
+      "match_time": "17:45",
+      "match_highlight": "Olympiakos's 1.64 xG efficiency tests Celje's leaky 2.31 xGA home backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636240,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:2 away-win base script driven by Olympiakos's 1.64-to-1.13 xG edge and the 1:1 draw script created by El Kaabi and Chiquinho's absences, where a single Away Win would understate finishing risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.80 blended lambda total (53.1% Over 2.5) and Celje's 2.31 xGA/game alongside 100% Over 2.5 rates in their two European home ties."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aligned with a 55.5% BTTS Yes baseline as Olympiakos's 81.2% scoring projection meets Celje's 67.7% home scoring floor against an away pivot missing Santiago Hezze."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Olympiakos's pattern of one-goal European wins (3 of 3) against leaky hosts, while 1:1 reflects the 12.0% modal Poisson draw if away finishing falters."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 Over 2.5 projection, while 2 goals aligns with the 24.4% modal Poisson integer and the secondary 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Olympiakos have drawn 60.0% of European first halves before winning 66.7% of those ties after the break (Draw-Loss), while Draw-Draw covers the 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:18:40 UTC"
+}
