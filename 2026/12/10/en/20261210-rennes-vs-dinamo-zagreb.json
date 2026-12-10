@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636323,
+    "matchup": "Rennes vs Dinamo Zagreb",
+    "home_team": "Rennes",
+    "away_team": "Dinamo Zagreb",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-rennes-vs-dinamo-zagreb/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rennes vs Dinamo Zagreb Tactical Breakdown & Probabilistic Modeling: Lepaul's Surge vs Samba's Void",
+    "meta": {
+      "matchId": "1636323",
+      "league": "UEFA Europa League",
+      "matchup": "Rennes vs Dinamo Zagreb",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rennes are projected to avoid defeat at Roazhon Park (Home Win / Draw) in a 2:1 or 1:1 contest featuring Both Teams To Score (Yes) and a lean toward Over 2.5 Goals.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw leaning toward a narrow Rennes victory (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & BTTS Angle: Over 2.5 Goals and BTTS Yes driven by 2.73 combined lambda and Samba's absence (Confidence: Moderate, Value: Moderate)",
+      "Secondary Stalemate Hedge: 1:1 Draw-Draw if Dinamo's low block blunts Rennes' territorial pressure (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636323",
+      "league": "UEFA Europa League",
+      "homeTeam": "Rennes",
+      "awayTeam": "Dinamo Zagreb",
+      "match_time": "17:45",
+      "match_highlight": "Rennes firepower meets Samba's absence against compact Dinamo Zagreb.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636323,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Rennes victory behind Elo and Lepaul's availability alongside a 1:1 draw given Samba's absence and Dinamo's away clean sheets, avoiding a fragile single Home Win call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.73 combined lambda (51.4% Over 2.5), Rennes' 1.59 xG/game, and Tambouret's open 4-2-3-1 matches without first-choice goalkeeper Brice Samba."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 55.8% model probability as Rennes' intact Lepaul-Szymański attack meets Dinamo's 1.31 xGA/game while Beljo faces Rennes' backup goalkeeper."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Rennes' superior home shot creation paired with defensive absences, while 1:1 covers the 12.7% modal Poisson outcome."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with our primary 2:1 Over 2.5 script, with two goals capturing the tight 1:1 draw contingency."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides were level at half-time in 60% of their European fixtures, projecting a cagey opening before Rennes pull ahead or settle level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:37:54 UTC"
+}
