@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603099,
+    "matchup": "Al Diriyah vs Al-Fayha",
+    "home_team": "Al Diriyah",
+    "away_team": "Al-Fayha",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-10 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261210-al-diriyah-vs-al-fayha/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Al Diriyah vs Al-Fayha: Expected Goals, Defensive Gaps & Match Intelligence",
+    "meta": {
+      "matchId": "1603099",
+      "league": "Pro League",
+      "matchup": "Al Diriyah vs Al-Fayha",
+      "matchTime": "2026-12-10 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Diriyah's 1.74 home goal expectancy against a 2.25 xGA defense anchors a Home Win / Draw projection paired with Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals via 2.77 combined lambda (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by clean-sheet fragility (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603099",
+      "league": "Pro League",
+      "homeTeam": "Al Diriyah",
+      "awayTeam": "Al-Fayha",
+      "match_time": "17:30",
+      "match_highlight": "Al Diriyah's 1.44 xG attack tests Al-Fayha's 2.25 xGA road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603099,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Al Diriyah's superior 2:1 creation-versus-leakage edge alongside the 1:1 stalemate branch caused by 75.7% big-chance waste and Mosquera's saves, where a single call ignores Al Diriyah's 1W-3D-3L home record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.77 total lambda (52.3% Over 2.5 probability) as Al Diriyah attack a 2.25 xGA defense while keeping only 28.6% clean sheets."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model projects 53.6% BTTS Yes, with Al Diriyah scoring in 82.4% of simulations and Al-Fayha's 30.6% set-piece route carrying a 64.3% scoring floor."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects home xG superiority breaking through an exposed road defense, while 1:1 captures the highest raw matrix outcome (11.8%) if wastefulness persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Tactical matchup elevates the 3-goal 2:1 branch (22.2% baseline) slightly above the 2-goal 1:1 compression scenario (24.6% baseline)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "With 71.4% home and 85.7% away half-time draw rates, a level interval gives way to either a rest-aided Al Diriyah surge (Draw-Win) or a shared stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 05:37:57 UTC"
+}
