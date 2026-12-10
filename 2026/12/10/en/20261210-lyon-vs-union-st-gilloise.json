@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636292,
+    "matchup": "Lyon vs Union St. Gilloise",
+    "home_team": "Lyon",
+    "away_team": "Union St. Gilloise",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-lyon-vs-union-st-gilloise/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Lyon vs Union St. Gilloise: Expected Goals, Lineup Vulnerabilities & Match Intelligence",
+    "meta": {
+      "matchId": "1636292",
+      "league": "UEFA Europa League",
+      "matchup": "Lyon vs Union St. Gilloise",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Union St. Gilloise are projected to avoid defeat against market expectations via a Draw / Away Win trajectory, anchored by a 1:2 away victory over an injury-depleted Lyon side.",
+    "possibilityAssessment": [
+      "Draw / Away Win driven by USG's 2.54 xG output and Lyon's eight Confirmed Out injuries (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes backed by 3.00 combined lambda and mutual defensive absences (Confidence: Moderate, Value: High)",
+      "1:1 Draw & Second-Half Comeback hedging USG center-back uncertainty if Ross Sykes misses out (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636292",
+      "league": "UEFA Europa League",
+      "homeTeam": "Lyon",
+      "awayTeam": "Union St. Gilloise",
+      "match_time": "20:00",
+      "match_highlight": "USG's elite pressing meets injury-depleted Lyon at Groupama Stadium.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1636292,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the primary 1:2 away win driven by USG's 2.54 xG and Lyon's eight injuries while retaining the 1:1 draw script given USG's center-back absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.00 combined lambda, USG's 80% Europa League Over 2.5 rate, and Bet365's 1.80 Over pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "USG's 0% failed-to-score rate faces Lyon's 1.51 xGA, while USG's defensive absences leave room for Lyon's 68.0% home scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures USG's second-half stamina and pressing superiority, while 1:1 covers the top-probability Poisson stalemate if Lyon resist early."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals align with the 3.00 lambda and 1:2 primary score, while 2 goals cover the 22.9% modal bin and 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss reflects Lyon's early resilience before USG's 2H surge, while Win-Draw covers an early home goal pegged back by USG's 100% HT-deficit recovery rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:27:41 UTC"
+}
