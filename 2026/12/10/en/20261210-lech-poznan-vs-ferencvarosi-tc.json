@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636281,
+    "matchup": "Lech Poznan vs Ferencvarosi TC",
+    "home_team": "Lech Poznan",
+    "away_team": "Ferencvarosi TC",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-lech-poznan-vs-ferencvarosi-tc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lech Poznan vs Ferencvarosi TC Tactical Breakdown: Expected Goals (xG) & Defensive Vulnerability",
+    "meta": {
+      "matchId": "1636281",
+      "league": "UEFA Europa League",
+      "matchup": "Lech Poznan vs Ferencvarosi TC",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Ferencvarosi TC is projected to secure an away victory over Lech Poznan in an open, multi-goal UEFA Europa League Matchday 6 contest.",
+    "possibilityAssessment": [
+      "Ferencvarosi TC Away Win driven by a 2.16 vs 1.23 xG advantage and Lech Poznan's 3.08 xGA defensive exposure (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes supported by a 3.81 total lambda and Lech Poznan's 77.8% Over 2.5 rate across competition fixtures (Confidence: High, Value: Moderate)",
+      "Late second-half away acceleration following a balanced first half, with strict refereeing and home rest edge posing secondary variance (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636281",
+      "league": "UEFA Europa League",
+      "homeTeam": "Lech Poznan",
+      "awayTeam": "Ferencvarosi TC",
+      "match_time": "20:00",
+      "match_highlight": "Ferencvarosi TC's 2.16 xG attack tests Lech Poznan's depleted 3.08 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636281,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Ferencvarosi TC's 5W-1D-0L away competition record and 2.16 xG attack target a Lech Poznan defense conceding 3.08 xGA without three confirmed defenders."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.81 combined lambda and Lech Poznan's 77.8% Over 2.5 rate in competition matches strongly support three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Ferencvarosi TC carries a 92.7% scoring expectancy against Lech's 3.08 xGA, while Lech clears 1.23 xG against a 33.3% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "Both 1:2 (9.0%) and 1:3 (7.9%) top the Poisson scoreline matrix, reflecting Ferencvaros's road winning efficiency alongside one Lech home strike."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (20.4%) and four goals (19.4%) hold the highest Poisson probabilities, matching the 3.81 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Ferencvarosi TC has turned 6 of 7 half-time draws into full-time wins (Draw-Loss), while Lech has trailed at the break in 5 of 9 matches (Loss-Loss)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:20:59 UTC"
+}
