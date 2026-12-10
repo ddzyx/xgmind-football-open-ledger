@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654580,
+    "matchup": "Cruz Azul vs Guadalajara Chivas",
+    "home_team": "Cruz Azul",
+    "away_team": "Guadalajara Chivas",
+    "league": "Liga MX",
+    "kickoff_utc": "2026-12-11 02:00:00",
+    "source_url": "https://xgmind.com/matches/20261211-cruz-azul-vs-guadalajara-chivas/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cruz Azul vs Guadalajara Chivas Prediction & Match Analysis: Can Chivas Hold Off La Máquina's xG?",
+    "meta": {
+      "matchId": "1654580",
+      "league": "Liga MX",
+      "matchup": "Cruz Azul vs Guadalajara Chivas",
+      "matchTime": "2026-12-11 02:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cruz Azul's 1.97 xG home attack and second-half acceleration position La Máquina to avoid defeat against Guadalajara Chivas in a competitive Apertura Final first leg.",
+    "possibilityAssessment": [
+      "Cruz Azul Home Win / Draw driven by 42.28% blended win probability and Chivas' 60.0% away draw profile (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes anchored by 2.94 combined lambda and sub-24% clean-sheet projections for both sides (Confidence: Moderate, Value: Moderate)",
+      "1:1 first-leg stalemate hedge if Guadalajara Chivas' compact block contains central supply across 90 minutes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654580",
+      "league": "Liga MX",
+      "homeTeam": "Cruz Azul",
+      "awayTeam": "Guadalajara Chivas",
+      "match_time": "02:00",
+      "match_highlight": "Cruz Azul's second-half surge tests Chivas' doubtful flanks",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654580,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Cruz Azul's 2:1 home attacking breakthrough (42.28% win probability) alongside Chivas' 1:1 road containment script (60.0% away draw rate), where a single call overlooks either side's strongest mechanism."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.94 combined lambda (56.3% Over 2.5 Poisson probability), Cruz Azul's 76.2% Over 2.5 season rate, and a 19.0% home-team clean-sheet rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Poisson modeling projects 59.9% BTTS Yes (77.7% home and 76.3% away scoring probabilities), matching 60.0% BTTS rates in each side's venue split."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Cruz Azul's home xG and rest edge over fatigued visiting flanks, while 1:1 captures the 12.0% modal scoreline and Chivas' road draw tendency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "The total-goals curve peaks tightly on 2 (23.4%) and 3 goals (22.4%), with Cruz Azul's 70.0% home Over 2.5 rate nudging the primary expectation toward 3."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Cruz Azul won 4 of 4 level home half-times (Draw-Win), whereas Chivas drew 3 of 4 level away half-times (Draw-Draw) in disciplined road outings."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 14:08:31 UTC"
+}
