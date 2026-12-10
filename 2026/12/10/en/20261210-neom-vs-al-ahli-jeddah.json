@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603124,
+    "matchup": "NEOM vs Al-Ahli Jeddah",
+    "home_team": "NEOM",
+    "away_team": "Al-Ahli Jeddah",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-10 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-neom-vs-al-ahli-jeddah/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling NEOM vs Al-Ahli Jeddah: Expected Goals (xG), Fatigue & Match Preview",
+    "meta": {
+      "matchId": "1603124",
+      "league": "Pro League",
+      "matchup": "NEOM vs Al-Ahli Jeddah",
+      "matchTime": "2026-12-10 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads with an Al-Ahli Jeddah 1:2 victory prioritized, Over 2.5 Goals, and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary Thesis: Draw / Away Win led by Al-Ahli Jeddah's 2.85 xG/match attack with the Draw retained for 46-hour turnaround fatigue (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals and BTTS: Yes backed by 3.20 combined lambda and mutual 28.6% clean-sheet rates (Confidence: Moderate, Value: High)",
+      "Contingency Angle: Fatigue-driven 1:1 stalemate (2 Total Goals) if NEOM's 1.15 xGA/match home defense slows Al-Ahli late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603124",
+      "league": "Pro League",
+      "homeTeam": "NEOM",
+      "awayTeam": "Al-Ahli Jeddah",
+      "match_time": "17:00",
+      "match_highlight": "Al-Ahli Jeddah's 2.85 xG attack tests NEOM after a 46-hour turnaround.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603124,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchors around the leading 1:2 Al-Ahli Jeddah win script driven by their 2.85 xG/game edge while retaining the 1:1 draw script because a 46-hour turnaround and 3W-0D-4L road record make a single away call riskier."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.20 combined lambda, 62.0% baseline Over 2.5 probability, and Al-Ahli Jeddah's 92.9% Over 2.5 rate across 14 league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 62.6% BTTS probability, identical 28.6% seasonal clean-sheet rates, and strong scoring floors from Ivan Toney and Saïd Benrahma."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Al-Ahli Jeddah's superior finishing edge over a leaky NEOM backline, while 1:1 reflects the top baseline Poisson score if visitor fatigue stalls their second half."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the two highest Poisson total-goal buckets (22.3% for 3 goals, 21.4% for 2 goals) aligned with 1:2 and 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects NEOM's 50.0% halftime draw rate and Al-Ahli's 66.7% second-half away goal share, splitting between a late Al-Ahli winner and a held stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 05:25:12 UTC"
+}
