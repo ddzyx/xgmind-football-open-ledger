@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636391,
+    "matchup": "Brann vs SC Braga",
+    "home_team": "Brann",
+    "away_team": "SC Braga",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-brann-vs-sc-braga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Brann vs SC Braga: Expected Goals (xG), Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1636391",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Brann vs SC Braga",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SC Braga are projected to avoid defeat against Brann in Bergen, led by a 1:2 away victory with a 1:1 draw as the primary alternative.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures SC Braga's Elo edge and Brann's midfield absence alongside Braga's away draw tendency (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligns with a 3.09 combined lambda and Brann's high-scoring, zero-clean-sheet European trend (Confidence: Moderate, Value: High)",
+      "BTTS: Yes (1:1 Draw Scenario) covers a cautious first half followed by traded goals from set plays and transitions (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636391",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Brann",
+      "awayTeam": "SC Braga",
+      "match_time": "17:45",
+      "match_highlight": "Brann's set-piece volume challenges Braga's reshuffled defense without Gustaf Lagerbielke.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636391,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Braga's superior Elo and Brann's loss of Jacob Lungi Sorensen favor a 1:2 away win, while Lagerbielke's absence and Braga's away draw pattern keep a 1:1 stalemate formally retained."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.09 combined lambda, Brann's 2.01 xG and 1.52 xGA, and four Over 2.5 results in Brann's last five home European games support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Brann's 81.0% scoring expectation against a Lagerbielke-less Braga backline and Braga's 76.1% scoring projection against zero Brann European clean sheets point to both sides scoring."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Braga's blended model lead, Over 2.5, and BTTS Yes, while 1:1 reflects the modal 11.3% scoreline and Braga's away European draw tendency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.3%) top the model distribution, capturing the 1:2 away win and 1:1 draw branches respectively."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Braga have drawn at half-time in all five European away games with zero first-half goals, pointing to a level interval before either a Braga winner (Draw-Loss) or shared points (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:41:41 UTC"
+}
