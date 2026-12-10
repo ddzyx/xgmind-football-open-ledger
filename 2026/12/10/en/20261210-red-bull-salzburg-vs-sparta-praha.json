@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636331,
+    "matchup": "Red Bull Salzburg vs Sparta Praha",
+    "home_team": "Red Bull Salzburg",
+    "away_team": "Sparta Praha",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-red-bull-salzburg-vs-sparta-praha/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Red Bull Salzburg vs Sparta Praha Prediction & Match Analysis: Surovčík Out Tests Visitors — xG Preview",
+    "meta": {
+      "matchId": "1636331",
+      "league": "UEFA Europa League",
+      "matchup": "Red Bull Salzburg vs Sparta Praha",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Red Bull Salzburg's high press and home advantage support a Home Win / Draw projection against a Sparta Praha side missing starting goalkeeper Jakub Surovčík.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction: Home Win / Draw — Salzburg carry the leading win edge while the draw covers European finishing variance (Confidence: Moderate, Value: Moderate)",
+      "Totals angle: Over 2.5 Goals — Combined 3.35 lambda and Sparta's 2.00 European goals conceded per match support three or more goals (Confidence: Moderate, Value: High)",
+      "BTTS angle: Yes — Both clubs average above 1.60 xG and 1.65 xGA per Europa League outing with Sparta holding a 0% clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636331",
+      "league": "UEFA Europa League",
+      "homeTeam": "Red Bull Salzburg",
+      "awayTeam": "Sparta Praha",
+      "match_time": "20:00",
+      "match_highlight": "Salzburg's high press targets Sparta's depleted defense and backup goalkeeper Hegyi.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636331,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Salzburg's 2:1 home-win edge driven by Sparta's goalkeeping absence alongside the 1:1 draw script if home finishing waste persists."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.35 combined lambda, 65.1% model Over 2.5 probability, and Sparta's 2.00 goals conceded per European match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 66.3% model BTTS probability, Sparta's 80% European BTTS rate with zero clean sheets, and Salzburg's 1.75 xGA per game."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Salzburg's second-half pressure on backup goalkeeper Hegyi, while 1:1 captures Salzburg's 78.6% big-chance waste rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.0%) and 2 goals (20.2%) represent the top two probabilities in the Dixon-Coles goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Win"
+        ],
+        "comment": "Salzburg have won four of four European ties drawn at halftime with a 15.4% first-half goal share, while Sparta have lost two of three halftime leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:38:40 UTC"
+}
