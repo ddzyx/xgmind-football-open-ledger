@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603119,
+    "matchup": "Al-Faisaly FC vs Al Riyadh",
+    "home_team": "Al-Faisaly FC",
+    "away_team": "Al Riyadh",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-10 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-al-faisaly-fc-vs-al-riyadh/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Faisaly FC vs Al Riyadh Tactical Breakdown & Probabilistic Modeling: Road Defense Under Siege",
+    "meta": {
+      "matchId": "1603119",
+      "league": "Pro League",
+      "matchup": "Al-Faisaly FC vs Al Riyadh",
+      "matchTime": "2026-12-10 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Faisaly FC are projected to secure at least a point via Home Win / Draw in an open second-half contest featuring Over 2.5 Goals and Both Teams To Score.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by 49.2% home win and 23.5% draw model probabilities against winless-away Al Riyadh (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals (2:1 primary scoreline) driven by 3.24 combined goal expectancy and both defenses conceding 2.00+ per match (Confidence: Moderate, Value: Moderate)",
+      "Second-half breakthrough (Draw-Win / Draw-Draw) reflecting zero half-time leads for Al-Faisaly overall and Al Riyadh away (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603119",
+      "league": "Pro League",
+      "homeTeam": "Al-Faisaly FC",
+      "awayTeam": "Al Riyadh",
+      "match_time": "17:00",
+      "match_highlight": "Al-Faisaly's Mendy-Bongonda tandem tests Al Riyadh's winless road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603119,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 home breakthrough against Al Riyadh's 0W-3D-4L road record and the 1:1 draw script given Al-Faisaly's 14.3% home clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.24 combined goal expectancy (62.8% Over 2.5 probability) and both clubs conceding at least 2.00 goals per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aligned with 63.5% BTTS probability, Al-Faisaly's 71.4% home BTTS rate, and shared 14.3% venue clean-sheet records."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on a 2:1 home victory via superior home attacking form while retaining the 10.5% modal 1:1 stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Captures the two highest Poisson goal-count probabilities (22.2% for 3 goals, 21.1% for 2 goals) around a 3.24 lambda total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw at half-time in 57.1% of their respective home/away matches before Al-Faisaly's second-half bias decides between a win and a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 05:15:25 UTC"
+}
