@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603117,
+    "matchup": "Al Diriyah vs Al Shabab",
+    "home_team": "Al Diriyah",
+    "away_team": "Al Shabab",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-10 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-al-diriyah-vs-al-shabab/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Diriyah vs Al Shabab Prediction & Match Analysis: Can Home xG Break Shabab's Streak?",
+    "meta": {
+      "matchId": "1603117",
+      "league": "Pro League",
+      "matchup": "Al Diriyah vs Al Shabab",
+      "matchTime": "2026-12-10 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backing Draw / Away Win (led by Al Shabab) alongside Over 2.5 and BTTS Yes captures the visitors' superior finishing and set-piece edge while respecting home chance creation.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Al Shabab's clinical midfield and four-match winning run (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals supported by a 2.78 combined lambda and 3.06 combined season xG (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score Yes driven by mutual scoring floors above 74% against sub-40% clean-sheet rates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603117",
+      "league": "Pro League",
+      "homeTeam": "Al Diriyah",
+      "awayTeam": "Al Shabab",
+      "match_time": "17:00",
+      "match_highlight": "Al Shabab's clinical midfield tests Al Diriyah's wasteful 1.44 xG attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603117,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Al Shabab's primary 1:2 conversion edge and the high-density 1:1 draw script, as a single away call overlooks Al Shabab's 1.65 xGA exposure and five league draws."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.78 combined lambda, 3.06 combined season xG, and 52.6% baseline Over 2.5 probability once the opening goal breaks mid-block caution."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks project above a 74% scoring probability (57.0% BTTS Yes), pitting Al Diriyah's 1.44 xG against Al Shabab's 1.65 xGA and Al Shabab's 1.69 goals per game against a 28.6% home clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 pairs Al Shabab's clinical finishing and set-piece edge with one home reply, while 1:1 reflects the 12.6% modal Poisson draw scenario."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 Over 2.5 script (22.2%), while 2 goals captures the 24.6% modal bucket led by a 1:1 draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams draw heavily at half-time (71.4% home for Al Diriyah, 61.5% overall for Al Shabab) before second-half execution tilts toward either a late Al Shabab winner or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 05:12:31 UTC"
+}
