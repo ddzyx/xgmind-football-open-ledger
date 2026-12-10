@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636263,
+    "matchup": "Hapoel Beer Sheva vs Juventus",
+    "home_team": "Hapoel Beer Sheva",
+    "away_team": "Juventus",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-hapoel-beer-sheva-vs-juventus/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Hapoel Beer Sheva vs Juventus: Expected Goals (xG), Squad Rotation & Match Preview",
+    "meta": {
+      "matchId": "1636263",
+      "league": "UEFA Europa League",
+      "matchup": "Hapoel Beer Sheva vs Juventus",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Juventus hold decisive attacking and structural superiority to secure an away Europa League victory over depleted Hapoel Beer Sheva in Bucharest.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction: Away Win driven by Juventus's 2.26 xG per game against Hapoel's 1.62 xGA (Confidence: Moderate, Value: Moderate)",
+      "Secondary scoring thesis: Over 2.5 goals and BTTS Yes aligned with a 3.14 total lambda and Juventus's 20% clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Contingency shutout branch: Away Win by 0:2 if Hapoel's 81.8% big-chance waste persists without Dan Biton (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636263",
+      "league": "UEFA Europa League",
+      "homeTeam": "Hapoel Beer Sheva",
+      "awayTeam": "Juventus",
+      "match_time": "17:45",
+      "match_highlight": "Juventus's prolific European attack meets Hapoel's high press in Bucharest.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636263,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Juventus's 2.26 xG-per-match attack and confirmed forward starters should outscore a Hapoel side missing Lucas Ventura and Dan Biton for a 1:2 or 1:3 away victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.14 total lambda, 60.7% Over 2.5 baseline, and Juventus's five consecutive Over 2.5 Europa League matches support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Juventus have conceded in four of five European outings and miss Manuel Locatelli and Khéphren Thuram ahead of rotated goalkeeper Neto, giving Hapoel's press a realistic scoring route."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "1:2 reflects Juventus's 9.9% top away-win density and 100% one-goal road win rate in Europe, while 1:3 captures late bench expansion via Nick Woltemade."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals leads the Poisson distribution at 22.3%, with four goals (17.5%) covering late transition scoring as Hapoel tire."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Juventus's 53.3% first-half goal share backs an early lead held to full-time (Loss-Loss), while Draw-Loss covers first-half resistance on bumpy turf before late Italian quality tells."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:21:42 UTC"
+}
