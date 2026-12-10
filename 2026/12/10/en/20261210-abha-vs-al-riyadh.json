@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603098,
+    "matchup": "Abha vs Al Riyadh",
+    "home_team": "Abha",
+    "away_team": "Al Riyadh",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-10 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261210-abha-vs-al-riyadh/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Abha vs Al Riyadh Prediction & Match Analysis: Can Set Pieces Break the Winless Drought? — xG Preview",
+    "meta": {
+      "matchId": "1603098",
+      "league": "Pro League",
+      "matchup": "Abha vs Al Riyadh",
+      "matchTime": "2026-12-10 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Projecting Abha to avoid defeat via Home Win / Draw in an Under 2.5 contest anchored by a 1:1 modal script and a narrow 1:0 home-win alternative.",
+    "possibilityAssessment": [
+      "Home Win / Draw covering Abha's 37.5% model win probability and 30.0% draw probability against winless road visitors (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals supported by a 2.26 combined lambda and six of Abha's seven home league games staying below three goals (Confidence: High, Value: Moderate)",
+      "Both Teams To Score Yes reflecting Abha's 0.0% home clean-sheet rate and Al Riyadh's 14.3% away clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603098",
+      "league": "Pro League",
+      "homeTeam": "Abha",
+      "awayTeam": "Al Riyadh",
+      "match_time": "12:30",
+      "match_highlight": "Winless Abha test Al Riyadh's porous road defense via set-piece pressure.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603098,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 1:0 set-piece home breakthrough and the modal 1:1 stalemate, as Abha's 0-4-10 overall record precludes a single Home Win while Al Riyadh's 0-3-4 away record argues against an away victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.26 combined lambda, sub-0.90 xG per match for both attacks, and six of Abha's seven home fixtures finishing Under 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Driven by mutual clean-sheet fragility, with Abha recording 0.0% clean sheets at home and Al Riyadh keeping just 14.3% on the road alongside 1.66 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 14.0% while 1:0 (11.6%) captures Abha's set-piece edge if Al Riyadh's 57.1% away scoreless tendency recurs."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (27.3%) and 1 goal (22.3%) represent the two densest buckets in the total-goal distribution under a 2.26 lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides have zero half-time leads at tonight's venue roles, pointing to a level first half before either Abha's second-half surge breaks through (Draw-Win) or the stalemate holds (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 00:37:35 UTC"
+}
