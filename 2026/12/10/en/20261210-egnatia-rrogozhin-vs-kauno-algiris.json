@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636403,
+    "matchup": "Egnatia Rrogozhinë vs Kauno Žalgiris",
+    "home_team": "Egnatia Rrogozhinë",
+    "away_team": "Kauno Žalgiris",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-egnatia-rrogozhin-vs-kauno-algiris/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Egnatia Rrogozhinë vs Kauno Žalgiris Prediction & Match Analysis: Rested Hosts Target Playoff Push",
+    "meta": {
+      "matchId": "1636403",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Egnatia Rrogozhinë vs Kauno Žalgiris",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Egnatia Rrogozhinë are projected to secure a controlled ordinary full-time home victory against Kauno Žalgiris under an Under 2.5 and BTTS No match profile.",
+    "possibilityAssessment": [
+      "Home Win — Egnatia Rrogozhinë leverage home territory and quantitative superiority to claim three crucial Round 5 points (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals — Controlled home tempo and the visitors' limited away scoring output anchor a two-goal ceiling (Confidence: Moderate, Value: Moderate)",
+      "2:1 Home Win Hedge — Egnatia's winless clean-sheet streak in Europe leaves a narrow one-goal margin as the secondary branch (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636403",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Egnatia Rrogozhinë",
+      "awayTeam": "Kauno Žalgiris",
+      "match_time": "20:00",
+      "match_highlight": "Rested Egnatia host depleted Kauno Žalgiris in vital Conference League clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636403,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by Egnatia's 64.9% model win probability, rested primary XI, and Kauno Žalgiris's 0W-2L away European record with key absences."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Egnatia's 1.00 goals-per-game European scoring rate and Kauno's depleted road attack pull expected totals below the raw 2.93 lambda."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Kauno Žalgiris failed to score in both away Conference League fixtures and miss Ourega, Ribeiro, and Baldassarra against a reinforced Egnatia defense."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 leads the Dixon-Coles matrix (11.4%) via home shutout control, while 2:1 (9.8%) covers Egnatia's zero European clean-sheet trend."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two (23.4%) and three (22.4%) goals dominate the goal distribution, reflecting either a clean 2:0 home win or a 2:1 conceded-goal branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Egnatia drew at half-time in both home Conference League matches before accelerating late, with Win-Win covering an early breakthrough against Kauno's 0-2 away HT record."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 08:48:29 UTC"
+}
