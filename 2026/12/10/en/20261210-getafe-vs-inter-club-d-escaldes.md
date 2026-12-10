@@ -1,0 +1,83 @@
+# Getafe vs Inter Club d'Escaldes Prediction & Match Analysis: Can Depleted Blues Break Drought? — xG Preview
+
+> **Competition**: UEFA Europa Conference League
+> **Kickoff**: 2026-12-10 17:45 UTC
+> **Source**: [XG Mind AI — Predictive Football Terminal](https://xgmind.com)
+
+---
+
+Getafe welcome Andorran visitors Inter Club d&#x27;Escaldes to the Coliseum Alfonso Pérez on Matchday 5 of the UEFA Europa Conference League league phase, with the hosts clinging to faint knockout play-off hopes on just one point while the visitors sit two points higher in 28th place. Tactical debate surrounds whether José Bordalás&#x27;s injury-hit Spanish side—winless and scoreless across five straight matches in all competitions—can finally convert superior underlying chance creation into a vital home victory against a club adapting to a recent coaching departure. By synthesizing verified expected-goals profiles, squad availability records, half-time-to-full-time scoring patterns, and independent Poisson projections, XG Mind AI deconstructs both the decisive attacking edge and the defensive vulnerabilities shaping this 90-minute contest.
+
+📌 Getafe vs Inter Club d&#x27;Escaldes: Match Intelligence Brief
+
+Fixture ID
+
+: 1636417
+
+Matchup
+
+: Getafe vs Inter Club d&#x27;Escaldes
+
+Competition
+
+: UEFA Europa Conference League, League Stage - 5
+
+Kickoff Time
+
+: 2026-12-10 17:45 UTC
+
+Key Tactical Watchpoint
+
+: Whether Getafe&#x27;s progressive flanks and twin strikers can overcome an 85.7% big-chance waste rate against an Inter Club d&#x27;Escaldes defense conceding 2.23 xGA per match.
+
+📊 1. Getafe Attacking Structure vs Inter Club d&#x27;Escaldes Defensive Counter
+
+⚔️ Head-to-Head History: First Competitive Meeting Between Both Sides
+
+No competitive matches have occurred between Getafe and Inter Club d&#x27;Escaldes in recent seasons, leaving zero historical head-to-head precedent to anchor tactical matchups.
+
+Date
+
+Competition
+
+Home Team
+
+Score (HT)
+
+Away Team
+
+N/A
+
+UEFA Europa Conference League
+
+Getafe
+
+No prior competitive meetings
+
+Inter Club d&#x27;Escaldes
+
+📈 Team Form &amp; Tactical Style Breakdown: Territorial Pressure vs Transition Adaptability
+
+Home Team (Getafe):
+
+José Bordalás&#x27;s side enter Matchday 5 in deep statistical dissonance. Across their last five matches in all competitions, Getafe have failed to score a single goal—falling 0:3 at home to Valencia on December 6, losing 0:1 away to Real Ávila in the Copa del Rey, drawing 0:0 at Espanyol, losing 0:1 at Saburtalo (FC Iberia 1999) in this competition, and suffering a 0:3 home defeat to Atlético Madrid. In the Conference League league phase, they sit 34th with one point (0W-1D-3L, 3 goals scored, 8 conceded), yet verified match tracking shows they are generating 1.56 xG per match alongside 55.1% average possession and 4.8 final-third possession wins per game. Left-back Johan Mojica (6.0 line-breaking passes per 90) and central defender Zaid Romero (7.2 line-breaking passes per 90) supply reliable vertical progression toward Borja Mayoral and Martín Satriano (3.4 opponent-box touches per 90, 2.5 xGOT), supported by Ramón Terrats (3.7 line-breaking passes per 90, 1.5 xGOT).
+
+Getafe&#x27;s core problem is neither territory nor chance volume, but ruthless finishing variance and an 85.7% big-chance waste rate compounded by zero clean sheets in six Conference League fixtures.
+
+Defensively, conceding 1.69 xGA and 2.00 actual goals per league-phase match—including a 2:5 loss to FC Lugano—leaves minimal margin for error if early chances go begging.
+
+Away Team (Inter Club d&#x27;Escaldes):
+
+Sitting 28th on three points (1W-0D-3L, 4 goals for, 7 against), Inter Club d&#x27;Escaldes arrive in Madrid carrying the momentum of a landmark 2:0 home victory over FC Copenhagen on November 26, even though domestic form has wobbled since head coach Felip Ortiz departed for FC Botoșani in late November. Under interim manager Marc Castells, the Andorran champions followed the Copenhagen upset with a 1:1 draw against Casa de Portugal and a 0:2 home loss to FC Santa Coloma on December 6. Across seven Conference League appearances (qualifiers and league phase), Inter have found the net in six of seven matches—failing to score only once (a 0:2 defeat at Mjällby)—with attackers such as Faysal Chouaib, Domi Berlanga, and Maurizio Pochettino offering counter-attacking outlets.
+
+However, Inter&#x27;s defensive numbers reveal severe vulnerability against higher-caliber opposition: across three tracked Conference League fixtures they have conceded 2.23 xGA per match, while keeping only one clean sheet in four away European outings.
+
+With 59.0% domestic-weighted possession rarely replicable at the Coliseum, their 66.7% big-chance missed ratio and reliance on compact mid-to-low blocks will face sustained stress from Spanish wing play.
+
+🔍 Core Statistical Comparison: Getafe Hold Clear xG Advantage Despite Goals Drought
+
+---
+
+*This match preview is generated by XG Mind AI quant model for sports analytical research.*
+
+👉 [Read Full Tactical Breakdown & Probability Matrix on XG Mind AI](https://xgmind.com/matches/20261210-getafe-vs-inter-club-d-escaldes/)
