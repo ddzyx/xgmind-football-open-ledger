@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636470,
+    "matchup": "St. Truiden vs Ajax",
+    "home_team": "St. Truiden",
+    "away_team": "Ajax",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261210-st-truiden-vs-ajax/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "St. Truiden vs Ajax Prediction & Match Analysis: Can Depleted Ajax Survive Stayen's Press? — xG Preview",
+    "meta": {
+      "matchId": "1636470",
+      "league": "UEFA Europa Conference League",
+      "matchup": "St. Truiden vs Ajax",
+      "matchTime": "2026-12-10 20:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "St. Truiden (Home Win / Draw) represents the optimal quantitative projection in an open, two-way scoring contest expected to produce Over 2.5 goals.",
+    "possibilityAssessment": [
+      "Primary 1X2 Trajectory: Home Win / Draw driven by St. Truiden's 64.10% blended model support and Stayen pressing edge (Confidence: Moderate, Value: High)",
+      "Totals Outlook: Over 2.5 Goals backed by 3.09 lambda_total and Ajax's 100% away European Over 2.5 rate (Confidence: High, Value: Moderate)",
+      "BTTS & Variance Branch: BTTS Yes with 1:1 draw coverage if St. Truiden's high big-chance miss rate caps home scoring (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636470",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "St. Truiden",
+      "awayTeam": "Ajax",
+      "match_time": "20:00",
+      "match_highlight": "Ajax's defensive and goalkeeping absences test Stayen's unbeaten European press.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1636470,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchors around the 2:1 home victory script led by St. Truiden's pressing edge, while retaining the 1:1 draw branch because Ajax's elite attacking core remains capable of answering a single goal."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.09 combined lambda_total, 4.18 combined UECL xG, and Ajax conceding in every away European fixture this season."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "St. Truiden average 1.77 xG/match against a depleted Ajax defense with zero away clean sheets, while Ajax's 2.41 xG/match exploits St. Truiden's 1.23 xGA/match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects St. Truiden converting home pressing pressure against backup goalkeeper Paes, with 1:1 capturing the unadjusted modal Poisson draw if home finishing efficiency dips."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 Goals (22.4%) and 2 Goals (22.3%) sit atop the Poisson goal-count distribution around the 3.09 lambda_total anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects low first-half scoring rates before St. Truiden's rest edge tells late, while Win-Draw covers an early home press neutralized by Ajax's second-half surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 09:03:13 UTC"
+}
