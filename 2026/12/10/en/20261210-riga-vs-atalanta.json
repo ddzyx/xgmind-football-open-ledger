@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636467,
+    "matchup": "Riga vs Atalanta",
+    "home_team": "Riga",
+    "away_team": "Atalanta",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-riga-vs-atalanta/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Riga vs Atalanta Prediction & Match Analysis: Can Depleted Hosts Hold Atalanta at Skonto?",
+    "meta": {
+      "matchId": "1636467",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Riga vs Atalanta",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atalanta is projected to secure an ordinary full-time away victory by exploiting Serie A attacking depth against a Riga lineup weakened by dual suspensions in goal and midfield.",
+    "possibilityAssessment": [
+      "Away Win driven by Atalanta's wing-back progression, superior finishing talent, and Riga's goalkeeping disruption (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals supported by Atalanta's 3.25-goal European match average and 2.37 decayed recent goals scored per outing (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) backed by Riga scoring in all four European home ties and Atalanta conceding 1.50 goals per league-phase match (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636467",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Riga",
+      "awayTeam": "Atalanta",
+      "match_time": "17:45",
+      "match_highlight": "Suspended Riga keeper and captain test hosts against Serie A firepower.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636467,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Atalanta's superior attacking personnel and Riga's forced changes in goal and central midfield concentrate support on a 1:2 or 0:2 away victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Atalanta's 1.75 goals scored and 1.50 conceded per European match align with market Over 2.5 pricing against a depleted home keeper."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Riga scored in every European home tie this season while Atalanta kept clean sheets in only two of six Conference League matches without Carnesecchi."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "A 1:2 away win reflects Atalanta's one-goal European road winning margin alongside defensive vulnerability, with 0:2 covering a shutout if Riga's attack stalls."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals fits the primary 1:2 script, while two goals covers the cold-weather control branch reflected in Riga's 77.8% European Under 2.5 rate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Atalanta's zero-percent first-half goal share in European away games supports Draw-Loss, while Loss-Loss covers early capitalization on Riga's backup keeper."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 07:08:19 UTC"
+}
