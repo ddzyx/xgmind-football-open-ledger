@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636214,
+    "matchup": "Anderlecht vs 1899 Hoffenheim",
+    "home_team": "Anderlecht",
+    "away_team": "1899 Hoffenheim",
+    "league": "UEFA Europa League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-anderlecht-vs-1899-hoffenheim/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Anderlecht vs 1899 Hoffenheim Prediction & Match Analysis: Can Hosts Exploit Defensive Crisis? — xG Preview",
+    "meta": {
+      "matchId": "1636214",
+      "league": "UEFA Europa League",
+      "matchup": "Anderlecht vs 1899 Hoffenheim",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Anderlecht's 1.06 xGA defensive structure, 143-hour rest edge, and +2.3 vs -2.2 goalkeeper prevention advantage support Home Win / Draw in an open second-half contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw leads as Anderlecht exploit Hoffenheim's four defensive absences (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes backed by 3.04 total lambda and 70.2% away scoring probability (Confidence: Moderate, Value: High)",
+      "1:1 Draw branch covers finishing variance from Tawfik Bentayeb's fractured fibula (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636214",
+      "league": "UEFA Europa League",
+      "homeTeam": "Anderlecht",
+      "awayTeam": "1899 Hoffenheim",
+      "match_time": "17:45",
+      "match_highlight": "Rested Anderlecht attack Hoffenheim's depleted backline despite Bentayeb's absence.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636214,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anderlecht's home xGA edge and Hoffenheim's four defensive absences make Home Win the primary 2:1 script, while Bentayeb's fracture plus Hoffenheim's 1.76 xG justify retaining the 1:1 Draw."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.04 combined lambda, Hoffenheim's 1.64 xGA/game, and 58.6% Over 2.5 baseline point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Anderlecht score in 100% of home UEL games against a 20% away clean-sheet rate, while Hoffenheim carry a 70.2% modeled scoring probability."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Anderlecht's second-half stamina and goalkeeping edge against an open visitor, while 1:1 covers finishing waste without Bentayeb."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align directly with the 3.04 lambda and 2:1 anchor, with two goals representing the tighter 1:1 wastage branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Over 75% of goals in both sides' UEL samples arrive after half-time, making a level interval followed by a home breakthrough or 1:1 stalemate most plausible."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:08:32 UTC"
+}
