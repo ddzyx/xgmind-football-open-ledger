@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636407,
+    "matchup": "FC Copenhagen vs FC Lugano",
+    "home_team": "FC Copenhagen",
+    "away_team": "FC Lugano",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-fc-copenhagen-vs-fc-lugano/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Copenhagen vs FC Lugano Tactical Breakdown & Probabilistic Modeling: Parken Control vs 1.91 xGA",
+    "meta": {
+      "matchId": "1636407",
+      "league": "UEFA Europa Conference League",
+      "matchup": "FC Copenhagen vs FC Lugano",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backed by a 74.42% combined Home Win or Draw probability in the Dixon-Coles and Elo blend, FC Copenhagen are projected to avoid defeat against FC Lugano in a 2:1 or 1:1 contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction leans toward FC Copenhagen Home Win / Draw via a 48.81% home-win model anchor and 25.61% draw hedge (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals aligns with a 2.96 combined expected-goal total and five straight Over 2.5 European home matches at Parken (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) reflects 57.2% Poisson baseline density as Lugano face backup keeper Runarsson while conceding 1.91 xGA (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636407",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "FC Copenhagen",
+      "awayTeam": "FC Lugano",
+      "match_time": "17:45",
+      "match_highlight": "Copenhagen's Parken counter-attacks test Lugano's 1.91 xGA without Diant Ramaj.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636407,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Home Win (2:1) behind Parken's 5-for-5 European record and 0.61 xGA alongside Draw (1:1) because confirmed goalkeeper and centre-back absences leave Copenhagen vulnerable to a single call failing."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.96 combined lambda (56.8% Over 2.5 probability), Lugano's 1.91 xGA, and Copenhagen's 100% Over 2.5 European home record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear scoring floors (84.1% home, 67.4% away) as Lugano hold 0% away clean sheets and Copenhagen miss Diant Ramaj."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Copenhagen's counter-attacking edge over Lugano's 1.91 xGA, while 1:1 captures the highest raw Poisson density (11.2%) if finishing waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 Over 2.5 script (22.4% Poisson baseline), with 2 goals covering the 1:1 draw branch (23.2% baseline)."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win aligns with Copenhagen's 80% European home half-time lead conversion rate, while Draw-Draw covers a cautious opening half leading to a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:44:54 UTC"
+}
