@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636443,
+    "matchup": "Lincoln Red Imps FC vs FC Midtjylland",
+    "home_team": "Lincoln Red Imps FC",
+    "away_team": "FC Midtjylland",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-lincoln-red-imps-fc-vs-fc-midtjylland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lincoln Red Imps FC vs FC Midtjylland Match Analysis: xG Asymmetry & Model Preview",
+    "meta": {
+      "matchId": "1636443",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Lincoln Red Imps FC vs FC Midtjylland",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Midtjylland are projected to secure a full-time Away Win driven by superior European chance creation and defensive structure.",
+    "possibilityAssessment": [
+      "FC Midtjylland ordinary Away Win behind a 2.27 xG/match attack (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals led by a 3.31 combined lambda and 1:2 primary script (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes via Lincoln's set-piece efficiency, with 0:2 as the clean-sheet hedge (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636443",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Lincoln Red Imps FC",
+      "awayTeam": "FC Midtjylland",
+      "match_time": "17:45",
+      "match_highlight": "Midtjylland's 2.27 xG attack targets Lincoln's leaky 2.87 xGA low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636443,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Supported by the primary 1:2 and secondary 0:2 scripts as FC Midtjylland's 2.27 xG/match offense exploits Lincoln's 2.87 xGA/match defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.31 combined lambda, 64.3% Over 2.5 model probability, and Lincoln's 2.87 xGA/match exposure favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Projected at 65.0% as Lincoln's four-match European scoring streak and 50.0% set-piece share confront Midtjylland's 1.83 European xGA/match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 captures Midtjylland's decisive attacking superiority plus a Lincoln set-piece goal, while 0:2 reflects Midtjylland's recent away clean-sheet run."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.1%) and 2 goals (20.5%) lead the Dixon-Coles goal distribution, aligning with the 1:2 and 0:2 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Lincoln's 80.0% half-time draw rate favors a level break before Midtjylland prevail (Draw-Loss), while early clinical finishing yields Loss-Loss."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 07:02:03 UTC"
+}
