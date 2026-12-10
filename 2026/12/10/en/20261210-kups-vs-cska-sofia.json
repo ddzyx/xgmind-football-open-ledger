@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636441,
+    "matchup": "KuPS vs CSKA Sofia",
+    "home_team": "KuPS",
+    "away_team": "CSKA Sofia",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-kups-vs-cska-sofia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "KuPS vs CSKA Sofia Prediction & Match Analysis: Can High Press Break KuPS? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1636441",
+      "league": "UEFA Europa Conference League",
+      "matchup": "KuPS vs CSKA Sofia",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "CSKA Sofia's superior pressing and attacking output make Draw / Away Win the primary 1X2 projection alongside Over 2.5 goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on CSKA Sofia's 1.46 xG per match and 1:2 / 1:1 scoreline convergence (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and Both Teams To Score (Yes) driven by 3.13 combined expected goals and dual defensive fragility (Confidence: Moderate, Value: High)",
+      "KuPS set-piece resistance leveraging 13.9 days of rest to force a 1:1 stalemate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636441",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "KuPS",
+      "awayTeam": "CSKA Sofia",
+      "match_time": "17:45",
+      "match_highlight": "CSKA Sofia high press meets winless KuPS seeking European breakthrough.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636441,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "CSKA Sofia's 1.46 xG and high press support a 1:2 away win, while their 0.0% European clean-sheet rate requires retaining the 1:1 draw script."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.13 combined expected-goal anchor, 2.54 home xGA, and CSKA Sofia's 100% Over 2.5 European record point toward at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "CSKA Sofia's 0.0% clean-sheet rate and KuPS's 2.54 xGA per game align with the 63.1% quantitative BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures CSKA Sofia's attacking edge over a porous defense, whereas 1:1 reflects KuPS's set-piece threat if the visitors slip late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (22.0%) represent the two highest-density totals in the Poisson goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Loss tracks KuPS's tight European home starts before fading, while Loss-Draw captures CSKA Sofia's history of surrendering half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:58:00 UTC"
+}
