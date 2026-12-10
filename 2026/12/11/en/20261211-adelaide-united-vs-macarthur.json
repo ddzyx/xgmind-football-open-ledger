@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593714,
+    "matchup": "Adelaide United vs Macarthur",
+    "home_team": "Adelaide United",
+    "away_team": "Macarthur",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-11 08:40:00",
+    "source_url": "https://xgmind.com/matches/20261211-adelaide-united-vs-macarthur/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Adelaide United vs Macarthur Prediction & Match Analysis: Will Home xG Overcome 2.64 xGA Leak?",
+    "meta": {
+      "matchId": "1593714",
+      "league": "A-League",
+      "matchup": "Adelaide United vs Macarthur",
+      "matchTime": "2026-12-11 08:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Macarthur are projected to avoid defeat at Coopers Stadium (Draw / Away Win), leaning toward a 1:2 away victory with Over 2.5 Goals and Both Teams To Score: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win capitalizes on Macarthur's 0.83 goals-conceded resilience and 36.13% implied away-win market share while covering the 11.3% modal 1:1 draw (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes reflects a 3.10 combined goal expectancy, Adelaide's 100% Over 2.5 league record, and 62.3% model BTTS probability (Confidence: Moderate, Value: Moderate)",
+      "Win-Draw HT/FT Reversal hedge captures Adelaide's 60.0% half-time lead rate colliding with their 100% blown-lead rate and Macarthur's second-half recovery strength (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593714",
+      "league": "A-League",
+      "homeTeam": "Adelaide United",
+      "awayTeam": "Macarthur",
+      "match_time": "08:40",
+      "match_highlight": "Winless Adelaide's 2.64 xGA defense faces rested third-placed Macarthur.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593714,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored on the 1:2 primary and 1:1 secondary scores, covering Macarthur's fresh-legs transition edge against Adelaide's 2.64 xGA defense while retaining the 11.3% modal draw rather than forcing a single outcome."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.10 combined goal expectancy, 59.9% model Over 2.5 probability, and Adelaide's 5-for-5 Over 2.5 league record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 62.3% model probability as Adelaide's 1.57 xG attack meets Macarthur's 16.7% clean-sheet rate while Adelaide carry a 0.0% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Macarthur's transition superiority over Adelaide's 2.80 goals-conceded rate, while 1:1 represents the highest single Poisson density (11.3%) if Adelaide's finishing waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.2%) lead the Poisson total-goal distribution around the 3.10 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss pairs Macarthur's 50.0% half-time draw structure with a late-rest fitness edge, while Win-Draw covers Adelaide's 60.0% half-time lead and 100% blown-lead trend."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 21:08:25 UTC"
+}
