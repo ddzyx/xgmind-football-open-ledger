@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636425,
+    "matchup": "Saburtalo vs FK Crvena Zvezda",
+    "home_team": "Saburtalo",
+    "away_team": "FK Crvena Zvezda",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-10 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261210-saburtalo-vs-fk-crvena-zvezda/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Saburtalo vs FK Crvena Zvezda Tactical Breakdown & Probabilistic Modeling: Home Resilience vs Road Fragility",
+    "meta": {
+      "matchId": "1636425",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Saburtalo vs FK Crvena Zvezda",
+      "matchTime": "2026-12-10 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dixon-Coles goal modeling and Conference League defensive splits project Saburtalo to avoid defeat at Mikheil Meskhi Stadium, anchored on a 1:1 draw with a 2:1 home-victory branch.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw led by a 1:1 stalemate and supported by a 67.8% combined Dixon-Coles survival probability (Confidence: Moderate, Value: High)",
+      "Secondary Total Goals Angle: Under 2.5 anchored on a 2-goal convergence as Saburtalo's wide absences temper pace (Confidence: Moderate, Value: Moderate)",
+      "Contingency Variance Angle: Second-half Saburtalo breakthrough to 2:1 exploiting FK Crvena Zvezda's 122-hour turnaround and zero European clean sheets (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636425",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Saburtalo",
+      "awayTeam": "FK Crvena Zvezda",
+      "match_time": "17:45",
+      "match_highlight": "Depleted Saburtalo hosts test Crvena Zvezda's zero-clean-sheet European road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636425,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchored on a 1:1 draw and a 2:1 home-win script, retaining both outcomes covers Saburtalo's 67.8% model survival rate while accounting for their confirmed forward absences."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Saburtalo's 75% Under 2.5 Conference League profile, three attacking absences, and freezing conditions tilt a tight 2.66 lambda total just under 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "FK Crvena Zvezda has both scored and conceded in all four Conference League matches (1.75 GF and 1.75 GA), aligning with a 54.5% model BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 12.9% given balanced lambdas and missing host forwards, while 2:1 captures late visiting fatigue against Crvena Zvezda's leaky defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.4%) and 3 goals (21.9%) represent the two densest outcomes in the goal distribution, separating a 1:1 stalemate from a 2:1 breakthrough."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Saburtalo has never trailed at half-time at home in Europe while Crvena Zvezda has never led away at the break, pointing to a level first half before either a 1:1 draw or late home winner."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-10 06:54:58 UTC"
+}
