@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576260,
+    "matchup": "Arminia Bielefeld vs 1. FC Kaiserslautern",
+    "home_team": "Arminia Bielefeld",
+    "away_team": "1. FC Kaiserslautern",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-11 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261211-arminia-bielefeld-vs-1-fc-kaiserslautern/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arminia Bielefeld vs 1. FC Kaiserslautern Tactical Breakdown: xG Asymmetry & Injury Impact Modeling",
+    "meta": {
+      "matchId": "1576260",
+      "league": "2. Bundesliga",
+      "matchup": "Arminia Bielefeld vs 1. FC Kaiserslautern",
+      "matchTime": "2026-12-11 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arminia Bielefeld are projected to avoid defeat in a tight, low-scoring encounter led by a 1:0 home victory with 1:1 stalemate coverage.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Bielefeld's 1.23 xGA defensive structure and 1.65 home lambda against a depleted visitor spine (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals driven by Bielefeld's recent 0:0 draws, Krahl's 84.3% save rate, and Kaiserslautern's 57.1% away blanking rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw hedge capturing Julian Krahl's shot-stopping variance and Bielefeld's 28.6% home clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576260",
+      "league": "2. Bundesliga",
+      "homeTeam": "Arminia Bielefeld",
+      "awayTeam": "1. FC Kaiserslautern",
+      "match_time": "17:30",
+      "match_highlight": "Bielefeld test Krahl without absent Kaiserslautern duo Sahin and Murphy.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576260,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 1:0 home win driven by Bielefeld's xGA edge and Kaiserslautern's key absences alongside a 1:1 stalemate given Julian Krahl's +9.4 goals prevented."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by Under 2.5 at 50.3% model probability, Bielefeld's back-to-back 0:0 draws, and Kaiserslautern's 57.1% away under-2.5 rate."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Kaiserslautern failed to score in 57.1% of away league games (14.3% away BTTS) and now miss chief creator Semih Sahin against Bielefeld's 1.23 xGA/match defense."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Bielefeld's 1.65 home lambda tempered by Krahl's save rate, while 1:1 captures the 12.2% modal Poisson branch if Kaiserslautern nick one transition goal."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 Goals leads the Poisson matrix at 25.3%, while 1 Goal rises behind it due to Sahin's confirmed injury and Bielefeld's compressed recent scoring."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Kaiserslautern drew at half-time in 71.4% of away matches with 75% second-half goal share, pointing to an even first half before a late 1:0 breakthrough or 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 05:38:26 UTC"
+}
