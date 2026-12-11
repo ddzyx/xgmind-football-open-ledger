@@ -1,25 +1,25 @@
 {
   "provider": "XG Mind",
   "canonical_ledger_url": "https://xgmind.com/performance/",
-  "updated_utc": "2026-12-10 22:30 UTC",
-  "total_settled": 4513,
+  "updated_utc": "2026-12-11 22:30 UTC",
+  "total_settled": 4534,
   "rates": {
     "1x2_pct": 68.2,
     "ou_2_5_pct": 54.1,
     "exact_score_pct": 20.1,
-    "total_goals_pct": 42.5,
-    "htft_pct": 42.0,
+    "total_goals_pct": 42.4,
+    "htft_pct": 41.9,
     "perfect_pct": 9.2,
-    "btts_pct": 56.0,
-    "btts_sample": 1220
+    "btts_pct": 56.1,
+    "btts_sample": 1241
   },
   "monthly": [
     {
       "month": "2026-12",
-      "total": 377,
-      "rate_1x2": 70.3,
-      "rate_ou": 59.7,
-      "rate_score": 21.8
+      "total": 398,
+      "rate_1x2": 69.6,
+      "rate_ou": 59.5,
+      "rate_score": 21.4
     },
     {
       "month": "2026-11",
