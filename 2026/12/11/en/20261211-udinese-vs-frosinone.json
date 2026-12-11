@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550236,
+    "matchup": "Udinese vs Frosinone",
+    "home_team": "Udinese",
+    "away_team": "Frosinone",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-11 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261211-udinese-vs-frosinone/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Udinese vs Frosinone Prediction & Match Analysis: Can Frosinone's Attack Break Road Curse? — xG Preview",
+    "meta": {
+      "matchId": "1550236",
+      "league": "Serie A",
+      "matchup": "Udinese vs Frosinone",
+      "matchTime": "2026-12-11 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win (with Frosinone Win leading) alongside Over 2.5 goals and BTTS Yes best captures Frosinone's 1.84 xG firepower meeting both sides' ~2.00 xGA defensive fragility.",
+    "possibilityAssessment": [
+      "Draw / Away Win covers Frosinone's superior chance creation against Udinese's five confirmed absences and a live high-scoring draw script (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes backed by 3.69 combined lambda and dual ~2.00 xGA defensive exposure (Confidence: Moderate, Value: Moderate)",
+      "Frosinone HT Lead / Match Draw scenario reflecting Frosinone's 50% away lead-erosion rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550236",
+      "league": "Serie A",
+      "homeTeam": "Udinese",
+      "awayTeam": "Frosinone",
+      "match_time": "19:45",
+      "match_highlight": "Frosinone's 32-goal attack tests depleted Udinese despite severe road fragility.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550236,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 Frosinone win against injury-hit Udinese and the 2:2 draw script driven by Frosinone's 2.04 xGA away vulnerability, as a single away call overlooks their 1W-2D-3L road record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.69 goal expectancy, 71.3% Over 2.5 model probability, and porous defenses (1.98 vs 2.04 xGA/match) strongly project at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Frosinone's 16.7% away clean-sheet rate and Udinese's 14.3% overall shutout rate align with a 70.3% BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 reflects Frosinone's superior midfield creation and finishing edge, while 2:2 captures their recurring road lead erosion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.9%) and 4 goals (19.3%) hold the highest probabilities in the Dixon-Coles distribution behind a 3.69 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Frosinone score 59.4% of goals in the first half (50% HT lead rate) against Udinese's 42.9% home HT deficit rate, with Loss-Draw covering Frosinone's 50% away lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 08:08:17 UTC"
+}
