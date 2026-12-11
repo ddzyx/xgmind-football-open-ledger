@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552847,
+    "matchup": "Auxerre vs Toulouse",
+    "home_team": "Auxerre",
+    "away_team": "Toulouse",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-11 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261211-auxerre-vs-toulouse/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Auxerre vs Toulouse Prediction & Match Analysis: Can Hosts Survive Seven Absences?",
+    "meta": {
+      "matchId": "1552847",
+      "league": "Ligue 1",
+      "matchup": "Auxerre vs Toulouse",
+      "matchTime": "2026-12-11 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Toulouse hold a clear underlying attacking edge against a severely depleted Auxerre backline, making a Draw / Away Win trajectory led by a 1:2 away victory the most balanced projection.",
+    "possibilityAssessment": [
+      "Thesis 1: Draw / Away Win led by Toulouse's midfield progression and Auxerre's 2.17 xGA per game while covering Toulouse's four-in-six away draw pattern (Confidence: Moderate, Value: Moderate)",
+      "Thesis 2: Over 2.5 goals and BTTS Yes anchored on 3.34 combined lambda, 64.9% Poisson Over 2.5 expectancy, and mutual defensive absences (Confidence: Moderate, Value: High)",
+      "Thesis 3: Draw-Loss or Draw-Draw HT/FT progression given both teams' 20% venue first-half goal shares, with Win-Draw as the key reversal risk (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552847",
+      "league": "Ligue 1",
+      "homeTeam": "Auxerre",
+      "awayTeam": "Toulouse",
+      "match_time": "19:45",
+      "match_highlight": "Depleted Auxerre host draw-prone Toulouse without injured defensive leader Nicolaisen.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552847,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Toulouse's 1:2 progression edge over depleted Auxerre and a 1:1 draw branch, whereas a single Away Win would overlook Toulouse's 1W-4D-1L away record and Nicolaisen's absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.34 combined lambda, Auxerre's 2.17 xGA per game without Tuanzebe and Sy, and a 64.9% model Over 2.5 probability aligned with market pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Auxerre hold a 7.7% clean-sheet rate against Toulouse's 1.68 xG attack, while Nicolaisen's absence leaves a Toulouse defense with one away shutout exposed to Archer."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Toulouse's second-half superiority and mutual defensive gaps, while 1:1 (10.0% modal Poisson density) covers Toulouse's 59.0% big-chance waste rate on the road."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.0%) and 2 goals (20.2%) represent the top two exact-total peaks in the Poisson goal distribution around a 3.34 expected total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both Auxerre at home and Toulouse away average just 20.0% of their goals before half-time, pointing to a level interval before Toulouse either pull clear or share a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 08:11:23 UTC"
+}
