@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556183,
+    "matchup": "Gamba Osaka vs Tokyo Verdy",
+    "home_team": "Gamba Osaka",
+    "away_team": "Tokyo Verdy",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-12 07:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-gamba-osaka-vs-tokyo-verdy/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gamba Osaka vs Tokyo Verdy Prediction & Match Analysis: Can Gamba Fix 80.6% Chance Waste? — xG Preview",
+    "meta": {
+      "matchId": "1556183",
+      "league": "J1 League",
+      "matchup": "Gamba Osaka vs Tokyo Verdy",
+      "matchTime": "2026-12-12 07:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Gamba Osaka's superior xG creation and set-piece edge favor a narrow home victory over Tokyo Verdy in a low-scoring contest, with draw protection warranted by Gamba's home conversion struggles.",
+    "possibilityAssessment": [
+      "Gamba Osaka Win / Draw (1:0 or 1:1) driven by +0.44 xG/match superiority and Verdy's 0.75 xG ceiling (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals anchored by combined lambda 2.31 and both teams' second-half-heavy scoring patterns (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: No supported by Tokyo Verdy's 44.4% failed-to-score rate and Gamba's improved recent home containment (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556183",
+      "league": "J1 League",
+      "homeTeam": "Gamba Osaka",
+      "awayTeam": "Tokyo Verdy",
+      "match_time": "07:00",
+      "match_highlight": "Gamba's 1.19 xG creativity meets Verdy's 0.75 xG attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556183,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Gamba's primary 1:0 control win and the 1:1 draw script, as Gamba's 12.5% home win rate and 120-minute cup fatigue make a single Home Win call too brittle."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined lambda of 2.31 (59.3% Under 2.5), Verdy's 0.75 xG per game, and Gamba's 62.5% home Under 2.5 rate strongly compress expected scoring."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Verdy generate just 0.75 xG per game with a 44.4% failed-to-score rate, while Gamba have conceded one regulation goal in three home outings (55.0% BTTS No)."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 (13.7%) captures Gamba's territorial breakthrough tempered by 80.6% big-chance waste, while 1:1 (13.1%) covers Verdy exploiting Gamba's 1.61 xGA on transition."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Model goal density peaks at 2 goals (27.1%) and 1 goal (21.7%), aligning directly with a tight relegation six-pointer under 2.5."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams score under 23% of their goals before halftime and draw over half their first halves, leaving Gamba's second-half push or a stalemate as the main forks."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 19:08:45 UTC"
+}
