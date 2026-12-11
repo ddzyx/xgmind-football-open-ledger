@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570486,
+    "matchup": "Elche vs Sevilla",
+    "home_team": "Elche",
+    "away_team": "Sevilla",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-11 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261211-elche-vs-sevilla/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Elche vs Sevilla Prediction & Match Analysis: Can Interim Boss Spark Home Upset? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1570486",
+      "league": "La Liga",
+      "matchup": "Elche vs Sevilla",
+      "matchTime": "2026-12-11 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and venue scoring profiles support Draw / Away Win, projecting Sevilla to edge a 1:2 contest with Over 2.5 goals and BTTS: Yes while 1:1 remains a viable alternative.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Sevilla's superior attacking conversion and Elche's winless home campaign, with the draw retained as formal secondary cover (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by Sevilla's 71.4% away Over 2.5 rate and 85.7% away BTTS rate against Elche's 1.66 xGA/match (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw Contingency / Loss-Draw HT/FT should Sevilla's 96-hour turnaround dull late pressing against fresher hosts pushing in the second half (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570486",
+      "league": "La Liga",
+      "homeTeam": "Elche",
+      "awayTeam": "Sevilla",
+      "match_time": "20:00",
+      "match_highlight": "Sevilla's high press targets winless hosts under new interim coach Contreras.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570486,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the leading 1:2 away-win script driven by Sevilla's pressing edge over winless-at-home Elche while protecting against the 1:1 draw created by Sevilla's 50% away lead-drop rate and depleted backline."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.64 expected goals, Sevilla's 71.4% away Over 2.5 rate, and Elche's 57.1% home Over 2.5 rate across 1.66 xGA/match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sevilla have scored in all seven away league matches while keeping just one away clean sheet (85.7% away BTTS), leaving both attacks well placed to score."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Sevilla's clear xG and finishing advantages alongside road concession tendencies, while 1:1 reflects the top Poisson density if Elche equalize late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the 1:2 primary and 1:1 secondary scoreline scenarios around a 2.64 total goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Elche have trailed at half-time in 57.1% of home games while Sevilla have led 57.1% of away first halves yet failed to hold 50.0% of those road advantages."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 08:15:28 UTC"
+}
