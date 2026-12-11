@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552550,
+    "matchup": "Guingamp vs Dijon",
+    "home_team": "Guingamp",
+    "away_team": "Dijon",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-11 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261211-guingamp-vs-dijon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Guingamp vs Dijon Prediction & Match Analysis: Can Home Edge Survive Missing Strikers? — xG & Scoreline",
+    "meta": {
+      "matchId": "1552550",
+      "league": "Ligue 2",
+      "matchup": "Guingamp vs Dijon",
+      "matchTime": "2026-12-11 19:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "With Guingamp missing key attacking contributors while Dijon regain midfield progression and carry an elite away unbeaten record, backing Dijon to avoid defeat (Draw / Away Win, led by an away victory) in an open Over 2.5 and BTTS Yes contest represents the optimal analytical stance.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Dijon victory via superior midfield progression and away resilience (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes driven by 3.59 lambda_total and zero away clean sheets for Dijon (Confidence: High, Value: Moderate)",
+      "Second-half Dijon reversal (HT/FT Win-Loss) exploiting Guingamp's 50% home lead-not-won rate (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552550",
+      "league": "Ligue 2",
+      "homeTeam": "Guingamp",
+      "awayTeam": "Dijon",
+      "match_time": "19:00",
+      "match_highlight": "Guingamp miss Bokangu and Samoura as Chouchane boosts Dijon's midfield.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1552550,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Dijon's 1:2 away win as the leading script alongside a 2:2 draw, as a single away call would ignore Guingamp's 100% home scoring streak against a winless away clean-sheet defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.59 lambda_total, 69.5% baseline Over 2.5 probability, and Guingamp clearing 2.5 goals in 6 of 7 home league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Guingamp have scored in all 7 home games against a Dijon side with 0% away clean sheets, while Dijon have scored in 6 of 7 away fixtures (69.9% model BTTS)."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Reflects Dijon's reinforced midfield overcoming a depleted Guingamp frontline (1:2), with 2:2 capturing Guingamp's home scoring floor and lead-protection vulnerability."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Matches the top two Poisson total-goal buckets (21.3% for 3 goals, 19.1% for 4 goals) and aligns directly with the 1:2 and 2:2 projections."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Both sides have low first-half goal shares at these venues favoring a level break before Dijon pull away (Draw-Loss), while Win-Draw covers Guingamp's 50% home lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 07:15:55 UTC"
+}
