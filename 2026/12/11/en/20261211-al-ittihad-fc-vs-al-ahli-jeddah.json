@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603102,
+    "matchup": "Al-Ittihad FC vs Al-Ahli Jeddah",
+    "home_team": "Al-Ittihad FC",
+    "away_team": "Al-Ahli Jeddah",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-11 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261211-al-ittihad-fc-vs-al-ahli-jeddah/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Ittihad FC vs Al-Ahli Jeddah Prediction & Match Analysis: Can Home Fortress Hold Toney? — xG Preview",
+    "meta": {
+      "matchId": "1603102",
+      "league": "Pro League",
+      "matchup": "Al-Ittihad FC vs Al-Ahli Jeddah",
+      "matchTime": "2026-12-11 17:30 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Al-Ittihad FC are projected to avoid defeat in an open, high-scoring Jeddah Derby (2:1 primary, 2:2 secondary) backed by their unbeaten home record and first-half scoring tempo.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Al-Ittihad FC's 63.6% first-half home goal share and 4:1 one-goal home margin profile against Al-Ahli's slow road starts (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals supported by a 3.99 combined goal expectancy, 76.0% Poisson Over 2.5 probability, and Al-Ahli's 92.9% league Over 2.5 rate (Confidence: High, Value: High)",
+      "Both Teams To Score (Yes) driven by 84.0% and 88.5% single-side scoring expectations and sub-31% clean-sheet rates for both clubs (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603102",
+      "league": "Pro League",
+      "homeTeam": "Al-Ittihad FC",
+      "awayTeam": "Al-Ahli Jeddah",
+      "match_time": "17:30",
+      "match_highlight": "Unbeaten home hosts test Toney's high-press attack in Jeddah derby",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1603102,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Al-Ittihad FC's 2:1 home win trajectory and the 2:2 draw branch because Al-Ahli's 2.85 xG attack prevents ruling out a late equalizer."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.99 lambda_total, 2.09 vs 2.85 xG per game, and Al-Ahli's 13-of-14 Over 2.5 league record strongly favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Ittihad have scored in all six home league matches while Al-Ahli allow 1.57 goals per game, aligning with 74.6% baseline BTTS expectancy."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Al-Ittihad's four one-goal home victories, while 2:2 covers Al-Ahli's second-half away scoring surge."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (19.6%) and four goals (19.5%) lead the Poisson total-goals distribution alongside our 2:1 and 2:2 projections."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Al-Ittihad lead at half-time in 66.7% of home games while Al-Ahli trail at HT in 57.1% of away games, leaving holding the lead or conceding late as the main fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 05:45:22 UTC"
+}
