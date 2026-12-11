@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570058,
+    "matchup": "Almeria vs Albacete",
+    "home_team": "Almeria",
+    "away_team": "Albacete",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-11 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261211-almeria-vs-albacete/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Almeria vs Albacete Prediction & Match Analysis: Can Albacete Breach Home Control? — xG Preview",
+    "meta": {
+      "matchId": "1570058",
+      "league": "Segunda División",
+      "matchup": "Almeria vs Albacete",
+      "matchTime": "2026-12-11 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Almeria for a regulation-time Home Win driven by their 7W-1D-0L home record, Arribas-led chance creation, and Albacete's five-player injury depletion, projecting a 2:1 primary outcome.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win via sustained first-half territorial dominance and Albacete's 1.62 xGA road vulnerability (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Goals and 3 Total Goals anchored by a 2.87 combined lambda and Almeria's 75.0% home Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 2:0 Home Win branch covering Albacete's 55.6% away failed-to-score rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570058",
+      "league": "Segunda División",
+      "homeTeam": "Almeria",
+      "awayTeam": "Albacete",
+      "match_time": "19:30",
+      "match_highlight": "Unbeaten home powerhouse Almeria hosts depleted Albacete looking to rebound.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570058,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Almeria's unbeaten 7W-1D-0L home record and superior attacking metrics decisively outweigh Albacete's depleted away setup in our 2:1 primary projection."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.87 combined lambda, 54.7% model probability, and Almeria clearing 2.5 goals in 75.0% of home league matches favor Over 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Almeria's 1.22 xGA without Rodrigo Ely and Albacete's 1.26 xG aided by Higinio Marín's return support a narrow 51.3% BTTS Yes edge."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Almeria's home dominance alongside Albacete's transition threat, while 2:0 covers Albacete's 55.6% away blanking rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals anchors the Over 2.5 primary script (22.3%), while 2 goals (23.9%) covers a controlled two-goal home shutout."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Almeria lead at half-time in 75.0% of home games against an Albacete side with a 0.0% HT deficit recovery rate, with Draw-Win covering early resistance."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 07:41:22 UTC"
+}
