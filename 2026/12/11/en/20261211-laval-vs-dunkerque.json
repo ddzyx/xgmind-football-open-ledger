@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552551,
+    "matchup": "Laval vs Dunkerque",
+    "home_team": "Laval",
+    "away_team": "Dunkerque",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-11 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261211-laval-vs-dunkerque/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Laval vs Dunkerque: Expected Goals, Kanté Absence & Match Intelligence",
+    "meta": {
+      "matchId": "1552551",
+      "league": "Ligue 2",
+      "matchup": "Laval vs Dunkerque",
+      "matchTime": "2026-12-11 19:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Back Draw / Away Win (led by Dunkerque 1:2) alongside Over 2.5 Goals and BTTS: Yes as Laval's confirmed squad absences shift value to the visitors.",
+    "possibilityAssessment": [
+      "Draw / Away Win capturing Dunkerque's second-half attacking superiority and the 1:1 home-resilience stalemate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes driven by sub-15% seasonal clean-sheet rates for both clubs and 3.12 expected-goal lambda (Confidence: Moderate, Value: High)",
+      "1:1 Draw branch absorbing Dunkerque's 50.0% away failed-to-score variance against Laval's home competitiveness (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552551",
+      "league": "Ligue 2",
+      "homeTeam": "Laval",
+      "awayTeam": "Dunkerque",
+      "match_time": "19:00",
+      "match_highlight": "Kanté-less Laval face Dunkerque's surging attack at Stade Francis-Le Basser.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1552551,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Dunkerque's 1:2 victory over a depleted Laval spine alongside the 1:1 draw branch given Dunkerque's 0.0% away clean-sheet rate and 50.0% away blanking rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.12 combined expected-goal lambda, 60.3% model Over 2.5 probability, and 1.54/1.63 xGA per game across both defenses."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Laval (14.3% clean sheets) and Dunkerque (7.1% clean sheets overall, 0.0% away) both struggle to prevent goals despite Kanté's absence."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Dunkerque's superior form against Laval's missing spine; 1:1 captures a tighter game if Dunkerque's road finishing dips."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the modal Poisson total (22.4% pre-news) and 1:2 script; 2 goals covers the 1:1 containment branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs score under 34% of goals in the first half before Dunkerque's 69.6% second-half surge decides either 1:2 or a 1:1 deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 07:19:20 UTC"
+}
