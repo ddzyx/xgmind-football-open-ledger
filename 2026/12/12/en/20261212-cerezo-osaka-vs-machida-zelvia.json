@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556182,
+    "matchup": "Cerezo Osaka vs Machida Zelvia",
+    "home_team": "Cerezo Osaka",
+    "away_team": "Machida Zelvia",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-12 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-cerezo-osaka-vs-machida-zelvia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cerezo Osaka vs Machida Zelvia Prediction & Match Analysis: Can Depleted Hosts Halt Road Leaders?",
+    "meta": {
+      "matchId": "1556182",
+      "league": "J1 League",
+      "matchup": "Cerezo Osaka vs Machida Zelvia",
+      "matchTime": "2026-12-12 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Machida Zelvia are projected to claim a disciplined road victory on the strength of their superior xG balance, 14-goal set-piece threat, and Cerezo Osaka's confirmed attacking and defensive absences.",
+    "possibilityAssessment": [
+      "Away Win driven by Machida's 5-2-0 road record and 1.81 vs 1.07 xG differential (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals / 0:2 shutout shaped by Cerezo's depleted frontline and Machida's 57.1% away clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "1:2 Away Win contingency if rested home creators exploit fatigue on Machida's back three late on (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556182",
+      "league": "J1 League",
+      "homeTeam": "Cerezo Osaka",
+      "awayTeam": "Machida Zelvia",
+      "match_time": "05:00",
+      "match_highlight": "Unbeaten road leaders Machida test injury-hit Cerezo's depleted frontline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556182,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Machida's 5-2-0 away record, +0.74 xG differential, and Cerezo's confirmed absences for Sakuragawa, Ohata, and Shibayama strongly support a 0:2 road victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Cerezo's 33.3% home failed-to-score rate without Sakuragawa and Machida's 57.1% away clean-sheet frequency favor a contained two-goal match."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Depleted Cerezo face the league's second-meanest defense (0.71 goals conceded per game) while missing their primary aerial and creative catalysts."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:2"
+        ],
+        "comment": "0:2 reflects Machida's 57.1% away two-plus-goal win rate and shutout defense, while 1:2 covers late fatigue concessions to Lucas Fernandes."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Poisson distribution peaks at two goals (23.0%) ahead of three goals (22.4%), matching a controlled 0:2 base script or 1:2 fatigue branch."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Machida lead at half-time in 57.1% of away league games with 100% conversion, while Draw-Loss covers a tight 0:0 break before second-half acceleration."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 17:09:47 UTC"
+}
