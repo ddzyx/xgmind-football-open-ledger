@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563324,
+    "matchup": "Bolton vs Wrexham",
+    "home_team": "Bolton",
+    "away_team": "Wrexham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-11 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261211-bolton-vs-wrexham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bolton vs Wrexham Prediction & Match Analysis: Can Wanderers Break Wrexham Without Dalby? — Preview",
+    "meta": {
+      "matchId": "1563324",
+      "league": "Championship",
+      "matchup": "Bolton vs Wrexham",
+      "matchTime": "2026-12-11 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win is the preferred analytical direction, balancing Wrexham's 1.13 xGA defensive floor and Bolton's confirmed striker absences against the visitors' 50% away draw rate.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on 1:1 stalemate and 1:2 set-piece victory (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 paired with BTTS Yes reflecting Wrexham's 80% away Under 2.5 rate and Bolton's 80% home BTTS rate (Confidence: Moderate, Value: High)",
+      "Wrexham second-half breakthrough from dead-ball situations against fatigued home defenders (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563324",
+      "league": "Championship",
+      "homeTeam": "Bolton",
+      "awayTeam": "Wrexham",
+      "match_time": "20:00",
+      "match_highlight": "Sheehan returns for striker-hit Bolton against Wrexham's disciplined 1.13 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563324,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:1 stalemate driven by Wrexham's 50% away draw rate and the 1:2 away win given Bolton's missing Dalby and Hardie; a single away call would ignore Wrexham's 20% road win rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 2.66 combined lambda, Wrexham's 80% away Under 2.5 record, and Bolton's confirmed forward omissions lowering home finishing volume."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bolton score in 90% of home matches while keeping just 10% home clean sheets against Wrexham's set-piece threat, aligning with 54.6% model BTTS expectancy."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 is the top Dixon-Coles density (13.0%) reconciling Under 2.5 with BTTS Yes, while 1:2 covers a late Wrexham set-piece breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.4%) anchors the 1:1 primary script, with 3 goals (21.9%) capturing the 1:2 second-half edge."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Bolton's 50% home half-time draw rate and Wrexham's 37.5% first-half goal share favor a level interval before either remaining tied or tilting away late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 08:22:14 UTC"
+}
