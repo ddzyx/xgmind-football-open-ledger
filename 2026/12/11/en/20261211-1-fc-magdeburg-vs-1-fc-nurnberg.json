@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576266,
+    "matchup": "1. FC Magdeburg vs 1. FC Nürnberg",
+    "home_team": "1. FC Magdeburg",
+    "away_team": "1. FC Nürnberg",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-11 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261211-1-fc-magdeburg-vs-1-fc-nurnberg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling 1. FC Magdeburg vs 1. FC Nürnberg: Expected Goals (xG), Suspensions & Match Intelligence",
+    "meta": {
+      "matchId": "1576266",
+      "league": "2. Bundesliga",
+      "matchup": "1. FC Magdeburg vs 1. FC Nürnberg",
+      "matchTime": "2026-12-11 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "1. FC Magdeburg are projected to claim a full-time Home Win in an open, multi-goal contest featuring Over 2.5 Goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Primary Thesis: 1. FC Magdeburg Home Win driven by 56% big-chance conversion and opponent defensive suspensions (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals and BTTS Yes anchored by a 3.76 combined lambda and both clubs' 71.4% Over 2.5 season rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: High-scoring Draw (2:2) risk if Tobias Müller sits out and Julian Justvan exploits Magdeburg's 1.47 xGA allowance (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576266",
+      "league": "2. Bundesliga",
+      "homeTeam": "1. FC Magdeburg",
+      "awayTeam": "1. FC Nürnberg",
+      "match_time": "17:30",
+      "match_highlight": "In-form Magdeburg test suspension-hit Nürnberg's leaky backline at Avnet Arena.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576266,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a projected 2:1 core scoreline as Magdeburg's intact front three exploit a Nürnberg defense missing Kalogeropoulos and Fernández."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Anchored by a 3.76 expected-goal lambda, 72.5% Over 2.5 model probability, and 1.98 visiting xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Nürnberg have scored in all six away matches against a host conceding 1.47 xGA, aligning with the 68.6% BTTS model expectation."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 reflects Magdeburg's control with one visiting reply, while 3:1 captures their 71.4% home multi-goal win rate if Nürnberg open up late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.6%) and 4 goals (19.4%) lead the Poisson goal-count distribution under the 3.76 lambda expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Magdeburg have converted all five home half-time leads into Win-Win, while Nürnberg's 66.7% away half-time draw rate supports Draw-Win as the main second-half breakthrough branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 05:41:44 UTC"
+}
