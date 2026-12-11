@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556188,
+    "matchup": "Shimizu S-pulse vs Vissel Kobe",
+    "home_team": "Shimizu S-pulse",
+    "away_team": "Vissel Kobe",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-12 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-shimizu-s-pulse-vs-vissel-kobe/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Shimizu S-pulse vs Vissel Kobe Prediction & Match Analysis: Can Shimizu Contain Kobe's xG?",
+    "meta": {
+      "matchId": "1556188",
+      "league": "J1 League",
+      "matchup": "Shimizu S-pulse vs Vissel Kobe",
+      "matchTime": "2026-12-12 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Vissel Kobe holds a clear expected-goal and road defensive edge, while post-120-minute cup fatigue warrants formal Draw / Away Win coverage under a tight Under 2.5 script.",
+    "possibilityAssessment": [
+      "Vissel Kobe second-half breakthrough to 0:1 behind superior xG and 62.5% away clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals anchored by 2.50 lambda_total and strong venue Under tendencies (Confidence: Moderate, Value: High)",
+      "1:1 regulation stalemate triggered by cumulative 67-hour post-cup fatigue (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556188",
+      "league": "J1 League",
+      "homeTeam": "Shimizu S-pulse",
+      "awayTeam": "Vissel Kobe",
+      "match_time": "05:00",
+      "match_highlight": "Kobe's 1.63 xG meets Shimizu's home resilience 67 hours after cup penalties.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556188,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Vissel Kobe leads on 1.63 vs 0.97 xG and 62.5% away clean sheets (0:1), while Draw (1:1) covers 67-hour post-120-minute fatigue that makes a single call overly exposed."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 2.50 lambda_total, 54.4% baseline Under probability, and venue Under 2.5 rates of 66.7% for Shimizu home and 62.5% for Kobe away."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Shimizu's 44.4% failed-to-score rate and 68.8% big-chance waste rate struggle against Vissel Kobe's 62.5% away clean-sheet rate and Shuichi Gonda's shot-stopping."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Kobe's second-half quality and road shutout control; 1:1 captures the top Poisson density if midweek leg heaviness allows one Shimizu breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals lead the distribution at 26.3% across both 1:1 and 0:2 scripts, while 1 goal aligns directly with a tight 0:1 Vissel Kobe victory."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams record high half-time draw rates and score over 70% of goals after the break, pointing to a level first half before Kobe wins or shares the points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 17:12:53 UTC"
+}
