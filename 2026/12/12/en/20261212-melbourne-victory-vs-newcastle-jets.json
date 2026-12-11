@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593718,
+    "matchup": "Melbourne Victory vs Newcastle Jets",
+    "home_team": "Melbourne Victory",
+    "away_team": "Newcastle Jets",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-12 08:40:00",
+    "source_url": "https://xgmind.com/matches/20261212-melbourne-victory-vs-newcastle-jets/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Melbourne Victory vs Newcastle Jets Prediction & Match Analysis: Can Jets Convert xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1593718",
+      "league": "A-League",
+      "matchup": "Melbourne Victory vs Newcastle Jets",
+      "matchTime": "2026-12-12 08:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Melbourne Victory vs Newcastle Jets projects as an open A-League contest leaning toward Home Win / Draw with Over 2.5 goals and both teams scoring.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes supported by 0.0% clean-sheet records and 1.79 away xG (Confidence: Moderate, Value: High)",
+      "HT/FT Win-Loss reversal contingency driven by Victory's 116-hour rest deficit (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593718",
+      "league": "A-League",
+      "homeTeam": "Melbourne Victory",
+      "awayTeam": "Newcastle Jets",
+      "match_time": "08:40",
+      "match_highlight": "Victory's fast starts meet Newcastle's high-xG buildup and leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593718,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Melbourne Victory's home 2:1 edge over a five-loss visitor alongside the 1:1 draw script given Victory's five-draw streak and thin backline."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.79 combined lambda, 0.0% league clean sheets for both clubs, and 8 of 10 H2H meetings clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Newcastle's 1.79 xG/game meets Victory's depleted 1.27 xGA defense, while Victory have scored in 100% of league matches against 1.88 away xGA."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Balances a 2:1 Victory breakthrough against Newcastle's 1.88 xGA with the 12.2%-density 1:1 stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 2:1 projection while two goals captures the high-density 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Victory score 62.5% of league goals before half-time while Jets trail 100% away, splitting second-half paths between holding 2:1 or surrendering a 1:1 lead."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 21:08:20 UTC"
+}
