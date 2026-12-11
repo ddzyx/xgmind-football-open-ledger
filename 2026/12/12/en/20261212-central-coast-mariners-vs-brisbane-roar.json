@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593717,
+    "matchup": "Central Coast Mariners vs Brisbane Roar",
+    "home_team": "Central Coast Mariners",
+    "away_team": "Brisbane Roar",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-12 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-central-coast-mariners-vs-brisbane-roar/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Central Coast Mariners vs Brisbane Roar Prediction & Match Analysis: Can Mariners Breach Roar's 0.78 xGA?",
+    "meta": {
+      "matchId": "1593717",
+      "league": "A-League",
+      "matchup": "Central Coast Mariners vs Brisbane Roar",
+      "matchTime": "2026-12-12 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads as Brisbane Roar's 0.78 xGA defense faces a Sainsbury-less Central Coast Mariners side in an Over 2.5, BTTS Yes contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Draw / Away Win driven by Brisbane's unbeaten defensive control and Central Coast's 1.73 xG home persistence (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Thesis: Over 2.5 Goals & BTTS Yes anchored by 3.37 combined xG and fragile clean-sheet records (Confidence: Moderate, Value: High)",
+      "Contingency Deadlock Thesis: 1:1 draw branch if both sides' ~70% big-chance waste rates persist post-break (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593717",
+      "league": "A-League",
+      "homeTeam": "Central Coast Mariners",
+      "awayTeam": "Brisbane Roar",
+      "match_time": "06:00",
+      "match_highlight": "Sainsbury's absence tests Mariners' leaky defense against unbeaten Brisbane Roar.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593717,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Brisbane Roar's leading 1:2 away-win script against a Sainsbury-less defense alongside the 1:1 draw given Brisbane's 50% draw rate and zero 2+-goal wins."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.37 xG, 2.67 statistical lambda_total, and Central Coast conceding 2.00 goals per game align with Bet365's 1.67 Over 2.5 price."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks exceed 1.64 xG per match with clean-sheet rates at 16.7% and 25.0%, supporting 72%+ single-side scoring expectations."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 mirrors Brisbane's tight road wins and recent Gosford H2Hs, while 1:1 captures the Poisson modal stalemate if finishing waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Sainsbury's absence lifts expected scoring toward 3 goals, with 2 goals covering the 25.3% Poisson mode under high chance waste."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "High half-time draw rates for both clubs point to a level interval before Brisbane's second-half push or a shared 1:1 finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 18:08:05 UTC"
+}
