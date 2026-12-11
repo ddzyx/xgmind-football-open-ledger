@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558701,
+    "matchup": "Genk vs OH Leuven",
+    "home_team": "Genk",
+    "away_team": "OH Leuven",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-11 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261211-genk-vs-oh-leuven/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Genk vs OH Leuven Prediction & Match Analysis: Can Kuyt's Depleted Defense Hold? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1558701",
+      "league": "Jupiler Pro League",
+      "matchup": "Genk vs OH Leuven",
+      "matchTime": "2026-12-11 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Genk are projected to secure a home victory at Cegeka Arena behind superior 1.98 xG creation and an intact attacking core against a reshuffled visiting defense.",
+    "possibilityAssessment": [
+      "Home victory via sustained wing and central progression with three total goals projected (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals driven by a 3.27 combined lambda and Genk's 83.3% home Over 2.5 frequency (Confidence: Moderate, Value: High)",
+      "Both Teams To Score landing if Siebe Schrijvers converts OH Leuven's high-press turnovers against Genk's 1.38 conceded-goal average (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558701",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Genk",
+      "awayTeam": "OH Leuven",
+      "match_time": "19:45",
+      "match_highlight": "Ito and Durosinmi target suspended Jamie Lawrence's vacated defensive zone",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558701,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Genk's 5W-1D-0L home record and 1.98 xG output align cleanly with a 2:1 or 2:0 victory over a depleted OH Leuven defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.27 combined lambda, 63.5% Over 2.5 model projection, and Genk's 83.3% home Over 2.5 rate support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Genk's 90.5% scoring expectation and OH Leuven's 60.1% single-side scoring projection point toward a 54.8% BTTS probability."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 balances Genk's home dominance with Leuven's pressing threat, while 2:0 covers a visiting away blank."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.1%) and two goals (20.7%) lead the Poisson total-goal distribution around the 2:1 and 2:0 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Genk's 66.7% home half-time lead rate favors Win-Win, while Leuven's 83.3% away half-time draw rate makes Draw-Win the primary second-half split."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 08:18:53 UTC"
+}
