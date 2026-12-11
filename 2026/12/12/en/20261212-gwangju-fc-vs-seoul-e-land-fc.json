@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654425,
+    "matchup": "Gwangju FC vs Seoul E-Land FC",
+    "home_team": "Gwangju FC",
+    "away_team": "Seoul E-Land FC",
+    "league": "K League 1",
+    "kickoff_utc": "2026-12-12 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-gwangju-fc-vs-seoul-e-land-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gwangju FC vs Seoul E-Land FC Prediction & Preview: Can Depleted Visitors Hold? — XG Mind AI",
+    "meta": {
+      "matchId": "1654425",
+      "league": "K League 1",
+      "matchup": "Gwangju FC vs Seoul E-Land FC",
+      "matchTime": "2026-12-12 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Gwangju FC hold the 90-minute edge over injury-depleted Seoul E-Land FC, though Gwangju's 11.1% home clean-sheet rate justifies covering Home Win / Draw alongside Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Gwangju FC's rested attacking duo A. Ba Loua and J. Iredale exploits Seoul E-Land FC's depleted, fatigued back line for a narrow 2:1 home victory (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes align with Gwangju's 2.00 goals conceded per game and Seoul E-Land's 29.5% set-piece scoring threat (Confidence: Moderate, Value: Moderate)",
+      "A 1:1 regulation draw sends the tie to extra time if Gwangju's 61.2% big-chance waste rate stalls against Seoul E-Land's 5-4-1 block (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654425",
+      "league": "K League 1",
+      "homeTeam": "Gwangju FC",
+      "awayTeam": "Seoul E-Land FC",
+      "match_time": "05:00",
+      "match_highlight": "Rested Gwangju attackers test Seoul E-Land's depleted back three.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654425,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home win driven by rested attackers and a 1:1 stalemate given Gwangju's 16.7% home win rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Gwangju concede 2.00 goals per match and attack aggressively at home against a fatigued, injury-hit back three."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Gwangju's 11.1% home clean-sheet rate invites a Seoul E-Land reply while rested hosts breach the visitors' depleted defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Gwangju's late freshness edge without a clean sheet; 1:1 covers a compact repeat of leg one."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals follow the 2:1 home edge; two goals track Seoul E-Land's five-match streak of two-goal games."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Gwangju drew 66.7% of home first halves before second-half attrition decides whether they pull clear or stay level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 17:15:58 UTC"
+}
