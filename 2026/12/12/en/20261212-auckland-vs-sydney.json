@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593716,
+    "matchup": "Auckland vs Sydney",
+    "home_team": "Auckland",
+    "away_team": "Sydney",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-12 04:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-auckland-vs-sydney/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Auckland vs Sydney Prediction & Match Analysis: Can Home Defense Contain Toure? — xG Preview",
+    "meta": {
+      "matchId": "1593716",
+      "league": "A-League",
+      "matchup": "Auckland vs Sydney",
+      "matchTime": "2026-12-12 04:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Auckland are favored to avoid defeat via Home Win / Draw behind their unbeaten home record, 1.21 xGA prevention, and 13.8-day rest edge.",
+    "possibilityAssessment": [
+      "Thesis 1: Auckland Home Win / Draw backed by 43.2% model win share and 50% draw tendencies (Confidence: Moderate, Value: Moderate)",
+      "Thesis 2: Under 2.5 Goals driven by Auckland's 0.91 xG output and five of seven H2Hs staying under three goals (Confidence: Moderate, Value: Moderate)",
+      "Thesis 3: Both Teams To Score Yes reflecting Auckland's 16.7% clean-sheet rate against Sydney's 1.47 xGA defense (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593716",
+      "league": "A-League",
+      "homeTeam": "Auckland",
+      "awayTeam": "Sydney",
+      "match_time": "04:00",
+      "match_highlight": "Rested Auckland defense tests travel-weary Sydney's leaky away backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593716,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Auckland's leading 43.2% home-win script and the 1:1 draw script, as both teams carry 50% season draw rates and Auckland's 0.91 xG limits solo-win certainty."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 51.1% Poisson Under 2.5 baseline, Auckland's 0.91 xG and 66.7% big-chance waste rate, and Sydney's depleted road attack."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Auckland have kept only one clean sheet in six matches (16.7%), while Sydney concede 1.47 xGA per game, projecting a 53.6% BTTS probability."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads the density matrix at 12.9% and reflects both sides' draw tendency, while 1:0 (9.9%) mirrors all three prior Go Media Stadium meetings."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals is the modal 25.5% baseline expectation, with a tight 1-goal shutout representing the secondary home-control branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Auckland have drawn at half-time in four of six matches and four of the last five H2Hs were 0:0 at the interval, leaving second-half stamina to decide win versus draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 16:09:05 UTC"
+}
