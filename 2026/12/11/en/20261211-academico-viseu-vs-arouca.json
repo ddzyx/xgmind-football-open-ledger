@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575563,
+    "matchup": "Academico Viseu vs Arouca",
+    "home_team": "Academico Viseu",
+    "away_team": "Arouca",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-11 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261211-academico-viseu-vs-arouca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Academico Viseu vs Arouca Tactical Breakdown & Match Analysis: Defensive xGA Gap vs Home Scoring",
+    "meta": {
+      "matchId": "1575563",
+      "league": "Primeira Liga",
+      "matchup": "Academico Viseu vs Arouca",
+      "matchTime": "2026-12-11 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arouca's 1.27 vs 1.82 xGA/match defensive advantage and 1.48 away lambda make Draw / Away Win the disciplined primary direction alongside Under 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Arouca's 41.17% blended win projection and +5.53% model edge over level 2.62 pricing, paired with 1:1 draw coverage (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals backed by Arouca's 71.4% away Under 2.5 profile, 52.6% model probability, and 1.80 reference pricing (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by Academico Viseu's 0% home clean-sheet rate and Andre Clovis's +2.26 xGOT finishing edge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575563",
+      "league": "Primeira Liga",
+      "homeTeam": "Academico Viseu",
+      "awayTeam": "Arouca",
+      "match_time": "20:15",
+      "match_highlight": "Arouca's 1.27 xGA discipline tests Viseu's zero-clean-sheet home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575563,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Built around the 1:1 modal draw and 1:2 away win branches, Draw / Away Win covers Arouca's 0.55 xGA defensive edge while guarding against their 42.9% away failed-to-score rate that makes a single Away Win call fragile."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.57 total lambda, 52.6% Under 2.5 model share, 1.80 reference pricing, and Arouca's 71.4% away Under 2.5 trend."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Academico Viseu has kept zero clean sheets in six home games while Andre Clovis (+2.26 xGOT minus xG) gives the hosts a live scoring floor, aligning with 51.9% BTTS Yes modeling."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 (13.0%) leads the Poisson matrix when Arouca's road waste offsets Viseu's defensive leaks, while 1:2 (9.1%) covers Arouca capitalizing in the second half."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.9%) and three goals (21.7%) represent the two highest-density counts around the 2.57 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Low first-half goal shares for both sides (14.3% Viseu home, 33.3% Arouca away) point to a level interval before second-half play decides between an Arouca breakthrough or shared points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-11 08:37:55 UTC"
+}
