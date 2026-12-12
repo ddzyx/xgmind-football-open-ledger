@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556190,
+    "matchup": "Yokohama F. Marinos vs V-varen Nagasaki",
+    "home_team": "Yokohama F. Marinos",
+    "away_team": "V-varen Nagasaki",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-13 04:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-yokohama-f-marinos-vs-v-varen-nagasaki/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Yokohama F. Marinos vs V-Varen Nagasaki Prediction & Match Analysis: Can Hosts Handle Quiñónes Absence?",
+    "meta": {
+      "matchId": "1556190",
+      "league": "J1 League",
+      "matchup": "Yokohama F. Marinos vs V-Varen Nagasaki",
+      "matchTime": "2026-12-13 04:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Yokohama F. Marinos' home attacking edge and V-Varen Nagasaki's winless away record support a Home Win / Draw call, with Quiñónes' confirmed absence keeping a 2:1 home victory and 1:1 stalemate closely aligned.",
+    "possibilityAssessment": [
+      "Yokohama F. Marinos Home Win / Draw built on 8/8 home scoring consistency vs Nagasaki's 0W-3D-6L away profile (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes anchored by 2.64 combined lambda and missing starting center-backs on both sides (Confidence: Moderate, Value: Moderate)",
+      "Win-Draw Half-Time/Full-Time hedge reflecting Marinos' 50.0% rate of failing to win half-time leads (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556190",
+      "league": "J1 League",
+      "homeTeam": "Yokohama F. Marinos",
+      "awayTeam": "V-Varen Nagasaki",
+      "match_time": "04:00",
+      "match_highlight": "Marinos miss Quiñónes at home against rested Saito's winless road Nagasaki.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556190,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "A 2:1 home win leads behind Marinos' 8/8 home scoring run and Nagasaki's 0-3-6 road record, while covering the 1:1 draw accounts for Quiñónes' confirmed absence, a 100-hour rest deficit, and Marinos' 10 league draws."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.64 expected goals, 1.45/1.58 xGA profiles, and starting center-back absences for both clubs lean marginally over 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Marinos have scored in every home game while keeping just 2 home clean sheets (75.0% home BTTS), and losing Quiñónes boosts Matheus Jesus' chance of scoring."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Marinos' attacking control overcoming a compromised clean sheet, while 1:1 matches the modal Poisson outcome and Marinos' draw frequency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals fits the primary 2:1 script with missing defensive anchors, while two goals covers the 1:1 stalemate and Nagasaki's low-scoring away trend."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Marinos lead at half-time in 62.5% of home games to anchor Win-Win, while their 50.0% half-time lead-loss/draw rate makes Win-Draw the primary risk path."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 16:08:46 UTC"
+}
