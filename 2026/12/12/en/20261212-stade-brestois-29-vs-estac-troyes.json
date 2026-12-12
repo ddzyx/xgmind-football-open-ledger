@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552848,
+    "matchup": "Stade Brestois 29 vs Estac Troyes",
+    "home_team": "Stade Brestois 29",
+    "away_team": "Estac Troyes",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-12 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261212-stade-brestois-29-vs-estac-troyes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Stade Brestois 29 vs Estac Troyes: Expected Goals (xG), Injury Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1552848",
+      "league": "Ligue 1",
+      "matchup": "Stade Brestois 29 vs Estac Troyes",
+      "matchTime": "2026-12-12 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Stade Brestois 29 are projected to defeat Estac Troyes at Stade Francis-Le-Blé as their 1.98 xG attack and 34.2% set-piece threat exploit a depleted away defense missing four confirmed injured defenders.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win driven by Brest's intact creative core (Ajorque, Doumbia, Chotard) and set-piece dominance against Troyes' seven confirmed absentees (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 goals supported by a 3.21 combined goal expectancy and 62.2% Poisson Over 2.5 probability (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 2:0 Home Shutout Branch if Troyes' 66.7% away failed-to-score tendency continues without doubtful forward Renaud Ripart (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552848",
+      "league": "Ligue 1",
+      "homeTeam": "Stade Brestois 29",
+      "awayTeam": "Estac Troyes",
+      "match_time": "19:45",
+      "match_highlight": "Brest set-piece power faces injury-hit Troyes backline at Francis-Le-Blé.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552848,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 2:1 primary projection as Brest's intact attack and set-piece edge overwhelm Troyes' injury-ravaged defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.21 combined goal expectancy and 62.2% Over 2.5 model probability align with Brest's 1.98 xG and both teams' >1.30 xGA."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Brest's 88.1% scoring probability pairs with Troyes' 1.33 xG and Brest's 1.34 xGA following a 4:3 loss at Rennes."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects the top Poisson density (9.9%) with Brest's home control, while 2:0 covers Troyes' away scoring drought."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.3%) lead the total-goal distribution around the 3.21 lambda total."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Brest score 72.7% of home goals before half-time while Troyes trail at HT in 66.7% of away matches, with Draw-Win covering a compact first half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:14:25 UTC"
+}
