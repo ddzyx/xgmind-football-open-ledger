@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552852,
+    "matchup": "Paris Saint Germain vs Paris FC",
+    "home_team": "Paris Saint Germain",
+    "away_team": "Paris FC",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-12 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261212-paris-saint-germain-vs-paris-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Paris Saint Germain vs Paris FC: Expected Goals (xG), Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1552852",
+      "league": "Ligue 1",
+      "matchup": "Paris Saint Germain vs Paris FC",
+      "matchTime": "2026-12-12 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Statistical modeling and Bet365 totals consensus converge on an active derby anchored by Paris Saint Germain's territorial dominance and both sides clearing the scoring threshold.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — Paris Saint Germain's Parc des Princes control leads toward a narrow victory, with the draw retained for tactical friction (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Angle: Over 2.5 & BTTS Yes — Supported by a 3.02 combined lambda and 59.7% both-teams-to-score baseline (Confidence: Moderate, Value: High)",
+      "Contingency Scoreline Branch: 1:1 Draw — Highest single Dixon-Coles matrix cell at 11.3% if PSG's chance waste persists (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552852",
+      "league": "Ligue 1",
+      "homeTeam": "Paris Saint Germain",
+      "awayTeam": "Paris FC",
+      "match_time": "16:15",
+      "match_highlight": "PSG's 2.49 xG meets Paris FC's 1.05 xGA after European travel.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552852,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "PSG's 80% home win rate supports the 2:1 primary victory, while 3 confirmed attacking/midfield absences and a 92-hour UCL turnaround justify formally retaining the 1:1 draw script."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.02 combined lambda, 58.1% Dixon-Coles Over 2.5 probability, and Bet365's 1.44 pricing support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "PSG have scored in all 13 league games (1.14 xGA/match) while Paris FC project 71.3% to score via Lassine Sinayoko's counter threat."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects PSG's home edge and Chergui's absence; 1:1 captures the top 11.3% Dixon-Coles cell if PSG waste big chances."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the 2:1 primary script and Over 2.5 consensus, while 2 goals covers the 22.8% baseline and 1:1 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "PSG led at half-time in 4 of 5 home league games (Win-Win), whereas Paris FC's 50% away HT draw rate anchors Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 04:37:38 UTC"
+}
