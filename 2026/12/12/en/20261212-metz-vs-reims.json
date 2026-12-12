@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552552,
+    "matchup": "Metz vs Reims",
+    "home_team": "Metz",
+    "away_team": "Reims",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-12 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-metz-vs-reims/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Metz vs Reims Prediction & Match Analysis: Can Savanier's Set-Pieces Crack Reims? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1552552",
+      "league": "Ligue 2",
+      "matchup": "Metz vs Reims",
+      "matchTime": "2026-12-12 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Side with Metz on the ordinary double-chance direction (Home Win / Draw) alongside BTTS: Yes and Over 2.5 Goals in a tight promotion clash.",
+    "possibilityAssessment": [
+      "Home Win / Draw supported by Metz's 85.7% home unbeaten record and three-day recovery edge (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes backed by 3.20 combined lambda and Metz's 7-of-7 home both-teams-to-score run (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency reflecting balanced 1.36 vs 1.39 xG creation and May 2025 play-off stalemates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552552",
+      "league": "Ligue 2",
+      "homeTeam": "Metz",
+      "awayTeam": "Reims",
+      "match_time": "19:00",
+      "match_highlight": "Savanier's set-pieces test a Daramy-less Reims defense at Saint-Symphorien.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552552,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 Metz home victory and the 1:1 draw branch because near-even xG and five H2H stalemates make a single call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.20 combined lambda, 62.0% Over 2.5 model probability, and Metz clearing 2.5 goals in six of seven home league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Metz has scored and conceded in all seven home league fixtures while both sides concede over 1.50 xGA per game (64.1% model BTTS)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Metz's home scoring consistency and rest edge against a Daramy-less Reims, while 1:1 covers the top Poisson stalemate density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.4%) lead the Poisson total-goals distribution and map cleanly onto the 2:1 and 1:1 scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Metz draws at half-time in 57.1% of home games with 60% second-half goal share, while Reims is winless in five level-HT league outings."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 07:08:19 UTC"
+}
