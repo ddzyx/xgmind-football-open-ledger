@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556187,
+    "matchup": "Sanfrecce Hiroshima vs Kashima",
+    "home_team": "Sanfrecce Hiroshima",
+    "away_team": "Kashima",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-13 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-sanfrecce-hiroshima-vs-kashima/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sanfrecce Hiroshima vs Kashima Tactical Breakdown & Probabilistic Modeling: Midfield Control Tested",
+    "meta": {
+      "matchId": "1556187",
+      "league": "J1 League",
+      "matchup": "Sanfrecce Hiroshima vs Kashima",
+      "matchTime": "2026-12-13 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sanfrecce Hiroshima lead the Home Win / Draw projection on superior home xG creation and Kashima's midfield suspension, paired with Over 2.5 Goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Primary 1X2 direction: Home Win / Draw led by Sanfrecce Hiroshima's 2.12 xG home process with Draw retained for Kashima's counter-attacking floor (Confidence: Moderate, Value: High)",
+      "Total goals & BTTS angle: Over 2.5 Goals and BTTS Yes anchored by 3.11 combined lambda and 75.0% venue Over 2.5 rates (Confidence: Moderate, Value: High)",
+      "Secondary scoreline branch: 1:1 stalemate if Hiroshima's 53.2% big-chance waste rate surfaces (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556187",
+      "league": "J1 League",
+      "homeTeam": "Sanfrecce Hiroshima",
+      "awayTeam": "Kashima",
+      "match_time": "05:00",
+      "match_highlight": "Hiroshima's elite home xG faces Kashima's high-scoring attack without suspended Misao.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556187,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 Hiroshima win script driven by 2.12 home xG and Misao's suspension, and the 1:1 draw script given Hiroshima's four-match J1 winless skid."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.11 combined lambda (60.1% Over 2.5 model probability) and 75.0% Over 2.5 rates in both clubs' current home/away venue samples."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hiroshima create 2.12 xG against Kashima's 17.6% clean-sheet rate, while Kashima have scored in 87.5% of away league games (58.5% model BTTS probability)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Hiroshima's home xG edge and Kashima's away scoring floor; 1:1 captures the top modal scoreline if Hiroshima's finishing waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.1%) represent the top two Poisson buckets around the 3.11 combined expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Low first-half goal shares point toward Draw-Win via late Hiroshima pressure, while Win-Draw covers Hiroshima's 40.0% home lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 17:15:28 UTC"
+}
