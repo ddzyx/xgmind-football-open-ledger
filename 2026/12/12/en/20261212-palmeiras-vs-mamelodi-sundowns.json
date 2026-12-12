@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1655914,
+    "matchup": "Palmeiras vs Mamelodi Sundowns",
+    "home_team": "Palmeiras",
+    "away_team": "Mamelodi Sundowns",
+    "league": "FIFA Intercontinental Cup",
+    "kickoff_utc": "2026-12-12 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-palmeiras-vs-mamelodi-sundowns/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Palmeiras vs Mamelodi Sundowns Tactical Breakdown & Probabilistic Modeling: Fatigue vs Attacking Absences",
+    "meta": {
+      "matchId": "1655914",
+      "league": "FIFA Intercontinental Cup",
+      "matchup": "Palmeiras vs Mamelodi Sundowns",
+      "matchTime": "2026-12-12 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Palmeiras hold the structural edge to defeat Mamelodi Sundowns in regulation time via superior midfield progression, set-piece strength, and defensive containment.",
+    "possibilityAssessment": [
+      "Home Win — Palmeiras midfield progression, set-pieces, and shot-stopping overcome Sundowns absences (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals and BTTS: No — Palmeiras fatigue and Sundowns attacking injuries compress scoring (Confidence: Moderate, Value: High)",
+      "Late Stalemate Contingency — Left-back uncertainty and big-chance waste sustain narrow draw tension (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1655914",
+      "league": "FIFA Intercontinental Cup",
+      "homeTeam": "Palmeiras",
+      "awayTeam": "Mamelodi Sundowns",
+      "match_time": "17:00",
+      "match_highlight": "Palmeiras' midfield progression and set-pieces test depleted Sundowns after 72-hour turnaround.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1655914,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Palmeiras' available creative spine and Carlos Miguel's shot-stopping justify a single 2:0-led Home Win against a Sundowns side missing four key starters."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Palmeiras' 72-hour turnaround, 68.6% big-chance waste, and Sundowns' depleted attack align with Under 2.5 Goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "With Nuno Santos, Brayan León, and Tashreeq Matthews out, Sundowns face steep resistance against Palmeiras' 0.79 domestic goals conceded per match."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 reflects Palmeiras breaking down a fresh but depleted block cleanly, while 2:1 covers a single fatigued defensive lapse."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals anchors the primary 2:0 shutout projection, with three goals capturing the 2:1 single-margin contingency."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Rested Sundowns can hold through halftime before Palmeiras' bench tells in Draw-Win, with Win-Win covering an early breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 05:11:25 UTC"
+}
