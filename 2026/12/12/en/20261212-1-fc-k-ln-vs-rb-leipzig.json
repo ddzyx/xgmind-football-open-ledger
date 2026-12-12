@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575254,
+    "matchup": "1. FC Köln vs RB Leipzig",
+    "home_team": "1. FC Köln",
+    "away_team": "RB Leipzig",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-12 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-1-fc-k-ln-vs-rb-leipzig/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "1. FC Köln vs RB Leipzig Prediction & Preview: Can Home Grit Exploit Leipzig's CB Crisis? — xG Analysis",
+    "meta": {
+      "matchId": "1575254",
+      "league": "Bundesliga",
+      "matchup": "1. FC Köln vs RB Leipzig",
+      "matchTime": "2026-12-12 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "RB Leipzig's league-leading attacking efficiency and Köln's seven-player defensive injury crisis favor Draw / Away Win, led by a 1:2 away victory with a 2:2 draw hedge in an Over 2.5 and BTTS: Yes encounter.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Leipzig's 2.62 xG per match and 157-point Elo edge against depleted Köln, with Draw retained for Leipzig's 90-hour rest and center-back absences (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes supported by a 3.63 combined lambda expectancy and mutual center-back injuries across both squads (Confidence: Moderate, Value: High)",
+      "High-scoring 2:2 home stalemate contingency triggered if Köln's seven-day rest and 83.3% home unbeaten rate punish Leipzig's makeshift Orbán-Koné pairing (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575254",
+      "league": "Bundesliga",
+      "homeTeam": "1. FC Köln",
+      "awayTeam": "RB Leipzig",
+      "match_time": "14:30",
+      "match_highlight": "Leipzig's depleted center-back pairing meets Köln's seven-day rested home attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575254,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Leipzig's 2.62 xG attack leads toward a 1:2 away win against Köln's injury-hit defense, while Leipzig's 90-hour rest and two missing center-backs warrant retaining the 2:2 draw rather than isolating a single outcome."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.63 combined goal expectancy, 70.3% model Over 2.5 probability, and both defenses allowing over 1.55 xGA per match support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams project above an 83% probability to score against depleted central defenses, matching Leipzig's 16.7% away clean-sheet rate and Köln's 16.7% overall shutout rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 reflects Leipzig's superior finishing edge over 90 minutes, while 2:2 captures Köln's home scoring threat against Leipzig's fatigued, makeshift backline."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (21.1%) and four goals (19.2%) lead the quantitative goal distribution around the 3.63 combined expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss mirrors Leipzig's low away first-half scoring and 62.9% second-half goal surge, while Win-Draw covers Köln starting fast at home before tiring late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 02:44:30 UTC"
+}
