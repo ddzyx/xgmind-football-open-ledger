@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593719,
+    "matchup": "Western Sydney Wanderers vs Wellington Phoenix",
+    "home_team": "Western Sydney Wanderers",
+    "away_team": "Wellington Phoenix",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-13 08:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-western-sydney-wanderers-vs-wellington-phoenix/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Western Sydney Wanderers vs Wellington Phoenix Prediction & Match Analysis: Can Home xG Break Wellington?",
+    "meta": {
+      "matchId": "1593719",
+      "league": "A-League",
+      "matchup": "Western Sydney Wanderers vs Wellington Phoenix",
+      "matchTime": "2026-12-13 08:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Western Sydney Wanderers on the Home Win / Draw double-chance direction, anchored by 2.36 expected goals per match and a 3-0-0 home record alongside Over 2.5 goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw leads on Western Sydney's 52.3% model win probability and 1.79 home lambda against Wellington's 1.13 away lambda (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals & BTTS: Yes supported by a 2.92 lambda total, 55.9% Over 2.5 probability, and 56.9% BTTS Yes projection (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 Draw hedge capturing Wellington's 1.08 xGA defensive stability and the 11.5% single-highest Poisson scoreline density (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593719",
+      "league": "A-League",
+      "homeTeam": "Western Sydney Wanderers",
+      "awayTeam": "Wellington Phoenix",
+      "match_time": "08:00",
+      "match_highlight": "Wanderers' 2.36 home xG tests Wellington's compact counter-attacking defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593719,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 2:1 home breakthrough driven by Western Sydney's 2.36 xG and the 1:1 stalemate script backed by Wellington's 1.08 xGA defense, whereas a single call would ignore WSW's lack of half-time leads."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.92 combined lambda, 55.9% model Over 2.5 probability, and Bet365's 1.57 Over 2.5 pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 56.9% model BTTS Yes probability, WSW's 1.21 xGA, and scoring floors above 67% for both attacks."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Western Sydney's superior second-half chance creation breaking Wellington once beyond parity, while 1:1 captures the highest individual Poisson density (11.5%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) aligns with the primary 2:1 script and Over 2.5 lean, while 2 goals (23.5%) covers the 1:1 stalemate corridor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "WSW have drawn five of six first halves without a half-time lead while Wellington have drawn four of six, pointing to a level interval before a decisive home winner or shared points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 20:07:58 UTC"
+}
