@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603106,
+    "matchup": "NEOM vs Al Taawon",
+    "home_team": "NEOM",
+    "away_team": "Al Taawon",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-12 12:40:00",
+    "source_url": "https://xgmind.com/matches/20261212-neom-vs-al-taawon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "NEOM vs Al Taawon Prediction & Match Analysis: Can Rested Hosts Exploit Leaky Defense? — xG Preview",
+    "meta": {
+      "matchId": "1603106",
+      "league": "Pro League",
+      "matchup": "NEOM vs Al Taawon",
+      "matchTime": "2026-12-12 12:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "NEOM are projected to secure a regulation-time Home Win against a travel-fatigued Al Taawon side conceding 1.97 xGA per match without an away clean sheet.",
+    "possibilityAssessment": [
+      "NEOM Home Win driven by 1.69 vs 0.89 lambda edge and 192h vs 68h rest disparity (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals and 2 total goals reflecting Al Taawon's 0.64 league goals/game and 78.6% big-chance waste (Confidence: Moderate, Value: Moderate)",
+      "Secondary 2:1 Home Win branch covering Al Taawon's 71.4% away BTTS tendency against NEOM's 28.6% home clean-sheet rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603106",
+      "league": "Pro League",
+      "homeTeam": "NEOM",
+      "awayTeam": "Al Taawon",
+      "match_time": "12:40",
+      "match_highlight": "Rested NEOM forwards target Al Taawon's leaky 1.97 xGA away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603106,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "A single Home Win reflects NEOM's 2:0 primary projection, 4W-0D-3L home split, and Al Taawon's 0W-1D-6L road record under 68-hour continental fatigue."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.58 combined lambda and Al Taawon's 78.6% big-chance waste tilt the distribution toward Under 2.5 (52.3%) despite road defensive leaks."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "NEOM's 1.15 xGA prevention and Al Taawon's 0.64 goals/game on 68 hours rest support a 51.4% BTTS No baseline."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 captures NEOM's 42.9% home two-goal winning margin against tired visitors, while 2:1 covers Al Taawon's transition or set-piece reply."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.8%) and three goals (21.7%) represent the highest-density clusters in the 2.58 lambda Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "NEOM convert 100% of halftime leads and score 58.3% of home goals early, with Draw-Win covering late fatigue breakthroughs."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 01:10:36 UTC"
+}
