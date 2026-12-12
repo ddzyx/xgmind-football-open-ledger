@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570484,
+    "matchup": "Real Betis vs Racing Santander",
+    "home_team": "Real Betis",
+    "away_team": "Racing Santander",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-12 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-real-betis-vs-racing-santander/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Real Betis vs Racing Santander Prediction & Match Analysis: Can Isco Overcome Five Absences?",
+    "meta": {
+      "matchId": "1570484",
+      "league": "La Liga",
+      "matchup": "Real Betis vs Racing Santander",
+      "matchTime": "2026-12-12 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Real Betis's home attacking efficiency and Racing Santander's winless clean-sheet record keep Home Win as the primary trajectory, with the Draw retained alongside it due to Betis's five midfield and defensive absences.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Real Betis win led by Isco against Racing's 2.30 xGA defense, with the Draw retained for a depleted midfield (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes — Combined 4.03 expected-goal anchor and two porous defenses favor three or four goals (Confidence: High, Value: Moderate)",
+      "Contingency Angle: 5+ Goal High-Scoring Branch — Both sides exceeding 1.55 xG and 1.83 xGA leaves an open 3:2 or 4:2 shootout as the key upside risk (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570484",
+      "league": "La Liga",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Racing Santander",
+      "match_time": "20:00",
+      "match_highlight": "Isco's playmaking vs Racing's winless clean-sheet record amid five Betis absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570484,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home win driven by Isco against Racing's 2.30 xGA defense and a 2:2 draw if Betis's five absences and 74-hour turnaround tell late, whereas a single Home Win call ignores those structural vulnerabilities."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 4.03 combined expected-goal anchor, Racing's 86.7% Over 2.5 league rate, and both defenses allowing over 1.80 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks generate over 1.55 xG per game while Racing hold a 0.0% clean-sheet rate and Betis miss starting defender Natan on a 1.83 xGA baseline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 tops the Dixon-Coles matrix (8.3%) matching Betis's 1-goal home winning trend, while 2:2 (6.8%) captures Racing's intact front line exploiting late host fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 and 4 goals co-lead the Poisson distribution (19.4% and 19.5%), balancing high two-way xG against Betis's four creative and wing absences."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Racing trail at half-time in 71.4% of away league matches, creating a fork between Betis holding on (Win-Win) and Racing's 40.0% away deficit-recovery rate forcing Win-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:23:29 UTC"
+}
