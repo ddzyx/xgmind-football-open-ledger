@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601654,
+    "matchup": "Cesena vs Palermo",
+    "home_team": "Cesena",
+    "away_team": "Palermo",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-12 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261212-cesena-vs-palermo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Cesena vs Palermo: Expected Goals (xG), Defensive Absences & Preview",
+    "meta": {
+      "matchId": "1601654",
+      "league": "Serie B",
+      "matchup": "Cesena vs Palermo",
+      "matchTime": "2026-12-12 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Palermo's league-leading transition attack against Cesena's depleted left flank favors an away win led by 1:2, while Palermo's away defensive exposure justifies covering the 1:1 draw.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Palermo's 1.84 xG attack and Cesena's left-flank absences, balanced against Palermo's 3W-4D-1L away record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes supported by a 3.13 combined lambda and both defenses conceding above 1.25 xGA per game (Confidence: Moderate, Value: High)",
+      "Cesena First-Half Resistance / 1:1 Stalemate if home pressing compresses space early and Palermo drop points away again (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601654",
+      "league": "Serie B",
+      "homeTeam": "Cesena",
+      "awayTeam": "Palermo",
+      "match_time": "16:15",
+      "match_highlight": "Palermo's transition attack faces depleted Cesena defense at Dino Manuzzi.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601654,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Palermo's 1:2 attacking edge over depleted Cesena alongside the 1:1 draw script given Palermo's four draws in eight away trips."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.13 combined lambda, Palermo's 2.31 goals per match, and mutual defensive absences."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Palermo have scored in all 16 league games with one away clean sheet, while Cesena scored in seven of eight home matches."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns Palermo's superior OTI and 1.84 xG with Cesena's home scoring floor, while 1:1 captures the top Dixon-Coles stalemate risk."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (22.0%) represent the two densest Poisson outcomes around the 1:2 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Both teams tilt heavily toward second-half scoring for Draw-Loss, while Cesena's 50% HT lead-loss rate and Palermo's 100% away recovery back Win-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 04:41:05 UTC"
+}
