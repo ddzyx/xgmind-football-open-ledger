@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601661,
+    "matchup": "Sampdoria vs Vicenza Virtus",
+    "home_team": "Sampdoria",
+    "away_team": "Vicenza Virtus",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-12 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-sampdoria-vs-lr-vicenza/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sampdoria vs Vicenza Virtus Prediction & Match Analysis: Life Without Insigne — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1601661",
+      "league": "Serie B",
+      "matchup": "Sampdoria vs Vicenza Virtus",
+      "matchTime": "2026-12-12 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative goal modeling and venue splits lean toward a Sampdoria win or draw in a competitive Serie B clash where both teams project to find the net.",
+    "possibilityAssessment": [
+      "Sampdoria Home Win or Draw driven by home scoring consistency and Vicenza's away defensive vulnerabilities (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes backed by 65.1% Over 2.5 and 63.4% BTTS model probabilities plus >71% venue-split rates (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency via Vicenza's 38.5% set-piece goal dependency if Insigne's absence stalls Sampdoria's open-play finishing (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601661",
+      "league": "Serie B",
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Vicenza Virtus",
+      "match_time": "18:30",
+      "match_highlight": "Insigne sidelined; Vicenza start backup keeper Tantalocchi behind leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601661,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 2:1 home victory against a depleted Vicenza backline and the 1:1 draw script given Insigne's absence, whereas a single win call leaves no margin for Sampdoria's reduced creativity."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.35 statistical lambda total, Vicenza's 2.35 xGA per match without starting keeper Gagno, and >71% Over 2.5 venue frequencies for both clubs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sampdoria have scored in all seven home league games while keeping just 18.8% clean sheets, facing a Vicenza side scoring in seven of eight away matches via set-piece efficiency."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Sampdoria's home attacking edge against backup keeper Tantalocchi, while 1:1 covers the primary stalemate risk without Insigne."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.0%) and 2 goals (20.2%) represent the two highest-density total-goal buckets in the quantitative distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Vicenza have been level at half-time in 50.0% of away and overall league games before frequently fading late, making a level interval leading to either a Sampdoria win or draw the core chronology."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 06:38:28 UTC"
+}
