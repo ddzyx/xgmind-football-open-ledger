@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563331,
+    "matchup": "Sheffield Utd vs Burnley",
+    "home_team": "Sheffield Utd",
+    "away_team": "Burnley",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-sheffield-utd-vs-burnley/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sheffield Utd vs Burnley Prediction & Match Analysis: Can Blades Exploit Walker Absence? — xG Preview",
+    "meta": {
+      "matchId": "1563331",
+      "league": "Championship",
+      "matchup": "Sheffield Utd vs Burnley",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Sheffield Utd Win or Draw as the primary direction, projecting a 2:1 Blades victory with both teams scoring.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw led by Sheffield Utd (Confidence: Moderate, Value: High)",
+      "Secondary Goal Projection: Over 2.5 Goals and BTTS: Yes anchored on 2.96 combined lambda (Confidence: Moderate, Value: Moderate)",
+      "Contingency Script: HT/FT Reversal Loss-Draw via early away strike and late home recovery (Confidence: Low, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563331",
+      "league": "Championship",
+      "homeTeam": "Sheffield Utd",
+      "awayTeam": "Burnley",
+      "match_time": "15:00",
+      "match_highlight": "Blades set-piece press tests Walker-less Burnley defense on short rest.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563331,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the leading 2:1 home win against Walker-less Burnley and the 1:1 draw script given Burnley's 10-for-10 away scoring floor and Sheffield Utd's four-match drawing streak."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.96 goal expectancy (56.8% Over 2.5) and Burnley's 1.85 xGA per game point toward at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Burnley have scored in all 10 away league games (80% away BTTS) while conceding in 17 of 20 fixtures (15% clean-sheet rate)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on a 2:1 home breakthrough driven by Burnley's defensive absences and fatigue, hedged by the modal 1:1 draw."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three-goal 2:1 scenario leads on Walker's absence and late fatigue, with two-goal 1:1 matching the top 23.2% baseline density."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Sheffield Utd hold a 75% home conversion rate from half-time leads against zero away recoveries by Burnley, with Draw-Draw covering a tight stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:53:04 UTC"
+}
