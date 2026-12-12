@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563325,
+    "matchup": "Cardiff vs Southampton",
+    "home_team": "Cardiff",
+    "away_team": "Southampton",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-cardiff-vs-southampton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cardiff vs Southampton Prediction & Match Analysis: Can Saints Exploit Home CB Crisis? — xG Preview",
+    "meta": {
+      "matchId": "1563325",
+      "league": "Championship",
+      "matchup": "Cardiff vs Southampton",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the most balanced 1X2 direction, as Southampton's superior attacking efficiency targets Cardiff's injury-hit backline while the Saints' patchy road record keeps a high-scoring draw firmly in play.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Southampton's 43.51% modeled win share with Draw cover at 24.69% (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes backed by 71.1% Poisson probability and 3.68 combined lambda (Confidence: Moderate, Value: Moderate)",
+      "Southampton half-time lead surrendered via Cardiff's 75% home deficit recovery and Saints' 75% away lead-not-won rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563325",
+      "league": "Championship",
+      "homeTeam": "Cardiff",
+      "awayTeam": "Southampton",
+      "match_time": "15:00",
+      "match_highlight": "Cardiff's makeshift backline faces Southampton's creative attack in high-scoring clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563325,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 away victory against Cardiff's depleted central defense and the 2:2 draw branch driven by Cardiff's 90% home unbeaten record and Southampton's 20% away win rate, where a single Away Win leaves excessive road exposure."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.68 combined lambda, 71.1% Poisson Over 2.5 probability, Cardiff's 1.90 xGA defensive allowance, and 70% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 71.1% BTTS model expectancy, 80% venue BTTS rates for both clubs, and just 10% clean-sheet rates for Cardiff at home and Southampton away."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 aligns with Southampton's pattern of winning away strictly by one goal, while 2:2 captures Cardiff's home scoring resilience meeting Saints' second-half lead vulnerability."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.0%) and 4 goals (19.3%) hold the top two exact-total densities in the Poisson distribution around a 3.68 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Reflects a decisive first half against Cardiff's depleted defense (only 10% venue HT draw rate for both clubs), splitting between Southampton holding on (1:2) or dropping another away HT lead (2:2)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:41:49 UTC"
+}
