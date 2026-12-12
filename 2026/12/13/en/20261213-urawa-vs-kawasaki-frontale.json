@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556189,
+    "matchup": "Urawa vs Kawasaki Frontale",
+    "home_team": "Urawa",
+    "away_team": "Kawasaki Frontale",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-13 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-urawa-vs-kawasaki-frontale/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Urawa vs Kawasaki Frontale: Expected Goals (xG), Midfield Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1556189",
+      "league": "J1 League",
+      "matchup": "Urawa vs Kawasaki Frontale",
+      "matchTime": "2026-12-13 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Urawa's intact home attack meets a Kawasaki Frontale side missing midfield progressor Yuki Yamamoto, supporting Home Win / Draw alongside Over 2.5 goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw driven by Urawa's 56.8 forward OTI and 75% home unbeaten rate against Kawasaki's 11.1% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Secondary Goal Thesis: Over 2.5 Goals and BTTS: Yes backed by 3.29 combined lambda and 72.2% Over 2.5 rates for both teams (Confidence: High, Value: Moderate)",
+      "Contingency Script: 1:1 Draw hedge if Urawa's 66.0% big-chance wastefulness and 120-minute cup load cap home separation (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556189",
+      "league": "J1 League",
+      "homeTeam": "Urawa",
+      "awayTeam": "Kawasaki Frontale",
+      "match_time": "06:00",
+      "match_highlight": "Can Urawa's tired core punish Kawasaki's defense without Yuki Yamamoto?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556189,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Urawa home win exploiting Kawasaki's 11.1% clean-sheet rate alongside a 1:1 draw driven by Urawa's midweek 120-minute workload and finishing waste, where isolating a single outcome leaves excessive margin exposure."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.29 combined lambda, 63.9% model probability, and identical 72.2% seasonal Over 2.5 frequencies across two porous defenses."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 65.6% model probability, >80% single-side scoring rates for both clubs, and clean-sheet rates of 22.2% for Urawa and 11.1% for Kawasaki."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Urawa's home edge and BTTS expectation, while 1:1 captures the highest-density individual scoreline (10.6%) if finishing inefficiency persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.1%) and 2 goals (20.7%) lead the Poisson total-goal distribution around the 3.29 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Urawa's 62.5% home half-time draw rate and Kawasaki's 55.6% away half-time draw rate point to a level break before second-half fatigue decides between 2:1 and 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 18:15:22 UTC"
+}
