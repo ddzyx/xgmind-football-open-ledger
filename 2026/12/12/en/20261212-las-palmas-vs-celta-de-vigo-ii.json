@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570064,
+    "matchup": "Las Palmas vs Celta de Vigo II",
+    "home_team": "Las Palmas",
+    "away_team": "Celta de Vigo II",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-12 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-las-palmas-vs-celta-de-vigo-ii/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Las Palmas vs Celta de Vigo II Tactical Breakdown & Preview: Can Depleted Visitors Hold at Gran Canaria?",
+    "meta": {
+      "matchId": "1570064",
+      "league": "Segunda División",
+      "matchup": "Las Palmas vs Celta de Vigo II",
+      "matchTime": "2026-12-12 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project a Home Win for Las Palmas alongside Over 2.5 goals and BTTS Yes in an open Gran Canaria encounter.",
+    "possibilityAssessment": [
+      "Home Win for Las Palmas driven by home midfield superiority and visitor squad depletion (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes anchored by a 3.43 combined goal lambda and mutual defensive leakage (Confidence: Moderate, Value: High)",
+      "Contingency script where Celta de Vigo II strike early on transition before Las Palmas' second-half surge flips the margin (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570064",
+      "league": "Segunda División",
+      "homeTeam": "Las Palmas",
+      "awayTeam": "Celta de Vigo II",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Celta de Vigo II test Las Palmas' leaky home backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570064,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Las Palmas' intact creative midfield and 75.0% home unbeaten record outclass a winless-in-eight Celta de Vigo II missing six key players, anchoring a 2:1 or 3:1 home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.43 combined lambda, 62.5% home Over 2.5 rate for Las Palmas, and Celta's 1.76 goals conceded per match strongly favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Las Palmas concede 1.59 goals per match with a 35.3% clean-sheet rate, while Celta de Vigo II carry a 71.3% scoring probability against a makeshift home left side."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 is the modal 9.6% convergence point of Las Palmas' home edge and Celta's transition threat, with 3:1 capturing second-half separation against youth-team defensive cover."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.8%) leads the Poisson distribution in line with a 2:1 script, while 4 goals (18.7%) reflects upper-end conversion under a 3.43 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Celta de Vigo II trail at half-time in 62.5% of away trips (Win-Win), while Las Palmas' 66.7% second-half home goal share keeps Draw-Win as the primary interval fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:41:01 UTC"
+}
