@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575569,
+    "matchup": "Maritimo vs Rio Ave",
+    "home_team": "Maritimo",
+    "away_team": "Rio Ave",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-12 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-maritimo-vs-rio-ave/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Maritimo vs Rio Ave Prediction & Match Analysis: Can New Boss Pereira Exploit Rio Ave xGA?",
+    "meta": {
+      "matchId": "1575569",
+      "league": "Primeira Liga",
+      "matchup": "Maritimo vs Rio Ave",
+      "matchTime": "2026-12-12 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Maritimo projects to avoid defeat in Round 14 as superior xG balance and home rest meet a depleted Rio Ave midfield.",
+    "possibilityAssessment": [
+      "Home Win / Draw covers Maritimo's 40.94% Elo-blended home win edge and the 1:1 modal draw script (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS: Yes aligns a 2.42 combined lambda with both sides' 26-goal defensive concessions (Confidence: Moderate, Value: Moderate)",
+      "Second-half Maritimo goal acceleration exploiting Rio Ave's 66.7% lead-not-won rate (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575569",
+      "league": "Primeira Liga",
+      "homeTeam": "Maritimo",
+      "awayTeam": "Rio Ave",
+      "match_time": "18:00",
+      "match_highlight": "New coach Pereira debuts against depleted Rio Ave in relegation battle.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575569,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Maritimo's superior xG-driven home victory path (2:1) and the high-density 1:1 stalemate created by Guzzo and Julião's suspensions, avoiding a fragile single call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.42 combined lambda, 56.4% Poisson Under probability, and three suspended primary ball-progressors across two low-xG attacks."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Maritimo's 8.3% clean-sheet rate and Rio Ave's 1.86 xGA without Liavas give both sides realistic routes to at least one goal."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads baseline matrix density at 13.5% between two leaky defenses, while 2:1 captures Maritimo's second-half home breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.7%) and 3 goals (21.0%) represent the two highest-probability Poisson buckets matching the 1:1 and 2:1 game scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Win reflects Maritimo's 80% second-half home goal concentration, while Loss-Draw captures Rio Ave's fast away starts and 66.7% lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 06:12:01 UTC"
+}
