@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558699,
+    "matchup": "SK Beveren vs Cercle Brugge",
+    "home_team": "SK Beveren",
+    "away_team": "Cercle Brugge",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-12 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261212-sk-beveren-vs-cercle-brugge/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SK Beveren vs Cercle Brugge Prediction & Match Analysis: Home Resilience vs Road Press — xG Preview",
+    "meta": {
+      "matchId": "1558699",
+      "league": "Jupiler Pro League",
+      "matchup": "SK Beveren vs Cercle Brugge",
+      "matchTime": "2026-12-12 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Match modeling supports a Home Win / Draw direction for SK Beveren, projecting a competitive 2:1 home edge in an Over 2.5 and BTTS Yes encounter.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw leans toward SK Beveren maximizing Freethiel Stadion efficiency while retaining the Draw branch against Cercle Brugge's high-press threat (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes anchored by 3.03 combined lambda, 61.4% modeled mutual scoring, and porous away clean-sheet metrics (Confidence: Moderate, Value: High)",
+      "Contingency Angle: 2:1 / 1:1 scoreline matrix capturing Beveren's second-half acceleration alongside a tight shared-points stalemate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558699",
+      "league": "Jupiler Pro League",
+      "homeTeam": "SK Beveren",
+      "awayTeam": "Cercle Brugge",
+      "match_time": "19:45",
+      "match_highlight": "Beveren's 100% home scoring streak tests Cercle's fragile road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558699,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains SK Beveren's 4W-0D-2L Freethiel Stadion home surge alongside the 1:1 Draw script because Cercle's 1.66 xG attack keeps an away point live while their 16.7% away win rate argues against a single away call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.03 combined lambda, 58.3% Over 2.5 model probability, and 61.5% Over 2.5 season rates for both clubs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 61.4% BTTS model probability, Beveren scoring in 6 of 6 home league matches, and Cercle holding just a 16.7% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Beveren's home winning edge over a leaky traveler, while 1:1 matches the modal 11.6% Dixon-Coles stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals captures the 2:1 primary script inside an Over 2.5 profile, with 2 goals covering the tight 1:1 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Beveren has drawn 4 of 6 home first halves before winning 3 of those 4 matches after the break, with Draw-Draw covering a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:26:42 UTC"
+}
