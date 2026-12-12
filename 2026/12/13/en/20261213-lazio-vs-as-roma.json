@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550232,
+    "matchup": "Lazio vs AS Roma",
+    "home_team": "Lazio",
+    "away_team": "AS Roma",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-13 11:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-lazio-vs-as-roma/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lazio vs AS Roma Prediction & Match Analysis: Can Gattuso Exploit Mancini's Absence? — xG Preview",
+    "meta": {
+      "matchId": "1550232",
+      "league": "Serie A",
+      "matchup": "Lazio vs AS Roma",
+      "matchTime": "2026-12-13 11:30 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Back unbeaten league leaders Lazio to avoid defeat (Home Win / Draw) in a high-scoring Derby della Capitale projected at 2:1.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Lazio Home Win / Draw supported by +9.4% Elo-Poisson model edge and 11W-3D-0L league form (Confidence: Moderate, Value: High)",
+      "Totals & BTTS Angle: Over 2.5 Goals and BTTS Yes aligned with 3.25 combined lambda and 71.4% Over 2.5 season trends (Confidence: Moderate, Value: Moderate)",
+      "Draw Hedge Scenario: 1:1 stalemate remains live if Fabio Maresca's strict card profile slows second-half transitions (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550232",
+      "league": "Serie A",
+      "homeTeam": "Lazio",
+      "awayTeam": "AS Roma",
+      "match_time": "11:30",
+      "match_highlight": "Unbeaten Lazio welcome back Taylor and Tavares against Mancini-less Roma.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1550232,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Lazio victory driven by superior rest and midfield returns alongside a 1:1 derby stalemate, as a single Home Win excludes Roma's 2.54 xG equalization threat."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.25 combined lambda, 63.0% Poisson Over 2.5 probability, and 71.4% Over 2.5 rates for both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Lazio have scored in 14 of 14 league games while missing Josip Šutalo, and Roma average 2.54 xG per game while missing Gianluca Mancini."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 captures Lazio's one-goal winning tendency against a reshuffled Roma back three, with 1:1 representing the modal Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two outcomes in the goal distribution (22.2% for 3 goals, 21.0% for 2 goals) across open and tight derby branches."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects Lazio's 100% conversion of half-time draws into wins, while Win-Draw covers Lazio's 25% lead-not-won rate against Roma's attack."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 23:38:05 UTC"
+}
