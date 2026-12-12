@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570492,
+    "matchup": "Villarreal vs Rayo Vallecano",
+    "home_team": "Villarreal",
+    "away_team": "Rayo Vallecano",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-12 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261212-villarreal-vs-rayo-vallecano/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Villarreal vs Rayo Vallecano Prediction: Can Depleted Rayo Halt Pérez's xG Surge? — Match Analysis",
+    "meta": {
+      "matchId": "1570492",
+      "league": "La Liga",
+      "matchup": "Villarreal vs Rayo Vallecano",
+      "matchTime": "2026-12-12 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Villarreal are projected to secure a full-time home victory against Rayo Vallecano, driven by superior attacking xG depth, a 25-hour rest edge, and a decisive second-half acceleration in a match exceeding 2.5 goals.",
+    "possibilityAssessment": [
+      "Home Win: Villarreal's intact creative core and 1.86 xG-per-match output target a Rayo Vallecano spine missing Augusto Batalla, Luiz Felipe, and Unai López (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: A 3.01 combined statistical lambda and both teams' 13.3% league clean-sheet rates support an open goal exchange led by 2:1 and 3:1 scripts (Confidence: Moderate, Value: High)",
+      "Rayo Early Transition Hedge: Renato Veiga's confirmed absence and Rayo's 6-of-7 away scoring frequency give the visitors a realistic path to score first before home depth tells late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570492",
+      "league": "La Liga",
+      "homeTeam": "Villarreal",
+      "awayTeam": "Rayo Vallecano",
+      "match_time": "15:15",
+      "match_highlight": "Íñigo Pérez faces former club Rayo amidst key spine absences",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570492,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Villarreal's five-match winning run, 1.86 xG per game, and Rayo's confirmed losses of Batalla, Luiz Felipe, and Unai López concentrate probability on a 2:1 or 3:1 home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.01 combined lambda, Villarreal's 66.7% league Over 2.5 rate, and both teams' 13.3% clean-sheet rates support at least three total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rayo have scored in 6 of 7 away league matches and face a Villarreal defense missing Renato Veiga with just a 13.3% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 reflects Villarreal's 1.95 home lambda tempered by big-chance waste against Rayo's 1.06 away expectancy, while 3:1 captures Villarreal's two-goal home winning pattern."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Both 3-goal and 4-goal distributions align with Over 2.5 expectations and second-half defensive fatigue on Rayo's 68-hour turnaround."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Villarreal have drawn at half-time in 6 of 7 home league matches before accelerating late (Draw-Win), while early pressure on Audero could yield Win-Win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:38:00 UTC"
+}
