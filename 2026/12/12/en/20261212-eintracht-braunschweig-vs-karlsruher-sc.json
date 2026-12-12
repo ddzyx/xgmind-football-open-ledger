@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576262,
+    "matchup": "Eintracht Braunschweig vs Karlsruher SC",
+    "home_team": "Eintracht Braunschweig",
+    "away_team": "Karlsruher SC",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-12 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-eintracht-braunschweig-vs-karlsruher-sc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Eintracht Braunschweig vs Karlsruher SC Prediction & Match Analysis: xG Gap vs Home Draw Trend",
+    "meta": {
+      "matchId": "1576262",
+      "league": "2. Bundesliga",
+      "matchup": "Eintracht Braunschweig vs Karlsruher SC",
+      "matchTime": "2026-12-12 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Eintracht Braunschweig's superior xG output and home resilience face a depleted, winless-away Karlsruher SC backline, projecting a narrow 2:1 home win with a 1:1 draw retained as structural cover.",
+    "possibilityAssessment": [
+      "Braunschweig's home territorial control through Opoku and Urbich targets KSC's 1.89 xGA per game defense missing Trémoulet (Confidence: Moderate, Value: Moderate)",
+      "Combined lambda of 3.25 and KSC's 66.7% away Over 2.5 rate favor three or more goals led by the 2:1 scoreline (Confidence: Moderate, Value: Moderate)",
+      "KSC's 26.0% set-piece dependency and Braunschweig's 21.4% overall clean-sheet rate sustain BTTS Yes alongside a 1:1 stalemate hedge (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576262",
+      "league": "2. Bundesliga",
+      "homeTeam": "Eintracht Braunschweig",
+      "awayTeam": "Karlsruher SC",
+      "match_time": "12:00",
+      "match_highlight": "Braunschweig's 1.53 xG attack tests KSC's 1.89 xGA road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576262,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the leading 2:1 Home Win script against KSC's 0W-2D-4L road record alongside the 1:1 Draw hedge because Braunschweig's 64.7% big-chance waste and 42.9% home draw rate weaken a single-outcome call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.25 combined lambda, a 63.0% Poisson Over 2.5 probability, and KSC conceding 2.07 goals per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 59.2% model probability, Braunschweig's 21.4% overall clean-sheet rate, and KSC's 26.0% set-piece scoring threat led by Wanitzek."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Top two Poisson scorelines (9.9% and 9.6%) balancing Braunschweig's attacking xG edge against their home finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Highest two total-goal probabilities (22.2% and 20.9%) aligned directly with the 2:1 primary and 1:1 secondary scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Captures Braunschweig's 100% conversion of half-time leads against KSC's 66.7% away HT deficit rate, with Draw-Draw covering Braunschweig's 57.1% home HT draw tendency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 00:08:00 UTC"
+}
