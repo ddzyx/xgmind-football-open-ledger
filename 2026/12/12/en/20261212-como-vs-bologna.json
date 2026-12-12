@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550229,
+    "matchup": "Como vs Bologna",
+    "home_team": "Como",
+    "away_team": "Bologna",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-12 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261212-como-vs-bologna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Como vs Bologna Prediction & Match Analysis: Can Tired Hosts Break Bologna? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1550229",
+      "league": "Serie A",
+      "matchup": "Como vs Bologna",
+      "matchTime": "2026-12-12 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Como's home defensive dominance favors a narrow hosts' win or stalemate, making Home Win / Draw with Under 2.5 the optimal projection.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Como's 5W-1D-0L home record meets Bologna's depleted right defense, while short European recovery requires retaining the draw (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5: Four of Como's six home matches and four of Bologna's seven away matches stayed under 2.5 goals, aligning with the 51.8% model baseline (Confidence: Moderate, Value: High)",
+      "BTTS: No: Como's 83.3% home clean-sheet rate and Bologna's 42.9% away blank rate support at least one shutout (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550229",
+      "league": "Serie A",
+      "homeTeam": "Como",
+      "awayTeam": "Bologna",
+      "match_time": "19:45",
+      "match_highlight": "Como's unbeaten home fortress tests rested Bologna despite acute European fatigue.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550229,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchoring on 1:0 and 1:1 covers Como's home dominance against injured Bologna defenders while respecting the hosts' 74-hour fatigue and scoreless run."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.60 combined lambda, 51.8% Under 2.5 baseline, and recent three-match low-scoring runs for both teams favor fewer than three goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Como have kept clean sheets in five of six home matches while Bologna failed to score in 42.9% of away Serie A fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Como's tight home defensive control and injured forward depth, while 1:1 captures Bologna's rest edge and modal Poisson outcome."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals holds the top Poisson density at 25.7% across 1:1 and 2:0 branches, with one goal covering the primary 1:0 shutout script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Bologna draw 71.4% of away first halves, leaving the decisive split between a late Como breakthrough or a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:07:57 UTC"
+}
