@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556184,
+    "matchup": "Kyoto Sanga vs JEF United Chiba",
+    "home_team": "Kyoto Sanga",
+    "away_team": "JEF United Chiba",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-13 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-kyoto-sanga-vs-jef-united-chiba/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Kyoto Sanga vs JEF United Chiba: Expected Goals (xG), Elias Ban & Match Intelligence",
+    "meta": {
+      "matchId": "1556184",
+      "league": "J1 League",
+      "matchup": "Kyoto Sanga vs JEF United Chiba",
+      "matchTime": "2026-12-13 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "JEF United Chiba are projected to avoid defeat at Sanga Stadium by Kyocera, with a 1:1 stalemate leading and a 1:2 away win as the key secondary branch.",
+    "possibilityAssessment": [
+      "Draw / Away Win leads on Kyoto's blunted attack and Chiba's eight-day rest edge (Confidence: Moderate, Value: High)",
+      "Under 2.5 & 2 Goals align with Elias's absence trimming combined expectancy near 2.45 (Confidence: Moderate, Value: High)",
+      "BTTS: Yes backed by 12.5% home and 11.1% away clean-sheet rates plus -7.4 away GK prevention (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556184",
+      "league": "J1 League",
+      "homeTeam": "Kyoto Sanga",
+      "awayTeam": "JEF United Chiba",
+      "match_time": "05:00",
+      "match_highlight": "Suspended Rafael Elias leaves fatigued Kyoto exposed to rested Chiba transitions.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556184,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:1 deadlock and a late 1:2 Chiba breakthrough because Elias's ban lowers Kyoto's win ceiling while Chiba's 1W-2D-6L road record prevents a single away-win call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Losing Kyoto's 6.9-xGOT striker trims the 2.75 baseline lambda toward 2.45, centering probability on two goals (1:1)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kyoto's 12.5% home clean-sheet rate and Chiba's 11.1% away clean-sheet rate with -7.4 GK prevention support both sides scoring."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix (12.5% baseline) and strengthens without Elias, while 1:2 captures late Chiba fatigue exploitation."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals is the modal baseline bucket (24.8%) matching 1:1, with 3 goals covering the late 1:2 away-win branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "A congested Kyoto side should settle into an even first half before either trading goals to a 1:1 draw or tiring against fresher legs."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 17:08:35 UTC"
+}
