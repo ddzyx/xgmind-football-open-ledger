@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552849,
+    "matchup": "Le Havre vs Le Mans",
+    "home_team": "Le Havre",
+    "away_team": "Le Mans",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-12 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261212-le-havre-vs-le-mans/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Le Havre vs Le Mans: Expected Goals (xG), Defensive Fragility & Match Analysis",
+    "meta": {
+      "matchId": "1552849",
+      "league": "Ligue 1",
+      "matchup": "Le Havre vs Le Mans",
+      "matchTime": "2026-12-12 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Le Mans are projected to avoid defeat in a high-event Ligue 1 encounter where both leaky backlines are likely to concede.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Le Mans's four-match unbeaten run and Le Havre's 0W-1D-6L home record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes backed by a 3.49 combined lambda and 3.99 combined xGA per match (Confidence: Moderate, Value: High)",
+      "1:1 Score-Draw contingency if finishing waste and Adil Bourabaa's absence cap scoring output (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552849",
+      "league": "Ligue 1",
+      "homeTeam": "Le Havre",
+      "awayTeam": "Le Mans",
+      "match_time": "19:45",
+      "match_highlight": "Le Havre's porous high press meets Le Mans's clinical road transitions.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552849,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the leading 1:2 away-win transition script and the 1:1 draw branch because Le Havre are winless in seven home games while Le Mans have drawn six of 13 and lack a clean-sheet floor."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined xGA of 3.99 per match and a 3.49 statistical lambda support at least three goals despite even 1.91 market totals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses post bottom-tier clean-sheet rates (15.4% and 7.7%) while generating 1.42 and 1.56 xG per game."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Le Mans's transition edge over Le Havre's 2.12 xGA, while 1:1 covers Le Mans's 46.2% draw tendency without Bourabaa."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (21.6% model peak) leads the distribution with two goals (19.0%) capturing the finishing-variance draw alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Le Mans have zero half-time leads in seven away trips and score 75% of road goals after the break, pointing to a level half-time before a 1:2 or 1:1 finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:17:45 UTC"
+}
