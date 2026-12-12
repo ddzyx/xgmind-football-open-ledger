@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601657,
+    "matchup": "Juve Stabia vs Padova",
+    "home_team": "Juve Stabia",
+    "away_team": "Padova",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-12 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-juve-stabia-vs-padova/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Juve Stabia vs Padova Prediction & Match Analysis: Can Castori Exploit Visitors' Crisis? — xG Preview",
+    "meta": {
+      "matchId": "1601657",
+      "league": "Serie B",
+      "matchup": "Juve Stabia vs Padova",
+      "matchTime": "2026-12-12 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Juve Stabia is projected to secure a regulation-time home win under 2.5 total goals as Padova's missing goalkeeper and depleted forward line struggle at Stadio Romeo Menti.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win driven by Juve Stabia's 1.28 vs 1.69 xGA defensive edge and 41.7% set-piece output against Padova's backup goalkeeping (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Under 2.5 Goals (2–3 Goal Band) reflecting Padova's five missing attackers and Castori's controlled second-half game management (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: BTTS: No anchored by 2:0, with 2:1 retained as cover for Terrence Douglas's absence in the home backline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601657",
+      "league": "Serie B",
+      "homeTeam": "Juve Stabia",
+      "awayTeam": "Padova",
+      "match_time": "14:00",
+      "match_highlight": "Di Nardo and home set plays test Padova's Sorrentino-less defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601657,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 48.11% blended win projection and Padova's eight-player squad crisis affecting both goalkeeper Sorrentino and five attacking options, converging on 2:0 and 2:1."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Baseline 2.48 lambda total (54.9% Under 2.5) and Padova's five missing attackers point toward a controlled two-goal primary outcome."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Padova's 0.97 baseline lambda and 62.1% scoring probability drop sharply without Artistico, Caprari, Lasagna, Buonaiuto, and Galazzi, aligning with 2:0."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 reflects Juve Stabia's edge over Padova's depleted defense and attack; 2:1 covers home concession risk without Terrence Douglas."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.4% baseline) leads via 2:0, while 3 goals (21.3%) covers a 2:1 home victory if Padova converts one transition."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Juve Stabia scores 73.7% of goals after half-time (supporting Draw-Win), while Win-Win covers an early strike against Padova's backup keeper."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 02:11:26 UTC"
+}
