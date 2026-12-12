@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563326,
+    "matchup": "Charlton vs Swansea",
+    "home_team": "Charlton",
+    "away_team": "Swansea",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-charlton-vs-swansea/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Charlton vs Swansea Prediction & Match Analysis: Can Valley Grit Halt the Swans' xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1563326",
+      "league": "Championship",
+      "matchup": "Charlton vs Swansea",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Charlton's 80% home unbeaten record and set-piece edge collide with an injury-hit Swansea midfield to justify backing Home Win / Draw alongside Over 2.5 goals.",
+    "possibilityAssessment": [
+      "Charlton avoid defeat via Home Win / Draw against Swansea's depleted midfield (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes driven by 2.83 combined lambda and Swansea's 1.60 xGA (Confidence: Moderate, Value: Moderate)",
+      "Second-half breakthrough after a level interval via Draw-Win or Draw-Draw scripts (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563326",
+      "league": "Championship",
+      "homeTeam": "Charlton",
+      "awayTeam": "Swansea",
+      "match_time": "15:00",
+      "match_highlight": "Charlton's Valley fortress tests injury-hit Swansea's 1.60 xGA road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563326,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Charlton's 2:1 home-win edge and the 12.4% Poisson 1:1 draw, as Swansea's four confirmed absences leave a single away call overly exposed at The Valley."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.83 statistical lambda, 53.8% Over 2.5 model probability, and Swansea's 9-of-10 away Over 2.5 track record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides project above 74% to score given Swansea's 1.66 xG attack and mutual defensive averages of 1.50 and 1.60 xGA."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Charlton's one-goal home winning habit meets Swansea's attacking floor for 2:1, with the modal 1:1 Poisson draw covering stalemate risk."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 2:1 Over 2.5 scenario, while 2 goals captures the 24.2% pure Poisson mode via 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Charlton were level at half-time in 7 of 10 home games, pointing toward a tight first half decided or shared after the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:45:26 UTC"
+}
