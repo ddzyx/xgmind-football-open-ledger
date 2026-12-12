@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654480,
+    "matchup": "Vancouver Whitecaps vs St. Louis City",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "St. Louis City",
+    "league": "Major League Soccer",
+    "kickoff_utc": "2026-12-13 02:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-vancouver-whitecaps-vs-st-louis-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Vancouver Whitecaps vs St. Louis City: Expected Goals (xG), Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1654480",
+      "league": "Major League Soccer",
+      "matchup": "Vancouver Whitecaps vs St. Louis City",
+      "matchTime": "2026-12-13 02:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Vancouver Whitecaps are projected to claim a regulation-time Home Win in an Over 2.5 Goals and BTTS: Yes semi-final centered on a 2:1 scoreline.",
+    "possibilityAssessment": [
+      "Vancouver Whitecaps Home Win backed by 2.04 home goal expectancy, 60.9% Poisson probability, and full availability of Müller and Gauld (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals supported by a 3.04 combined lambda, 58.6% model projection, and 13-of-19 home Over 2.5 frequency for Vancouver (Confidence: Moderate, Value: Moderate)",
+      "2:0 Home Shutout Branch if Carlo Holse's absence and Alexandru Mățan's abdominal doubt blunt St. Louis City's road attack (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654480",
+      "league": "Major League Soccer",
+      "homeTeam": "Vancouver Whitecaps",
+      "awayTeam": "St. Louis City",
+      "match_time": "02:00",
+      "match_highlight": "Vancouver's 98.3rd-percentile press tests injury-hit St. Louis road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654480,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Projected 2:1 victory reflects Vancouver's 2.12 xG output and 13-of-19 home win rate against St. Louis's 22.2% away clean-sheet mark."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.04 combined lambda and 58.6% Poisson projection align with Vancouver's 68.4% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Vancouver's 87.0% scoring projection meets St. Louis's 14-of-18 away scoring record, yielding a 55.5% BTTS Yes baseline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 balances Vancouver's 2.04 lambda with St. Louis's transition floor, while 2:0 covers a shutout if Mățan misses out."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals capture the primary 2:1 high-tempo script, with two goals covering the second-densest 22.6% Poisson shutout branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Vancouver won 10 of 11 home half-time leads while St. Louis lost all 7 matches trailing at the break; Draw-Win covers a tight opening half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 14:07:58 UTC"
+}
