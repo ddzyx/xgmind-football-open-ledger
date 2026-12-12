@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576267,
+    "matchup": "Dynamo Dresden vs Energie Cottbus",
+    "home_team": "Dynamo Dresden",
+    "away_team": "Energie Cottbus",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-12 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-dynamo-dresden-vs-energie-cottbus/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Dynamo Dresden vs Energie Cottbus: Expected Goals, Defensive Gaps & Match Intelligence",
+    "meta": {
+      "matchId": "1576267",
+      "league": "2. Bundesliga",
+      "matchup": "Dynamo Dresden vs Energie Cottbus",
+      "matchTime": "2026-12-12 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dynamo Dresden's strong home scoring platform and Energie Cottbus's 2.27 xGA defensive fragility favor Home Win / Draw alongside Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Home Win / Draw anchored by Dresden's 66.7% home win rate against Cottbus's 2.27 xGA defense, covering the draw for Cottbus's set-piece and transition threat (Confidence: Moderate, Value: High)",
+      "Secondary Angle (Value): Over 2.5 Goals & BTTS: Yes supported by 3.67 combined lambda and 71.4% Over 2.5 rates for both clubs (Confidence: High, Value: Moderate)",
+      "Contingency Angle (Hedge / Upset): High-Scoring Draw (2:2) driven by Dresden's 57.7% big-chance waste rate and Cottbus's 60.0% second-half away scoring share (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576267",
+      "league": "2. Bundesliga",
+      "homeTeam": "Dynamo Dresden",
+      "awayTeam": "Energie Cottbus",
+      "match_time": "19:30",
+      "match_highlight": "Dresden home firepower confronts Cottbus's 2.27 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576267,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Led by 2:1 Home Win against Cottbus's 2.27 xGA defense, while retaining Draw (2:2) because Dresden's defensive injuries and 57.7% big-chance waste make a single call vulnerable."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.67 combined lambda, 4.16 combined xGA per match, and 71.4% Over 2.5 league rates for both sides (70.9% model probability)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Dresden scored in 6 of 6 home matches (89.5% scoring projection) while Cottbus (75.8%) bring 54.7 MF-OTI and 33.3% set-piece threat against Dresden's 1.89 xGA."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 tops the Dixon-Coles matrix (9.2%) on Dresden's home edge, while 2:2 (6.5%) reflects Cottbus's second-half away scoring against Dresden's depleted backline."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.0%) and 4 goals (19.3%) lead the Poisson total-goals distribution given both teams' open xGA profiles."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Dresden score 63.2% of goals in the first half and convert home HT leads (3/3), while Win-Draw covers Cottbus's 60.0% second-half away scoring and 33.3% road recovery rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 07:37:22 UTC"
+}
