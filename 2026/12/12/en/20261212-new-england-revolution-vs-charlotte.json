@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654479,
+    "matchup": "New England Revolution vs Charlotte",
+    "home_team": "New England Revolution",
+    "away_team": "Charlotte",
+    "league": "Major League Soccer",
+    "kickoff_utc": "2026-12-12 23:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-new-england-revolution-vs-charlotte/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "New England Revolution vs Charlotte Prediction & Match Analysis: Can Ream's Absence Crack Charlotte?",
+    "meta": {
+      "matchId": "1654479",
+      "league": "Major League Soccer",
+      "matchup": "New England Revolution vs Charlotte",
+      "matchTime": "2026-12-12 23:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "New England Revolution are projected to win or draw in regulation (leaning Home Win) in an open semi-final featuring goals for both sides.",
+    "possibilityAssessment": [
+      "Home Win / Draw regulation direction driven by New England's 72.2% home win rate and Charlotte's defensive absence (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals supported by a 3.14 combined lambda and Charlotte's 77.8% away Over 2.5 frequency (Confidence: Moderate, Value: High)",
+      "BTTS Yes backed by 73.3% away and 83.8% home scoring probabilities across both defenses (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654479",
+      "league": "Major League Soccer",
+      "homeTeam": "New England Revolution",
+      "awayTeam": "Charlotte",
+      "match_time": "23:30",
+      "match_highlight": "Carles Gil tests Charlotte's Ream-less defense against explosive away counters.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654479,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home victory driven by New England's 13-2-3 home record and Tim Ream's absence while retaining a 1:1 draw for Charlotte's 1.94 goals-per-game counter-attack."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.14 lambda total, 60.7% Poisson Over 2.5 probability, and Charlotte's 77.8% away Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Charlotte scored in 16 of 18 away matches while keeping just 11.1% away clean sheets against New England's 1.82 home lambda."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects New England's recurring single-goal home playoff wins; 1:1 captures the highest-density Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.9%) lead the Poisson total-goal distribution around a 3.14 expected total."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win reflects New England's 8-for-8 home half-time lead conversion, while Draw-Draw covers Charlotte's 44.4% away half-time draw rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 11:37:51 UTC"
+}
