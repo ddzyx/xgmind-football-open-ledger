@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563333,
+    "matchup": "West Ham vs Bristol City",
+    "home_team": "West Ham",
+    "away_team": "Bristol City",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-west-ham-vs-bristol-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "West Ham vs Bristol City Prediction & Match Analysis: Can Parker's xG Edge Overcome Key Absences?",
+    "meta": {
+      "matchId": "1563333",
+      "league": "Championship",
+      "matchup": "West Ham vs Bristol City",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "West Ham are projected to secure a home Championship victory over interim-led Bristol City, with a competitive 2:1 script leading expectations.",
+    "possibilityAssessment": [
+      "Home Win — West Ham's 1.96 xG per match, 59.2% possession, and midfield progression through Engels and Soucek outweigh key absences against a leaky visiting defence (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals — Supported by a 3.29 combined goal lambda, 63.9% model Over 2.5 probability, and 60% Over 2.5 rates in both sides' relevant venue splits (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes — Edson Alvarez's confirmed midfield absence and Alphonse Areola's fitness doubt expose West Ham's 25% clean-sheet rate to Bristol City's 40% set-piece threat (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563333",
+      "league": "Championship",
+      "homeTeam": "West Ham",
+      "awayTeam": "Bristol City",
+      "match_time": "15:00",
+      "match_highlight": "Bowen-less West Ham test interim Bristol City's fragile away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563333,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Backed by a 64.45% blended win probability and 2:1 core scoreline as West Ham's superior xG and 24-hour rest edge overcome Bristol City's porous caretaker backline."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.29 combined lambda, 63.9% model Over 2.5 probability, and Bristol City's 1.75 goals conceded per game support three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "West Ham score in 90% of league matches while Bristol City score in 60% away, and Alvarez's confirmed absence lowers home clean-sheet integrity."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects West Ham's attacking edge paired with Alvarez's midfield absence, while 2:0 covers Bristol City's 45% failed-to-score rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.1%) and two goals (20.6%) lead the Dixon-Coles total-goal distribution around a 3.29 expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Draw-Win captures Bristol City's 60% away half-time draw rate before West Ham's 67.5% second-half scoring surge tells, while Win-Win covers an early home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:56:12 UTC"
+}
