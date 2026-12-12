@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603104,
+    "matchup": "Al-Nassr vs Al Shabab",
+    "home_team": "Al-Nassr",
+    "away_team": "Al Shabab",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-12 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-al-nassr-vs-al-shabab/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Al-Nassr vs Al Shabab: Expected Goals (xG), Defensive Absences & Match Analysis",
+    "meta": {
+      "matchId": "1603104",
+      "league": "Pro League",
+      "matchup": "Al-Nassr vs Al Shabab",
+      "matchTime": "2026-12-12 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Nassr is projected to defeat Al Shabab in a competitive home victory where both attacks breach the opponent's defense and total goals exceed 2.5.",
+    "possibilityAssessment": [
+      "Ordinary Home Win led by Al-Nassr's 1.95 home lambda and 57.6% model probability (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by a 3.01 combined lambda and 56.6% both-teams-to-score expectation (Confidence: Moderate, Value: High)",
+      "Al-Nassr 2:0 shutout contingency if home holding midfielders contain Yacine Adli's transition passing (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603104",
+      "league": "Pro League",
+      "homeTeam": "Al-Nassr",
+      "awayTeam": "Al Shabab",
+      "match_time": "17:30",
+      "match_highlight": "Al-Nassr's 1.91 xG home attack tests Al Shabab's 1.65 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603104,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Al-Nassr's 1.95 home lambda and superior 0.79 xGA prevention anchor a 2:1 home victory despite Al Shabab's counter threat."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.01 combined lambda, 57.9% Over 2.5 model probability, and Al Shabab's 1.65 xGA point to at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Nassr holds an 85.8% scoring probability while Al Shabab's 65.4% scoring expectancy meets a depleted home backline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects the 9.9% modal home-win convergence with a visitor transition goal, while 2:0 covers a disciplined home shutout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 3.01 lambda total and 2:1 script, while two goals holds the peak 22.8% single-bucket density."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Al Shabab has never trailed at half-time in 13 league games while Al-Nassr won all four home half-time draws; Win-Win covers an early host breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 05:54:41 UTC"
+}
