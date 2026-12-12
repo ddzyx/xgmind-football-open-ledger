@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603100,
+    "matchup": "Al-Ettifaq vs Al-Hazm",
+    "home_team": "Al-Ettifaq",
+    "away_team": "Al-Hazm",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-12 14:25:00",
+    "source_url": "https://xgmind.com/matches/20261212-al-ettifaq-vs-al-hazm/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Ettifaq vs Al-Hazm Prediction & Match Analysis: Can Home Progression Crack a 2.15 xGA Defense?",
+    "meta": {
+      "matchId": "1603100",
+      "league": "Pro League",
+      "matchup": "Al-Ettifaq vs Al-Hazm",
+      "matchTime": "2026-12-12 14:25 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Ettifaq are projected to avoid defeat (Home Win / Draw), led by a 2:1 home victory with 1:1 as the secondary branch alongside Over 2.5 goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw driven by 1.80 home lambda vs 2.15 away xGA and 73.0% combined model coverage (Confidence: Moderate, Value: Moderate)",
+      "Secondary Thesis: Over 2.5 total goals supported by 3.09 combined lambda and 71.4% venue Over 2.5 frequencies (Confidence: Moderate, Value: Moderate)",
+      "Contingency Thesis: Both Teams To Score (Yes) backed by 61.0% model probability and 14.3% venue clean-sheet rates for both clubs (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603100",
+      "league": "Pro League",
+      "homeTeam": "Al-Ettifaq",
+      "awayTeam": "Al-Hazm",
+      "match_time": "14:25",
+      "match_highlight": "Al-Ettifaq possession control meets Al-Hazm 2.15 xGA fragility.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603100,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 home breakthrough against Al-Hazm's 2.15 xGA defense and the 1:1 stalemate created by Al-Ettifaq's 65.4% big-chance waste, whereas a single home call ignores the hosts' 1W-2D-4L home record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.09 combined lambda total, 59.7% Over 2.5 probability, and 71.4% Over 2.5 rates in both sides' respective home and away league splits."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 61.0% model probability as both clubs hold 14.3% clean-sheet rates in tonight's venue splits while retaining 83.5% and 72.5% individual scoring expectations."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Al-Ettifaq's attacking edge over a 2.15 xGA defense without a clean sheet, while 1:1 captures their 65.4% chance-conversion waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.3%) sit atop the Dixon-Coles distribution around a 3.09 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Al-Ettifaq enter halftime level in 71.4% of home games while scoring 63.2% of their goals after the break, making a second-half home breakthrough or 1:1 deadlock the two primary trajectories."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 02:50:44 UTC"
+}
