@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552555,
+    "matchup": "PAU vs Saint Etienne",
+    "home_team": "PAU",
+    "away_team": "Saint Etienne",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-12 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-pau-vs-saint-etienne/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "PAU vs Saint Etienne Prediction & Match Analysis: Can Leaders Overcome Boakye Absence? — xG Preview",
+    "meta": {
+      "matchId": "1552555",
+      "league": "Ligue 2",
+      "matchup": "PAU vs Saint Etienne",
+      "matchTime": "2026-12-12 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Saint Etienne's 0.78 xGA/match defensive structure and superior midfield progression support a Draw / Away Win stance led by a narrow road victory under 2.5 goals.",
+    "possibilityAssessment": [
+      "Primary Match Direction: Draw / Away Win with Saint Etienne victory leading (Confidence: Moderate, Value: Moderate)",
+      "Total Goals Lean: Under 2.5 anchored by PAU's 71.4% home Under 2.5 rate and away creative absences (Confidence: Moderate, Value: Moderate)",
+      "BTTS Assessment: BTTS No backed by Saint Etienne's 57.1% league clean-sheet rate and PAU's 42.9% home blank rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552555",
+      "league": "Ligue 2",
+      "homeTeam": "PAU",
+      "awayTeam": "Saint Etienne",
+      "match_time": "13:00",
+      "match_highlight": "Boakye-less leaders test Ligue 2's tightest defense at Nouste Camp.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552555,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 0:1 Saint Etienne victory (47.05% model win prob) and a 1:1 stalemate (12.4% top matrix cell), as confirmed absences of Boakye, Ferreira, and suspended coach Cathro make a single Away Win call riskier."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 50.6% Under 2.5 model edge, PAU's 5 of 7 home league Under 2.5 finishes, and Saint Etienne's 0.78 xGA/match without Boakye."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Driven by Saint Etienne's 57.1% clean-sheet rate (four shutouts in five matches) against a PAU attack that failed to score in 42.9% of home league games."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Saint Etienne's pattern of 1-goal road wins (3 of 4 away victories) and PAU's 1-goal loss tendency, while 1:1 covers PAU's 35.7% set-piece threat."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.4% peak) aligns with a tight 0:2 or 1:1 outcome, while 3 goals (21.9%) captures a late 1:2 expansion if set-piece play opens the second half."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "PAU's 25% first-half home goal share and Saint Etienne's early creative absences point to a level interval before either a decisive away strike or a 1:1 share."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 01:13:58 UTC"
+}
