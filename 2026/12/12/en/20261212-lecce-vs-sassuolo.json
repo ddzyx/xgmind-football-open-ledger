@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550233,
+    "matchup": "Lecce vs Sassuolo",
+    "home_team": "Lecce",
+    "away_team": "Sassuolo",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-12 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-lecce-vs-sassuolo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Lecce vs Sassuolo: Expected Goals, Defensive Absences & Serie A Match Analysis",
+    "meta": {
+      "matchId": "1550233",
+      "league": "Serie A",
+      "matchup": "Lecce vs Sassuolo",
+      "matchTime": "2026-12-12 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lecce vs Sassuolo projects as a decisive, goal-open Serie A six-pointer led by Home Win with Away Win retained alongside Over 2.5 and BTTS Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction: Home Win / Away Win led by Lecce on rest and set-piece pressure against winless away Sassuolo, retaining Away Win given Gaspar's suspension (Confidence: Moderate, Value: Moderate)",
+      "Secondary totals and scoring thesis: Over 2.5 and BTTS Yes backed by 3.14 combined lambda and 0% venue clean-sheet rates for both teams (Confidence: High, Value: Moderate)",
+      "Contingency transition angle: Sassuolo strike early against Lecce's reshuffled defence to force a 1:2 away win (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550233",
+      "league": "Serie A",
+      "homeTeam": "Lecce",
+      "awayTeam": "Sassuolo",
+      "match_time": "17:00",
+      "match_highlight": "Gaspar and Leysen absences leave both leaky defences exposed.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550233,
+      "spf": {
+        "selection": "Home Win / Away Win",
+        "comment": "Covers 2:1 Home Win and 1:2 Away Win rather than a single call because 12 of 13 combined venue games ended decisively while Gaspar's suspension keeps Sassuolo's intact frontline dangerous."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.14 combined lambda, 60.7% model probability, and over-2.5 rates of 83.3% for Lecce at home and 85.7% for Sassuolo away."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 62.5% model probability as both sides carry 0% clean-sheet rates in tonight's venue roles and clear 74%-83% single-side scoring baselines."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:2"
+        ],
+        "comment": "Top two decisive Poisson scorelines matching Over 2.5, BTTS Yes, and both teams' severe defensive leakage."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals leads the Poisson distribution (22.3%) around a 3.14 lambda, with two goals (21.9%) covering chance-waste variance."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Loss-Loss"
+        ],
+        "comment": "Reflects both clubs' zero-recovery record when trailing at half-time and Lecce's 83.3% home first-half goal share versus five home Loss-Loss results."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 05:08:00 UTC"
+}
