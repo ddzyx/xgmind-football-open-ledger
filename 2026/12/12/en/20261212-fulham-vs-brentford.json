@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557511,
+    "matchup": "Fulham vs Brentford",
+    "home_team": "Fulham",
+    "away_team": "Brentford",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-fulham-vs-brentford/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fulham vs Brentford Prediction & Match Analysis: Can Injury-Hit Cottagers Contain Bees' Counter?",
+    "meta": {
+      "matchId": "1557511",
+      "league": "Premier League",
+      "matchup": "Fulham vs Brentford",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and squad availability favor Brentford avoiding defeat at Craven Cottage in an open, both-teams-to-score contest (Draw / Away Win, Over 2.5).",
+    "possibilityAssessment": [
+      "Draw / Away Win 1X2 direction driven by Brentford's clinical 1.86 goals-per-game output and 83.3% away unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes anchored by a 2.85 combined lambda and both teams conceding over 1.38 xGA per match (Confidence: Moderate, Value: Moderate)",
+      "Second-half acceleration profile favoring Draw-Loss as Brentford score 57.7% of goals after halftime (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557511",
+      "league": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brentford",
+      "match_time": "15:00",
+      "match_highlight": "Bassey's suspension exposes Fulham's build-up against Brentford's lethal counter-attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557511,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored by 1:2 and 1:1 projections, covering Brentford's superior finishing edge and both teams' frequent draw scripts where a single call is weaker."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.85 combined lambda, 54.2% model Over 2.5 probability, and defensive absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 76.8% home and 75.1% away scoring projections, 16.7% venue clean-sheet rates, and 1.56 Brentford xGA."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Reflects Brentford's second-half clinical edge against Bassey-less Fulham alongside the 12.3% Poisson modal draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Follows the 54.2% three-plus goal expectancy led by 1:2, with 2 goals covering the tight 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Pairs Fulham's 57.1% half-time draw tendency with Brentford's 57.7% second-half goal share and mutual draw patterns."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:09:14 UTC"
+}
