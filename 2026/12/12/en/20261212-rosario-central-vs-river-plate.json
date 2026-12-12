@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654478,
+    "matchup": "Rosario Central vs River Plate",
+    "home_team": "Rosario Central",
+    "away_team": "River Plate",
+    "league": "Liga Profesional Argentina",
+    "kickoff_utc": "2026-12-12 22:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-rosario-central-vs-river-plate/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Rosario Central vs River Plate: Expected Goals, Midfield Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1654478",
+      "league": "Liga Profesional Argentina",
+      "matchup": "Rosario Central vs River Plate",
+      "matchTime": "2026-12-12 22:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "River Plate carry superior underlying chance prevention and midfield progression into a neutral-venue final that points toward Draw / Away Win alongside Under 2.5 and BTTS: No.",
+    "possibilityAssessment": [
+      "River Plate's 0.60 xGA suppression and 57.5 MF-OTI playmaking advantage anchor a narrow 0:1 second-half breakthrough while covering a 0:0 stalemate (Confidence: Moderate, Value: High)",
+      "Combined 1.69 lambda_total and 76.0% Dixon-Coles Under 2.5 probability support Under 2.5 and 1–2 total goals (Confidence: High, Value: Moderate)",
+      "River's 43.8% away clean-sheet rate and Rosario Central's wing injury doubts reinforce BTTS: No (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654478",
+      "league": "Liga Profesional Argentina",
+      "homeTeam": "Rosario Central",
+      "awayTeam": "River Plate",
+      "match_time": "22:00",
+      "match_highlight": "River Plate's elite 0.60 xGA defense tests Di María in La Plata.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654478,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a 0:1 River Plate breakthrough built on superior xGA prevention and midfield depth and a 0:0 stalemate triggered by Moreno's absence and final-stage caution, whereas a single call would leave one of those high-density scripts exposed."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 1.69 lambda_total, 76.0% Poisson Under 2.5 probability, and three straight 0–1 goal 2026 head-to-head meetings."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Driven by 66.8% Poisson BTTS: No probability, River Plate's 43.8% away clean-sheet rate, and Rosario Central's attacking injury doubts."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:0"
+        ],
+        "comment": "Captures River Plate's second-half midfield edge (0:1) alongside the 19.1% modal scoreless stalemate (0:0) inside a tight final."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Matches the two highest Poisson goal-count probabilities at 29.9% (1 goal) and 27.0% (2 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects River Plate's 50.0% away half-time draw rate and 60.0% second-half away goal share, breaking late for 0:1 or holding level at 0:0."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 10:08:00 UTC"
+}
