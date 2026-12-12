@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557515,
+    "matchup": "Manchester City vs Chelsea",
+    "home_team": "Manchester City",
+    "away_team": "Chelsea",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-12 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-manchester-city-vs-chelsea/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Manchester City vs Chelsea Prediction & Match Analysis: Can Fatigue Halt Maresca's Etihad Edge?",
+    "meta": {
+      "matchId": "1557515",
+      "league": "Premier League",
+      "matchup": "Manchester City vs Chelsea",
+      "matchTime": "2026-12-12 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Manchester City are projected to claim a competitive home victory at the Etihad as their central progression and superior xG differential outweigh midweek European fatigue.",
+    "possibilityAssessment": [
+      "Home Win — City's 5W-1D-1L Etihad record and superior chance creation capitalize on Chelsea's four away defeats and depleted backline (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes — A 3.50 combined goal expectancy and low clean-sheet rates for both clubs point to goals at both ends (Confidence: High, Value: Moderate)",
+      "Draw-Win & 3:1 Margin — Chelsea's 50% away half-time draw rate resists early before City's depth breaks open a late two-goal margin (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557515",
+      "league": "Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Chelsea",
+      "match_time": "17:30",
+      "match_highlight": "Tired City attack tests Chelsea's leaky road defense without João Pedro.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557515,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "City's 1.89 xG/pg and Etihad stronghold align with a 2:1 victory over a Chelsea side with four losses in six away league games."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.50 total lambda and Chelsea's 71.4% season Over 2.5 rate support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "City's 28.6% home clean-sheet rate and Chelsea's 16.7% away clean-sheet rate support a 63.7% BTTS probability."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 leads at 9.6% probability via City's one-goal home wins, with 3:1 (7.3%) covering late transition expansion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.6%) and four (18.9%) goals top the high-expectancy scoring distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "City convert 100% of home half-time leads, while Chelsea frequently sit level at the break away before fading late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 05:37:46 UTC"
+}
