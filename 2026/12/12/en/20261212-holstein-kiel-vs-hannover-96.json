@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576265,
+    "matchup": "Holstein Kiel vs Hannover 96",
+    "home_team": "Holstein Kiel",
+    "away_team": "Hannover 96",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-12 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-holstein-kiel-vs-hannover-96/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Holstein Kiel vs Hannover 96 Prediction & Match Analysis: Defensive Absences Test Kiel's Home Surge",
+    "meta": {
+      "matchId": "1576265",
+      "league": "2. Bundesliga",
+      "matchup": "Holstein Kiel vs Hannover 96",
+      "matchTime": "2026-12-12 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Holstein Kiel are projected to avoid defeat in an open encounter featuring goals at both ends, led by a 2:1 home victory.",
+    "possibilityAssessment": [
+      "Holstein Kiel Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: High)",
+      "1:1 Draw Defensive Variance (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576265",
+      "league": "2. Bundesliga",
+      "homeTeam": "Holstein Kiel",
+      "awayTeam": "Hannover 96",
+      "match_time": "12:00",
+      "match_highlight": "Depleted defenses clash as resurgent Kiel host unbeaten Hannover.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576265,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Kiel's 42.86% blended home-win lead (2:1) and 1:1 draw script because Tolkin and Kapralik's absences limit margin certainty."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.03 combined lambda, 58.3% model probability, and key defensive absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear 73% scoring expectancy against defenses yielding 1.69 xGA (Kiel) and 14.3% clean sheets (Hannover)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Kiel's home surge against a Hugonet-less back line, while 1:1 covers Kiel's 4-in-7 home draw rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals captures the 2:1 primary script above the 2.5 line, with 2 goals covering a tight 1:1 deadlock."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams score predominantly after half-time, pointing to a level interval before Kiel edge ahead or share points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 00:14:50 UTC"
+}
