@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576264,
+    "matchup": "Hertha BSC vs SV Darmstadt 98",
+    "home_team": "Hertha BSC",
+    "away_team": "SV Darmstadt 98",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-12 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-hertha-bsc-vs-sv-darmstadt-98/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hertha BSC vs SV Darmstadt 98 Prediction & Match Analysis: Can Depleted Visitors Halt Home xG?",
+    "meta": {
+      "matchId": "1576264",
+      "league": "2. Bundesliga",
+      "matchup": "Hertha BSC vs SV Darmstadt 98",
+      "matchTime": "2026-12-12 12:00 UTC"
+    },
+    "recommendationLevel": "High",
+    "coreRecommendation": "Back Hertha BSC for a Home Win as the unbeaten 2. Bundesliga leaders host winless-away SV Darmstadt 98.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win driven by Hertha BSC's 6W-0D-0L Olympiastadion record and +2.13 lambda differential (Confidence: High, Value: High)",
+      "Secondary Angle: Over 2.5 goals supported by a 3.61 total lambda and 83.3% home Over 2.5 frequency (Confidence: High, Value: Moderate)",
+      "Contingency Angle: 2:0 controlled shutout if Hertha's 64.9% big-chance waste rate limits the final margin (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576264",
+      "league": "2. Bundesliga",
+      "homeTeam": "Hertha BSC",
+      "awayTeam": "SV Darmstadt 98",
+      "match_time": "12:00",
+      "match_highlight": "Unbeaten leaders Hertha face winless-away Darmstadt missing suspended Smit and Petretta.",
+      "ai_confidence": "High",
+      "fixtureId": 1576264,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a projected 3:0 shutout victory as Hertha's 2.45 xG attack exploits a depleted Darmstadt side that has lost all six away league fixtures."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Hertha's 2.87 home lambda and 83.3% home Over 2.5 rate combine with Darmstadt's 1.61 xGA per game to project three or more goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Darmstadt has failed to score in 83.3% of away league games and loses suspended top-minute forward Milan Smit against Hertha's returning centre-backs."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects Hertha's 2.87 home lambda against a suspension-weakened backline, while 2:0 covers a controlled shutout if finishing variance moderates the margin."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three and four goals capture the two highest-density outcomes (21.2% and 19.1%) under a 3.61 combined goal-expectancy anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Hertha leads at half-time in 50% of home games while Darmstadt trails at the break in 66.7% away, with Draw-Win covering Hertha's 100% second-half home conversion from level intervals."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 00:11:01 UTC"
+}
