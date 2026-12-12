@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563323,
+    "matchup": "Blackburn vs Derby",
+    "home_team": "Blackburn",
+    "away_team": "Derby",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-blackburn-vs-derby/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Blackburn vs Derby Prediction & Match Analysis: Can Rovers Overcome Key Absences? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1563323",
+      "league": "Championship",
+      "matchup": "Blackburn vs Derby",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Blackburn's unbroken home scoring efficiency and Derby's 2.13 xGA defensive fragility favor a Home Win / Draw trajectory alongside Both Teams To Score.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Blackburn's 1.96 home offensive lambda and 60% Ewood Park win rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by Blackburn's 80% home BTTS rate and Derby's 2.13 xGA exposure (Confidence: Moderate, Value: High)",
+      "1:1 Draw / Loss-Draw comeback risk if Zetterström limits Rovers and Bobby Clark exploits Tóth and Morsy's absences (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563323",
+      "league": "Championship",
+      "homeTeam": "Blackburn",
+      "awayTeam": "Derby",
+      "match_time": "15:00",
+      "match_highlight": "Tóth's absence tests Blackburn against Clark and Derby's transition threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563323,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Blackburn's 2:1 home attacking superiority over Derby's 2.13 xGA alongside the 1:1 draw risk created by Tóth and Morsy's absences, as a single win call understates home defensive vulnerability."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.96 combined lambda (56.8% Over 2.5), Blackburn's 80% home Over 2.5 rate, and Derby conceding 2.13 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Blackburn have scored in 10 of 10 home league matches while keeping just 20% clean sheets, and Derby's fit Bobby Clark faces a weakened home spine."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 captures Blackburn's forward efficiency over Derby's leaky defense, while 1:1 reflects Zetterström's shot-stopping and Derby's recent three-match unbeaten resilience."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the 2:1 primary script and Over 2.5 projection, with 2 goals covering the 23.2% Poisson modal 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Blackburn score 70.6% of home goals after half-time (Draw-Win), whereas Derby blow 75% of away half-time leads (Loss-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:33:13 UTC"
+}
