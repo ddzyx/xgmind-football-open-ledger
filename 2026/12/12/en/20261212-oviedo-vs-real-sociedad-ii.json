@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570067,
+    "matchup": "Oviedo vs Real Sociedad II",
+    "home_team": "Oviedo",
+    "away_team": "Real Sociedad II",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-12 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-oviedo-vs-real-sociedad-ii/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Oviedo vs Real Sociedad II Prediction & Tactical Breakdown: Can Returning Sáenz Unlock the Visitors?",
+    "meta": {
+      "matchId": "1570067",
+      "league": "Segunda División",
+      "matchup": "Oviedo vs Real Sociedad II",
+      "matchTime": "2026-12-12 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Oviedo on the Home Win / Draw line, anchored by a 2:1 primary script alongside Over 2.5 Goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Oviedo controls territory and set pieces against a leaky road defense to claim a Home Win / Draw result (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes land as Oviedo's 1.90 home goal expectancy meets Real Sociedad II's 75.0% away BTTS and Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "A 1:1 draw emerges if Oviedo's 70.4% big-chance waste persists against compact visiting counters (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570067",
+      "league": "Segunda División",
+      "homeTeam": "Oviedo",
+      "awayTeam": "Real Sociedad II",
+      "match_time": "17:30",
+      "match_highlight": "Returning Sáenz boosts Oviedo against Dani Díaz-less Real Sociedad II.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570067,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Oviedo's 1.90 home goal expectancy and set-piece edge lead toward a 2:1 win, while 70.4% big-chance waste and three home draws require covering the 1:1 stalemate rather than taking a single home call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.95 combined lambda and Real Sociedad II's 75.0% away Over 2.5 rate support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Real Sociedad II's 12.5% away clean-sheet rate and Oviedo's four-match conceding run favor both sides scoring."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Oviedo's superior home creation with a defensive lapse, while 1:1 covers wasteful home finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals tracks the 2.95 lambda and 2:1 primary script, with two goals covering the 1:1 and 2:0 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "All six Oviedo league wins came from half-time leads while both sides draw 66.7% of level intervals in these venue roles."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 05:51:15 UTC"
+}
