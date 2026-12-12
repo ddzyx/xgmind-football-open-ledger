@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552851,
+    "matchup": "Nice vs Lens",
+    "home_team": "Nice",
+    "away_team": "Lens",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-12 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261212-nice-vs-lens/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Nice vs Lens Prediction & Match Analysis: Can Lens's Press Exploit Home xGA? — Scoreline Preview",
+    "meta": {
+      "matchId": "1552851",
+      "league": "Ligue 1",
+      "matchup": "Nice vs Lens",
+      "matchTime": "2026-12-12 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lean Draw / Away Win in an open Ligue 1 contest projected to clear Over 2.5 goals with both Nice and Lens on the scoresheet.",
+    "possibilityAssessment": [
+      "Draw / Away Win reflects Lens's 1.80 xG output and 82-point Elo lead while covering Nice's 85.7% home unbeaten rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes align with 3.22 total lambda and Lens's 0.0% league clean-sheet rate (Confidence: High, Value: Moderate)",
+      "HT/FT Draw-Loss and Draw-Draw capture Nice's fast home starts colliding with Lens's 65.2% second-half goal share (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552851",
+      "league": "Ligue 1",
+      "homeTeam": "Nice",
+      "awayTeam": "Lens",
+      "match_time": "19:45",
+      "match_highlight": "Lens's 1.80 xG high press tests Nice's porous home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552851,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both Lens's 1:2 away edge from superior 1.80 xG and Elo ratings and the 1:1 draw script given Nice's six-in-seven home unbeaten run and Lens's 71-hour turnaround."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.22 combined lambda, 62.4% model probability, and 71.4% home / 83.3% away Over 2.5 venue rates."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Nice holds a 79.6% scoring probability against Lens's 0.0% clean-sheet rate, while Lens's 1.80 xG targets Nice's 1.62 xGA."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Lens's second-half attacking superiority; 1:1 reflects the modal scoreline if midweek European fatigue slows the visitors late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three (22.2%) and two (21.2%) total goals hold the two highest Poisson probabilities alongside 1:2 and 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Nice draws 42.9% of home first halves before Lens either accelerates late (65.2% second-half goal share) or settles level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:20:20 UTC"
+}
