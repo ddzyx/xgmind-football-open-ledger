@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556732,
+    "matchup": "Falkirk vs Aberdeen",
+    "home_team": "Falkirk",
+    "away_team": "Aberdeen",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-falkirk-vs-aberdeen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Falkirk vs Aberdeen Prediction & Match Analysis: Injury Crisis Threatens Home xGA? — Scoreline Preview",
+    "meta": {
+      "matchId": "1556732",
+      "league": "Premiership",
+      "matchup": "Falkirk vs Aberdeen",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Draw / Away Win alongside Over 2.5 Goals and BTTS: Yes, led by a 1:2 Aberdeen away victory with 1:1 covering the tight stalemate script.",
+    "possibilityAssessment": [
+      "Draw / Away Win driven by Aberdeen's 49.7 FW-OTI and 31.7% set-piece share testing a depleted home backline (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes supported by 3.05 combined lambda, 1.99 vs 1.87 xGA, and low clean-sheet rates (Confidence: Moderate, Value: High)",
+      "2 Goals / 1:1 Draw hedge capturing the 11.6% modal density if Jacob Murrell misses out and Scott Bain limits open-play damage (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556732",
+      "league": "Premiership",
+      "homeTeam": "Falkirk",
+      "awayTeam": "Aberdeen",
+      "match_time": "15:00",
+      "match_highlight": "Aberdeen's set-piece threat targets Falkirk's depleted full-backs and 1.99 xGA exposure.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556732,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers an open 1:2 away win against Falkirk's injury-hit defense and a 1:1 draw, as neither a single away call nor a home win adequately captures Aberdeen's 62.5% road loss rate alongside Falkirk's 1.99 xGA fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.05 combined lambda, 58.8% Over 2.5 baseline probability, and both defenses conceding roughly 1.9 to 2.0 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 61.7% baseline BTTS probability, 62.5% BTTS rates in both teams' home/away splits, and sub-25% clean-sheet reliability."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Aberdeen exploiting Strain and McCann's absence against 1.99 xGA, while 1:1 captures the 11.6% top modal baseline density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals leads behind 3.05 combined lambda and high xGA, with 2 goals covering a tighter 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss mirrors four straight 0:0 half-times in this H2H before a late Aberdeen surge, while Win-Draw reflects Falkirk's 66.7% first-half goal share eroding after the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:23:21 UTC"
+}
