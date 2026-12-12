@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552846,
+    "matchup": "Angers vs Strasbourg",
+    "home_team": "Angers",
+    "away_team": "Strasbourg",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-12 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261212-angers-vs-strasbourg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Angers vs Strasbourg Prediction & Match Analysis: Leaky Hosts Face Injury-Hit Visitors — xG Preview",
+    "meta": {
+      "matchId": "1552846",
+      "league": "Ligue 1",
+      "matchup": "Angers vs Strasbourg",
+      "matchTime": "2026-12-12 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Strasbourg's midfield playmaking advantage and Angers' 30-goal concession rate support Draw / Away Win in a match projected to produce goals at both ends.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures Strasbourg's superior attacking creation alongside Angers' five-match losing streak while respecting road volatility (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes backed by 3.36 combined lambda, Strasbourg's 100% away Over 2.5 rate, and 0.0% visiting clean sheets (Confidence: High, Value: High)",
+      "Exact 2 Goals / 1:1 Draw branch reflects Anthony Lopes's +2.2 goals-prevented form and Angers' 42.7% set-piece scoring dependency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552846",
+      "league": "Ligue 1",
+      "homeTeam": "Angers",
+      "awayTeam": "Strasbourg",
+      "match_time": "19:45",
+      "match_highlight": "Zero-clean-sheet Strasbourg visit five-loss Angers in an open Ligue 1 clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552846,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Strasbourg's 1.52 xG attack targets Angers' league-worst 30 goals conceded (1:2), while Strasbourg's zero clean sheets and depleted defensive spine merit draw coverage (1:1)."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.36 combined lambda, 65.2% model Over 2.5 probability, and Strasbourg's 7/7 Over 2.5 away record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Strasbourg carry a 0.0% clean-sheet rate across 13 matches with key defenders out, while Angers concede 2.31 goals per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns Strasbourg's superior shot creation with their defensive leakage, while 1:1 captures the top single Poisson outcome."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.0%) and 2 goals (20.1%) hold the two highest densities in the composite Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Angers have trailed at half-time in 57.1% of home games without recovering a deficit (Loss-Loss), while Draw-Draw covers a level first half holding to 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:11:22 UTC"
+}
