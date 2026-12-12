@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575256,
+    "matchup": "SC Paderborn 07 vs SV Elversberg",
+    "home_team": "SC Paderborn 07",
+    "away_team": "SV Elversberg",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-12 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-sc-paderborn-07-vs-sv-elversberg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SC Paderborn 07 vs SV Elversberg Prediction & Match Analysis: Can Home Attack Crack 2.04 xGA?",
+    "meta": {
+      "matchId": "1575256",
+      "league": "Bundesliga",
+      "matchup": "SC Paderborn 07 vs SV Elversberg",
+      "matchTime": "2026-12-12 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SC Paderborn 07 project to win or draw against SV Elversberg in an open, goal-rich contest supported by a 3.36 combined expected-goal total.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by SC Paderborn 07 home control and Elversberg's 1W-1D-4L road record (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by 1.87 home xGA and 2.04 away xGA across both back lines (Confidence: High, Value: Moderate)",
+      "1:1 Draw contingency if Paderborn's 70.6% big-chance waste rate stalls conversion without Laurin Curda (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575256",
+      "league": "Bundesliga",
+      "homeTeam": "SC Paderborn 07",
+      "awayTeam": "SV Elversberg",
+      "match_time": "14:30",
+      "match_highlight": "Paderborn's home pressing meets Elversberg's four-game road slide without Curda.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575256,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 2:1 Paderborn home victory driven by a 2.08 home lambda and Elversberg's four straight road losses, and the 1:1 draw branch necessitated by Curda's absence and Paderborn's 1.87 xGA exposure."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.36 lambda total, 65.2% Poisson Over 2.5 probability, and combined defensive xGA of 3.91 per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 63.6% modeled BTTS probability, 16.7% venue clean-sheet rates for both clubs, and 6-for-6 BTTS in head-to-head history."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Anchors the top two Poisson matrix outcomes (9.6% and 9.7%), balancing Paderborn's home edge against Elversberg's midfield transition threat."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two exact-goal probabilities (22.0% and 20.1%), capturing both the 2:1 base case and the 1:1 tight-conversion branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Follows Elversberg's 66.7% away half-time draw rate and 80% second-half away goal distribution, separating Paderborn's late breakthrough from a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 02:47:36 UTC"
+}
