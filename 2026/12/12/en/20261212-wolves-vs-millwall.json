@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563334,
+    "matchup": "Wolves vs Millwall",
+    "home_team": "Wolves",
+    "away_team": "Millwall",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-wolves-vs-millwall/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Wolves vs Millwall Prediction & Match Analysis: Can Leaders Break Set-Piece Threat? — xG Preview",
+    "meta": {
+      "matchId": "1563334",
+      "league": "Championship",
+      "matchup": "Wolves vs Millwall",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wolves hold the clear home tactical and statistical advantage to defeat Millwall at Molineux in a contest leaning toward Over 2.5 goals and a 2:1 scoreline.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Home Win supported by Wolves' 7W-2D-1L Molineux record and +0.97 xG differential against a 1.70-GA/g Millwall road defense (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Over 2.5 goals backed by a 3.14 combined lambda and 70%/80% home/away Over 2.5 rates (Confidence: Moderate, Value: High)",
+      "Contingency Angle (Hedge / Upset): BTTS: Yes driven by Millwall's 1.74 xG/g and 28.6% set-piece dependency against a Mosquera-less defense (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563334",
+      "league": "Championship",
+      "homeTeam": "Wolves",
+      "awayTeam": "Millwall",
+      "match_time": "15:00",
+      "match_highlight": "Wolves' 1.86 xG home attack tests Millwall's 1.70-conceded road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563334,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Derived from the primary 2:1 scoreline, Wolves' 70% home win rate, 1.86 xG output, and Millwall's six away defeats strongly concentrate support on a regulation home victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.14 combined lambda, 60.7% model probability, and Wolves' 70% home / Millwall's 80% away Over 2.5 rates support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wolves have scored in all 10 home matches while Millwall generate 1.74 xG per game and 28.6% set-piece goals against a defense missing Yerson Mosquera."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "Both 2:1 and 2:0 tie at 9.9% top Dixon-Coles density, balancing Wolves' home control with Millwall's dead-ball threat versus 64.3% big-chance waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (21.8%) represent the two highest-probability Poisson total buckets."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Wolves convert 100% of home half-time leads into wins (5/5) while Millwall trail at the break in 50% of away fixtures, with Draw-Win covering an early stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:59:07 UTC"
+}
