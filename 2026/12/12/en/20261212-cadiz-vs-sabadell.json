@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570059,
+    "matchup": "Cadiz vs Sabadell",
+    "home_team": "Cadiz",
+    "away_team": "Sabadell",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-12 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261212-cadiz-vs-sabadell/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cadiz vs Sabadell Prediction & Match Analysis: Can Depleted Visitors Hold Nuevo Mirandilla?",
+    "meta": {
+      "matchId": "1570059",
+      "league": "Segunda División",
+      "matchup": "Cadiz vs Sabadell",
+      "matchTime": "2026-12-12 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Cadiz on Home Win / Draw in a tight, Under 2.5 contest where Sabadell's depleted road attack struggles to breach Nuevo Mirandilla.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Cadiz's 1.23 home lambda and Sabadell's 11.1% away win rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals supported by a 2.22 combined lambda and Sabadell's 77.8% away Under 2.5 frequency (Confidence: High, Value: Moderate)",
+      "BTTS: No driven by Sabadell's 66.7% away scoring blanks and confirmed losses of Gioacchini and Urri (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570059",
+      "league": "Segunda División",
+      "homeTeam": "Cadiz",
+      "awayTeam": "Sabadell",
+      "match_time": "15:15",
+      "match_highlight": "Can depleted Sabadell extend their road resilience at Nuevo Mirandilla?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570059,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 1:0 second-half Cadiz breakthrough against depleted visitors alongside a 1:1 draw, as Cadiz's 17.6% clean-sheet rate and Sabadell's 52.9% draw rate make a single home win too exposed."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.22 statistical lambda, Sabadell's 76.5% Under 2.5 season rate, and key visiting attacking absences suppress total scoring potential."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sabadell have failed to score in 66.7% of away league matches and miss Gioacchini and Urri, aligning with a 54.9% baseline BTTS No projection."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Lineup-adjusted expectancy favors a tight 1:0 Cadiz breakthrough, with 1:1 covering the primary Poisson stalemate risk."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Total goal density peaks at 2 goals (27.4%) and 1 goal (22.8%) under a low-scoring tactical script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Sabadell's 66.7% away half-time draw rate and Cadiz's 72.7% second-half home goal share point to level intervals before a late decision or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 04:02:32 UTC"
+}
