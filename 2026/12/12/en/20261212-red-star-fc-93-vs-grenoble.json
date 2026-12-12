@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552556,
+    "matchup": "RED Star FC 93 vs Grenoble",
+    "home_team": "RED Star FC 93",
+    "away_team": "Grenoble",
+    "league": "Ligue 2",
+    "kickoff_utc": "2026-12-12 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-red-star-fc-93-vs-grenoble/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "RED Star FC 93 vs Grenoble Prediction & Match Analysis: Can High Press Break GF38? — xG Preview",
+    "meta": {
+      "matchId": "1552556",
+      "league": "Ligue 2",
+      "matchup": "RED Star FC 93 vs Grenoble",
+      "matchTime": "2026-12-12 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back RED Star FC 93 for a full-time Home Win built on superior Elo strength and a 1.78 vs 0.99 lambda balance.",
+    "possibilityAssessment": [
+      "RED Star FC 93 Home Win driven by 53.33% blended model probability and Grenoble's 71.4% away defeat rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes supported by 2.77 combined lambda and both clubs clearing 2.5 goals in 8 of 14 league games (Confidence: Moderate, Value: Moderate)",
+      "RED Star FC 93 2:0 Clean-Sheet Win branch if Grenoble's 42.9% away scoreless rate persists without Leonardo Cerri (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552556",
+      "league": "Ligue 2",
+      "homeTeam": "RED Star FC 93",
+      "awayTeam": "Grenoble",
+      "match_time": "13:00",
+      "match_highlight": "High-pressing hosts target relegation-zone Grenoble missing forward Leonardo Cerri.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552556,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "RED Star FC 93's 1.61 xG per game and 97.2nd-percentile pressing meet Grenoble's 1.63 xGA and five losses in seven away fixtures, converging on a 2:1 home victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.77 combined lambda, 52.3% baseline Over 2.5 probability, and 57.1% Over 2.5 league frequency for both teams favor three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold a 21.4% season clean-sheet rate and RED Star FC 93 concedes 1.50 goals per game, supporting a 52.8% BTTS Yes baseline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects home attacking superiority against RED Star FC 93's leaky backline, while 2:0 covers Grenoble's 42.9% away failed-to-score rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the 2:1 primary scoreline and Over 2.5 lean, while 2 goals covers the 24.6% Poisson peak if Grenoble is shut out."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Draw-Win captures RED Star FC 93's 42.9% HT draw rate against Grenoble's 80.0% HT-draw collapse rate, while Win-Win reflects early pressing breakthroughs."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 01:17:43 UTC"
+}
