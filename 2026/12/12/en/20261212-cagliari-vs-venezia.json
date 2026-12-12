@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550228,
+    "matchup": "Cagliari vs Venezia",
+    "home_team": "Cagliari",
+    "away_team": "Venezia",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-12 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-cagliari-vs-venezia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cagliari vs Venezia Prediction & Match Analysis: Can Home Grit Exploit Away Frailty? — xG Preview",
+    "meta": {
+      "matchId": "1550228",
+      "league": "Serie A",
+      "matchup": "Cagliari vs Venezia",
+      "matchTime": "2026-12-12 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cagliari vs Venezia leans toward Home Win / Draw inside an Under 2.5 framework, pairing a 1:0 home-edge script with a 1:1 draw cover.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — Model gives Cagliari a 41.91% win share against winless-away Venezia while covering the 27.32% draw script (Confidence: Moderate, Value: Moderate)",
+      "Total Goals Angle: Under 2.5 — Supported by 100% of Cagliari's six home league matches finishing under 2.5 and 1.80 market totals alignment (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Contingency: Win-Draw — Accounts for Cagliari's 100% first-half home goal share meeting Venezia's 80% second-half scoring split (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550228",
+      "league": "Serie A",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Venezia",
+      "match_time": "14:00",
+      "match_highlight": "Winless away Venezia test depleted Cagliari at Unipol Domus.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550228,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Cagliari's primary 1:0 home-win script against 0-0-6 away Venezia and the 1:1 draw branch, as Cagliari's absences make a single win call too narrow."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Cagliari are 6 of 6 Under 2.5 at home and both teams average under 0.80 goals per match with heavy big-chance waste."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Both sides have recorded BTTS No in 64.3% of league games, with Venezia blanked in four of six away trips against Elia Caprile's +3.0 goals prevented."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Cagliari's winning home template vs Venezia's away shutout rate, while 1:1 captures the top Poisson density if Deiola's absence tells late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals leads the Poisson distribution at 25.2%, while 1 goal reflects four of Cagliari's six 1:0/0:1 home results."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Cagliari score 100% of home goals before half-time while Venezia trail at HT in 66.7% of away matches, leaving late equalization as the key fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 02:08:14 UTC"
+}
