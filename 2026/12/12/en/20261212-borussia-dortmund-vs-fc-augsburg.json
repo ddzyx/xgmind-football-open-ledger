@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575250,
+    "matchup": "Borussia Dortmund vs FC Augsburg",
+    "home_team": "Borussia Dortmund",
+    "away_team": "FC Augsburg",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-12 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-borussia-dortmund-vs-fc-augsburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Borussia Dortmund vs FC Augsburg Prediction: Kobel Absence Tests BVB — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1575250",
+      "league": "Bundesliga",
+      "matchup": "Borussia Dortmund vs FC Augsburg",
+      "matchTime": "2026-12-12 14:30 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Back FC Augsburg to avoid defeat at Signal Iduna Park in a high-scoring encounter.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by Dortmund's defensive personnel crisis and rest deficit (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals backed by 3.64 combined lambda and Augsburg's 100% away Over 2.5 record (Confidence: High, Value: Moderate)",
+      "BTTS Yes driven by Augsburg's 12-match scoring streak and 2.31 xGA defensive exposure (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:2",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575250",
+      "league": "Bundesliga",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "FC Augsburg",
+      "match_time": "14:30",
+      "match_highlight": "Kobel and Anton out as high-scoring Augsburg visit fatigued Dortmund.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1575250,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a 2:2 shootout draw and a 1:2 away upset rather than a single call because Dortmund's intact home attack meets a Kobel-less defense on 66 hours rest."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.64 lambda, Augsburg's 2.23 xG and 2.31 xGA averages, and 100% away Over 2.5 rate strongly favor 3+ goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Augsburg has scored in all 12 Bundesliga games and faces backup keeper Meyer, while Dortmund's attack meets 2.31 xGA."
+      },
+      "score": {
+        "selection": [
+          "2:2",
+          "1:2"
+        ],
+        "comment": "2:2 reflects Dortmund's home scoring floor trading blows with Augsburg's 2.23 xG attack, while 1:2 mirrors late fatigue deciding it."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.1%) and four (19.2%) total goals represent the two highest-density bins in the Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Dortmund's 50% home half-time draw rate keeps the opening 45 minutes level before second-half fatigue yields either a 2:2 draw or 1:2 loss."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 02:38:07 UTC"
+}
