@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563328,
+    "matchup": "Portsmouth vs Birmingham",
+    "home_team": "Portsmouth",
+    "away_team": "Birmingham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-portsmouth-vs-birmingham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Portsmouth vs Birmingham Prediction & Match Analysis: Can Injury-Hit Pompey Blunt Blues' xG?",
+    "meta": {
+      "matchId": "1563328",
+      "league": "Championship",
+      "matchup": "Portsmouth vs Birmingham",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Birmingham hold the tactical and physical edge to leave Fratton Park unbeaten via either a 1:1 stalemate or a narrow 1:2 victory in a competitive Both Teams To Score encounter.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by 1:1 parity and a 1:2 away-win branch (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored on 2–3 total goals density and Portsmouth's recent defensive discipline (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by Pompey's 80% home scoring rate and Blues' 1.45 xGA (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563328",
+      "league": "Championship",
+      "homeTeam": "Portsmouth",
+      "awayTeam": "Birmingham",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Portsmouth test Birmingham's 1.75 xG attack and fragile defense",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563328,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the primary 1:1 draw script rooted in Fratton Park parity and the 1:2 away-win script backed by Birmingham's 1.75 xG edge, as neither single outcome separates cleanly."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Model probabilities lean 51.8% toward Under 2.5 as Portsmouth's five-match Under 2.5 run and depleted attack temper Birmingham's high-scoring profile."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Portsmouth have scored in 80% of home games against a Birmingham defense allowing 1.45 xGA, while the Blues have scored in 85% of league outings."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 is the top Dixon-Coles outcome at 13.2% density, with 1:2 covering Birmingham's superior fitness and late bench depth."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Exact goal counts of 2 (25.7%) and 3 (21.8%) combine for 47.5% of total probability mass around the 2.60 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Loss-Loss"
+        ],
+        "comment": "Draw-Draw tracks a cagey opening half into a 1:1 stalemate, while Loss-Loss reflects Birmingham's 55.6% first-half goal share and Pompey's 0-for-6 HT deficit record."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:49:22 UTC"
+}
