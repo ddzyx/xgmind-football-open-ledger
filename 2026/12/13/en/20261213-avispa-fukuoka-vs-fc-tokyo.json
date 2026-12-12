@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556181,
+    "matchup": "Avispa Fukuoka vs FC Tokyo",
+    "home_team": "Avispa Fukuoka",
+    "away_team": "FC Tokyo",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-13 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-avispa-fukuoka-vs-fc-tokyo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Avispa Fukuoka vs FC Tokyo: Expected Goals (xG), Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1556181",
+      "league": "J1 League",
+      "matchup": "Avispa Fukuoka vs FC Tokyo",
+      "matchTime": "2026-12-13 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling projects an Away Win for league leaders FC Tokyo over bottom-placed Avispa Fukuoka in a disciplined, low-scoring shutout.",
+    "possibilityAssessment": [
+      "Away Win via controlled second-half penetration against an Oka-less host defense (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals & BTTS: No anchored by 2.43 total lambda and FC Tokyo's 72.2% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Single-Goal Away Margin (0:1) reflecting Avispa's five-for-five single-goal home defeat trend and Tokyo's 92-hour turnaround (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556181",
+      "league": "J1 League",
+      "homeTeam": "Avispa Fukuoka",
+      "awayTeam": "FC Tokyo",
+      "match_time": "06:00",
+      "match_highlight": "League-leading FC Tokyo visit depleted Avispa Fukuoka seeking another away shutout.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556181,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "FC Tokyo's 1.93 xG per match, refreshed league starters, and Teppei Oka's loan ineligibility outweigh midweek cup fatigue for a 0:1 or 0:2 victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.43 combined lambda, Avispa's 0.31 decayed goals per match across five games, and Tokyo's 0.92 xGA per match support a controlled total below 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "FC Tokyo's 72.2% clean-sheet rate and 62.5% away shutout rate pair with Avispa's 75.0% big-chance waste rate to keep the hosts off the scoresheet."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:2"
+        ],
+        "comment": "0:1 leads model density (14.2%) given Avispa's single-goal home defeat record, while 0:2 (12.4%) captures Tokyo's 2+ goal away-win profile against an Oka-less backline."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (26.5%) and 1 goal (20.3%) concentrate around FC Tokyo's shutout dominance and Avispa's compact defensive margins under Hiroshi Jofuku."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "FC Tokyo's 50.0% half-time draw rate and 72.5% second-half goal share favor Draw-Loss, while their 62.5% away half-time lead rate keeps Loss-Loss live."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 18:08:10 UTC"
+}
