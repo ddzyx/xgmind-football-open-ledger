@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575568,
+    "matchup": "GIL Vicente vs Sporting CP",
+    "home_team": "GIL Vicente",
+    "away_team": "Sporting CP",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-12 20:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-gil-vicente-vs-sporting-cp/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "GIL Vicente vs Sporting CP Tactical Breakdown & Match Preview: Can Barcelos's Block Hold?",
+    "meta": {
+      "matchId": "1575568",
+      "league": "Primeira Liga",
+      "matchup": "GIL Vicente vs Sporting CP",
+      "matchTime": "2026-12-12 20:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sporting CP's superior attacking creation and possession edge favor an away victory, though a compact GIL Vicente home setup and short post-European rest justify retaining Draw coverage in a low-scoring contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win with Sporting CP leading on superior 1.89 xG per match output and midfield control (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals & BTTS: No anchored by 2.41 combined lambda and GIL Vicente's 85.7% home Under 2.5 profile (Confidence: Moderate, Value: High)",
+      "1:1 Draw variance branch if Sporting CP's 60.5% big-chance waste rate meets a clinical counter from Murilo or Walace (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575568",
+      "league": "Primeira Liga",
+      "homeTeam": "GIL Vicente",
+      "awayTeam": "Sporting CP",
+      "match_time": "20:30",
+      "match_highlight": "Sporting CP's 62.2% possession tests Barcelos's 0.97 xGA home block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575568,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Sporting CP's leading 0:1 breakthrough script alongside the 1:1 stalemate branch driven by post-Rome fatigue and home containment, as a single away call leaves too little margin for Sporting's 60.5% big-chance waste rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 2.41 lambda total, 56.7% Poisson Under 2.5 probability, and six of GIL Vicente's seven home league games staying below 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Aligns with the primary 0:1 projection and 51.1% model probability, reflecting GIL Vicente's 42.9% home failed-to-score rate against Sporting's possession shield."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 captures Sporting's late breakthrough over a depleted home defense, while 1:1 reflects the highest Poisson density if the hosts' transition threat exploits Sporting's 30.8% clean-sheet rate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Concentrates on the 1-to-2 goal core (47.1% combined Poisson probability) suited to a controlled, low-tempo Primeira Liga contest."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Expects a tight, level first half before Sporting's second-half pressure decides a 0:1 win or stalls into a 0:0/1:1 away draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:44:24 UTC"
+}
