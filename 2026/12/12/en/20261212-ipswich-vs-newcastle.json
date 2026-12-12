@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557513,
+    "matchup": "Ipswich vs Newcastle",
+    "home_team": "Ipswich",
+    "away_team": "Newcastle",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-ipswich-vs-newcastle/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Ipswich Town vs Newcastle United: Expected Goals (xG), Right-Back Crisis & Preview",
+    "meta": {
+      "matchId": "1557513",
+      "league": "Premier League",
+      "matchup": "Ipswich vs Newcastle",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Back Ipswich Town to avoid defeat in an open encounter where both sides project to find the net.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by left-flank progression and Dixon-Coles home expectancy parity (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals supported by a 3.12 combined lambda and Ipswich's zero-clean-sheet record (Confidence: High, Value: Moderate)",
+      "Both Teams To Score: Yes backed by 62.9% model probability and mutual defensive absences (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557513",
+      "league": "Premier League",
+      "homeTeam": "Ipswich",
+      "awayTeam": "Newcastle",
+      "match_time": "15:00",
+      "match_highlight": "Ipswich target Newcastle's makeshift right-back in a high-tempo scoring battle.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557513,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 2:1 home breakthrough against Newcastle's improvised right-back alongside the high-density 1:1 draw branch, whereas a single call would ignore either Newcastle's wastefulness or Ipswich's clean-sheet fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.12 combined lambda, 60.3% model probability, and Ipswich conceding 2.03 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Ipswich hold an 83.3% home BTTS rate with zero clean sheets overall, while Newcastle score in 100% of away fixtures."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Ipswich exploiting Newcastle's right-back absences over 90 minutes, while 1:1 captures the highest single-cell Poisson probability."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.0%) lead the Dixon-Coles total-goal distribution around a 3.12 lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams level at half-time in 50% of venue-split fixtures before second-half defensive fatigue decides between 2:1 and 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:12:38 UTC"
+}
