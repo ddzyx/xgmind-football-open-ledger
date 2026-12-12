@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601660,
+    "matchup": "Pisa vs Ascoli",
+    "home_team": "Pisa",
+    "away_team": "Ascoli",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-12 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-pisa-vs-ascoli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Pisa vs Ascoli Prediction & Match Analysis: xG Edge vs Coaching Change — Scoreline Preview",
+    "meta": {
+      "matchId": "1601660",
+      "league": "Serie B",
+      "matchup": "Pisa vs Ascoli",
+      "matchTime": "2026-12-12 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Pisa's superior 1.73 xG and 1.15 xGA process against Ascoli's recent 12-goal defensive slump supports Home Win / Draw alongside Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Pisa holds superior underlying chance creation and a 41.7% set-piece scoring route at Arena Garibaldi against Ascoli's 1.35 xGA defense (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes align with a 2.97 combined lambda, 59.2% BTTS baseline, and Pisa's 12.5% home clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "A 1:1 stalemate captures Ascoli's 50.0% draw rate and Pisa's confirmed absences under interim coach Miguel Veloso (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601660",
+      "league": "Serie B",
+      "homeTeam": "Pisa",
+      "awayTeam": "Ascoli",
+      "match_time": "14:00",
+      "match_highlight": "Pisa's 1.73 xG and set-piece edge test interim boss Miguel Veloso.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601660,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Home Win leads on Pisa's 2:1 core projection and +0.58 xG differential, while Draw is retained for Ascoli's 50.0% draw rate and Pisa's confirmed absences during a coaching transition."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.97 combined lambda, 57.0% baseline Over 2.5 probability, and Ascoli's 22-goal five-match run support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Pisa's 12.5% home clean-sheet rate and Ascoli's 1.35 xGA per match give both attacks clear scoring pathways."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Pisa's home xG and set-piece advantage over a leaky Ascoli defense, while 1:1 covers Ascoli's high-draw resilience."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 script and Ascoli's open recent matches, with 2 goals covering the tight 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw over 57% of first halves in this venue split before Pisa's second-half push or Ascoli's 70.0% Draw-Draw habit decides the final outcome."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 02:17:18 UTC"
+}
