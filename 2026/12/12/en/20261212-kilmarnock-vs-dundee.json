@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556734,
+    "matchup": "Kilmarnock vs Dundee",
+    "home_team": "Kilmarnock",
+    "away_team": "Dundee",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-kilmarnock-vs-dundee/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kilmarnock vs Dundee Prediction & Match Analysis: Can Gray Exploit Dundee's Injuries? — xG Preview",
+    "meta": {
+      "matchId": "1556734",
+      "league": "Premiership",
+      "matchup": "Kilmarnock vs Dundee",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kilmarnock are projected to avoid defeat (Home Win / Draw) with Over 2.5 goals and BTTS: Yes as superior midfield creation meets five confirmed Dundee absences and dual defensive fragility.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Kilmarnock's 1.48 xG and 47.7 MF-OTI against a Dundee defense missing Owen Bevan and Bradley Halliday (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and BTTS: Yes supported by 3.33 combined lambda, 2.00+ xGA for both teams, and Dundee's 44.1% set-piece scoring share (Confidence: Moderate, Value: High)",
+      "1:1 Draw hedge driven by Kilmarnock's 72.1% big-chance waste rate, 0-for-8 home clean-sheet record, and Owen Goodman's +3.7 goals prevented (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556734",
+      "league": "Premiership",
+      "homeTeam": "Kilmarnock",
+      "awayTeam": "Dundee",
+      "match_time": "15:00",
+      "match_highlight": "David Gray debuts at Rugby Park against injury-hit Dundee.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556734,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Kilmarnock win driven by midfield progression over depleted Dundee and a 1:1 draw if finishing wastefulness persists, since neither single call safely captures both scripts."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.33 lambda and both clubs conceding 2.00+ xGA per game support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kilmarnock have zero home clean sheets in eight league games while Dundee concede 2.04 xGA per match with one away shutout."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Kilmarnock's midfield and Elo edge at home, while 1:1 covers the modal Poisson draw scenario."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.0%) and two goals (20.3%) represent the two highest-probability exact totals in the Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win fits a cautious debut opening before Kilmarnock assert control, while Win-Draw covers Kilmarnock's 100% home lead-not-won trend."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:26:44 UTC"
+}
