@@ -1,4 +1,74 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-12,Segunda División,Las Palmas,Celta de Vigo II,1-1,0-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-12-12 08:41:01,https://xgmind.com/matches/20261212-las-palmas-vs-celta-de-vigo-ii/
+2026-12-12,Eredivisie,PEC Zwolle,Excelsior,0-2,0-2,A,0,2.5,UNDER,0,0,1,0,0,0,2026-12-12 08:37:54,https://xgmind.com/matches/20261212-pec-zwolle-vs-excelsior/
+2026-12-12,La Liga,Real Betis,Racing Santander,1-1,0-1,D,1,2.5,UNDER,0,0,0,0,0,1,2026-12-12 08:23:28,https://xgmind.com/matches/20261212-real-betis-vs-racing-santander/
+2026-12-12,Jupiler Pro League,Zulte Waregem,Standard Liege,4-2,3-1,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-12 08:33:21,https://xgmind.com/matches/20261212-zulte-waregem-vs-standard-liege/
+2026-12-12,Jupiler Pro League,SK Beveren,Cercle Brugge,3-0,1-0,H,1,2.5,OVER,1,0,1,0,0,0,2026-12-12 08:26:42,https://xgmind.com/matches/20261212-sk-beveren-vs-cercle-brugge/
+2026-12-12,Ligue 1,Nice,Lens,1-2,0-1,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-12 08:20:19,https://xgmind.com/matches/20261212-nice-vs-lens/
+2026-12-12,Ligue 1,Le Havre,Le Mans,2-0,1-0,H,0,2.5,UNDER,0,0,1,0,0,0,2026-12-12 08:17:45,https://xgmind.com/matches/20261212-le-havre-vs-le-mans/
+2026-12-12,Ligue 1,Stade Brestois 29,Estac Troyes,0-1,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-12-12 08:14:25,https://xgmind.com/matches/20261212-stade-brestois-29-vs-estac-troyes/
+2026-12-12,Ligue 1,Angers,Strasbourg,1-0,1-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-12 08:11:22,https://xgmind.com/matches/20261212-angers-vs-strasbourg/
+2026-12-12,Serie A,Como,Bologna,2-1,0-1,H,1,2.5,OVER,0,0,0,0,0,0,2026-12-12 08:07:57,https://xgmind.com/matches/20261212-como-vs-bologna/
+2026-12-12,2. Bundesliga,Dynamo Dresden,Energie Cottbus,3-0,2-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-12 07:37:22,https://xgmind.com/matches/20261212-dynamo-dresden-vs-energie-cottbus/
+2026-12-12,Ligue 2,Metz,Reims,1-2,1-1,A,0,2.5,OVER,1,0,1,0,0,1,2026-12-12 07:08:18,https://xgmind.com/matches/20261212-metz-vs-reims/
+2026-12-12,Serie B,Sampdoria,Vicenza Virtus,2-1,1-0,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-12 06:38:28,https://xgmind.com/matches/20261212-sampdoria-vs-lr-vicenza/
+2026-12-12,Primeira Liga,Maritimo,Rio Ave,1-2,0-1,A,0,2.5,OVER,0,0,1,0,0,1,2026-12-12 06:12:01,https://xgmind.com/matches/20261212-maritimo-vs-rio-ave/
+2026-12-12,Eredivisie,Heerenveen,GO Ahead Eagles,3-0,0-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-12 06:08:14,https://xgmind.com/matches/20261212-heerenveen-vs-go-ahead-eagles/
+2026-12-12,Pro League,Al-Nassr,Al Shabab,2-1,0-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-12 05:54:40,https://xgmind.com/matches/20261212-al-nassr-vs-al-shabab/
+2026-12-12,Segunda División,Oviedo,Real Sociedad II,2-1,1-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-12 05:51:15,https://xgmind.com/matches/20261212-oviedo-vs-real-sociedad-ii/
+2026-12-12,Bundesliga,Borussia Mönchengladbach,Eintracht Frankfurt,2-2,1-1,D,1,2.5,OVER,1,1,1,0,0,1,2026-12-12 05:44:07,https://xgmind.com/matches/20261212-borussia-m-nchengladbach-vs-eintracht-frankfurt/
+2026-12-12,La Liga,Malaga,Barcelona,0-6,0-3,A,1,2.5,OVER,1,0,0,1,0,0,2026-12-12 05:40:50,https://xgmind.com/matches/20261212-malaga-vs-barcelona/
+2026-12-12,Premier League,Manchester City,Chelsea,3-3,0-1,D,0,2.5,OVER,1,0,0,0,0,1,2026-12-12 05:37:46,https://xgmind.com/matches/20261212-manchester-city-vs-chelsea/
+2026-12-12,Jupiler Pro League,RAAL La Louvière,Antwerp,2-2,1-0,D,1,2.5,OVER,1,1,1,1,1,1,2026-12-12 05:47:40,https://xgmind.com/matches/20261212-raal-la-louviere-vs-antwerp/
+2026-12-12,FIFA Intercontinental Cup,Palmeiras,Mamelodi Sundowns,0-0,0-0,D,0,2.5,UNDER,1,0,0,0,0,1,2026-12-12 05:11:25,https://xgmind.com/matches/20261212-palmeiras-vs-mamelodi-sundowns/
+2026-12-12,Serie A,Lecce,Sassuolo,0-1,0-1,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-12 05:08:00,https://xgmind.com/matches/20261212-lecce-vs-sassuolo/
+2026-12-12,Serie B,Cesena,Palermo,0-1,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-12 04:41:05,https://xgmind.com/matches/20261212-cesena-vs-palermo/
+2026-12-12,Ligue 1,Paris Saint Germain,Paris FC,2-0,2-0,H,1,2.5,UNDER,0,0,1,1,0,0,2026-12-12 04:37:37,https://xgmind.com/matches/20261212-paris-saint-germain-vs-paris-fc/
+2026-12-12,Primeira Liga,Estoril,Santa Clara,2-0,1-0,H,0,2.5,UNDER,1,0,1,0,0,1,2026-12-12 04:11:19,https://xgmind.com/matches/20261212-estoril-vs-santa-clara/
+2026-12-12,Eredivisie,Utrecht,Fortuna Sittard,1-0,1-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-12-12 04:08:08,https://xgmind.com/matches/20261212-utrecht-vs-fortuna-sittard/
+2026-12-12,Segunda División,Cadiz,Sabadell,2-2,2-0,D,1,2.5,OVER,0,0,0,0,0,0,2026-12-12 04:02:31,https://xgmind.com/matches/20261212-cadiz-vs-sabadell/
+2026-12-12,La Liga,Villarreal,Rayo Vallecano,2-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-12 03:38:00,https://xgmind.com/matches/20261212-villarreal-vs-rayo-vallecano/
+2026-12-12,Championship,Wolves,Millwall,1-1,0-0,D,0,2.5,UNDER,0,0,1,0,0,1,2026-12-12 03:59:06,https://xgmind.com/matches/20261212-wolves-vs-millwall/
+2026-12-12,Championship,West Ham,Bristol City,2-0,0-0,H,1,2.5,UNDER,0,1,1,1,0,0,2026-12-12 03:56:12,https://xgmind.com/matches/20261212-west-ham-vs-bristol-city/
+2026-12-12,Championship,Sheffield Utd,Burnley,3-0,3-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-12 03:53:04,https://xgmind.com/matches/20261212-sheffield-utd-vs-burnley/
+2026-12-12,Championship,Portsmouth,Birmingham,0-1,0-0,A,1,2.5,UNDER,1,0,0,0,0,0,2026-12-12 03:49:22,https://xgmind.com/matches/20261212-portsmouth-vs-birmingham/
+2026-12-12,Championship,Charlton,Swansea,1-1,1-0,D,1,2.5,UNDER,0,1,1,0,0,1,2026-12-12 03:45:26,https://xgmind.com/matches/20261212-charlton-vs-swansea/
+2026-12-12,Championship,Cardiff,Southampton,4-1,0-0,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-12 03:41:48,https://xgmind.com/matches/20261212-cardiff-vs-southampton/
+2026-12-12,Championship,Blackburn,Derby,0-1,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-12-12 03:33:13,https://xgmind.com/matches/20261212-blackburn-vs-derby/
+2026-12-12,Jupiler Pro League,Kortrijk,Lommel United,1-1,0-1,D,1,2.5,UNDER,1,1,1,0,0,0,2026-12-12 03:30:03,https://xgmind.com/matches/20261212-kortrijk-vs-lommel-united/
+2026-12-12,Premiership,Kilmarnock,Dundee,3-1,0-1,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-12 03:26:43,https://xgmind.com/matches/20261212-kilmarnock-vs-dundee/
+2026-12-12,Premiership,Falkirk,Aberdeen,0-0,0-0,D,1,2.5,UNDER,0,0,0,0,0,0,2026-12-12 03:23:20,https://xgmind.com/matches/20261212-falkirk-vs-aberdeen/
+2026-12-12,Premiership,Dundee Utd,ST Mirren,0-2,0-1,A,0,2.5,UNDER,0,0,0,0,0,0,2026-12-12 03:19:07,https://xgmind.com/matches/20261212-dundee-utd-vs-st-mirren/
+2026-12-12,Premier League,Liverpool,Leeds,0-0,0-0,D,1,2.5,UNDER,1,0,0,1,0,0,2026-12-12 03:15:54,https://xgmind.com/matches/20261212-liverpool-vs-leeds/
+2026-12-12,Premier League,Ipswich,Newcastle,0-3,0-3,A,0,2.5,OVER,1,0,1,0,0,0,2026-12-12 03:12:38,https://xgmind.com/matches/20261212-ipswich-vs-newcastle/
+2026-12-12,Premier League,Fulham,Brentford,0-2,0-2,A,1,2.5,UNDER,0,0,1,0,0,0,2026-12-12 03:09:14,https://xgmind.com/matches/20261212-fulham-vs-brentford/
+2026-12-12,Bundesliga,SC Paderborn 07,SV Elversberg,1-4,0-2,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-12 02:47:36,https://xgmind.com/matches/20261212-sc-paderborn-07-vs-sv-elversberg/
+2026-12-12,Bundesliga,1. FC Köln,RB Leipzig,4-1,3-1,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-12 02:44:30,https://xgmind.com/matches/20261212-1-fc-k-ln-vs-rb-leipzig/
+2026-12-12,Bundesliga,VfB Stuttgart,Union Berlin,2-1,1-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-12 02:41:11,https://xgmind.com/matches/20261212-vfb-stuttgart-vs-union-berlin/
+2026-12-12,Bundesliga,Borussia Dortmund,FC Augsburg,4-2,4-0,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-12 02:38:07,https://xgmind.com/matches/20261212-borussia-dortmund-vs-fc-augsburg/
+2026-12-12,Pro League,Al-Ettifaq,Al-Hazm,2-1,0-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-12 02:50:44,https://xgmind.com/matches/20261212-al-ettifaq-vs-al-hazm/
+2026-12-12,Serie B,Pisa,Ascoli,1-1,1-1,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-12 02:17:18,https://xgmind.com/matches/20261212-pisa-vs-ascoli/
+2026-12-12,Serie B,Mantova,Benevento,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-12 02:14:14,https://xgmind.com/matches/20261212-mantova-vs-benevento/
+2026-12-12,Serie B,Juve Stabia,Padova,2-1,1-1,H,1,2.5,OVER,0,1,1,1,0,0,2026-12-12 02:11:26,https://xgmind.com/matches/20261212-juve-stabia-vs-padova/
+2026-12-12,Serie A,Cagliari,Venezia,0-0,0-0,D,1,2.5,UNDER,1,0,0,0,0,1,2026-12-12 02:08:14,https://xgmind.com/matches/20261212-cagliari-vs-venezia/
+2026-12-12,Segunda División,Leganes,AD Ceuta FC,3-3,1-1,D,1,2.5,OVER,1,0,0,1,0,1,2026-12-12 01:20:39,https://xgmind.com/matches/20261212-leganes-vs-ad-ceuta-fc/
+2026-12-12,Ligue 2,RED Star FC 93,Grenoble,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-12 01:17:43,https://xgmind.com/matches/20261212-red-star-fc-93-vs-grenoble/
+2026-12-12,Ligue 2,PAU,Saint Etienne,3-3,1-2,D,1,2.5,OVER,0,0,0,0,0,0,2026-12-12 01:13:58,https://xgmind.com/matches/20261212-pau-vs-saint-etienne/
+2026-12-12,La Liga,Levante,Alaves,3-3,2-0,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-12 01:07:57,https://xgmind.com/matches/20261212-levante-vs-alaves/
+2026-12-12,Pro League,NEOM,Al Taawon,0-0,0-0,D,0,2.5,UNDER,1,0,0,0,0,1,2026-12-12 01:10:35,https://xgmind.com/matches/20261212-neom-vs-al-taawon/
+2026-12-12,Championship,Stoke City,West Brom,1-0,1-0,H,1,2.5,UNDER,1,1,1,0,0,1,2026-12-12 00:45:52,https://xgmind.com/matches/20261212-stoke-city-vs-west-brom/
+2026-12-12,Championship,QPR,Watford,3-2,2-1,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-12 00:42:24,https://xgmind.com/matches/20261212-qpr-vs-watford/
+2026-12-12,Championship,Preston,Middlesbrough,1-3,0-1,A,1,2.5,OVER,0,0,0,0,0,0,2026-12-12 00:38:52,https://xgmind.com/matches/20261212-preston-vs-middlesbrough/
+2026-12-12,2. Bundesliga,Holstein Kiel,Hannover 96,4-0,4-0,H,1,2.5,OVER,1,0,0,0,0,0,2026-12-12 00:14:50,https://xgmind.com/matches/20261212-holstein-kiel-vs-hannover-96/
+2026-12-12,2. Bundesliga,Hertha BSC,SV Darmstadt 98,1-1,1-1,D,0,2.5,UNDER,0,0,0,0,0,0,2026-12-12 00:11:01,https://xgmind.com/matches/20261212-hertha-bsc-vs-sv-darmstadt-98/
+2026-12-12,2. Bundesliga,Eintracht Braunschweig,Karlsruher SC,4-2,4-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-12 00:08:00,https://xgmind.com/matches/20261212-eintracht-braunschweig-vs-karlsruher-sc/
+2026-12-12,A-League,Melbourne Victory,Newcastle Jets,2-1,1-0,H,1,2.5,OVER,1,1,1,1,1,1,2026-12-11 21:08:19,https://xgmind.com/matches/20261212-melbourne-victory-vs-newcastle-jets/
+2026-12-12,J1 League,Gamba Osaka,Tokyo Verdy,1-0,1-0,H,1,2.5,UNDER,1,1,1,0,0,1,2026-12-11 19:08:45,https://xgmind.com/matches/20261212-gamba-osaka-vs-tokyo-verdy/
+2026-12-12,A-League,Central Coast Mariners,Brisbane Roar,0-1,0-1,A,1,2.5,UNDER,0,0,0,0,0,0,2026-12-11 18:08:05,https://xgmind.com/matches/20261212-central-coast-mariners-vs-brisbane-roar/
+2026-12-12,K League 1,Gwangju FC,Seoul E-Land FC,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-11 17:15:57,https://xgmind.com/matches/20261212-gwangju-fc-vs-seoul-e-land-fc/
+2026-12-12,J1 League,Shimizu S-pulse,Vissel Kobe,3-2,0-2,H,0,2.5,OVER,0,0,0,0,0,0,2026-12-11 17:12:53,https://xgmind.com/matches/20261212-shimizu-s-pulse-vs-vissel-kobe/
+2026-12-12,J1 League,Cerezo Osaka,Machida Zelvia,1-2,1-0,A,1,2.5,OVER,0,1,1,0,0,0,2026-12-11 17:09:47,https://xgmind.com/matches/20261212-cerezo-osaka-vs-machida-zelvia/
+2026-12-12,A-League,Auckland,Sydney,0-1,0-0,A,0,2.5,UNDER,1,0,1,0,0,0,2026-12-11 16:09:04,https://xgmind.com/matches/20261212-auckland-vs-sydney/
 2026-12-11,Primeira Liga,Academico Viseu,Arouca,1-1,0-1,D,1,2.5,UNDER,1,1,1,0,0,1,2026-12-11 08:37:55,https://xgmind.com/matches/20261211-academico-viseu-vs-arouca/
 2026-12-11,Championship,Bolton,Wrexham,1-0,1-0,H,0,2.5,UNDER,1,0,0,0,0,0,2026-12-11 08:22:14,https://xgmind.com/matches/20261211-bolton-vs-wrexham/
 2026-12-11,La Liga,Elche,Sevilla,0-0,0-0,D,1,2.5,UNDER,0,0,0,0,0,0,2026-12-11 08:15:28,https://xgmind.com/matches/20261211-elche-vs-sevilla/
