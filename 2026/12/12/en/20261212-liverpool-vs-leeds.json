@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557514,
+    "matchup": "Liverpool vs Leeds",
+    "home_team": "Liverpool",
+    "away_team": "Leeds",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-12 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-liverpool-vs-leeds/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Liverpool vs Leeds: Expected Goals (xG), Midfield Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1557514",
+      "league": "Premier League",
+      "matchup": "Liverpool vs Leeds",
+      "matchTime": "2026-12-12 15:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Model and tactical factors converge on Draw / Away Win, as Leeds United's road defensive efficiency and set-piece edge meet a fatigued Liverpool squad hit by midfield suspensions.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Leeds United's 1.14 xGA prevention and 101-hour rest advantage against Liverpool's depleted pivot (Confidence: Moderate, Value: High)",
+      "Under 2.5 & BTTS: Yes supported by the 2-goal statistical mode, both clubs' 28.6% failed-to-score baselines, and wide attacking absences on both sides (Confidence: Moderate, Value: Moderate)",
+      "Second-half Leeds breakthrough (Draw-Loss / 1:2) driven by Liverpool's post-Porto fatigue after minute 60 under strict officiating (Confidence: Low, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557514",
+      "league": "Premier League",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Leeds",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Liverpool pivot tested by rested Leeds set pieces.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557514,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the modal 1:1 stalemate against Leeds's low-xGA block and the 1:2 away upset if Liverpool's 67-hour turnaround fatigue breaks late, whereas a single call would omit one of two closely balanced scripts."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by the 50.6% Poisson Under 2.5 baseline, Leeds's 71.4% away Under 2.5 rate, and confirmed wide attacking absences for both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aligned with the 53.5% Poisson BTTS baseline as Liverpool's 1.79 xG/game meets Leeds's 40.8% set-piece threat against a weakened home spine."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 reflects the top statistical mode between depleted attacks, while 1:2 captures Leeds exploiting late home fatigue and dead balls."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Follows the two highest total-goal probability buckets (25.4% for 2 goals, 21.9% for 3 goals) matching the 1:1 and 1:2 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Driven by Leeds's 57.1% away half-time draw rate and 71.4% away second-half goal share against a tiring Liverpool side."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 03:15:54 UTC"
+}
