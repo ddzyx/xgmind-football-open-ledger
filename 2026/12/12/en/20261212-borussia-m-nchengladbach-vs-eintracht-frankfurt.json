@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575249,
+    "matchup": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "Eintracht Frankfurt",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-12 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-borussia-m-nchengladbach-vs-eintracht-frankfurt/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Borussia Mönchengladbach vs Eintracht Frankfurt Prediction & Preview: Can Koch's Absence Spark Upset?",
+    "meta": {
+      "matchId": "1575249",
+      "league": "Bundesliga",
+      "matchup": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+      "matchTime": "2026-12-12 17:30 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "With a +9.02% composite model edge toward the hosts and a 2.18 home expected-goal lambda, Borussia Mönchengladbach are positioned to avoid defeat against an away side vulnerable at the back.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Composite modeling assigns 66.19% combined probability to Gladbach winning or drawing as their home xG process targets a compromised visiting backline (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes — A 3.85 combined lambda and 73.9% Over 2.5 expectancy align with compressed 1.40 totals pricing across two porous defenses (Confidence: High, Value: Moderate)",
+      "Contingency Angle: First-Half Away Lead Pegged Back — Frankfurt's 60% first-half goal share creates live second-half comeback or draw paths if Gladbach fall behind early (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575249",
+      "league": "Bundesliga",
+      "homeTeam": "Borussia Mönchengladbach",
+      "awayTeam": "Eintracht Frankfurt",
+      "match_time": "17:30",
+      "match_highlight": "Koch-less Frankfurt defense tested by Gladbach's 1.68 xG home attack.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1575249,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchors around the 2:1 modal home edge while covering the 2:2 stalemate because Gladbach's 0-1-4 home ledger makes a single win call overly narrow against Frankfurt's 50% away draw rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.85 lambda_total and two defenses surrendering over 2.03 xGA per match align with 73.9% Over 2.5 probability and 1.40 market pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Gladbach hold an 8.3% clean-sheet rate while Frankfurt have kept zero away clean sheets in six league trips, driving a 72.4% BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 tops the Dixon-Coles matrix (8.4%) on Gladbach's 2.18 home lambda, while 2:2 (7.1%) reflects Frankfurt's recent away 2:2 draws and Koch's absence."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.2%) and 4 goals (19.5%) form the top two probability buckets around a 3.85 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Win fits an even opening half before Gladbach break through late, while Loss-Draw covers Frankfurt's 60% first-half goal share fading after the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 05:44:08 UTC"
+}
