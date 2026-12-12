@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563330,
+    "matchup": "QPR vs Watford",
+    "home_team": "QPR",
+    "away_team": "Watford",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-qpr-vs-watford/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "QPR vs Watford Prediction & Match Analysis: Can Rangers Exploit Watford's 1.83 xGA?",
+    "meta": {
+      "matchId": "1563330",
+      "league": "Championship",
+      "matchup": "QPR vs Watford",
+      "matchTime": "2026-12-12 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "QPR are projected to remain unbeaten via Home Win / Draw in an Under 2.5 contest leaning toward BTTS: No, anchored by a 2:0 primary scoreline.",
+    "possibilityAssessment": [
+      "QPR Home Win / Draw driven by 2.07 vs 0.72 expected-goal lambdas and Watford's 0W-3D-7L away mark (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals backed by QPR's five-match low-scoring streak and mutual >67% big-chance waste (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: No supported by Watford's 60.0% away failed-to-score rate and 54.7% model probability (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563330",
+      "league": "Championship",
+      "homeTeam": "QPR",
+      "awayTeam": "Watford",
+      "match_time": "12:30",
+      "match_highlight": "QPR's high-volume creation tests Watford's porous, injury-hit away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563330,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers QPR's 2:0 rebound script backed by a 1.62 vs 0.99 xG edge alongside a 1:1 stalemate because QPR's 71.1% big-chance waste and defensive doubts leave a single call too exposed."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "QPR's five consecutive Under 2.5 fixtures, Watford's 60.0% away Under 2.5 rate, and both clubs' >67% big-chance missed ratios pull scoring below the 2.79 xG-blend lambda."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Watford have failed to score in 60.0% of away games on 0.99 xG per match against QPR's 1.07 xGA defense, aligning with the 54.7% model projection."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "2:0 leads the Poisson matrix at 13.2% via QPR's territorial control over Watford's 1.83 xGA backline, while 1:1 (9.6%) covers home conversion friction."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals is the modal distribution outcome at 24.4%, with three goals (22.2%) covering late concession if Watford's depleted defense unravels."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "QPR score 59.3% of their goals before half-time while Watford trail at the break in 70.0% of away games, with Draw-Draw covering a frustrated 0:0 interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 00:42:24 UTC"
+}
