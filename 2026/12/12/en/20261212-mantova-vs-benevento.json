@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601658,
+    "matchup": "Mantova vs Benevento",
+    "home_team": "Mantova",
+    "away_team": "Benevento",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-12 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-mantova-vs-benevento/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Mantova vs Benevento Prediction & Match Analysis: Can High Press Break Road Struggles? — xG Preview",
+    "meta": {
+      "matchId": "1601658",
+      "league": "Serie B",
+      "matchup": "Mantova vs Benevento",
+      "matchTime": "2026-12-12 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Mantova to win or draw at Stadio Danilo Martelli led by a 2:1 home victory in an Over 2.5, both-teams-to-score contest.",
+    "possibilityAssessment": [
+      "Mantova Home Win / Draw anchored by 98.1st-percentile pressing and Benevento's 2W-0D-5L away record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals supported by 2.97 combined lambda and nine consecutive 3+ goal matches across both squads' recent form (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes driven by 59.9% model expectancy against Mantova's 1.43 xGA and Benevento's 25.0% clean-sheet rate (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601658",
+      "league": "Serie B",
+      "homeTeam": "Mantova",
+      "awayTeam": "Benevento",
+      "match_time": "14:00",
+      "match_highlight": "Mantova's league-leading press targets Benevento's fragile road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601658,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Mantova victory driven by home pressing and Benevento's 71.4% road loss rate alongside a 1:1 draw script given Mantova's 37.5% home stalemate rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.97 combined lambda, 57.0% model Over 2.5 probability, and 1.63/1.54 per-game xG outputs against 1.43/1.22 xGA."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 59.9% model probability, identical 56.2% season BTTS rates, and modest clean-sheet frequencies (31.2% home, 25.0% away)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Both scorelines sit atop the Dixon-Coles matrix (9.1% and 11.8%) and align with a tight, goal-trading contest."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals reflects the primary 2:1 script and 57.0% Over 2.5 expectancy, while two goals covers the 23.2% modal Poisson bucket."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams record high half-time draw rates in their respective home and away splits before Mantova's second-half pressure decides or splits the points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 02:14:14 UTC"
+}
