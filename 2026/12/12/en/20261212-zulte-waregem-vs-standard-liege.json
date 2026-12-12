@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558706,
+    "matchup": "Zulte Waregem vs Standard Liege",
+    "home_team": "Zulte Waregem",
+    "away_team": "Standard Liege",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-12 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261212-zulte-waregem-vs-standard-liege/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Zulte Waregem vs Standard Liege Prediction & Match Analysis: High Press Test — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1558706",
+      "league": "Jupiler Pro League",
+      "matchup": "Zulte Waregem vs Standard Liege",
+      "matchTime": "2026-12-12 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Standard Liege's superior open-play chance creation and 100% away scoring record support Draw / Away Win alongside Over 2.5 and BTTS Yes against a resurgent Zulte Waregem.",
+    "possibilityAssessment": [
+      "Primary 1X2 angle of Draw / Away Win balances Standard Liege's stronger open-play xG output against a tight Elindus Arena matchup (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligns with a 3.20 combined lambda and Standard Liege's 100% away Over 2.5 rate across six road fixtures (Confidence: Moderate, Value: High)",
+      "Both Teams To Score Yes reflects Zulte Waregem's home pressing threat meeting a visitor still searching for its first away clean sheet (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558706",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Zulte Waregem",
+      "awayTeam": "Standard Liege",
+      "match_time": "19:45",
+      "match_highlight": "Standard's 2.03 xG attack tests Zulte's interim bounce and porous home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558706,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Standard Liege's superior 2.03 xG attack winning 1:2 and the 1:1 draw risk from their 0% away clean-sheet rate, where a single Away Win call ignores road defensive fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.20 combined lambda, 62.0% Over 2.5 model probability, and Standard Liege's 100% Over 2.5 record across six away matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 64.2% BTTS Yes projection as Standard's 100% away scoring rate meets a 0% away clean-sheet record and Zulte's 16.7% home shutout rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 anchors Standard Liege's 2.03 xG edge without multi-goal road wins, while 1:1 captures the top Poisson density if Zulte exploit Standard's leaky away backline."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.4%) represent the top two probability densities around the 3.20 combined expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Zulte Waregem trailed at half-time in 83.3% of home league matches while Standard lead 50% of away halves, splitting between a held lead and Standard's 33.3% away lead-surrender rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:33:21 UTC"
+}
