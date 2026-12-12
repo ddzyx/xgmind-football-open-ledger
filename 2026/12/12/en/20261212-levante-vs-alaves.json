@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570488,
+    "matchup": "Levante vs Alaves",
+    "home_team": "Levante",
+    "away_team": "Alaves",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-12 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-levante-vs-alaves/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Levante vs Alaves Match Analysis: Full-Back Crisis Meets Counter-Attacking xG — Scoreline Preview",
+    "meta": {
+      "matchId": "1570488",
+      "league": "La Liga",
+      "matchup": "Levante vs Alaves",
+      "matchTime": "2026-12-12 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Alaves are projected to avoid defeat via a 1:2 away win or 1:1 draw, driven by their 1.36 xGA defensive edge, Levante's 0/7 home clean-sheet record without both starting full-backs, and a 57.2% BTTS Yes expectancy.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Away Win leading) supported by Alaves's 39.58% blended win probability, 1.55 lambda_away, and Levante's confirmed defensive absences, with Draw retained for Alaves's 1W-3D-3L away split and Lucas Boye's fitness doubt (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes anchored by 2.82 combined lambda, Levante's 71.4% home Over 2.5 rate, and 57.2% modeled both-teams-to-score probability (Confidence: Moderate, Value: Moderate)",
+      "Second-half decisive tempo (Draw-Loss / Draw-Draw) reflecting both clubs' 33.3% first-half goal share at tonight's venues and Alaves's 71.4% away half-time draw rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570488",
+      "league": "La Liga",
+      "homeTeam": "Levante",
+      "awayTeam": "Alaves",
+      "match_time": "13:00",
+      "match_highlight": "Alaves transitions target Levante's depleted full-backs amid Boye's fitness uncertainty.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570488,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the leading 1:2 Alaves counter-attacking win against Levante's depleted flanks alongside the 1:1 draw script, as Alaves's 1W-3D-3L road record and Lucas Boye's fitness doubt make a single Away Win call overly exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.82 combined lambda, a 53.5% Over 2.5 Poisson probability, and Levante's 71.4% home Over 2.5 rate with zero home clean sheets."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Levante have scored in six of seven home league matches (85.7% home BTTS) while conceding 1.87 xGA per game, aligning with the 57.2% BTTS Yes model projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Alaves's transition advantage over Levante's missing full-backs, while 1:1 reflects the 12.3% modal Poisson scoreline if Boye is limited."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 Over 2.5 trajectory, while 2 goals aligns with the 24.3% top Poisson bin and 1:1 draw scenario."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Alaves have drawn the first half in 71.4% of away league matches and both sides score 66.7% of venue goals after the break, pointing to a level half-time before either an Alaves winner or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 01:07:57 UTC"
+}
