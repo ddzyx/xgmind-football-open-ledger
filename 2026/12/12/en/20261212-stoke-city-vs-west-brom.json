@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563332,
+    "matchup": "Stoke City vs West Brom",
+    "home_team": "Stoke City",
+    "away_team": "West Brom",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-stoke-city-vs-west-brom/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Stoke City vs West Brom Tactical Breakdown & Probabilistic Modeling: Midfield Absences Test Baggies' xG",
+    "meta": {
+      "matchId": "1563332",
+      "league": "Championship",
+      "matchup": "Stoke City vs West Brom",
+      "matchTime": "2026-12-12 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Stoke City are projected to avoid defeat against a depleted West Brom side in a tight, low-scoring Championship contest.",
+    "possibilityAssessment": [
+      "Stoke City Hold or Win (Home Win / Draw): Home defensive solidity at the bet365 Stadium meets West Brom's central midfield absences, supporting a narrow 1:0 victory or 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS No: Two standout goalkeepers and West Brom's reduced creative output tilt this top-four clash toward two or fewer total goals (Confidence: Moderate, Value: High)",
+      "HT/FT Reversal Contingency (Win-Draw): Stoke's fast home starts and 64-hour turnaround create a secondary path where an early home lead is pegged back late (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563332",
+      "league": "Championship",
+      "homeTeam": "Stoke City",
+      "awayTeam": "West Brom",
+      "match_time": "12:30",
+      "match_highlight": "Stoke's 60% home clean-sheet record tests injury-hit West Brom's midfield.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563332,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 1:0 home win backed by Stoke's 7-1-2 home record and a 1:1 draw given West Brom's remaining attacking volume and rest edge, rather than isolating a single outcome."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 51.3% baseline Under probability, mainstream pricing at 1.67, strong goalkeeping from Viktor Johansson and Max O'Leary, and West Brom missing Isaac Price."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Stoke have kept six clean sheets in ten home league matches while West Brom's scoring floor dips without top creator Isaac Price."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Stoke's tight home shutout blueprint against depleted visitors, while 1:1 captures the 13.1% modal draw branch if West Brom breach the backline once."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals leads the distribution at 25.6% while one goal reflects the Under 2.5 market consensus and reduced West Brom chance creation."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "West Brom have drawn at half-time in seven of ten away fixtures without trailing once, pointing to a level interval before a decisive second-half fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 00:45:52 UTC"
+}
