@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552260,
+    "matchup": "PEC Zwolle vs Excelsior",
+    "home_team": "PEC Zwolle",
+    "away_team": "Excelsior",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-12 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-pec-zwolle-vs-excelsior/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "PEC Zwolle vs Excelsior Prediction & Match Analysis: Illness Disruption vs High Press — xG Preview",
+    "meta": {
+      "matchId": "1552260",
+      "league": "Eredivisie",
+      "matchup": "PEC Zwolle vs Excelsior",
+      "matchTime": "2026-12-12 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back PEC Zwolle to win or draw (Home Win / Draw) with a 2:1 home breakthrough leading over a 1:1 stalemate in an Over 2.5, both-teams-to-score contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction — Home Win / Draw: PEC Zwolle's high press and +55.0 home Elo edge capitalize on Excelsior's post-illness fatigue toward 2:1, with 1:1 covered for home finishing waste (Confidence: Moderate, Value: Moderate)",
+      "Totals & BTTS Angle — Over 2.5 Goals & BTTS Yes: 2.71 combined lambda, sub-25% clean-sheet probabilities, and Excelsior's 85.7% away Over 2.5 rate align on three goals with both sides scoring (Confidence: Moderate, Value: Moderate)",
+      "Alternative Match Branch — 1:1 Draw / Draw-Draw: Retains the top raw Poisson scoreline if PEC Zwolle's 70.0% big-chance waste keeps Excelsior level through 90 minutes (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552260",
+      "league": "Eredivisie",
+      "homeTeam": "PEC Zwolle",
+      "awayTeam": "Excelsior",
+      "match_time": "20:00",
+      "match_highlight": "PEC Zwolle high press tests Excelsior squad recovering from norovirus outbreak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552260,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 PEC Zwolle win against post-illness Excelsior fatigue and the 1:1 draw script driven by Zwolle's 70.0% big-chance waste, as neither single call eliminates the other."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.71 lambda, Excelsior's 2.21 goals conceded per match, and 85.7% away Over 2.5 frequency outweigh Zwolle's recent home tightening."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks top 71% scoring probability while facing sub-22% season clean-sheet rates and fragile box prevention."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects PEC Zwolle's late-game pressing edge over Excelsior's -2.7 GK goals prevented, while 1:1 anchors the raw Poisson top scoreline."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the 2.71 lambda expectation across our primary 2:1 home breakthrough and secondary 1:1 deadlock."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects a tight first half (53.3% Zwolle HT draw rate) before second-half stamina decides between a Zwolle win or a shared 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 08:37:54 UTC"
+}
