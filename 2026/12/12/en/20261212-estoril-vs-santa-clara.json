@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575566,
+    "matchup": "Estoril vs Santa Clara",
+    "home_team": "Estoril",
+    "away_team": "Santa Clara",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-12 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-estoril-vs-santa-clara/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Estoril vs Santa Clara Prediction & Match Analysis: Will Tsoungui's Ban Expose Hosts? — xG Preview",
+    "meta": {
+      "matchId": "1575566",
+      "league": "Primeira Liga",
+      "matchup": "Estoril vs Santa Clara",
+      "matchTime": "2026-12-12 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Fourth-placed Santa Clara project to extend their unbeaten Primeira Liga road run with a controlled victory over winless Estoril.",
+    "possibilityAssessment": [
+      "Santa Clara Away Win driven by 83.3% road win rate and superior 0.97 xGA defense (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals and BTTS No anchored by 2.33 lambda total and 66.7% away shutout rate (Confidence: Moderate, Value: Moderate)",
+      "Estoril Home Draw Stalemate Variance reflecting 50.0% home draw resilience in low-event scripts (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575566",
+      "league": "Primeira Liga",
+      "homeTeam": "Estoril",
+      "awayTeam": "Santa Clara",
+      "match_time": "15:30",
+      "match_highlight": "Unbeaten away side Santa Clara visits winless Estoril missing suspended defender Tsoungui.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575566,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Santa Clara's 5W-1D-0L away form, 0.97 xGA defense, and Estoril's Tsoungui suspension support a narrow 0:1 away victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.33 combined lambda, Santa Clara's 83.3% away Under 2.5 rate, and Estoril's 0.50 goals per game favour Under 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Estoril have failed to score in 50.0% of league games while Santa Clara have kept clean sheets in four of six away matches."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "0:2"
+        ],
+        "comment": "0:1 (15.0%) and 0:2 (12.5%) top the Poisson matrix, matching Santa Clara's 1.60 away lambda and disciplined road shutouts."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.0%) and one goal (21.5%) lead the Poisson total-goals distribution beneath the 2.33 expected-goals anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Estoril have zero first-half goals and never led at half-time, while Santa Clara won all four away matches when leading at the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 04:11:19 UTC"
+}
