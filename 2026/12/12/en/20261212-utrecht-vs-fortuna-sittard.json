@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552258,
+    "matchup": "Utrecht vs Fortuna Sittard",
+    "home_team": "Utrecht",
+    "away_team": "Fortuna Sittard",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-12 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-utrecht-vs-fortuna-sittard/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Utrecht vs Fortuna Sittard: Expected Goals (xG), Keeper Void & Match Analysis",
+    "meta": {
+      "matchId": "1552258",
+      "league": "Eredivisie",
+      "matchup": "Utrecht vs Fortuna Sittard",
+      "matchTime": "2026-12-12 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Utrecht is projected to capitalize on Mattijs Branderhorst and Édouard Michut's absences in a high-scoring home win, with Draw coverage retained for a 1:1 counter-attacking stalemate.",
+    "possibilityAssessment": [
+      "Utrecht Win or Draw backed by 1.50 xG/gm attacking output facing Fortuna Sittard's 2.15 xGA/gm defense without starting goalkeeper Mattijs Branderhorst (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 3.22 combined lambda, 62.4% model probability, and Utrecht's 93.3% league Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes anchored by Utrecht's 0.0% clean-sheet rate across 15 matches and both teams' 100% home/away scoring floors (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552258",
+      "league": "Eredivisie",
+      "homeTeam": "Utrecht",
+      "awayTeam": "Fortuna Sittard",
+      "match_time": "15:30",
+      "match_highlight": "Can Utrecht's attack exploit Fortuna's backup goalkeeper Luuk Koopmans?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552258,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the leading 2:1 Utrecht breakthrough against backup keeper Luuk Koopmans and the 1:1 stalemate branch, avoiding a single call given Utrecht's 0.0% clean-sheet rate and Fortuna's unbeaten road run."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.22 combined lambda (62.4% model Over 2.5 probability), Utrecht's 14-of-15 Over 2.5 league record, and Fortuna's 2.15 xGA per game without Branderhorst."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Utrecht has conceded in all 15 Eredivisie matches while scoring in every home game, and Fortuna has scored in all seven away fixtures while losing its starting goalkeeper."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Utrecht's home xG edge breaking through a depleted Fortuna block, while 1:1 retains the 10.9% top Poisson grid outcome if finishing waste keeps margins level."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.2%) lead the Poisson total-goal distribution, spanning the 2:1 primary win and 1:1 secondary draw branches."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Fortuna's 66.7% league half-time draw rate and Utrecht's 92.3% second-half home goal share point to a level interval before either a Utrecht breakthrough or 1:1 finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 04:08:09 UTC"
+}
