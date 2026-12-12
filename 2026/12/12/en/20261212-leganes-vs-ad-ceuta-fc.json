@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570065,
+    "matchup": "Leganes vs AD Ceuta FC",
+    "home_team": "Leganes",
+    "away_team": "AD Ceuta FC",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-12 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261212-leganes-vs-ad-ceuta-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Leganes vs AD Ceuta FC: Expected Goals (xG), Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1570065",
+      "league": "Segunda División",
+      "matchup": "Leganes vs AD Ceuta FC",
+      "matchTime": "2026-12-12 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Home Win / Draw led by a 2:1 Leganés victory, paired with Over 2.5 goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Leganés's open-play creation targets Ceuta's zero-clean-sheet away defense while retaining draw cover for Morata uncertainty and finishing variance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: A 3.36 combined goal expectancy and Ceuta's 44.1% set-piece reliance against an altered home backline support goals at both ends (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw Contingency: Unconverted big chances without Morata leave Leganés vulnerable to a late dead-ball equalizer (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570065",
+      "league": "Segunda División",
+      "homeTeam": "Leganes",
+      "awayTeam": "AD Ceuta FC",
+      "match_time": "13:00",
+      "match_highlight": "Leganes's creative edge meets Ceuta's winless road defense amid key absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570065,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Leganés's 2:1 home control script against winless travelers alongside the 1:1 draw risk caused by defensive absences and Morata's fitness doubt, where a single call would ignore genuine conversion variance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.36 combined lambda (65.2% model Over 2.5 probability) and Ceuta conceding multiple goals in 7 of 8 away league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 62.3% model probability as Ceuta carry zero away clean sheets while Leganés miss Marvel and Rubén Peña from a 1.57 xGA defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 (9.7%) reflects Leganés's superior open-play xG overcoming a conceded set piece, while 1:1 (9.5%) captures finishing waste if Morata sits out."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the top two Poisson goal-count peaks (22.0% for 3 goals, 20.1% for 2 goals) aligned with 2:1 and 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win tracks Leganés's 55.6% first-half home goal share against Ceuta's 75% away half-time deficit rate, while Draw-Draw covers an early finishing stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 01:20:39 UTC"
+}
