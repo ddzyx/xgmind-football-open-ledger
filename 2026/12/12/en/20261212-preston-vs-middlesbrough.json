@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563329,
+    "matchup": "Preston vs Middlesbrough",
+    "home_team": "Preston",
+    "away_team": "Middlesbrough",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-12 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261212-preston-vs-middlesbrough/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Preston vs Middlesbrough: Expected Goals (xG), Striker Absences & Match Analysis",
+    "meta": {
+      "matchId": "1563329",
+      "league": "Championship",
+      "matchup": "Preston vs Middlesbrough",
+      "matchTime": "2026-12-12 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Middlesbrough are backed on the Draw / Away Win line—led by an away victory—in a tightened Under 2.5 and BTTS: No matchup shaped by dual striker absences.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Draw / Away Win with Away Win leading via Middlesbrough's midfield progression and Preston's forward shortage (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Thesis: Under 2.5 Goals and BTTS: No backed by 60% venue Under 2.5 splits and missing focal finishers (Confidence: Moderate, Value: High)",
+      "Contingency Draw Thesis: 1:1 stalemate via Preston set-piece variance against Boro's 50% away lead-drop rate (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563329",
+      "league": "Championship",
+      "homeTeam": "Preston",
+      "awayTeam": "Middlesbrough",
+      "match_time": "12:30",
+      "match_highlight": "Strikerless Preston host Lankshear-less Middlesbrough in low-margin tactical test.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563329,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Middlesbrough's structural 0:2 win path and a 1:1 draw branch, as Lankshear's absence precludes a single away call while Preston's striker crisis rules out a home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both clubs hold 60% venue Under 2.5 rates and lose their top goalscorers, pulling expectancy below the unadjusted 2.98 lambda_total."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Preston have no senior natural strikers available against a Middlesbrough defense averaging 0.93 xGA per game and 30% away clean sheets."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:1"
+        ],
+        "comment": "0:2 reflects Middlesbrough's creative edge against suspended Offiah without Lankshear's blowout ceiling, while 1:1 covers set-piece draw risk."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals leads the unadjusted Poisson distribution at 23.1%, while 1 goal captures suppressed conversion without both starting strikers."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Loss pairs Preston's 50% home half-time draw rate with late fatigue, while Loss-Draw tracks Middlesbrough's 50% away half-time lead-drop rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 00:38:52 UTC"
+}
