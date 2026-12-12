@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552255,
+    "matchup": "Heerenveen vs GO Ahead Eagles",
+    "home_team": "Heerenveen",
+    "away_team": "GO Ahead Eagles",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-12 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261212-heerenveen-vs-go-ahead-eagles/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Heerenveen vs GO Ahead Eagles Tactical Breakdown: xG Parity Threatens Home Streak — Scoreline Preview",
+    "meta": {
+      "matchId": "1552255",
+      "league": "Eredivisie",
+      "matchup": "Heerenveen vs GO Ahead Eagles",
+      "matchTime": "2026-12-12 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Heerenveen on Home Win / Draw, leaning toward a home victory in an open Over 2.5 and BTTS Yes contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Heerenveen's clinical home form and Eagles' 2.27 GA/pg road fragility (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes backed by 3.22 combined lambda and >1.50 xG/xGA for both clubs (Confidence: High, Value: Moderate)",
+      "2:2 high-scoring stalemate contingency driven by GO Ahead Eagles' 33.3% set-piece goal threat (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552255",
+      "league": "Eredivisie",
+      "homeTeam": "Heerenveen",
+      "awayTeam": "GO Ahead Eagles",
+      "match_time": "17:45",
+      "match_highlight": "Clinical Heerenveen home surge meets Eagles' porous road defense and set-piece threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552255,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "A 2:1 home win leads via clinical creators and Eagles' 2.27 GA/pg road defense, while 2:2 covers underlying 1.68 vs 1.54 lambda parity where a single call would ignore Eagles' 1.73 xG/pg floor."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.22 lambda, >1.50 xG and xGA per game for both sides, and 62.4% model expectancy strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "GO Ahead Eagles' 1.73 xG/pg and 6.7% clean-sheet rate paired with Heerenveen's 1.54 xGA/pg point to a 64.4% two-way scoring profile."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "Heerenveen's home conversion favors a 2:1 victory, while GO Ahead Eagles' set-piece threat keeps a repeat 2:2 draw live."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Poisson goal density peaks at 3 goals (22.2%) with 4 goals (17.9%) capturing the open two-way stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Heerenveen draw 62.5% of home first halves before pulling away (60% draw-to-win), with Draw-Draw covering an Eagles late response."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 06:08:15 UTC"
+}
