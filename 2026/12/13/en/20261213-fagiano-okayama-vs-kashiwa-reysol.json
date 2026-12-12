@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556186,
+    "matchup": "Fagiano Okayama vs Kashiwa Reysol",
+    "home_team": "Fagiano Okayama",
+    "away_team": "Kashiwa Reysol",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-13 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-fagiano-okayama-vs-kashiwa-reysol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fagiano Okayama vs Kashiwa Reysol Prediction & Match Analysis: Can Home Block Contain Reysol xG?",
+    "meta": {
+      "matchId": "1556186",
+      "league": "J1 League",
+      "matchup": "Fagiano Okayama vs Kashiwa Reysol",
+      "matchTime": "2026-12-13 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win balances Kashiwa Reysol's 40.54% win expectancy and open-play superiority against Fagiano Okayama's 50.0% home clean-sheet resilience in a second-half-skewed Under 2.5 contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Kashiwa Reysol's 1.65 xG/match attack and 71.4% away win rate, formally retaining the stalemate behind Okayama's 1:1 draw profile (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by a 2.58 combined lambda, slow first-half goal shares on both sides, and Okayama's four straight Under 2.5 league matches (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) backed by Kashiwa's 76.5% rate of conceding across league play and Okayama's 37.0% set-piece scoring threat (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556186",
+      "league": "J1 League",
+      "homeTeam": "Fagiano Okayama",
+      "awayTeam": "Kashiwa Reysol",
+      "match_time": "05:00",
+      "match_highlight": "Reysol's open-play xG faces Okayama's compact home defense after Wednesday's cup clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556186,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored by the 1:1 modal scoreline and 0:1 away-win branch, retaining the Draw alongside Kashiwa's 40.54% leading win probability avoids single-goal variance at JFE Harenokuni Stadium."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.58 combined lambda (52.3% Under 2.5) aligns with Okayama's 50.0% home clean-sheet rate and both sides' low first-half scoring shares."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Projected at 52.9% as Kashiwa's 1.65 xG attack meets a 1.29 xGA defense facing fresh Okayama forwards and a 37.0% set-piece threat."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 holds the top 13.2% matrix density via Okayama's home resilience, while 0:1 (9.8%) covers Kashiwa's clinical late breakthrough if Okayama misfire."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.8%) anchors the Under 2.5 base script, with 3 goals (21.7%) covering the late-opening branch if an early goal forces tactical expansion."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Okayama's 75.0% home half-time draw rate and Kashiwa's 21.4% first-half away goal share point to a level break before Kashiwa either break through or share points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 17:12:05 UTC"
+}
