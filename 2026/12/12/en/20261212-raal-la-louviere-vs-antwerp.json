@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558705,
+    "matchup": "RAAL La Louvière vs Antwerp",
+    "home_team": "RAAL La Louvière",
+    "away_team": "Antwerp",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-12 17:15:00",
+    "source_url": "https://xgmind.com/matches/20261212-raal-la-louviere-vs-antwerp/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling RAAL La Louvière vs Antwerp: Expected Goals, Interim Chaos & Match Intelligence",
+    "meta": {
+      "matchId": "1558705",
+      "league": "Jupiler Pro League",
+      "matchup": "RAAL La Louvière vs Antwerp",
+      "matchTime": "2026-12-12 17:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "RAAL La Louvière is projected to avoid defeat against Antwerp in a high-scoring encounter clearing Over 2.5 goals with both teams on target.",
+    "possibilityAssessment": [
+      "Primary 1X2 trajectory favors Home Win / Draw, led by RAAL La Louvière (40.96%) with Draw (24.54%) covering a high-scoring stalemate (Confidence: Moderate, Value: High)",
+      "Totals trajectory strongly backs Over 2.5 goals (73.3% model probability, lambda total 3.81) with 3 or 4 total goals most likely (Confidence: High, Value: Moderate)",
+      "Both Teams To Score (Yes) projects at 72.3% as neither defense holds a credible clean-sheet floor (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558705",
+      "league": "Jupiler Pro League",
+      "homeTeam": "RAAL La Louvière",
+      "awayTeam": "Antwerp",
+      "match_time": "17:15",
+      "match_highlight": "Porous defenses and Antwerp's interim shake-up point to goals.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558705,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home breakthrough against Antwerp's second-half road collapses and a 2:2 draw given Antwerp's 1.57 xG attack, avoiding a single call amid interim coaching variance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.81 lambda total, 73.3% model probability, both sides conceding above 2.15 xGA per game, and 83.3% venue Over 2.5 rates."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 72.3% model probability, 83.3% scoring rates at tonight's venues for both clubs, and clean-sheet rates below 24%."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 anchors the primary home breakthrough over Antwerp's 2.35 xGA defense, while 2:2 captures the open-game draw alternative."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.4%) and 4 goals (19.4%) lead the Poisson total-goals distribution around a 3.81 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects Antwerp losing 4 of 4 away games tied at half-time, while Win-Draw covers RAAL's 50% home HT lead rate against a 33.3% lead-drop rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-12 05:47:40 UTC"
+}
