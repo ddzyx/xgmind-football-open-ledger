@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558700,
+    "matchup": "Club Brugge KV vs KVC Westerlo",
+    "home_team": "Club Brugge KV",
+    "away_team": "KVC Westerlo",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-13 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-club-brugge-kv-vs-kvc-westerlo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Club Brugge KV vs KVC Westerlo: Expected Goals (xG), Form Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1558700",
+      "league": "Jupiler Pro League",
+      "matchup": "Club Brugge KV vs KVC Westerlo",
+      "matchTime": "2026-12-13 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Club Brugge KV is projected to secure a multi-goal Home Win over KVC Westerlo anchored by a 3:1 scoreline, Over 2.5 total goals, and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Home Win driven by Club Brugge KV's 3.47 expected-goal anchor and 5W-1D-0L home league record against KVC Westerlo's 2.05 xGA/match road defense (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes backed by 4.60 combined lambda, 76.9% Over 2.5 league frequencies for both sides, and Brugge's five-match conceding streak across competitions (Confidence: Moderate, Value: High)",
+      "Win-to-Nil Alternative if Club Brugge KV converts its 50.0% home clean-sheet rate against a Westerlo attack that failed to score in 33.3% of away league fixtures (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "5"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "4:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558700",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Club Brugge KV",
+      "awayTeam": "KVC Westerlo",
+      "match_time": "15:00",
+      "match_highlight": "Brugge's 2.56 xG home attack tests Westerlo's leaky 2.05 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558700,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by Club Brugge KV's 80.6% Dixon-Coles win probability, full available creative core, and 5W-1D-0L home league record against a winless-in-five visitor."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 4.60 combined lambda (83.7% Over 2.5 probability) and identical 76.9% league Over 2.5 rates for both teams."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Club Brugge KV has scored in 100.0% of league matches while conceding in five straight across competitions, meeting a Westerlo attack averaging 2.00 league goals."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "4:1"
+        ],
+        "comment": "3:1 tops the Dixon-Coles matrix (7.9%) on Brugge's 3.47 lambda and recent defensive concessions, with 4:1 (6.9%) covering a late margin expansion."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "5"
+        ],
+        "comment": "Four goals (18.8%) and five goals (17.3%) lead the Poisson total-goal distribution around Brugge's 3.47 and Westerlo's 1.13 expected goals."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Brugge leads at halftime in 83.3% of home league fixtures (Win-Win), while Draw-Win covers early resistance from a rested Westerlo side that lost five of seven level halves."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 03:14:07 UTC"
+}
