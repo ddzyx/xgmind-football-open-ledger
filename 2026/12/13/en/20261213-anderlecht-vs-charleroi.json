@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558698,
+    "matchup": "Anderlecht vs Charleroi",
+    "home_team": "Anderlecht",
+    "away_team": "Charleroi",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-13 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-anderlecht-vs-charleroi/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Anderlecht vs Charleroi Prediction & Match Analysis: Home Fortress vs Rested Attack — xG Preview",
+    "meta": {
+      "matchId": "1558698",
+      "league": "Jupiler Pro League",
+      "matchup": "Anderlecht vs Charleroi",
+      "matchTime": "2026-12-13 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Anderlecht to avoid defeat (Home Win / Draw) in a tight tactical contest favoring Under 2.5 goals, BTTS Yes, and 1:1 or 1:0 scorelines.",
+    "possibilityAssessment": [
+      "Home Win / Draw direction: Anderlecht's 45.34% model win rate leads, while 27.19% draw density captures the 1:1 modal scenario (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals: 51.6% model support backed by 2 Goals modal density (25.7%) and home clean-sheet structure (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes): 52.9% model probability reflecting 1.72 vs 1.89 xG per match creation against post-European fatigue (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558698",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Anderlecht",
+      "awayTeam": "Charleroi",
+      "match_time": "12:30",
+      "match_highlight": "Unbeaten home fortress Anderlecht faces rested, clinical Charleroi in tight duel.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558698,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Built around the 1:1 modal draw and 1:0 home containment scripts, pairing both avoids single-result overconfidence given Anderlecht's 66-hour turnaround."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported at 51.6% by Anderlecht's 1.01 xGA per game, 66.7% home clean-sheet rate, and 51.7% combined 0-2 goal probability."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed at 52.9% as Anderlecht's 1.72 xG per match meets Charleroi's 2.15 goals per game and 15.4% failed-to-score rate."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "The top two Dixon-Coles exact scores (12.9% and 10.3%) balance home finishing waste against Lotto Park defensive resilience."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.7%) and three goals (21.8%) lead the total-goal distribution around a 2.61 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "High half-time draw rates (50.0% home, 66.7% away) point to a level interval before second-half separation or a 1:1 finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 00:38:32 UTC"
+}
