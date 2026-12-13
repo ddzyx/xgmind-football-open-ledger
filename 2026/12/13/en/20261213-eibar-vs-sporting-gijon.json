@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570061,
+    "matchup": "Eibar vs Sporting Gijon",
+    "home_team": "Eibar",
+    "away_team": "Sporting Gijon",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-13 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-eibar-vs-sporting-gijon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Eibar vs Sporting Gijon Prediction & Match Analysis: Midfield Crisis Tests Ipurua Edge — xG Preview",
+    "meta": {
+      "matchId": "1570061",
+      "league": "Segunda División",
+      "matchup": "Eibar vs Sporting Gijon",
+      "matchTime": "2026-12-13 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Eibar avoids defeat at Ipurua in a tight, low-scoring Segunda División clash shaped by confirmed central-midfield absences on both sides.",
+    "possibilityAssessment": [
+      "Eibar Win or Draw (Home Win / Draw) built on an 8-for-8 home scoring record and Sporting Gijon's depleted central midfield (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by Sporting's three-match league scoring drought and >60% big-chance waste rates (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: No anchored by Sporting's 47.1% failed-to-score rate without Álex Corredera and Hugo Guillamón (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570061",
+      "league": "Segunda División",
+      "homeTeam": "Eibar",
+      "awayTeam": "Sporting Gijon",
+      "match_time": "13:00",
+      "match_highlight": "Midfield absences test Eibar's unbeaten Ipurua scoring streak against compact Sporting.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570061,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 1:0 Eibar victory and a 1:1 stalemate, as Eibar's own Nolaskoain-Álvarez absences and 89-hour rest prevent a single win call despite Sporting losing Corredera and Guillamón."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Anchored by a 51.8% baseline Under probability, Sporting's 1.24 xGA prevention and 0.94 goals per game, and mutual big-chance inefficiency exceeding 60%."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sporting's 47.1% league failed-to-score rate (25.0% away BTTS) and confirmed absences to Corredera, Guillamón, and Konrad de la Fuente reduce visiting scoring reliability."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 captures Eibar's home edge over Sporting's compact block, while 1:1 covers the primary second-half transition or set-piece equalizer risk."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals leads the Poisson distribution (25.7%) across 1:1 and 2:0 branches, while 1 goal captures the tight 1:0 shutout script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Sporting's cautious away opening (33.3% first-half goal share) favors a level halftime before Eibar either breaks through late or settles for shared points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 01:11:35 UTC"
+}
