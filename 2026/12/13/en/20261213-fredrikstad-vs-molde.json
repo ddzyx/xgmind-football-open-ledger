@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494830,
+    "matchup": "Fredrikstad vs Molde",
+    "home_team": "Fredrikstad",
+    "away_team": "Molde",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-13 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-fredrikstad-vs-molde/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fredrikstad vs Molde Prediction & Match Analysis: Can Nine-Out Molde Survive? — xG Preview",
+    "meta": {
+      "matchId": "1494830",
+      "league": "Eliteserien",
+      "matchup": "Fredrikstad vs Molde",
+      "matchTime": "2026-12-13 16:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Fredrikstad are projected to avoid defeat in an open, two-way scoring Round 30 finale as Molde's nine confirmed absences offset their season-long attacking baseline.",
+    "possibilityAssessment": [
+      "Home Win / Draw leveraging Fredrikstad's 69.2% home unbeaten mark and set-piece edge against an improvised Molde backline and reserve goalkeeper (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by a 3.56 lambda_total expectancy and sub-15% clean-sheet frequencies for both clubs (Confidence: High, Value: Moderate)",
+      "Second-half home reversal (HT/FT Loss-Win) if front-loaded Molde strike early before fading on thin bench depth after the interval (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494830",
+      "league": "Eliteserien",
+      "homeTeam": "Fredrikstad",
+      "awayTeam": "Molde",
+      "match_time": "16:00",
+      "match_highlight": "Nine-absentee Molde test Fredrikstad's unbeaten home scoring resilience in finale.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1494830,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home win exploiting Molde's nine confirmed absentees and a 2:2 draw given Lonebu's remaining threat against Fredrikstad's 1.90 xGA/match defense, as neither side merits single-outcome exclusion."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.56 combined lambda_total, 69.0% baseline Over 2.5 density, and Molde's 78.6% Over 2.5 league rate alongside 19 goals conceded in five games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Fredrikstad score in 84.6% of home league fixtures against Molde's 7.1% away clean-sheet rate, while Molde score in 92.9% of away games against Fredrikstad's 1.90 xGA/match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Fredrikstad's second-half home edge over a keeper-depleted Molde unit, while 2:2 captures Molde's transition firepower forcing a high-scoring stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Matches the top two Poisson total-goal probability buckets (21.4% for 3 goals, 19.0% for 4 goals) and aligns directly with 2:1 and 2:2."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Win captures Fredrikstad's 61.1% second-half home goal share against Molde's 80% away HT-draw-to-loss trend, while Loss-Draw covers Molde's 42.9% away HT lead rate and 50% blown-lead rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:20:04 UTC"
+}
