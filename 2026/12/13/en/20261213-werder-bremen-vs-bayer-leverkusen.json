@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575255,
+    "matchup": "Werder Bremen vs Bayer Leverkusen",
+    "home_team": "Werder Bremen",
+    "away_team": "Bayer Leverkusen",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-13 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-werder-bremen-vs-bayer-leverkusen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Werder Bremen vs Bayer Leverkusen Prediction: Unbeaten Hosts Test Away Defense — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1575255",
+      "league": "Bundesliga",
+      "matchup": "Werder Bremen vs Bayer Leverkusen",
+      "matchTime": "2026-12-13 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Werder Bremen are projected to avoid defeat via Home Win / Draw in an open, high-scoring Bundesliga encounter exceeding 2.5 goals with both teams on the scoresheet.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by Werder Bremen's unbeaten home track record and 1.96 expected-goal anchor against Leverkusen's zero-shutout road defense (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and Both Teams To Score (Yes) driven by a 3.70 combined lambda and 71%+ quantitative model support (Confidence: High, Value: Moderate)",
+      "Late Leverkusen breakthrough contingency if Patrik Schick starts fully fit and exposes Bremen's depleted wingback depth (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575255",
+      "league": "Bundesliga",
+      "homeTeam": "Werder Bremen",
+      "awayTeam": "Bayer Leverkusen",
+      "match_time": "18:30",
+      "match_highlight": "Rested Werder Bremen host win-or-draw test against zero-shutout Leverkusen.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575255,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Bremen's 2:1 home-win script (backed by 1.96 lambda_home and 4W-2D-0L home form) and the 2:2 draw branch because eight home injuries cap single-side win certainty."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.70 combined lambda, 71.5% model probability, and 100% Over 2.5 across Leverkusen's six away league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bremen have scored in 100% of home fixtures while Leverkusen have 0% away clean sheets and allow 1.53 xGA, yielding 71.3% BTTS expectancy."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Bremen's home lambda edge (1.96 vs 1.74) and 193-hour rest advantage, while 2:2 covers Leverkusen's 2.47 xG firepower forcing a high-scoring stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (20.9%) and four goals (19.3%) lead the Poisson total distribution around a 3.70 expected-goal anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Bremen's 50% home half-time draw rate and 11.8% first-half goal share back Draw-Win, while Loss-Draw covers Leverkusen leading early before fading on 70 hours' rest."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 06:38:21 UTC"
+}
