@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575252,
+    "matchup": "FSV Mainz 05 vs SC Freiburg",
+    "home_team": "FSV Mainz 05",
+    "away_team": "SC Freiburg",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-13 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-fsv-mainz-05-vs-sc-freiburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FSV Mainz 05 vs SC Freiburg Prediction & Match Analysis: Will Fatigue Crack Freiburg's Defense? — xG",
+    "meta": {
+      "matchId": "1575252",
+      "league": "Bundesliga",
+      "matchup": "FSV Mainz 05 vs SC Freiburg",
+      "matchTime": "2026-12-13 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back SC Freiburg to avoid defeat via Draw / Away Win, led by a 1:2 road victory alongside a 1:1 draw hedge in a high-probability BTTS Yes contest.",
+    "possibilityAssessment": [
+      "Primary Thesis: Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: High-Scoring 2:2 Draw via Mainz Set-Piece Pressure (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575252",
+      "league": "Bundesliga",
+      "homeTeam": "FSV Mainz 05",
+      "awayTeam": "SC Freiburg",
+      "match_time": "14:30",
+      "match_highlight": "Rested Mainz attack tests tired Freiburg's resilient defense at MEWA Arena.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575252,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Freiburg's clinical 1:2 away edge (1.21 xGA, 0% failed-to-score) and a 1:1 fatigue stalemate, avoiding a single away call due to Mainz's 124-hour rest advantage."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.20 combined lambda, 62.0% model Over probability, and Mainz's 83.3% Over 2.5 league rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Freiburg's 100% Bundesliga scoring rate meets Mainz's 16.7% home clean-sheet rate, while Mainz's 1.84 xG targets a fatigued Freiburg backline."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Freiburg's narrow road efficiency against Mainz's depleted defense, while 1:1 reflects the modal Poisson cell if European fatigue caps late tempo."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns directly with the top two Poisson goal-count probabilities (22.3% for 3 goals, 21.4% for 2 goals) across the 1:2 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both scripts project a tight first half (Mainz 0% home HT leads; Freiburg 41.7% HT draws) before either Freiburg's 60% HT-draw conversion wins it or fatigue locks a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:37:37 UTC"
+}
