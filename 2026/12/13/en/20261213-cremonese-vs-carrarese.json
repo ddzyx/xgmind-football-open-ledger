@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601655,
+    "matchup": "Cremonese vs Carrarese",
+    "home_team": "Cremonese",
+    "away_team": "Carrarese",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-13 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-cremonese-vs-carrarese/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cremonese vs Carrarese Prediction & Match Analysis: Can Pecchia Exploit Missing Spine? — xG Preview",
+    "meta": {
+      "matchId": "1601655",
+      "league": "Serie B",
+      "matchup": "Cremonese vs Carrarese",
+      "matchTime": "2026-12-13 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cremonese are projected to avoid defeat against Carrarese in a tightly contested, low-scoring Serie B encounter under 2.5 goals.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Cremonese's 70.89% combined blended-model probability and Carrarese's disrupted midfield-defensive spine (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals supported by a 2.30 combined lambda, 59.6% model probability, and 71.4% venue Under 2.5 trends for both clubs (Confidence: Moderate, Value: High)",
+      "BTTS: No backed by 52.6% Poisson probability, Fulignati's +2.1 goals prevented, and both teams' 71.4% venue clean-sheet/shutout patterns (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601655",
+      "league": "Serie B",
+      "homeTeam": "Cremonese",
+      "awayTeam": "Carrarese",
+      "match_time": "14:00",
+      "match_highlight": "Cremonese target Carrarese's Ruggeri- and Schiavi-less spine in tight duel.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601655,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Cremonese's 1:0 Elo-supported home edge against a depleted Carrarese spine and the 1:1 stalemate branch given Cremonese's 57.1% home blank rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.30 lambda total, 59.6% Under 2.5 model probability, >61% big-chance waste on both sides, and 71.4% venue Under 2.5 trends."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Aligned with a 52.6% BTTS-No baseline, 71.4% home/away BTTS-No splits, Fulignati's 80.4% save rate, and Schiavi's absence."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects the Elo-blended Home Win lead (42.68%) and Carrarese's missing spine; 1:1 captures the 13.9% modal draw script."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Directly matches the top two Poisson total-goal bins at 27.2% (2 goals) and 21.7% (1 goal)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects a cautious 43.8% half-time draw baseline before Cremonese either break through late (1:0) or share points (1:1)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:27:40 UTC"
+}
