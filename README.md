@@ -1,59 +1,39 @@
-# XG Mind — Open Football Forecast Ledger & Audit
+# XG Mind AI — Open Football Forecast & Verification Ledger
 
-[![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
-[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,604-blue)](https://xgmind.com/performance/)
-[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
-[![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
+![Settled Matches](https://img.shields.io/badge/Settled%20Matches-5025-059669?style=flat-square) ![All-Time 1X2](https://img.shields.io/badge/All--Time%201X2-67.8%25-059669?style=flat-square) ![30-Day 1X2](https://img.shields.io/badge/30D%201X2-70.7%25-0284C7?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026-12-13%2007%3A00%20UTC-slate?style=flat-square)
 
-> **Compiled from pre-match timestamped briefings and post-match official results by [XG Mind](https://xgmind.com/).**
+Non-retrospective, pre-match timestamped football match intelligence archive powered by Poisson expected goals (xG) modeling and multivariable player ratings.
+Every fixture is published before kickoff and settled automatically against official full-time results—losses are never deleted or edited.
 
-This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
+## Live Verified Performance Summary
 
-- **Last Updated (UTC)**: 2026-12-12 22:30 UTC
-- **Total Settled Matches**: **4,604**
-- **Cumulative 1X2 Hit Rate**: **68.1%**
-- **Cumulative Over/Under 2.5 Hit Rate**: **54.1%**
-- **Cumulative Exact Score Hit Rate**: **20.2%**
+| Window | Settled Matches | 1X2 Direction | Over/Under 2.5 | BTTS (Tracked) | Exact Score |
+|---|---:|---:|---:|---:|---:|
+| **All-Time Public Ledger** | 5,025 | **67.8%** (3,407/5,025) | 54.2% | 55.6% (1,316) | 19.9% |
+| **Rolling 30 Days** | 1,777 | **70.7%** (1,256/1,777) | 55.0% | 55.6% (1,316) | 20.7% |
 
-## Monthly Verification Breakdown
+## Recent Settled Fixtures (Audit Sample)
 
-| Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
-| :--- | ---: | ---: | ---: | ---: |
-| 2026-12 | 468 | 69.2% | 58.5% | 22.2% |
-| 2026-11 | 2,058 | 69.6% | 53.5% | 20.6% |
-| 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
-| 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
+| Date (UTC) | Fixture | Competition | FT Score | 1X2 | O/U 2.5 | Exact Score | Report |
+|---|---|---|---|---|---|---|---|
+| 2026-12-13 | Yokohama F. Marinos vs V-varen Nagasaki | J1 League | `1-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261213-yokohama-f-marinos-vs-v-varen-nagasaki/) |
+| 2026-12-13 | Vancouver Whitecaps vs St. Louis City | Major League Soccer | `2-0` | HIT | MISS | HIT | [Audit](https://xgmind.com/matches/20261213-vancouver-whitecaps-vs-st-louis-city/) |
+| 2026-12-12 | New England Revolution vs Charlotte | Major League Soccer | `2-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261212-new-england-revolution-vs-charlotte/) |
+| 2026-12-12 | Rosario Central vs River Plate | Liga Profesional Argentina | `0-0` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261212-rosario-central-vs-river-plate/) |
+| 2026-12-12 | GIL Vicente vs Sporting CP | Primeira Liga | `0-4` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261212-gil-vicente-vs-sporting-cp/) |
+| 2026-12-12 | Las Palmas vs Celta de Vigo II | Segunda División | `1-1` | MISS | MISS | MISS | [Audit](https://xgmind.com/matches/20261212-las-palmas-vs-celta-de-vigo-ii/) |
+| 2026-12-12 | PEC Zwolle vs Excelsior | Eredivisie | `0-2` | MISS | MISS | MISS | [Audit](https://xgmind.com/matches/20261212-pec-zwolle-vs-excelsior/) |
+| 2026-12-12 | Real Betis vs Racing Santander | La Liga | `1-1` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261212-real-betis-vs-racing-santander/) |
+| 2026-12-12 | Zulte Waregem vs Standard Liege | Jupiler Pro League | `4-2` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261212-zulte-waregem-vs-standard-liege/) |
+| 2026-12-12 | SK Beveren vs Cercle Brugge | Jupiler Pro League | `3-0` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261212-sk-beveren-vs-cercle-brugge/) |
 
-## Latest 15 Settled Fixtures
+## Terminal & Open Research Links
 
-| Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
-| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| 2026-12-12 | Segunda División | Las Palmas vs Celta de Vigo II | `1-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261212-las-palmas-vs-celta-de-vigo-ii/) |
-| 2026-12-12 | Eredivisie | PEC Zwolle vs Excelsior | `0-2` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261212-pec-zwolle-vs-excelsior/) |
-| 2026-12-12 | La Liga | Real Betis vs Racing Santander | `1-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261212-real-betis-vs-racing-santander/) |
-| 2026-12-12 | Jupiler Pro League | Zulte Waregem vs Standard Liege | `4-2` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261212-zulte-waregem-vs-standard-liege/) |
-| 2026-12-12 | Jupiler Pro League | SK Beveren vs Cercle Brugge | `3-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261212-sk-beveren-vs-cercle-brugge/) |
-| 2026-12-12 | Ligue 1 | Nice vs Lens | `1-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261212-nice-vs-lens/) |
-| 2026-12-12 | Ligue 1 | Le Havre vs Le Mans | `2-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261212-le-havre-vs-le-mans/) |
-| 2026-12-12 | Ligue 1 | Stade Brestois 29 vs Estac Troyes | `0-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261212-stade-brestois-29-vs-estac-troyes/) |
-| 2026-12-12 | Ligue 1 | Angers vs Strasbourg | `1-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261212-angers-vs-strasbourg/) |
-| 2026-12-12 | Serie A | Como vs Bologna | `2-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261212-como-vs-bologna/) |
-| 2026-12-12 | 2. Bundesliga | Dynamo Dresden vs Energie Cottbus | `3-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261212-dynamo-dresden-vs-energie-cottbus/) |
-| 2026-12-12 | Ligue 2 | Metz vs Reims | `1-2` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261212-metz-vs-reims/) |
-| 2026-12-12 | Serie B | Sampdoria vs Vicenza Virtus | `2-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261212-sampdoria-vs-lr-vicenza/) |
-| 2026-12-12 | Primeira Liga | Maritimo vs Rio Ave | `1-2` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261212-maritimo-vs-rio-ave/) |
-| 2026-12-12 | Eredivisie | Heerenveen vs GO Ahead Eagles | `3-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261212-heerenveen-vs-go-ahead-eagles/) |
+- **Full Public Track Record**: [https://xgmind.com/performance/](https://xgmind.com/performance/)
+- **Live Pre-Match Screener**: [https://xgmind.com/screener/](https://xgmind.com/screener/)
+- **Empirical Methodology & Audits**: [https://xgmind.com/blog/](https://xgmind.com/blog/)
+- **Open Datasets (Zenodo / Figshare / CSV)**: [https://xgmind.com/data/](https://xgmind.com/data/)
+- **Daily Top 3 Briefings (Telegram)**: [https://t.me/xgmind_ai](https://t.me/xgmind_ai)
 
-## Repository Files
-
-- [`ledger/settled_predictions.csv`](ledger/settled_predictions.csv) — Full settled verification ledger in UTF-8 CSV format.
-- [`ledger/summary.json`](ledger/summary.json) — Machine-readable summary metrics.
-- `YYYY/MM/DD/en/*.json` & `*.md` — Individual pre-match briefings and post-match settlements synced in real time.
-
-## Official Resources
-
-- **Live Terminal**: https://xgmind.com/
-- **Interactive Public Performance Ledger**: https://xgmind.com/performance/
-- **Quantitative Methodology & Poisson Modeling**: https://xgmind.com/methodology/
-- **Empirical Research Blog**: https://xgmind.com/blog/
-- **Public Read-Only MCP Endpoint**: `https://xgmind.com/mcp`
+---
+*Disclaimer: All reports and datasets are statistical research outputs for analytical purposes only, never financial or betting advice.*
