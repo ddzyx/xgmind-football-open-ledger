@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494831,
+    "matchup": "Lillestrom vs Tromso",
+    "home_team": "Lillestrom",
+    "away_team": "Tromso",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-13 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-lillestrom-vs-tromso/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lillestrom vs Tromso Prediction & Match Analysis: Midfield Absences vs Fatigue — xG Preview",
+    "meta": {
+      "matchId": "1494831",
+      "league": "Eliteserien",
+      "matchup": "Lillestrom vs Tromso",
+      "matchTime": "2026-12-13 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and venue scoring profiles favor Lillestrom to avoid defeat at Åråsen Stadion in an open Round 30 finale where both teams find the net.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by a 2:1 primary convergence and 1:1 secondary stalemate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes supported by 3.04 combined lambda and 69.2% home Over 2.5 / away BTTS rates (Confidence: High, Value: Moderate)",
+      "Second-half comeback risk captured via Tromso's 75.0% away half-time lead-erosion rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494831",
+      "league": "Eliteserien",
+      "homeTeam": "Lillestrom",
+      "awayTeam": "Tromso",
+      "match_time": "16:00",
+      "match_highlight": "Home scoring power meets Tromso's depleted midfield at Åråsen.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494831,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Lillestrom's 2:1 home edge against Tromso's depleted midfield and the 1:1 draw risk from home post-Europa fatigue, as a single call would ignore Tromso's 1.83 goals/match threat."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.04 total lambda, 58.6% Over 2.5 model probability, and defensive absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks exceed 75% model scoring probability against Lillestrom's 1.75 xGA/match and Tromso's 15.4% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects the primary home attacking edge over Haugaard, while 1:1 captures the 11.5% modal Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the 3.04 combined lambda and top two Poisson total-goal densities at 3 (22.4%) and 2 (22.7%)."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Win-Win matches 5/13 home wins and 5/13 Tromso away defeats, while Loss-Draw captures Tromso's 75.0% away half-time lead erosion."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:23:10 UTC"
+}
