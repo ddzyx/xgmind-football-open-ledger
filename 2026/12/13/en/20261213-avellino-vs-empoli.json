@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601653,
+    "matchup": "Avellino vs Empoli",
+    "home_team": "Avellino",
+    "away_team": "Empoli",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-13 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261213-avellino-vs-empoli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Avellino vs Empoli Prediction & Match Analysis: Can Depleted Visitors Halt Home xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1601653",
+      "league": "Serie B",
+      "matchup": "Avellino vs Empoli",
+      "matchTime": "2026-12-13 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Avellino hold a clear fundamental and personnel advantage at Partenio-Adriano Lombardi to secure a Home Win over an injury-depleted Empoli side in a 2:1 script.",
+    "possibilityAssessment": [
+      "Home Win behind Cheddira, Russo, and Palumbo exploiting Empoli's depleted defense and midfield (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals / 2:1 trajectory driven by a 2.71 combined lambda and Empoli's 87.5% away scoring rate (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) balanced against a 2:0 home shutout branch if Empoli's midfield absences blunt service to Shpendi (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601653",
+      "league": "Serie B",
+      "homeTeam": "Avellino",
+      "awayTeam": "Empoli",
+      "match_time": "16:15",
+      "match_highlight": "Intact Avellino attack targets Empoli's injury-hit defense in Serie B.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601653,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Avellino's 1.87 home lambda and intact attacking spine should overpower a 20th-placed Empoli side missing five defensive and midfield players."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.71 combined lambda, Empoli's 62.5% away Over 2.5 rate, and five visitor absences support a three-goal outcome."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Avellino's 25.0% home clean-sheet rate meets an Empoli attack that has scored in seven of eight away matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Avellino's home attacking edge alongside Empoli's road scoring floor, while 2:0 covers a controlled home shutout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 2:1 script against depleted visitors, while 2 goals carries 25.0% baseline density on a 2:0 shutout."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Avellino lead at half-time in 62.5% of home games, while Draw-Win covers Empoli's 50.0% away half-time draw rate before fading late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 05:00:16 UTC"
+}
