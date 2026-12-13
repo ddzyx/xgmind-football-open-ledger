@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557509,
+    "matchup": "Coventry vs Aston Villa",
+    "home_team": "Coventry",
+    "away_team": "Aston Villa",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-13 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-coventry-vs-aston-villa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Coventry vs Aston Villa: Expected Goals (xG), Fatigue & Match Analysis",
+    "meta": {
+      "matchId": "1557509",
+      "league": "Premier League",
+      "matchup": "Coventry vs Aston Villa",
+      "matchTime": "2026-12-13 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win paired with Over 2.5 Goals and BTTS: Yes captures Aston Villa's superior creative edge alongside their high draw frequency in a projected 1:2 or 1:1 West Midlands derby.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Villa's 1.48 vs 1.10 xG edge and 83.3% away unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes supported by 3.01 combined lambda and identical 1.60 xGA defensive profiles (Confidence: Moderate, Value: High)",
+      "1:1 Draw / 2 Goals contingency reflecting Villa's 50% league draw rate and 4.8-day post-European turnaround (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557509",
+      "league": "Premier League",
+      "homeTeam": "Coventry",
+      "awayTeam": "Aston Villa",
+      "match_time": "16:30",
+      "match_highlight": "Villa's creative edge tests tired legs against rested home pressers.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557509,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Villa's leading 1:2 creative victory and the 1:1 draw script because five High-fatigue Villa starters and a 50% draw rate make a single away call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both sides concede 1.60 xGA per game and cleared 2.5 goals in 9 of 14 league matches alongside a 3.01 total lambda."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Low clean-sheet rates (14.3% Coventry, 21.4% Villa) and 77.2%/78.3% single-side scoring expectations support goals at both ends."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Villa's four league wins all arrived by one-goal margins (1:2), while 1:1 leads Dixon-Coles exact-score density at 11.7%."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three and two goals account for 45.3% combined Poisson mass around the 3.01 expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Rested Coventry have trailed at half-time just once at home, projecting a level interval before Villa's bench pushes for 1:2 or shares a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:41:47 UTC"
+}
