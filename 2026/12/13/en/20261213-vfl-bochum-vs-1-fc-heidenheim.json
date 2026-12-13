@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576261,
+    "matchup": "VfL Bochum vs 1. FC Heidenheim",
+    "home_team": "VfL Bochum",
+    "away_team": "1. FC Heidenheim",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-13 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-vfl-bochum-vs-1-fc-heidenheim/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling VfL Bochum vs 1. FC Heidenheim: Expected Goals, Defensive Absences & Match Preview",
+    "meta": {
+      "matchId": "1576261",
+      "league": "2. Bundesliga",
+      "matchup": "VfL Bochum vs 1. FC Heidenheim",
+      "matchTime": "2026-12-13 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back VfL Bochum on the Home Win / Draw direction, led by a 2:1 home victory alongside Over 2.5 Goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw — Bochum hold a 42.21% model win probability against a depleted away defense, with Draw (26.09%) retained for Bochum's low home conversion (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes — 3.12 combined lambda and Heidenheim's 85.7% away Over 2.5 and BTTS rates support a 2:1 finish (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 Draw Script — Bochum's 67.6% big-chance waste ratio meets Heidenheim's 7-for-7 away scoring floor to hold the match at 2 total goals (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576261",
+      "league": "2. Bundesliga",
+      "homeTeam": "VfL Bochum",
+      "awayTeam": "1. FC Heidenheim",
+      "match_time": "12:30",
+      "match_highlight": "Patient Bochum attack tests Heidenheim's depleted backline and backup goalkeeper.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576261,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Bochum win over Heidenheim's depleted backline and a 1:1 draw, as Bochum's 28.6% home win rate makes a single home call too narrow against 7-for-7 away scorers."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.12 combined lambda, 60.3% model Over 2.5 probability, and Heidenheim's 85.7% away Over 2.5 rate against Bochum's 14.3% clean-sheet ratio."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model projects 62.7% BTTS probability as Heidenheim scored in all 7 away league matches while Bochum face a backup keeper and missing starters."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Bochum's attacking edge against a weakened away defense, while 1:1 covers the 11.2% modal baseline outcome if home finishing waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns directly with the top two exact-goal model probabilities (22.4% for 3 goals and 22.0% for 2 goals) across the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Win mirrors Bochum's 42.9% home half-time draw rate and second-half acceleration, while Loss-Draw captures Heidenheim's 75.0% away first-half goal share fading late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 00:42:04 UTC"
+}
