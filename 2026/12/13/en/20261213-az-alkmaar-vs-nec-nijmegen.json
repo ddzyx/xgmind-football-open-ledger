@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552253,
+    "matchup": "AZ Alkmaar vs NEC Nijmegen",
+    "home_team": "AZ Alkmaar",
+    "away_team": "NEC Nijmegen",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-13 15:45:00",
+    "source_url": "https://xgmind.com/matches/20261213-az-alkmaar-vs-nec-nijmegen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AZ Alkmaar vs NEC Nijmegen Prediction & Match Analysis: Can NEC's Defense Hold? — Scoreline Preview",
+    "meta": {
+      "matchId": "1552253",
+      "league": "Eredivisie",
+      "matchup": "AZ Alkmaar vs NEC Nijmegen",
+      "matchTime": "2026-12-13 15:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Home Win / Draw as AZ Alkmaar's intact home creative core exploits NEC Nijmegen's three-centre-back injury crisis, with Over 2.5 and BTTS: Yes aligned with a 3.29 combined lambda.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by AZ Alkmaar's 2.29 xG per match against NEC's 6.7% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by a 3.29 combined lambda and dual high-pressing setups (Confidence: Moderate, Value: High)",
+      "1:1 stalemate hedge if AZ's 74.5% big-chance waste persists without six sidelined squad members (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552253",
+      "league": "Eredivisie",
+      "homeTeam": "AZ Alkmaar",
+      "awayTeam": "NEC Nijmegen",
+      "match_time": "15:45",
+      "match_highlight": "AZ Alkmaar's 2.29 xG tests NEC Nijmegen's depleted three-centre-back defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552253,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers AZ Alkmaar's 2:1 home breakthrough script against NEC's depleted central defense alongside the 1:1 draw risk created by AZ's 74.5% big-chance waste and touchline ban, where a single call would leave finishing variance uncovered."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.29 combined lambda, 63.9% Over 2.5 model probability, and NEC's 73.3% Over 2.5 league rate point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "NEC's 6.7% clean-sheet rate and AZ's 20.0% clean-sheet rate align with a 63.7% BTTS probability as both high-pressing attacks clear the scoring floor."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects AZ's territorial edge overcoming NEC's depleted backline while conceding on transition, whereas 1:1 covers the 10.2% modal draw if home finishing falters."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.1%) and two goals (20.6%) represent the two highest individual slices of the goal distribution around the 3.29 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "AZ scores just 29.0% of its goals before half-time and converts 80.0% of HT draws into wins, while Draw-Draw covers NEC's 66.7% HT-draw retention."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:10:57 UTC"
+}
