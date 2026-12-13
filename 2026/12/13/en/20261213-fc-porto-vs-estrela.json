@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575567,
+    "matchup": "FC Porto vs Estrela",
+    "home_team": "FC Porto",
+    "away_team": "Estrela",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-13 20:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-fc-porto-vs-estrela/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling FC Porto vs Estrela: Expected Goals, Squad Absences & Tactical Preview",
+    "meta": {
+      "matchId": "1575567",
+      "league": "Primeira Liga",
+      "matchup": "FC Porto vs Estrela",
+      "matchTime": "2026-12-13 20:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Porto hold a decisive structural and home-margin advantage to claim a regulation-time Home Win over a depleted Estrela side missing top creator Abraham Marcus.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win driven by Porto's 2.16 xG/match, 6-0-0 Dragão record, and Estrela's 0% away clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 and BTTS No as Porto exploit Estrela's 1.77 goals conceded per match while shutting out an attack missing Abraham Marcus (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 2:0 controlled home shutout if post-Liverpool turnaround fatigue slows Porto's late tempo (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575567",
+      "league": "Primeira Liga",
+      "homeTeam": "FC Porto",
+      "awayTeam": "Estrela",
+      "match_time": "20:30",
+      "match_highlight": "Unbeaten leaders host winless-away-clean-sheet Estrela missing top creator Abraham Marcus.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575567,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by Porto's 70.55% blended win probability, 6-0-0 home record with five 2+ goal wins, and Estrela's key absences in attack and defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.05 lambda_total, 58.8% Over 2.5 baseline probability, and Porto's 2.38 goals/match against Estrela's 1.77 goals conceded per game."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Porto's 66.7% home clean-sheet rate and 0.81 xGA/match combine with Abraham Marcus's confirmed absence to suppress Estrela's scoring floor."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "Reflects Porto's 83.3% home multi-goal win rate against a porous away defense, with 2:0 covering midweek energy management."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the top two exact-total buckets (22.4% and 22.5%) centered around a 3.05 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Porto have led at half-time in 66.7% of home league matches, while Draw-Win covers Estrela's 83.3% away half-time draw resilience."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 08:37:32 UTC"
+}
