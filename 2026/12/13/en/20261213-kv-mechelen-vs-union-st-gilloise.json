@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558704,
+    "matchup": "KV Mechelen vs Union St. Gilloise",
+    "home_team": "KV Mechelen",
+    "away_team": "Union St. Gilloise",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-13 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-kv-mechelen-vs-union-st-gilloise/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "KV Mechelen vs Union St. Gilloise Prediction & Match Analysis: Can Patched Defenses Hold? — xG Preview",
+    "meta": {
+      "matchId": "1558704",
+      "league": "Jupiler Pro League",
+      "matchup": "KV Mechelen vs Union St. Gilloise",
+      "matchTime": "2026-12-13 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Union St. Gilloise's midfield progression and 1.95 xG attack project Draw / Away Win alongside Over 2.5 goals and BTTS: Yes against KV Mechelen's porous defense.",
+    "possibilityAssessment": [
+      "Union's high-press creation (Zorgane 18.7 line-breaking passes/90) targets Mechelen's 2.15 goals conceded per match to drive a 1:2 away win (Confidence: Moderate, Value: Moderate)",
+      "Combined 2.83 expected goals and 66.7% Over 2.5 venue splits support Over 2.5 goals and BTTS: Yes as both patched backlines yield box chances (Confidence: Moderate, Value: High)",
+      "Union's 66.7% away half-time draw rate and 100% away Draw-to-Win conversion favor a level first half before a second-half Draw-Loss breakthrough (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558704",
+      "league": "Jupiler Pro League",
+      "homeTeam": "KV Mechelen",
+      "awayTeam": "Union St. Gilloise",
+      "match_time": "17:30",
+      "match_highlight": "Union's high press meets Mechelen's interim defense amid Sylla's suspension.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558704,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Union's 1.95 xG and 6-0-0 away record back a 1:2 away win, while Sylla's suspension and 69-hour fatigue make a single call riskier than also covering the 1:1 draw."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.83 combined lambda, 66.7% Over 2.5 venue rates for both clubs, and depleted defenses support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Union's 0% away failed-to-score rate meets Mechelen's 15.4% clean sheets, while Sylla's ban and Mac Allister's absence aid Van Brederode's scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Union's attacking edge conceding once to transition threat, while 1:1 reflects the 11.3% Poisson peak if post-Lyon fatigue slows the visitors."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the primary 1:2 Over 2.5 script, with two goals (24.2% baseline density) covering the tighter 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Union drew at half-time in 66.7% of away league games before winning all four second halves (Draw-Loss), with Draw-Draw covering a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 05:41:52 UTC"
+}
