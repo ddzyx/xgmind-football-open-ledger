@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570068,
+    "matchup": "Valladolid vs Tenerife",
+    "home_team": "Valladolid",
+    "away_team": "Tenerife",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-13 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-valladolid-vs-tenerife/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Valladolid vs Tenerife Prediction & Match Analysis: Can Depleted Visitors Hold Zorrilla? — xG Preview",
+    "meta": {
+      "matchId": "1570068",
+      "league": "Segunda División",
+      "matchup": "Valladolid vs Tenerife",
+      "matchTime": "2026-12-13 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Valladolid is projected to capitalize on home creative superiority and Tenerife's severe attacking and defensive absences to secure a controlled Home Win.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win via Valladolid's 1.65 xG home process against Tenerife's depleted core (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Under 2.5 Goals & BTTS: No as Gallego-less Tenerife struggles to score away (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: Valladolid conversion variance allowing Nacho Gil transitions to test a narrow margin (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570068",
+      "league": "Segunda División",
+      "homeTeam": "Valladolid",
+      "awayTeam": "Tenerife",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Tenerife backline faces Valladolid's 1.65 xG home attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570068,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "A 2:0 home victory reflects Valladolid's 1.65 xG creation, 5W-0D-3L home record, and 72-hour rest edge over a Tenerife side missing Gallego, David Rodríguez, and José León."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Baseline 50.8% Under 2.5 expectancy strengthens with Tenerife's top scorer Enric Gallego suspended and Valladolid's 57.1% big-chance waste rate capping total output."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Tenerife's 0.99 xG attack loses leading scorer Enric Gallego and G. Ranos, lowering its road scoring floor against Álvaro Aceves (+1.8 goals prevented)."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 captures Valladolid breaking down an improvised Tenerife defense twice, while 1:0 covers Cervera's compact block limiting a wasteful host to one strike."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two total goals leads the Poisson distribution (25.4%) and matches a 2:0 home shutout, with one goal covering a tighter 1:0 attrition script."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Valladolid scores 66.7% of home match goals before half-time and wins 100% of home HT leads, while Draw-Win covers a second-half breakthrough against tired legs."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 08:18:10 UTC"
+}
