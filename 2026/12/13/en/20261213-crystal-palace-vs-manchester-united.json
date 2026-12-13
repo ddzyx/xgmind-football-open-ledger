@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557510,
+    "matchup": "Crystal Palace vs Manchester United",
+    "home_team": "Crystal Palace",
+    "away_team": "Manchester United",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-13 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-crystal-palace-vs-manchester-united/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Crystal Palace vs Manchester United: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1557510",
+      "league": "Premier League",
+      "matchup": "Crystal Palace vs Manchester United",
+      "matchTime": "2026-12-13 19:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Backing Crystal Palace to avoid defeat (Home Win / Draw) alongside Over 2.5 goals captures the +9.48% quantitative home edge in an open Selhurst Park encounter.",
+    "possibilityAssessment": [
+      "Crystal Palace win or draw (Home Win / Draw) supported by the 38.53% home and 24.34% draw blended model probabilities against 37.13% away (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals led by 4 and 3 total goals on a 4.04 combined lambda and 76.8% Over 2.5 model probability (Confidence: High, Value: Moderate)",
+      "Both Teams To Score (Yes) backed by a 75.6% model probability and zero home or overall clean sheets respectively (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557510",
+      "league": "Premier League",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Manchester United",
+      "match_time": "19:00",
+      "match_highlight": "Winless road side Manchester United face Crystal Palace's rested attacking core.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557510,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 2:1 home win and 2:2 draw scripts because Palace's +9.48% model edge and United's 0-3-4 away record are balanced by Palace's 2.07 xGA/match fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 4.04 combined lambda, 76.8% model Over 2.5 probability, and both sides conceding roughly 2.00 expected goals per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Driven by a 75.6% model probability, United's 0.0% Premier League clean-sheet rate, and Palace's 0.0% home clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "Both 7.3%-density scorelines align with Over 2.5, BTTS Yes, and Palace avoiding defeat against United's depleted backline."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Represents the top two exact counts in the Poisson distribution at 19.5% and 19.3% respectively."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects United's 20.0% away first-half goal share and 50.0% overall HT-draw rate before second-half goals decide between a home win or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 07:08:16 UTC"
+}
