@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494828,
+    "matchup": "Bodo/Glimt vs Sarpsborg 08 FF",
+    "home_team": "Bodo/Glimt",
+    "away_team": "Sarpsborg 08 FF",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-13 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-bodo-glimt-vs-sarpsborg-08-ff/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Bodo/Glimt vs Sarpsborg 08 FF: Expected Goals (xG), Title Stakes & Match Intelligence",
+    "meta": {
+      "matchId": "1494828",
+      "league": "Eliteserien",
+      "matchup": "Bodo/Glimt vs Sarpsborg 08 FF",
+      "matchTime": "2026-12-13 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bodo/Glimt hold the decisive home attacking, Elo, and championship-incentive edge to defeat Sarpsborg 08 FF in an open Round 30 contest featuring Over 2.5 goals.",
+    "possibilityAssessment": [
+      "Home Win — Intact wide progression, 2.87 xG per match, and Aspmyra dominance project a championship-clinching home victory (Confidence: Moderate, Value: High)",
+      "Over 2.5 / 3:1 — Combined 3.88 goal expectancy and Sarpsborg's 1.77 xG transition output align with a high-scoring home win (Confidence: High, Value: Moderate)",
+      "BTTS: Yes / Late Transition Variance — Sarpsborg's 170-hour rest edge and recent head-to-head scoring support a visitor consolation goal (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "3:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494828",
+      "league": "Eliteserien",
+      "homeTeam": "Bodo/Glimt",
+      "awayTeam": "Sarpsborg 08 FF",
+      "match_time": "16:00",
+      "match_highlight": "Title-chasing Bodo/Glimt attack meets Sarpsborg's vulnerable defense in Round 30 finale.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494828,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Bodo/Glimt's 2.87 xG attacking output and 11-0-2 home league record anchor a 3:1 or 3:0 championship victory over Sarpsborg 08 FF."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.88 combined goal expectancy and Bodo/Glimt's 76.9% home Over 2.5 rate strongly support three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sarpsborg's 1.77 xG/match and 78-hour rest advantage face a Bodo/Glimt side missing Evjen after midweek European travel."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "3:0"
+        ],
+        "comment": "3:1 captures high home firepower plus an away transition goal, while 3:0 covers the host clean-sheet shutout branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "The Dixon-Coles distribution peaks at 3 goals (20.1%) and 4 goals (19.5%), matching both primary home-win scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Bodo/Glimt have won all 10 home matches when leading at halftime, while Draw-Win covers Sarpsborg's 53.8% away halftime draw tendency."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:13:57 UTC"
+}
