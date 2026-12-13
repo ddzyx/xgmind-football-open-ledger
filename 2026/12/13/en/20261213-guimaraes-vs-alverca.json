@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575571,
+    "matchup": "Guimaraes vs Alverca",
+    "home_team": "Guimaraes",
+    "away_team": "Alverca",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-13 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-guimaraes-vs-alverca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Guimaraes vs Alverca Prediction & Match Analysis: Can Pacheco Fix xG Waste? — Scoreline Preview",
+    "meta": {
+      "matchId": "1575571",
+      "league": "Primeira Liga",
+      "matchup": "Guimaraes vs Alverca",
+      "matchTime": "2026-12-13 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Guimaraes are projected to avoid defeat on home turf under returning coach Alvaro Pacheco, led by a 2:1 home win with 1:1 covering Alverca's counter-attacking threat.",
+    "possibilityAssessment": [
+      "Guimaraes Home Win / Draw driven by superior +0.62 xG differential against Alverca's zero away clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes supported by 2.62 combined lambda and 66.7% away Over 2.5 rate for Alverca (Confidence: Moderate, Value: Moderate)",
+      "Correct Score 1:1 hedge covering Guimaraes's 81.2% big-chance waste against Alverca transitions (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575571",
+      "league": "Primeira Liga",
+      "homeTeam": "Guimaraes",
+      "awayTeam": "Alverca",
+      "match_time": "18:00",
+      "match_highlight": "Alvaro Pacheco's home re-debut meets Alverca's porous away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575571,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Backed by 2:1 and 1:1 projections, retaining Home Win / Draw covers Guimaraes's dominant xG edge and Alverca's scoring counter against home finishing waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.62 combined lambda, Alverca's 1.67 xGA per game with zero away clean sheets, and Pacheco's attacking reset push expected output past 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Alverca have never shut out an opponent on the road (0.0%) while scoring 1.54 goals per game against a Guimaraes left flank missing Joao Mendes."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Guimaraes's superior home creation converting against fragile road defending, while 1:1 covers lingering home finishing variance."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals capture the expected 2:1 exchange under a new home coach, with two goals covering the 1:1 baseline modal outcome."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Guimaraes won both home victories via Win-Win with 0% lead loss, while Draw-Draw covers their 57.1% home half-time stalemate rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 06:08:15 UTC"
+}
