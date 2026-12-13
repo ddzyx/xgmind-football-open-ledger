@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601659,
+    "matchup": "Modena vs Catanzaro",
+    "home_team": "Modena",
+    "away_team": "Catanzaro",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-13 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-modena-vs-catanzaro/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Modena vs Catanzaro Prediction & Match Analysis: Midfield Suspensions Test Serie B Hosts — xG Preview",
+    "meta": {
+      "matchId": "1601659",
+      "league": "Serie B",
+      "matchup": "Modena vs Catanzaro",
+      "matchTime": "2026-12-13 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Modena project to secure a home victory against Catanzaro behind superior chance creation and home defensive control, with a 2:1 or 2:0 finish most plausible.",
+    "possibilityAssessment": [
+      "Home Win — Modena's superior xG output and Catanzaro's winless away defensive record support a home victory despite midfield suspensions (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes — Combined 3.09 expected-goal baseline and Catanzaro's 81.2% season BTTS rate point toward three total goals (Confidence: Moderate, Value: Moderate)",
+      "Second-Half Breakthrough (Draw-Win) — Catanzaro's 66.7% away half-time draw rate and Modena's 64.7% second-half home scoring share favor a post-interval host surge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601659",
+      "league": "Serie B",
+      "homeTeam": "Modena",
+      "awayTeam": "Catanzaro",
+      "match_time": "18:30",
+      "match_highlight": "Midfield suspensions test Modena's home control against Catanzaro's leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601659,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Modena's 1.63 xG and 75.0% home win rate outmatch Catanzaro's Petriccione-less midfield and 1.88 xGA defense, pointing toward a 2:1 home victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.09 combined goal expectancy and 62.5% Over 2.5 rate for both Modena at home and Catanzaro overall support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Modena's 90.1% scoring probability meets Catanzaro's 81.2% BTTS rate and five-match scoring run against a Bianco-less home midfield."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Modena's home edge plus Bianco's midfield absence against in-form Catanzaro attackers, while 2:0 covers a Petriccione-less visiting shutout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "The Poisson distribution peaks tightly at 3 goals (22.4%) and 2 goals (22.1%), mirroring the 2:1 and 2:0 game-state split."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Catanzaro draw 66.7% of away first halves before fading while Modena score 64.7% of home goals late, with Win-Win covering an early home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 06:45:53 UTC"
+}
