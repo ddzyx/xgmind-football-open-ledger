@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570491,
+    "matchup": "Real Sociedad vs Getafe",
+    "home_team": "Real Sociedad",
+    "away_team": "Getafe",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-13 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-real-sociedad-vs-getafe/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Real Sociedad vs Getafe Prediction & Match Analysis: Can Depleted Visitors Hold Anoeta? — xG Preview",
+    "meta": {
+      "matchId": "1570491",
+      "league": "La Liga",
+      "matchup": "Real Sociedad vs Getafe",
+      "matchTime": "2026-12-13 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Real Sociedad hold a decisive statistical and personnel advantage at Anoeta against a Getafe side crippled by defensive absences and seven consecutive away league blanks.",
+    "possibilityAssessment": [
+      "Thesis 1: Ordinary Home Win built on Real Sociedad's 1.46 xG territorial press and Getafe's depleted backline (Confidence: Moderate, Value: Moderate)",
+      "Thesis 2: Under 2.5 Goals & BTTS No driven by Getafe's 100% away failed-to-score rate and home 80% big-chance waste (Confidence: Moderate, Value: Moderate)",
+      "Thesis 3: 2:1 Home Win contingency if Real Sociedad's 1.76 xGA defence concedes a solitary set-piece or transition lapse (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570491",
+      "league": "La Liga",
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "Getafe",
+      "match_time": "17:30",
+      "match_highlight": "Intact Real Sociedad creators target Getafe's injury-hit defence and road drought.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570491,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "A 2:0 primary scoreline concentrates expectation on Real Sociedad's superior chance creation against an injury-ravaged Getafe side scoreless in seven straight away league matches."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "With lambda_total at 2.61, Real Sociedad wasting 80% of big chances, and Getafe averaging 0.70 xG without suspended Terrats, scoring projects below 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Getafe have failed to score in all seven away La Liga fixtures (0.53 goals/game overall) and lose key creator Ramón Terrats to suspension, heavily supporting a home shutout."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 reflects home dominance over a patched-up Getafe defence with a clean sheet, while 2:1 covers Real Sociedad's 1.76 xGA defensive vulnerability."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.6%) and three goals (21.8%) represent the top two probability bands in the Dixon-Coles distribution for this 2.61 total-lambda matchup."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Real Sociedad draw 62.5% of home first halves before second-half dominance tells, while Win-Win covers Getafe trailing at the break in 57.1% of away trips."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 05:37:24 UTC"
+}
