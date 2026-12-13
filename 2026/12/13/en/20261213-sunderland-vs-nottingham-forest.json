@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557516,
+    "matchup": "Sunderland vs Nottingham Forest",
+    "home_team": "Sunderland",
+    "away_team": "Nottingham Forest",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-13 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-sunderland-vs-nottingham-forest/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sunderland vs Nottingham Forest Prediction & Preview: Can Depleted Hosts Hold Off Forest? — xG Analysis",
+    "meta": {
+      "matchId": "1557516",
+      "league": "Premier League",
+      "matchup": "Sunderland vs Nottingham Forest",
+      "matchTime": "2026-12-13 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the most balanced 1X2 trajectory, led by a narrow Nottingham Forest breakthrough against a fatigued, creator-depleted Sunderland side.",
+    "possibilityAssessment": [
+      "Draw / Away Win leads with fresher Forest legs and intact playmaking against a depleted Sunderland spine (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No align with Sunderland's missing creators and mutual >70% big-chance waste (Confidence: Moderate, Value: High)",
+      "HT/FT Draw-Loss captures compact first-half containment giving way to late second-half fatigue (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557516",
+      "league": "Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Nottingham Forest",
+      "match_time": "14:00",
+      "match_highlight": "Rested Forest face fatigued, creator-starved Sunderland at Stadium of Light.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557516,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "A 0:1 Nottingham Forest win leads due to Sunderland's 66-hour turnaround and missing spine, while 1:1 Draw is retained because Forest have won just 1 of 7 away league matches without a road clean sheet."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both clubs combine for 1.64 actual goals per match with >70% big-chance waste, Sunderland are 6-for-6 Under 2.5 at home, and key creative absences reinforce suppressed total scoring."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sunderland have failed to score in 66.7% of home league fixtures and lose Xhaka and Le Fee against Forest's 1.26 xGA defense, making a clean-sheet shutout the leading expectation."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Forest's late fitness edge against a compact but toothless host, while 1:1 covers Forest's persistent inability to shut out opponents on the road."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals holds the highest Poisson density (25.7%) across 1:1 and 0:2 scripts, while 1 goal captures the lineup-adjusted 0:1 low-scoring baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Sunderland draw 66.7% of home first halves before second-half fatigue favors fresher Forest (Draw-Loss), while Forest's high away HT-draw retention keeps Draw-Draw live."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:21:31 UTC"
+}
