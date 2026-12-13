@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570483,
+    "matchup": "Atletico Madrid vs Valencia",
+    "home_team": "Atletico Madrid",
+    "away_team": "Valencia",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-13 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-atletico-madrid-vs-valencia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Atletico Madrid vs Valencia: Expected Goals (xG), Attacking Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1570483",
+      "league": "La Liga",
+      "matchup": "Atletico Madrid vs Valencia",
+      "matchTime": "2026-12-13 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atletico Madrid's home territorial control supports a narrow win or draw against a compact Valencia side in a low-scoring contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by Atletico's 100% home scoring rate and progressive passing depth, tempered by confirmed attacking absences (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 supported by Atletico's depleted frontline facing Valencia's 57.1% away clean-sheet rate (Confidence: Moderate, Value: High)",
+      "BTTS: No aligned with Valencia's 0.92 xG per match and Atletico's 43.8% season clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570483",
+      "league": "La Liga",
+      "homeTeam": "Atletico Madrid",
+      "awayTeam": "Valencia",
+      "match_time": "13:00",
+      "match_highlight": "Depleted Atletico attack tests Valencia's disciplined away defensive block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570483,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 1:0 Atletico breakthrough and a 1:1 stalemate, as four confirmed attacking absences make a single win call overly exposed to Valencia's 71.4% away unbeaten record."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Baseline 49.4% Under 2.5 expectancy shifts firmly downward with Álvarez, Baena, Sørloth, and Lookman all out against a tight Valencia road setup."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Valencia's 0.92 xG per game and 40.0% overall failed-to-score rate face an Atletico defense keeping clean sheets in 43.8% of league matches."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Atletico's home progression edge with reduced finishing depth, while 1:1 covers Valencia's counter-attacking threat on an 89-hour home turnaround."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "25.0% baseline probability for 2 goals and downward pressure from Atletico's attacking absences concentrate scoring mass into 1 or 2 goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides are level at half-time in 71.4% of their respective home/away league games, pointing to a second-half home breakthrough or full-time deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 01:08:27 UTC"
+}
