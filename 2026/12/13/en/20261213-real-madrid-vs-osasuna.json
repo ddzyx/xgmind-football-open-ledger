@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570490,
+    "matchup": "Real Madrid vs Osasuna",
+    "home_team": "Real Madrid",
+    "away_team": "Osasuna",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-13 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-real-madrid-vs-osasuna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Real Madrid vs Osasuna: Expected Goals (xG), Absences & Match Analysis",
+    "meta": {
+      "matchId": "1570490",
+      "league": "La Liga",
+      "matchup": "Real Madrid vs Osasuna",
+      "matchTime": "2026-12-13 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Real Madrid are projected to secure a 2:1 home victory in a match clearing 2.5 total goals with both teams finding the net.",
+    "possibilityAssessment": [
+      "Primary 1X2 Home Win backed by Real Madrid's 2.25 home goal expectancy, 68.11% blended win probability, and 282-point Elo superiority (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and Both Teams To Score Yes supported by a 3.17 combined lambda, 61.4% Over probability, and both sides' 71.4% venue BTTS records (Confidence: Moderate, Value: High)",
+      "Real Madrid 2:0 clean-sheet margin contingency if Osasuna's depleted midfield fails to sustain counter-attacking outlets (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570490",
+      "league": "La Liga",
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Osasuna",
+      "match_time": "20:00",
+      "match_highlight": "Real Madrid's 2.47 xG attack meets Osasuna's zero-clean-sheet away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570490,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Real Madrid's superior home attacking volume and six-of-seven Bernabéu league wins point to a single home-win projection despite potential defensive concessions."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.17 combined lambda, 61.4% Over probability, and Real Madrid's 85.7% home Over 2.5 rate support at least three total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Real Madrid's 28.6% home clean-sheet rate without Tchouaméni and Osasuna's 71.4% away BTTS frequency support a 54.2% BTTS Yes outlook."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 aligns with the 3-goal Poisson peak and Madrid's transition exposure, while 2:0 covers the clean-sheet control branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (21.5%) represent the two highest probability outcomes in the quantitative goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Osasuna trailed at half-time in five of seven away matches while Madrid convert 100% of HT leads, with Draw-Win covering a tight opening 45 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 08:14:34 UTC"
+}
