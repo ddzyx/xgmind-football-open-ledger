@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576263,
+    "matchup": "SpVgg Greuther Fürth vs VfL Wolfsburg",
+    "home_team": "SpVgg Greuther Fürth",
+    "away_team": "VfL Wolfsburg",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-13 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-spvgg-greuther-furth-vs-vfl-wolfsburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SpVgg Greuther Fürth vs VfL Wolfsburg Preview & Match Analysis: Striker Crisis Meets Home Resistance",
+    "meta": {
+      "matchId": "1576263",
+      "league": "2. Bundesliga",
+      "matchup": "SpVgg Greuther Fürth vs VfL Wolfsburg",
+      "matchTime": "2026-12-13 12:30 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "SpVgg Greuther Fürth are well positioned to earn at least a point against a strikerless VfL Wolfsburg side in a tight, goal-capped encounter.",
+    "possibilityAssessment": [
+      "Primary 1X2 thesis favors Home Win / Draw, led by a balanced 1:1 stalemate with a 2:1 home upset retained (Confidence: Moderate, Value: High)",
+      "Under 2.5 total goals capitalizes on 9 of 13 combined venue-relevant matches finishing under 2.5 and Wolfsburg's depleted frontline (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) reflects Wolfsburg's 71.4% away BTTS rate paired with Fürth's 1.71 goals-conceded average (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576263",
+      "league": "2. Bundesliga",
+      "homeTeam": "SpVgg Greuther Fürth",
+      "awayTeam": "VfL Wolfsburg",
+      "match_time": "12:30",
+      "match_highlight": "Strikerless Wolfsburg attack tests Fürth's resilient home defense at Sportpark Ronhof.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1576263,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 1:1 stalemate and 2:1 home win script, as Wolfsburg's confirmed striker absences and 14.3% away clean-sheet rate make a single-outcome call too narrow against a tight 1.55 vs 1.62 lambda baseline."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Fürth's 83.3% home Under 2.5 rate, Wolfsburg's 57.1% away Under 2.5 rate, and the loss of all three Wolfsburg centre-forwards suppress scoring below the 3.17 seasonal lambda average."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wolfsburg's 1.56 xGA per game and 14.3% away clean-sheet rate clash with Fürth's 1.71 goals-conceded average, pointing to one breakthrough per side."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 reflects the Dixon-Coles modal outcome reinforced by Wolfsburg's finishing shortage, while 2:1 covers a late home transition winner against Wolfsburg's exposed road defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals aligns with the controlled 1:1 central script, while three goals covers the open late-transition branch yielding a 2:1 home win."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Fürth have drawn two-thirds of their home first halves (66.7%), supporting a level interval that holds into a 1:1 draw or breaks late for a 2:1 home win as Wolfsburg tire without striker depth."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 00:46:00 UTC"
+}
