@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557508,
+    "matchup": "Brighton vs Everton",
+    "home_team": "Brighton",
+    "away_team": "Everton",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-13 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-brighton-vs-everton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Brighton vs Everton Prediction & Match Analysis: Can Everton Exploit Dunk's Absence? — xG Preview",
+    "meta": {
+      "matchId": "1557508",
+      "league": "Premier League",
+      "matchup": "Brighton vs Everton",
+      "matchTime": "2026-12-13 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Brighton's superior home chance creation favors a Home Win / Draw outcome anchored by a 2:1 primary projection.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Home Win / Draw combining Brighton's home xG superiority with draw coverage for fatigue and set-piece risk (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Over 2.5 Goals / 2:1 Scoreline driven by 3.19 combined lambda and goalkeeper regression pressure (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle (Hedge / Upset): BTTS: Yes / 1:1 Draw Script built on Everton's 39.0% set-piece share against a reshuffled home backline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557508",
+      "league": "Premier League",
+      "homeTeam": "Brighton",
+      "awayTeam": "Everton",
+      "match_time": "14:00",
+      "match_highlight": "Dunk's absence and Brighton's 66-hour turnaround test Everton's set-piece threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557508,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Brighton's 2.16 home lambda leads toward a 2:1 win, while fatigue, absences, and Everton's 42.9% draw rate warrant retaining the 1:1 draw rather than isolating a single win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.19 combined lambda, 61.8% model Over 2.5 share, and Brighton's 1.46 xGA without Dunk support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Brighton's 88.5% scoring projection meets Everton's 64.3% scoring floor against a Dunk-less defence reliant on Verbruggen's +6.6 goals prevented."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "The top Dixon-Coles nodes (9.9% and 9.6%) capture Brighton's home superiority overcoming an Everton reply, alongside the fatigued 1:1 stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Model goal density peaks at 3 goals (22.3%) and 2 goals (21.4%), framing both the 2:1 base script and 1:1 hedge."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Brighton's 73.3% home first-half goal share backs an interval lead, with second-half fatigue separating a 2:1 win from a 1:1 equalizer."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:18:13 UTC"
+}
