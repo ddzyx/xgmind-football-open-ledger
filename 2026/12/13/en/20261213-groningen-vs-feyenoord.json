@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552254,
+    "matchup": "Groningen vs Feyenoord",
+    "home_team": "Groningen",
+    "away_team": "Feyenoord",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-13 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-groningen-vs-feyenoord/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Groningen vs Feyenoord: Expected Goals (xG), Defensive Crises & Match Intelligence",
+    "meta": {
+      "matchId": "1552254",
+      "league": "Eredivisie",
+      "matchup": "Groningen vs Feyenoord",
+      "matchTime": "2026-12-13 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win led by Feyenoord alongside Over 2.5 Goals and Both Teams To Score (Yes) captures the sharpest probability convergence in a high-xG clash.",
+    "possibilityAssessment": [
+      "Feyenoord's 58.6% blended win projection and 2.43 xG/match output lead the 1X2 assessment, while the draw covers their five-man defensive injury crisis and short Champions League turnaround (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & Both Teams To Score (Yes) supported by 4.07 combined goal expectancy, 77.2% Over 2.5 projection, and negative post-shot prevention from both goalkeepers (Confidence: High, Value: Moderate)",
+      "High-scoring 2:2 draw contingency triggered if Groningen exploit tired visiting defenders after the 60th minute (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552254",
+      "league": "Eredivisie",
+      "homeTeam": "Groningen",
+      "awayTeam": "Feyenoord",
+      "match_time": "13:30",
+      "match_highlight": "Feyenoord's elite attack meets five defensive absences against Groningen's scoring streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552254,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Feyenoord lead on 2.43 xG/match and 1:2 primary projection, while the draw covers the 2:2 script driven by five injured visiting defenders rather than isolating a fragile single away call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 4.07 combined lambda, 77.2% Over 2.5 model probability, and Groningen's 80% season Over 2.5 frequency strongly favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Groningen have scored in all 15 league matches while Feyenoord carry a 93.4% scoring expectancy against a 6.7% home clean-sheet rate and two negative-prevention goalkeepers."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 reflects the top 8.5% Poisson convergence behind Feyenoord's attacking edge, while 2:2 covers Groningen punishing depleted visiting defenders late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (19.2%) and 4 goals (19.5%) capture the peak scoring distribution around 4.07 total lambda tempered slightly by recent finishing variance."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Feyenoord lead at half-time in 62.5% of away league matches to drive Loss-Loss, while Loss-Draw captures Groningen's 95-hour rest edge forcing a second-half equalizer."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 01:37:57 UTC"
+}
