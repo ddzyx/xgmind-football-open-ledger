@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601662,
+    "matchup": "Sudtirol vs Hellas Verona",
+    "home_team": "Sudtirol",
+    "away_team": "Hellas Verona",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-13 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-sudtirol-vs-hellas-verona/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sudtirol vs Hellas Verona Tactical Breakdown & Probabilistic Modeling: Home Fortress vs Depleted Attack",
+    "meta": {
+      "matchId": "1601662",
+      "league": "Serie B",
+      "matchup": "Sudtirol vs Hellas Verona",
+      "matchTime": "2026-12-13 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sudtirol is projected to avoid defeat against a severely shorthanded Hellas Verona side in a tight Under 2.5 contest anchored by a 1:1 stalemate and 1:0 home edge.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Sudtirol's 7-of-8 home unbeaten record, Plizzari's +3.8 goals prevented, and Verona missing nine matchday players including Sarr and Le Borgne (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 backed by Sudtirol's 8-of-8 home Under 2.5 record and Verona's stripped creative supply compressing goal expectancy below 2.54 (Confidence: Moderate, Value: High)",
+      "BTTS: Yes driven by Mosquera's +3.3 xGOT-xG against Sudtirol's 1.43 xGA/match and Perilli's -2.1 goals prevented against Mixtur and Rispoli (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601662",
+      "league": "Serie B",
+      "homeTeam": "Sudtirol",
+      "awayTeam": "Hellas Verona",
+      "match_time": "14:00",
+      "match_highlight": "Plizzari's shot-stopping tests Mosquera while Verona misses nine injured players.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601662,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the primary 1:1 draw driven by Mosquera testing Sudtirol's depleted backline and the 1:0 home win backed by Plizzari's +3.8 goals prevented against a Sarr-less Verona, whereas a single call would ignore either Verona's 1.70 xG floor or Sudtirol's 87.5% home unbeaten rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Sudtirol's 8-of-8 home Under 2.5 profile and Verona's loss of creators Sarr and Le Borgne pull combined output below the 2.54 pre-lineup lambda total."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Verona has scored in 6 of 7 away matches behind Mosquera (10.0 xGOT) against Sudtirol's 1.43 xGA/match, while Perilli's -2.1 goals prevented leaves Verona vulnerable to Mixtur and Rispoli."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix (13.1%) and aligns with both sides' high draw rates, while 1:0 captures Plizzari shutting out Verona's depleted attack."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals leads the Poisson distribution (26.1%) via 1:1, with 1 goal reflecting the 1:0 home-containment branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Verona has drawn 71.4% of away first halves and Sudtirol scores 72.2% of its goals after the break, pointing to a level interval before either a 1:1 finish or a late home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:44:42 UTC"
+}
