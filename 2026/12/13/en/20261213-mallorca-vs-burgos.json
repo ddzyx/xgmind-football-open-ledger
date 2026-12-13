@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570066,
+    "matchup": "Mallorca vs Burgos",
+    "home_team": "Mallorca",
+    "away_team": "Burgos",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-13 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-mallorca-vs-burgos/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Mallorca vs Burgos: Expected Goals (xG), Center-Back Crises & Match Intelligence",
+    "meta": {
+      "matchId": "1570066",
+      "league": "Segunda División",
+      "matchup": "Mallorca vs Burgos",
+      "matchTime": "2026-12-13 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Mallorca's 5W-2D-1L home foundation and +65 Elo advantage position them to take at least a point via Home Win / Draw in a tight Under 2.5 contest against a road-fragile Burgos side missing Oier Luengo.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Mallorca leads on home dominance and Burgos's 14.3% away clean-sheet rate, with Draw covering Mallorca's 67.6% big-chance waste (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals — Combined 2.41 lambda_total and Mallorca's 76.5% seasonal Under 2.5 rate favor two goals or fewer (Confidence: Moderate, Value: High)",
+      "BTTS: No — Mallorca's 52.9% clean-sheet rate and Arnau Tenas's +2.0 goals prevented meet a Burgos attack missing David Gonzalez (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570066",
+      "league": "Segunda División",
+      "homeTeam": "Mallorca",
+      "awayTeam": "Burgos",
+      "match_time": "17:30",
+      "match_highlight": "Depleted center-back pairings clash as home containment meets Burgos road fragility.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570066,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Mallorca's 1:0 home win against a Luengo-less Burgos defense and the 1:1 draw script given Mallorca's Raillo/Soumahoro absences and recent finishing slump, whereas a single call leaves too much margin risk."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.41 combined lambda_total, 56.7% model Under 2.5 probability, and Mallorca's 13-of-17 Under 2.5 league record."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Backed by 52.5% model probability, Mallorca's 52.9% clean-sheet rate, and Burgos's 42.9% away failed-to-score rate without David Gonzalez."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Mallorca's home containment and Burgos's away blanks, while 1:1 captures the top Poisson draw density if makeshift center-backs concede."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals is the clear Dixon-Coles mode at 26.7%, while 1 goal aligns with Mallorca's five consecutive matches featuring one goal or fewer."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Mallorca's 26.3% first-half goal share and 52.9% halftime draw rate, pivoting after the interval toward a late breakthrough or persistent stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 05:49:05 UTC"
+}
