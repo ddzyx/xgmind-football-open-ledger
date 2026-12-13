@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575565,
+    "matchup": "Casa Pia vs Nacional",
+    "home_team": "Casa Pia",
+    "away_team": "Nacional",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-13 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-casa-pia-vs-nacional/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Casa Pia vs Nacional Prediction & Match Analysis: Defensive Absences & xG Edge Test Winless Hosts",
+    "meta": {
+      "matchId": "1575565",
+      "league": "Primeira Liga",
+      "matchup": "Casa Pia vs Nacional",
+      "matchTime": "2026-12-13 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Nacional is projected to avoid defeat at Estadio Municipal de Rio Maior in a tight, sub-2.5-goal contest shaped by shared defensive vulnerabilities.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Nacional's 1.24 vs 0.92 xG advantage and Casa Pia's 0W-1D-5L home record (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals backed by Casa Pia's 69.2% season Under rate and 1.67 market totals pricing (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes via 1:1 modal scoreline given 0.0% venue clean-sheet rates and key centre-back absences on both sides (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575565",
+      "league": "Primeira Liga",
+      "homeTeam": "Casa Pia",
+      "awayTeam": "Nacional",
+      "match_time": "15:30",
+      "match_highlight": "David Sousa ban tests winless Casa Pia against Nacional's 1.24 xG attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575565,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored on the 1:1 modal draw and 0:1 away-win scripts, Draw / Away Win captures Nacional's 36.75% blended win lead while covering Casa Pia's three-match league draw streak where a single call would ignore clear counter-risks."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Casa Pia's 69.2% Under 2.5 rate, 0.69 goals per match, and 1.67 market pricing outweigh a 2.70 raw lambda total."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Zero home clean sheets for Casa Pia and zero away clean sheets for Nacional, amplified by David Sousa and Léo Santos's absences, support 55.0% BTTS Yes."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 12.7% behind shared venue defensive leaks, while 0:1 (9.4%) reflects Casa Pia's 66.7% home blank rate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals is the clear 25.1% model mode, while one goal captures Casa Pia's high home failed-to-score tendency under strict officiating."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "High half-time draw rates for both clubs point to a level opening 45 minutes before either a late Nacional breakthrough or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 03:45:01 UTC"
+}
