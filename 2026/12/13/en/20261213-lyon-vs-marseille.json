@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552854,
+    "matchup": "Lyon vs Marseille",
+    "home_team": "Lyon",
+    "away_team": "Marseille",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-13 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261213-lyon-vs-marseille/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lyon vs Marseille Prediction & Match Analysis: Can Depleted OL Resist OM? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1552854",
+      "league": "Ligue 1",
+      "matchup": "Lyon vs Marseille",
+      "matchTime": "2026-12-13 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Marseille are projected to avoid defeat (Draw / Away Win) in a high-scoring Over 2.5 and BTTS Yes contest, led by a 1:2 away victory as Lyon's eight-player injury list meets OM's superior finishing efficiency.",
+    "possibilityAssessment": [
+      "Draw / Away Win prioritizing Marseille's 2.08 goals-per-game efficiency and de Lange's shot-stopping over an injury-depleted Lyon core (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes driven by 3.35 combined lambda and Marseille's 2.17 xGA defensive exposure (Confidence: High, Value: Moderate)",
+      "Draw-Draw Half-Time/Full-Time (2:2) covering an open second-half exchange if Lyon's 100% home scoring streak punishes Hojbjerg uncertainty (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552854",
+      "league": "Ligue 1",
+      "homeTeam": "Lyon",
+      "awayTeam": "Marseille",
+      "match_time": "19:45",
+      "match_highlight": "Injury-hit Lyon host clinical Marseille in high-xG Choc des Olympiques clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552854,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the primary 1:2 Marseille victory exploiting Lyon's eight injuries and the secondary 2:2 draw branch, as Marseille's 2.17 xGA per game makes a single away-win call overly exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.35 total lambda (65.1% Over 2.5 probability), 3.48 combined xGA per match, and 7 of the last 10 head-to-head meetings clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 65.3% model BTTS probability as Lyon's 100% home league scoring floor meets Marseille's 2.17 xGA, while OM's 1.76 xG attack tests OL's 33.3% home clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Marseille's finishing and personnel edge over an injury-hit host that still scores at home; 2:2 reflects OM's 2.17 xGA concessions forcing a high-scoring stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (22.0% baseline peak) and 4 goals (18.4%) align directly with the 1:2 and 2:2 scripts driven by 3.35 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides enter on three days' European recovery before Marseille's second-half acceleration (66.7% HT-draw-to-win conversion) decides whether a level interval turns into 1:2 or finishes 2:2."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 08:11:33 UTC"
+}
