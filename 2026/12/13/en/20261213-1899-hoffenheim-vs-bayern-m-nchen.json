@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575248,
+    "matchup": "1899 Hoffenheim vs Bayern München",
+    "home_team": "1899 Hoffenheim",
+    "away_team": "Bayern München",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-13 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-1899-hoffenheim-vs-bayern-m-nchen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "1899 Hoffenheim vs Bayern München Prediction & Match Analysis: Can Depleted Bayern Hold Off High Press?",
+    "meta": {
+      "matchId": "1575248",
+      "league": "Bundesliga",
+      "matchup": "1899 Hoffenheim vs Bayern München",
+      "matchTime": "2026-12-13 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the optimal balanced 1X2 direction, prioritizing a narrow Bayern München victory (1:2) while covering a high-scoring draw (2:2) in an Over 2.5 and BTTS Yes matchup.",
+    "possibilityAssessment": [
+      "Primary Direction — Draw / Away Win: Bayern München's intact center-back spine, 46-hour rest surplus, and remaining progressive threats face a Kabak-less host, though five senior Bayern spine absences require covering the draw (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle — Over 2.5 Goals & BTTS Yes: Supported by a 3.43 combined lambda, Hoffenheim's 6-for-6 home Over 2.5 record, and depleted defenses behind Sven Ulreich and Oliver Baumann (Confidence: High, Value: Moderate)",
+      "Contingency Angle — High-Scoring Draw (2:2) / Early Press Disruption: If Hoffenheim's wingbacks punish Bayern's Kimmich-less buildup early before fading late, a four-goal stalemate becomes the main alternative (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575248",
+      "league": "Bundesliga",
+      "homeTeam": "1899 Hoffenheim",
+      "awayTeam": "Bayern München",
+      "match_time": "16:30",
+      "match_highlight": "Injury-hit Bayern test Hoffenheim's depleted backline behind stand-in keeper Ulreich.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575248,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a narrow Bayern München win (1:2) driven by superior rest and central-defensive stability against a Kabak-less host, and a Draw (2:2) reflecting Bayern's missing attacking core and 50% away league draw rate, where a single call would ignore severe mutual attrition."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.43 combined lambda, Hoffenheim's 100% home Over 2.5 rate (6/6), and compromised goalkeeping and defensive lines on both sides strongly favor at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hoffenheim's 1.85 xG/game meets a Kimmich-less Bayern midfield and third-choice keeper Sven Ulreich, while Bayern's 2.97 xG/game faces an 8.3% clean-sheet defense missing four defenders."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Bayern's slight quality and rest edge over Hoffenheim's depleted backline despite missing Kane and Olise, while 2:2 reflects defensive vulnerability at both ends."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.8%) leads the quantitative goal distribution, while 4 goals (18.7%) accounts for elevated transitional variance behind backup and underperforming goalkeepers."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss aligns with Bayern leading at half-time in 66.7% of league games and winning 3/3 away from ahead, while Draw-Draw matches Bayern's 100% draw conversion when level at the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:45:30 UTC"
+}
