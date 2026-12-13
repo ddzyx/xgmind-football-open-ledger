@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494834,
+    "matchup": "Start vs Kristiansund BK",
+    "home_team": "Start",
+    "away_team": "Kristiansund BK",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-13 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-start-vs-kristiansund-bk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Start vs Kristiansund BK Prediction & Match Analysis: Relegated Hosts Meet Leaky Road Defense",
+    "meta": {
+      "matchId": "1494834",
+      "league": "Eliteserien",
+      "matchup": "Start vs Kristiansund BK",
+      "matchTime": "2026-12-13 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Start are projected to avoid defeat at Sør Arena (Home Win / Draw), led by a narrow home victory in a match featuring goals at both ends.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Start's home attacking expectancy (1.82 lambda) targets Kristiansund's winless-clean-sheet away defense while retaining the Draw for visiting urgency (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals — Combined 3.21 goal expectancy and mutual defensive exposure (~2.0 xGA/match) support three or more goals (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes / Kristiansund Transition Threat — Start's suspended backline remains vulnerable to Bytyqi and Alvheim on the counter (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494834",
+      "league": "Eliteserien",
+      "homeTeam": "Start",
+      "awayTeam": "Kristiansund BK",
+      "match_time": "16:00",
+      "match_highlight": "Start's home attack tests Kristiansund's zero-clean-sheet road defense despite Ugland's suspension.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494834,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Start's modeled home advantage against a leaky away defense (2:1) alongside the high-density 1:1 draw branch driven by host defensive suspensions and visiting survival urgency, as neither single direction captures both forces."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.21 combined lambda, 62.2% model Over 2.5 probability, and both sides conceding ~2.0 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 63.4% BTTS probability, Kristiansund's 0-for-13 away clean-sheet record, and Start's Ugland-Meyer defensive suspensions."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Start's 1.82 home lambda overcoming Kristiansund's porous away backline, while 1:1 captures finishing waste and Adrian Sæther's shot-stopping."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.3%) represent the two highest-density outcomes around the 3.21 total goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win exploits Kristiansund's 53.8% away half-time trailing rate, while Draw-Draw covers a tighter opening half finishing 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:49:03 UTC"
+}
