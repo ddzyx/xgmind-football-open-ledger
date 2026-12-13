@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576268,
+    "matchup": "VfL Osnabrück vs FC St. Pauli",
+    "home_team": "VfL Osnabrück",
+    "away_team": "FC St. Pauli",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-13 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-vfl-osnabruck-vs-fc-st-pauli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "VfL Osnabrück vs FC St. Pauli Prediction & Match Analysis: Can Home Press Exploit Smith's Absence?",
+    "meta": {
+      "matchId": "1576268",
+      "league": "2. Bundesliga",
+      "matchup": "VfL Osnabrück vs FC St. Pauli",
+      "matchTime": "2026-12-13 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Osnabrück's home pressing intensity and St. Pauli's winless seven-game road record without injured organizer Eric Smith support a Home Win / Draw projection led by 2:1.",
+    "possibilityAssessment": [
+      "Home Win / Draw leaning 2:1 ahead of 1:1 on 65.68% blended non-loss probability and St. Pauli's 0W-5D-2L road record (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals backed by 2.95 combined lambda, 57.1% venue Over 2.5 rates, and absences to Fabinski and Smith (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes driven by 59.7% model probability, St. Pauli's 85.7% away BTTS rate, and 14.3% venue clean-sheet floors (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576268",
+      "league": "2. Bundesliga",
+      "homeTeam": "VfL Osnabrück",
+      "awayTeam": "FC St. Pauli",
+      "match_time": "12:30",
+      "match_highlight": "Fabinski's suspension meets Smith's injury absence in a high-press clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576268,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retaining Home Win / Draw captures both the 2:1 home-press breakthrough and St. Pauli's five-in-seven away draw script (1:1), as Osnabrück's recent scoring slump makes a single Home Win riskier while St. Pauli's winless road record argues against an away win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.95 lambda total, 3.19 combined xG per game, and key defensive absences for both clubs support a 56.6% Over 2.5 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "St. Pauli's 85.7% away BTTS rate and matching 14.3% venue clean-sheet frequencies align with a 59.7% model expectation for both sides to score."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Osnabrück's 1.56 xG creation overcoming a Smith-less St. Pauli defense without keeping a clean sheet, while 1:1 covers the 11.9% modal draw."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Confirmed absences to Robin Fabinski and Eric Smith push goal expectancy slightly toward the 3-goal band alongside the 23.3% 2-goal peak."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Osnabrück draw 57.1% of home first halves and score 75% of home goals after the break, pointing to a level interval before a 2:1 win or 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 00:49:44 UTC"
+}
