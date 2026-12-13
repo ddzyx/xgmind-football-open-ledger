@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1494833,
+    "matchup": "Sandefjord vs Valerenga",
+    "home_team": "Sandefjord",
+    "away_team": "Valerenga",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-13 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-sandefjord-vs-valerenga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sandefjord vs Valerenga: Expected Goals (xG), Defensive Absences & Match Preview",
+    "meta": {
+      "matchId": "1494833",
+      "league": "Eliteserien",
+      "matchup": "Sandefjord vs Valerenga",
+      "matchTime": "2026-12-13 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sandefjord are backed to win or draw at home against a travel-fragile Valerenga side in an open Round 30 contest clearing 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Sandefjord Home Win / Draw driven by 43.37% win and 25.10% draw model probabilities alongside a 71.4% home unbeaten record (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by a 3.53 combined lambda and both defenses conceding near 2.0 xGA per match (Confidence: High, Value: High)",
+      "High-scoring 2:2 draw contingency if Sandefjord's depleted backline concedes twice while home finishing waste caps output (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1494833",
+      "league": "Eliteserien",
+      "homeTeam": "Sandefjord",
+      "awayTeam": "Valerenga",
+      "match_time": "16:00",
+      "match_highlight": "Relegation-threatened Sandefjord test leaky Valerenga defense on final matchday.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1494833,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 home breakthrough driven by Sandefjord's 1.91 lambda and the 2:2 draw script reflecting four straight home-side draws and confirmed defensive absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.53 combined lambda, 68.5% Over 2.5 model probability, and both sides conceding 1.92 and 2.01 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 68.8% BTTS probability as Sandefjord (85.2% scoring projection) and Valerenga (80.2%) confront 14.8% and 19.8% opponent clean-sheet projections."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Sandefjord's 1.91 vs 1.62 lambda edge against Hedvall's -6.1 goals prevented, while 2:2 captures the home draw trend."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (21.5%) and four goals (19.0%) represent the two highest probabilities in the expected-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects Sandefjord's 35.3% home first-half goal share and second-half surge, while Win-Draw covers Valerenga's 57.1% away half-time trailing rate meeting Sandefjord's 40.0% lead-drop rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:29:41 UTC"
+}
