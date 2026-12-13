@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552853,
+    "matchup": "Rennes vs Monaco",
+    "home_team": "Rennes",
+    "away_team": "Monaco",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-13 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261213-rennes-vs-monaco/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rennes vs Monaco Prediction & Match Analysis: Can Samba-Less Defense Hold? — xG Preview",
+    "meta": {
+      "matchId": "1552853",
+      "league": "Ligue 1",
+      "matchup": "Rennes vs Monaco",
+      "matchTime": "2026-12-13 16:15 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Back Draw / Away Win with Monaco leading in an open Over 2.5 and BTTS Yes matchup shaped by Brice Samba's absence and Monaco's tighter defensive structure.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Monaco's defensive and goalkeeping edge against a depleted Rennes spine (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and BTTS Yes driven by 3.55 combined lambda and 76.9% BTTS rates (Confidence: High, Value: Moderate)",
+      "2:2 high-scoring stalemate if Estéban Lepaul capitalizes on Vanderson's absence (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552853",
+      "league": "Ligue 1",
+      "homeTeam": "Rennes",
+      "awayTeam": "Monaco",
+      "match_time": "16:15",
+      "match_highlight": "Missing goalkeeper Brice Samba exposes Rennes against resilient, sharp-finishing Monaco.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1552853,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Monaco win (1:2) leads via a 0.77 xGA defensive edge and Brice Samba's absence, while Draw (2:2) covers Rennes' 85.7% home unbeaten record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.55 lambda, 68.8% model probability, and Rennes' 85.7% home Over 2.5 rate support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rennes have scored in 100% of home league games while conceding 2.05 xGA per match, matching Monaco's 76.9% BTTS rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Monaco's second-half quality against a depleted Rennes defense, while 2:2 hedges Rennes' strong home scoring floor."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.4%) and four (19.0%) goals sit atop the Poisson total-goal distribution under a 3.55 lambda baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Monaco's 42.9% away half-time draws and 66.7% second-half away goal share favor Draw-Loss, with Win-Draw covering Rennes' fast home starts."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:38:09 UTC"
+}
