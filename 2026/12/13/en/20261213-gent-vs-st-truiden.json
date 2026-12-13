@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558702,
+    "matchup": "Gent vs St. Truiden",
+    "home_team": "Gent",
+    "away_team": "St. Truiden",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-13 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261213-gent-vs-st-truiden/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gent vs St. Truiden Prediction & Match Analysis: Can Home Fortress Hold Without Burgess? — xG Preview",
+    "meta": {
+      "matchId": "1558702",
+      "league": "Jupiler Pro League",
+      "matchup": "Gent vs St. Truiden",
+      "matchTime": "2026-12-13 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Gent's undefeated home fortress and St. Truiden's porous away defense favor a narrow 2:1 home win with the 1:1 draw retained under a Home Win / Draw projection.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Gent's 6-0-0 home record and St. Truiden's Ishiwatari suspension against a 2:1 or 1:1 scoreline matrix (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals anchored by 3.12 combined lambda, 60.3% baseline expectancy, and St. Truiden's 83.3% away Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (BTTS: Yes) backed by Gent's 100% home scoring rate and St. Truiden's 2.11 xG output against a Burgess-less back three (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558702",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Gent",
+      "awayTeam": "St. Truiden",
+      "match_time": "18:15",
+      "match_highlight": "Burgess-less Gent home fortress tests St. Truiden's porous 2.11 xG attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558702,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Gent's leading 2:1 home win script alongside the 1:1 draw branch because Christian Burgess's absence weakens home shutout security against St. Truiden's 2.11 xG attack."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.12 combined lambda (60.3% Over 2.5 probability) and St. Truiden averaging 2.11 xG alongside 2.08 goals conceded per league match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Gent has scored in all six home league matches against an opponent with 0.0% away clean sheets, while St. Truiden's 2.11 xG attack faces a defense missing Burgess."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Gent's strong one-goal home winning trend against an Ishiwatari-depleted midfield, while 1:1 covers St. Truiden's 10.5% top baseline draw density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4% probability) and 2 goals (22.0%) represent the two highest-density bands in the Dixon-Coles distribution, matching the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Gent leads at half-time in 50% of home league matches and never trails at the break at home, while St. Truiden's 66.7% second-half goal share creates a late Win-Draw fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 06:42:38 UTC"
+}
