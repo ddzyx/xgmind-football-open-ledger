@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550234,
+    "matchup": "Napoli vs AC Milan",
+    "home_team": "Napoli",
+    "away_team": "AC Milan",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-13 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261213-napoli-vs-ac-milan/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Napoli vs AC Milan Prediction & Match Analysis: Can De Bruyne Exploit Milan's Injuries? — xG Preview",
+    "meta": {
+      "matchId": "1550234",
+      "league": "Serie A",
+      "matchup": "Napoli vs AC Milan",
+      "matchTime": "2026-12-13 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Home Win / Draw leads the projection as Napoli's fresher midfield core faces an injury-depleted AC Milan on 71 hours' rest, paired with Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Home Win / Draw primary direction with 2:1 and 1:1 scorelines (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 2.75 combined lambda and missing centre-backs (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes backed by Milan's 100% league scoring floor and Napoli's 1.86 home xG profile (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550234",
+      "league": "Serie A",
+      "homeTeam": "Napoli",
+      "awayTeam": "AC Milan",
+      "match_time": "19:45",
+      "match_highlight": "Fresh Napoli midfield faces travel-weary, injury-hit Milan at Maradona Stadium.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550234,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a late 2:1 Napoli breakthrough against tired Milan legs alongside a 1:1 stalemate, as Napoli's 73.7% big-chance miss rate against Maignan prevents a single-outcome call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.75 combined lambda, 51.9% baseline Over 2.5 probability, and key defensive absences (Buongiorno, Gabbia, Estupiñán)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Milan has scored in all 14 Serie A matches (28.6% away clean-sheet rate) while Napoli averages 1.86 xG per match against an identical 1.19 xGA."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Napoli's second-half midfield and rest advantage breaking a depleted Milan backline, while 1:1 covers Napoli's finishing waste against Maignan."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals captures the 2:1 primary convergence after defensive absences, with 2 goals retaining the high-density 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams start cautiously in the first half (57.1% Napoli HT draws, 42.9% Milan away HT draws) before Napoli's 48-hour rest edge drives second-half separation or Milan holds 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 08:08:08 UTC"
+}
