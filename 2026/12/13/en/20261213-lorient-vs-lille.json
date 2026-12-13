@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552850,
+    "matchup": "Lorient vs Lille",
+    "home_team": "Lorient",
+    "away_team": "Lille",
+    "league": "Ligue 1",
+    "kickoff_utc": "2026-12-13 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-lorient-vs-lille/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lorient vs Lille Prediction & Match Analysis: Can Mvogo's Defense Halt Tired Dogues? — xG Preview",
+    "meta": {
+      "matchId": "1552850",
+      "league": "Ligue 1",
+      "matchup": "Lorient vs Lille",
+      "matchTime": "2026-12-13 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lorient are backed to avoid defeat (Home Win / Draw) in a disciplined, low-scoring Ligue 1 contest projected to finish Under 2.5 goals.",
+    "possibilityAssessment": [
+      "Home Win / Draw — Lorient's 66.7% home unbeaten rate and +96-hour rest advantage face a Tiago Santos-less Lille squad (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No — Aligned with a 2.25 combined lambda, 60.9% model Under density, and Lorient's 53.8% clean-sheet rate (Confidence: High, Value: Moderate)",
+      "1:1 Draw Contingency — Accounts for Lille's 100% away scoring rate in six Ligue 1 road trips if neither side converts late dominance (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552850",
+      "league": "Ligue 1",
+      "homeTeam": "Lorient",
+      "awayTeam": "Lille",
+      "match_time": "14:00",
+      "match_highlight": "Mvogo's shot-stopping tests a fatigued Lille attack missing Tiago Santos.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552850,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 1:0 Lorient win built on home solidity and rest alongside a 1:1 draw given Lille's 6/6 away scoring record."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.25 combined lambda, 60.9% Under probability, and two defenses conceding 0.85 goals per game."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Lorient's 53.8% clean-sheet rate and Lille's 53.7% model BTTS-No likelihood align against a fatigued visitor missing Tiago Santos."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Lorient's rest and home shutout edge while 1:1 captures the 14.0% baseline modal draw."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Matches the top two bins in the goal distribution (27.3% for 2 goals, 22.4% for 1 goal)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Lorient draw 61.5% of first halves overall (66.7% at home) before pressing their freshness advantage after the interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:11:44 UTC"
+}
