@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563327,
+    "matchup": "Lincoln vs Norwich",
+    "home_team": "Lincoln",
+    "away_team": "Norwich",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-13 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-lincoln-vs-norwich/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lincoln vs Norwich Tactical Breakdown: Set-Piece Threat vs Away xG Firepower — Match Preview",
+    "meta": {
+      "matchId": "1563327",
+      "league": "Championship",
+      "matchup": "Lincoln vs Norwich",
+      "matchTime": "2026-12-13 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Norwich's superior expected-goal creation and clinical finishing against Lincoln's negative goalkeeping delta anchor a Draw / Away Win projection led by a 1:2 away victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win direction backed by Norwich's 1.65 xG per game and 24-hour rest edge alongside formal Draw coverage (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes supported by a 3.03 combined lambda and Norwich's 80.0% away Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 stalemate branch capturing Lincoln's 45.0% set-piece goal dependency and Norwich's four-match draw streak (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563327",
+      "league": "Championship",
+      "homeTeam": "Lincoln",
+      "awayTeam": "Norwich",
+      "match_time": "14:00",
+      "match_highlight": "Norwich's clinical attack tests Lincoln's fragile defense and set-piece resistance.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563327,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Norwich's 1:2 away win path via superior xG and finishing alongside the 1:1 draw script given Norwich's 10.0% clean-sheet rate and four-game draw run, making a single call overly narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.03 lambda (58.3% Over 2.5), Norwich's 80.0% away Over 2.5 frequency, and Lincoln's 1.61 xGA per game favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Norwich score 1.95 goals per game against Lincoln's 1.61 xGA, while Lincoln's 45.0% set-piece share targets Norwich's 10.0% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns Norwich's finishing edge with Lincoln's dead-ball floor, while 1:1 captures Norwich's recent draw pattern."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the tight Poisson peak across 3 goals (22.4%) and 2 goals (22.7%) under a 3.03 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Norwich's 50.0% away half-time lead rate against Lincoln's 0-win HT-deficit record, while Draw-Draw covers a level interval stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:24:16 UTC"
+}
