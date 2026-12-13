@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570063,
+    "matchup": "Granada CF vs Girona",
+    "home_team": "Granada CF",
+    "away_team": "Girona",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-13 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261213-granada-cf-vs-girona/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Granada CF vs Girona Prediction & Match Analysis: Can Depleted Flanks Survive High Press? — xG Preview",
+    "meta": {
+      "matchId": "1570063",
+      "league": "Segunda División",
+      "matchup": "Granada CF vs Girona",
+      "matchTime": "2026-12-13 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Girona are projected to avoid defeat at Nuevo Los Cármenes as superior rest, Elo strength, and wide creative threats counter Granada's home xG edge.",
+    "possibilityAssessment": [
+      "Draw / Away Win in 1X2 regulation play behind Girona's transition edge and Granada's home resilience (Confidence: Moderate, Value: High)",
+      "Over 2.5 Total Goals anchored by a 2.81 combined lambda and Girona's open 1.46 xGA away profile (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes backed by low failed-to-score rates for both hosts and visitors (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570063",
+      "league": "Segunda División",
+      "homeTeam": "Granada CF",
+      "awayTeam": "Girona",
+      "match_time": "15:15",
+      "match_highlight": "Depleted Granada full-backs face Girona's high press after 91-hour turnaround.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570063,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Girona breakthrough and 1:1 stalemate, as a single away call underweights Granada's 75.0% home unbeaten rate while a single home call ignores three missing Granada full-backs."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.81 combined lambda, 53.3% Over 2.5 model probability, and Girona's four-of-five recent Over 2.5 streak."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Granada fail to score in just 12.5% of home games while Girona keep only 14.3% clean sheets away and score 1.76 goals per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Girona exploiting fatigued, depleted flanks late, while 1:1 retains the 11.9% modal baseline stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 1:2 away breakthrough, with 2 goals covering the tighter 1:1 containment branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Granada's low 23.1% home first-half goal share keeps the opening 45 minutes level before late fatigue yields either a Girona win or shared stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:07:54 UTC"
+}
