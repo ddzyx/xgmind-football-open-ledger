@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552257,
+    "matchup": "Twente vs Sparta Rotterdam",
+    "home_team": "Twente",
+    "away_team": "Sparta Rotterdam",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-13 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-twente-vs-sparta-rotterdam/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Twente vs Sparta Rotterdam Prediction & Match Analysis: Can Injury-Hit Hosts Hold? — xG Preview",
+    "meta": {
+      "matchId": "1552257",
+      "league": "Eredivisie",
+      "matchup": "Twente vs Sparta Rotterdam",
+      "matchTime": "2026-12-13 16:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Sparta Rotterdam are positioned to avoid defeat (Draw / Away Win) in a high-scoring BTTS Yes encounter as Twente field a severely depleted spine on 68 hours of rest.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by five confirmed Twente starter absences and Sparta's 100% away scoring rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes driven by Sparta's 0% clean-sheet record and 7/7 away Over 2.5 streak (Confidence: Moderate, Value: High)",
+      "Exact Scorelines 2:2 and 1:2 capturing Twente's midfield scoring floor against defensive exhaustion (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:2",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552257",
+      "league": "Eredivisie",
+      "homeTeam": "Twente",
+      "awayTeam": "Sparta Rotterdam",
+      "match_time": "16:00",
+      "match_highlight": "Injury-hit Twente backline faces Sparta's 100% away scoring streak.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1552257,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored by 2:2 and 1:2 scripts, Draw / Away Win covers both Twente holding a share of points via midfield quality and Sparta capitalizing on five missing home starters for an away win, whereas a single call would neglect either Sparta's 39 goals conceded or Twente's acute fatigue."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Sparta have cleared Over 2.5 in all seven away matches (1.86 xG, 1.90 xGA) while Twente have scored in every home game, keeping expected total output above 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sparta hold a 0.0% season clean-sheet rate alongside a 100% away scoring rate, while Twente's absent goalkeeper and three missing defenders expose Joël Drommel."
+      },
+      "score": {
+        "selection": [
+          "2:2",
+          "1:2"
+        ],
+        "comment": "2:2 reflects Twente's home creative floor trading blows with Sparta's transition pace, while 1:2 captures late home fatigue and missing finishing focal point Wout Weghorst."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three and four total goals align with the 1:2 and 2:2 scenarios plus the baseline model's top goal-count probabilities (21.5% for 3 goals, 18.9% for 4 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Twente have drawn at half-time in 57.1% of home league matches with just 21.4% first-half goal share, setting up a level interval before either a 2:2 stalemate or a 1:2 late away breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 04:56:34 UTC"
+}
