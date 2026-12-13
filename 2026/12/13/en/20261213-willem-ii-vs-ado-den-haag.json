@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552259,
+    "matchup": "Willem II vs ADO Den Haag",
+    "home_team": "Willem II",
+    "away_team": "ADO Den Haag",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-13 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-willem-ii-vs-ado-den-haag/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Willem II vs ADO Den Haag: Expected Goals, Defensive Absences & Tactical Match Analysis",
+    "meta": {
+      "matchId": "1552259",
+      "league": "Eredivisie",
+      "matchup": "Willem II vs ADO Den Haag",
+      "matchTime": "2026-12-13 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Willem II are projected to avoid defeat in an open relegation clash featuring goals at both ends, backed by ADO Den Haag's winless away record and center-back Pascal Mulder's confirmed absence.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw / Loss-Draw Half-Time Reversal Hedge (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552259",
+      "league": "Eredivisie",
+      "homeTeam": "Willem II",
+      "awayTeam": "ADO Den Haag",
+      "match_time": "13:30",
+      "match_highlight": "Home tightening meets ADO road fragility in pivotal relegation clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552259,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 2:1 Willem II win exploiting ADO's Mulder-less, zero-clean-sheet defense and a 1:1 draw, as ADO's 0-2-5 road record weakens a pure away call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.08 lambda total, 59.4% model Over 2.5 rate, and defensive absences for both clubs support three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Willem II (6.7% clean sheets, Delanghe out) and ADO Den Haag (0.0% clean sheets, Mulder out) both project to concede."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Willem II's recent home consolidation exploiting Mulder's absence, while 1:1 captures both sides' finishing wastefulness."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.3%) sit atop the Poisson distribution around a 3.08 expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams enter level at halftime in 42.9% of venue-split games before Willem II's 64.3% second-half scoring tendency forces a late decision or 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 01:41:12 UTC"
+}
