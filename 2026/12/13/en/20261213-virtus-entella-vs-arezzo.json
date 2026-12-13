@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601656,
+    "matchup": "Virtus Entella vs Arezzo",
+    "home_team": "Virtus Entella",
+    "away_team": "Arezzo",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-13 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-virtus-entella-vs-arezzo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Virtus Entella vs Arezzo Prediction & Match Analysis: Can Marcolini Fix Home Fragility? — xG Preview",
+    "meta": {
+      "matchId": "1601656",
+      "league": "Serie B",
+      "matchup": "Virtus Entella vs Arezzo",
+      "matchTime": "2026-12-13 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Virtus Entella's 1.09 xGA defensive process and 1.44 vs 0.83 lambda edge favor Home Win / Draw in a tight Under 2.5 contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw supported by 74.4% model probability and Arezzo's 62.5% away loss rate (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals backed by 60.4% model probability and 2.27 combined expected-goal lambda (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No supported at 56.3% model probability given Arezzo's 50.0% away failed-to-score rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601656",
+      "league": "Serie B",
+      "homeTeam": "Virtus Entella",
+      "awayTeam": "Arezzo",
+      "match_time": "14:00",
+      "match_highlight": "Entella's 1.09 xGA process faces Arezzo's 1.65 xGA road fragility.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601656,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Virtus Entella's 1:0 control script and a 1:1 draw branch because 0/8 home clean sheets and a new coach prevent isolating a single home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 2.27 lambda total, 60.4% model probability, and both sides averaging 0.94 or fewer goals per match."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Arezzo fail to score in 50.0% of away games (0.83 lambda) while missing Luca Chierico against Entella's 1.09 xGA defense."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 (14.3%) reflects Entella's xGA edge against Arezzo's 1.65 xGA leakiness, while 1:1 (13.0%) covers Entella's home clean-sheet drought."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Matches the top two Dixon-Coles goal bins (27.2% and 22.2%) centered below the 2.27 expected total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw 50.0% of half-time periods in tonight's venue roles before either a second-half Entella breakthrough or a stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:30:33 UTC"
+}
