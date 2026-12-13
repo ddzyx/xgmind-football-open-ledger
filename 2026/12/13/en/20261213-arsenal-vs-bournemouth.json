@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557507,
+    "matchup": "Arsenal vs Bournemouth",
+    "home_team": "Arsenal",
+    "away_team": "Bournemouth",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-13 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-arsenal-vs-bournemouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arsenal vs Bournemouth Tactical Breakdown: Saka's Absence, High Press & Model Projections",
+    "meta": {
+      "matchId": "1557507",
+      "league": "Premier League",
+      "matchup": "Arsenal vs Bournemouth",
+      "matchTime": "2026-12-13 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arsenal's unbeaten home control and second-half progression justify a Home Win / Draw projection in an open, both-teams-scoring contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Arsenal's 5W-1D-0L Emirates record and 78.5% combined model probability (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals supported by 3.56 combined xG per match and Bournemouth's six-for-six away Over 2.5 streak (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) backed by Arsenal's 80.0% and Bournemouth's 64.7% model scoring probabilities (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557507",
+      "league": "Premier League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Bournemouth",
+      "match_time": "14:00",
+      "match_highlight": "Arsenal's late Emirates acceleration meets Bournemouth's relentless away high press.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557507,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Arsenal home breakthrough and a 1:1 stalemate, as Saka's absence and recent draws prevent a single Home Win call from safely isolating the risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.56 combined xG per match, Bournemouth's 100% away Over 2.5 league record, and market alignment at 1.80."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs have scored in all six respective home and away league outings, while Arsenal have conceded in five consecutive matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Arsenal's second-half home edge over a leaky visitor, while 1:1 captures the highest single-cell Poisson density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with Bournemouth's open away profile, with 2 goals covering a tighter draw script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Arsenal have drawn four of six home first halves before accelerating late, with Draw-Draw covering a sustained second-half deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 02:14:54 UTC"
+}
