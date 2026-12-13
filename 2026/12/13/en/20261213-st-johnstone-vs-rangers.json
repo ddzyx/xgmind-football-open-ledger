@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556735,
+    "matchup": "ST Johnstone vs Rangers",
+    "home_team": "ST Johnstone",
+    "away_team": "Rangers",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-13 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-st-johnstone-vs-rangers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "ST Johnstone vs Rangers Prediction & Match Analysis: Can Valakari's Attack Unlock Rangers? — xG Preview",
+    "meta": {
+      "matchId": "1556735",
+      "league": "Premiership",
+      "matchup": "ST Johnstone vs Rangers",
+      "matchTime": "2026-12-13 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rangers are backed for a single Away Win at McDiarmid Park as their 2.58 xG attack and five-match winning run target a ST Johnstone side without a home clean sheet and missing Zach Mitchell.",
+    "possibilityAssessment": [
+      "Away Win backed by Rangers' 65.73% blended win probability and ST Johnstone's 0.0% home clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals anchored by a 3.68 combined lambda and 1:2 / 1:3 scorelines across two high-event sides (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes driven by ST Johnstone's 87.5% home scoring rate meeting Rangers' 33.3% away clean-sheet record (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556735",
+      "league": "Premiership",
+      "homeTeam": "ST Johnstone",
+      "awayTeam": "Rangers",
+      "match_time": "12:00",
+      "match_highlight": "Rangers' 2.58 xG machine tests ST Johnstone's zero-clean-sheet home defence.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556735,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Rangers' intact attacking core and 1.55 xG-per-game advantage over ST Johnstone justify a single Away Win led by 1:2 and 1:3 scorelines."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.68 combined lambda, 71.1% Over 2.5 model probability, and ten straight Over 2.5 league matches across both clubs support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "ST Johnstone have scored in 7 of 8 home Premiership fixtures (87.5%) while Rangers hold just a 33.3% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "1:2 mirrors Rangers' repeated one-goal away victories under a 71.2% big-chance miss rate, while 1:3 captures higher conversion against 1.89 xGA."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.0%) and 4 goals (19.3%) hold the highest probabilities in the Poisson distribution under a 3.68 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Draw-Loss fits ST Johnstone's 50.0% home half-time draw rate and Rangers' 75.0% away draw-to-win conversion, with Loss-Loss covering an early Rangers breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 00:08:13 UTC"
+}
