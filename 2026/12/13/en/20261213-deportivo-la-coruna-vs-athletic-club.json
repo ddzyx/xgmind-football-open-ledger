@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570485,
+    "matchup": "Deportivo La Coruna vs Athletic Club",
+    "home_team": "Deportivo La Coruna",
+    "away_team": "Athletic Club",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-13 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261213-deportivo-la-coruna-vs-athletic-club/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Deportivo La Coruna vs Athletic Club Prediction & Match Analysis: Can Riazor Test Athletic's xG Edge?",
+    "meta": {
+      "matchId": "1570485",
+      "league": "La Liga",
+      "matchup": "Deportivo La Coruna vs Athletic Club",
+      "matchTime": "2026-12-13 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win provides the optimal risk-adjusted coverage as Athletic Club's superior expected-goals engine meets Deportivo's home unbeaten resilience and Basque defensive fitness uncertainty.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Athletic Club's 1.60 xG process and Deportivo's 71.4% home unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes & Under 2.5 Goals via Deportivo's 85.7% home scoring and 0% home clean-sheet rates (Confidence: Moderate, Value: High)",
+      "Athletic Club shutout win (0:1 or 0:2) if Laporte and Vivian pass fitness checks cleanly (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570485",
+      "league": "La Liga",
+      "homeTeam": "Deportivo La Coruna",
+      "awayTeam": "Athletic Club",
+      "match_time": "15:15",
+      "match_highlight": "Rested Deportivo test travel-weary Athletic Club amid Basque defensive doubts.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570485,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the high-density 1:1 Riazor stalemate and Athletic Club's 1:2 xG-backed road victory, as a single away call is weakened by Basque rest fatigue and defensive doubts."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.52 combined lambda, 53.9% Poisson Under 2.5 probability, and 57.1% Under 2.5 rates in both teams' respective home and away league splits."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by Deportivo's 85.7% home scoring and 0.0% home clean-sheet rates meeting Athletic Club's 1.60 xG output and pre-match defensive availability doubts."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads as the top-density Poisson scoreline balancing home scoring against away quality, while 1:2 reflects Athletic's set-piece and late-game edge."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two and three total goals represent 47.7% of the Poisson distribution and align directly with the 1:1 and 1:2 match scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Loss-Loss"
+        ],
+        "comment": "Draw-Draw captures Athletic's 71.4% draw-to-draw conversion and Deportivo's 60.0% first-half draw rate, while Loss-Loss covers Athletic's 42.9% away half-time lead rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 03:38:09 UTC"
+}
