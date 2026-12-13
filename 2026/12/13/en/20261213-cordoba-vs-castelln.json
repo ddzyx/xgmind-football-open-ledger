@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570060,
+    "matchup": "Cordoba vs Castellón",
+    "home_team": "Cordoba",
+    "away_team": "Castellón",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-13 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261213-cordoba-vs-castellón/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cordoba vs Castellón Tactical Breakdown & Match Analysis: High-Press Firepower vs 0.85 xGA Solidity",
+    "meta": {
+      "matchId": "1570060",
+      "league": "Segunda División",
+      "matchup": "Cordoba vs Castellón",
+      "matchTime": "2026-12-13 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads behind Castellón's 0.85 xGA defensive structure and 59.8 MF-OTI edge, while formally covering Cordoba's 1.81 xG home pressing scoring a stalemate goal.",
+    "possibilityAssessment": [
+      "Draw / Away Win leaning Castellón (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes via 2.93 combined lambda (Confidence: Moderate, Value: Moderate)",
+      "1:1 Containment Draw on Castellón's 93-hour turnaround (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570060",
+      "league": "Segunda División",
+      "homeTeam": "Cordoba",
+      "awayTeam": "Castellón",
+      "match_time": "17:30",
+      "match_highlight": "Cordoba's 92.5th-percentile home press tests Castellón's 0.85 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570060,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Castellón's 43.49% win edge via midfield control (1:2) alongside a 1:1 draw driven by Cordoba's 75% home win-rate attack and 51-hour rest advantage, as a single away call underweights home scoring volume."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.93 combined lambda (56.1% Over 2.5 probability), Cordoba's 82.4% season Over 2.5 rate, and 1.74 home xGA against Castellón's 1.75 xG attack."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 58.6% BTTS probability as Cordoba's 71.3% scoring expectancy meets Castellón's 81.4% scoring expectancy against a 23.5% home clean-sheet rate missing Franck Fomeyem."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Castellón's superior midfield progression and defensive baseline overcoming one home breakthrough, while 1:1 reflects the top statistical mode if Romain Matthys limits Cordoba."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 1:2 Over 2.5 projection, while two goals (23.5% baseline peak) captures the tight 1:1 away-containment branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Cordoba have never trailed at half-time at home this season, pointing to a level interval before Castellón's second-half midfield quality either settles a 1:2 win or locks in a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 05:45:15 UTC"
+}
