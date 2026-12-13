@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550235,
+    "matchup": "Parma vs Fiorentina",
+    "home_team": "Parma",
+    "away_team": "Fiorentina",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-13 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261213-parma-vs-fiorentina/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Parma vs Fiorentina Tactical Breakdown & Probabilistic Modeling: Defensive Fragility vs Away Volatility",
+    "meta": {
+      "matchId": "1550235",
+      "league": "Serie A",
+      "matchup": "Parma vs Fiorentina",
+      "matchTime": "2026-12-13 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Fiorentina's superior attacking metrics against suspension-hit Parma support a Draw / Away Win trajectory led by a 1:2 away victory with Over 2.5 goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win dual trajectory led by Fiorentina victory (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by two-way defensive permeability (Confidence: Moderate, Value: High)",
+      "1:1 Draw contingency via Fiorentina away defensive leakage (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550235",
+      "league": "Serie A",
+      "homeTeam": "Parma",
+      "awayTeam": "Fiorentina",
+      "match_time": "17:00",
+      "match_highlight": "Fiorentina 1.54 xG attack tests Parma without suspended Fabbian.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550235,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both Fiorentina's 1:2 xG-backed away win and a 1:1 stalemate because La Viola's zero clean sheets and five road defeats make a single away call too exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.88 combined lambda, 54.9% Over 2.5 baseline, and Fiorentina clearing 2.5 goals in 12 of 14 Serie A fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 57.4% Poisson probability as Fiorentina's 1.54 xG attack faces Parma's 2.04 xGA defense while La Viola hold zero clean sheets in 14 matches."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Converges on Fiorentina's 1.68 away lambda edging Parma 1:2 as primary script, with 1:1 as the modal draw alternative."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals reflect the primary 1:2 Over 2.5 script (22.3% density), while two goals cover the 1:1 draw branch (23.8% density)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides score 70–80% of their relevant goals after half-time, making a level interval before a decisive Fiorentina second half (Draw-Loss) or shared points (Draw-Draw) most likely."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-13 05:08:00 UTC"
+}
