@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556158,
+    "matchup": "Gamba Osaka vs Kashiwa Reysol",
+    "home_team": "Gamba Osaka",
+    "away_team": "Kashiwa Reysol",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-16 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-gamba-osaka-vs-kashiwa-reysol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gamba Osaka vs Kashiwa Reysol Prediction & Match Analysis: Koizumi Ban Meets Suita Resilience — xG Preview",
+    "meta": {
+      "matchId": "1556158",
+      "league": "J1 League",
+      "matchup": "Gamba Osaka vs Kashiwa Reysol",
+      "matchTime": "2026-12-16 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kashiwa Reysol's superior open-play expected-goal output and second-half acceleration point toward Draw / Away Win in a match projected to lean Over 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Kashiwa's 1.69 xG per match, 87.5% away unbeaten record, and 43.72% blended win probability (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes supported by 2.84 combined lambda, 1.56 home xGA, and 1.62 totals/BTTS market consensus (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw stalemate hedge reflecting potential midfield slowdown without suspended Yoshio Koizumi (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556158",
+      "league": "J1 League",
+      "homeTeam": "Gamba Osaka",
+      "awayTeam": "Kashiwa Reysol",
+      "match_time": "10:00",
+      "match_highlight": "Kashiwa test Suita resilience without suspended playmaker Yoshio Koizumi.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556158,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 away win from Kashiwa's 1.69 xG/g second-half surge and the 1:1 draw script if Koizumi's ban stalls progression, avoiding an overly aggressive single away call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.84 combined lambda, 54.0% Poisson Over 2.5 probability, and 1.56 home xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 56.7% baseline BTTS probability, Kashiwa's 81.0% scoring projection, and Gamba's 30.3% set-piece threat against a 27.8% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Kashiwa's 1.66 away lambda and Gamba's 1.18 home lambda, while 1:1 represents the top 12.0% Poisson stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 Over 2.5 script (22.3% exact probability), with 2 goals covering the 1:1 draw alternative (24.1% modal exact count)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams draw roughly half their venue first halves (55.6% home vs 50.0% away), shifting the fork to Kashiwa's 78.6% second-half away scoring surge (Draw-Loss) versus a 1:1 hold (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 01:09:23 UTC"
+}
