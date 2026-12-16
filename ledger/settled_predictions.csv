@@ -1,4 +1,20 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-16,Copa del Rey,Sant Andreu,Valencia,1-2,1-0,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-16 08:30:38,https://xgmind.com/matches/20261216-sant-andreu-vs-valencia/
+2026-12-16,Copa del Rey,Rayo Majadahonda,Osasuna,2-1,0-0,H,0,2.5,OVER,0,0,0,0,0,0,2026-12-16 08:26:25,https://xgmind.com/matches/20261216-rayo-majadahonda-vs-osasuna/
+2026-12-16,Copa del Rey,Mirandes,Deportivo La Coruna,1-2,0-0,A,1,2.5,OVER,1,1,1,1,1,1,2026-12-16 08:21:20,https://xgmind.com/matches/20261216-mirandes-vs-deportivo-la-coruna/
+2026-12-16,Copa del Rey,Arosa,Atletico Madrid,0-5,0-1,A,1,2.5,OVER,0,0,0,0,0,1,2026-12-16 08:16:39,https://xgmind.com/matches/20261216-arosa-vs-atletico-madrid/
+2026-12-16,League Cup,Liverpool,Bournemouth,4-2,2-0,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-16 08:12:55,https://xgmind.com/matches/20261216-liverpool-vs-bournemouth/
+2026-12-16,Coppa Italia,Napoli,Fiorentina,1-1,0-1,D,1,2.5,UNDER,0,1,1,0,0,1,2026-12-16 08:09:15,https://xgmind.com/matches/20261216-napoli-vs-fiorentina/
+2026-12-16,League Cup,Crystal Palace,Sunderland,1-0,1-0,H,1,2.5,UNDER,1,0,1,0,0,1,2026-12-16 07:38:39,https://xgmind.com/matches/20261216-crystal-palace-vs-sunderland/
+2026-12-16,Copa del Rey,Reddis,Real Sociedad,1-2,1-0,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-16 06:17:07,https://xgmind.com/matches/20261216-reddis-vs-real-sociedad/
+2026-12-16,Copa del Rey,Girona,Alaves,0-3,0-2,A,1,2.5,OVER,1,0,1,0,0,0,2026-12-16 06:12:42,https://xgmind.com/matches/20261216-girona-vs-alaves/
+2026-12-16,Copa del Rey,Castellón,Albacete,3-1,1-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-16 06:09:12,https://xgmind.com/matches/20261216-castellón-vs-albacete/
+2026-12-16,Pro League,Al-Fayha,Al-Nassr,2-4,1-2,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-16 04:12:14,https://xgmind.com/matches/20261216-al-fayha-vs-al-nassr/
+2026-12-16,FIFA Intercontinental Cup,Paris Saint Germain,Mamelodi Sundowns,2-0,1-0,H,1,2.5,UNDER,0,1,1,1,0,1,2026-12-16 04:08:24,https://xgmind.com/matches/20261216-paris-saint-germain-vs-mamelodi-sundowns/
+2026-12-16,Pro League,Al Shabab,NEOM,4-2,0-1,H,1,2.5,OVER,0,0,0,0,0,1,2026-12-16 03:08:57,https://xgmind.com/matches/20261216-al-shabab-vs-neom/
+2026-12-16,Pro League,Al-Fateh,Al Kholood,1-2,1-0,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-16 02:39:37,https://xgmind.com/matches/20261216-al-fateh-vs-al-kholood/
+2026-12-16,J1 League,Kashima,Machida Zelvia,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-16 01:14:53,https://xgmind.com/matches/20261216-kashima-vs-machida-zelvia/
+2026-12-16,J1 League,Gamba Osaka,Kashiwa Reysol,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-16 01:09:23,https://xgmind.com/matches/20261216-gamba-osaka-vs-kashiwa-reysol/
 2026-12-13,Primeira Liga,FC Porto,Estrela,3-2,1-1,H,1,2.5,OVER,1,0,0,1,0,0,2026-12-13 08:37:31,https://xgmind.com/matches/20261213-fc-porto-vs-estrela/
 2026-12-13,Segunda División,Valladolid,Tenerife,2-1,2-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-13 08:18:09,https://xgmind.com/matches/20261213-valladolid-vs-tenerife/
 2026-12-13,La Liga,Real Madrid,Osasuna,5-0,1-0,H,1,2.5,OVER,1,0,0,1,0,0,2026-12-13 08:14:34,https://xgmind.com/matches/20261213-real-madrid-vs-osasuna/
