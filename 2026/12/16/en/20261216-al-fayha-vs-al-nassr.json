@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603109,
+    "matchup": "Al-Fayha vs Al-Nassr",
+    "home_team": "Al-Fayha",
+    "away_team": "Al-Nassr",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-16 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-al-fayha-vs-al-nassr/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Fayha vs Al-Nassr Prediction & Match Analysis: Can Depleted Nassr Backline Hold? — xG Preview",
+    "meta": {
+      "matchId": "1603109",
+      "league": "Pro League",
+      "matchup": "Al-Fayha vs Al-Nassr",
+      "matchTime": "2026-12-16 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Nassr's intact elite front four should outscore Al-Fayha's leaky 2.25 xGA defense, though visiting defensive injuries require retaining the draw alongside an away victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Al-Nassr's 1.91 xG attack leads strongly against zero home clean sheets, while a depleted visiting backline keeps the draw alive (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: A 3.11 combined lambda, 85.7% home BTTS rate, and compromised visiting defense favor at least three goals with both sides scoring (Confidence: Moderate, Value: High)",
+      "1:1 Draw Variance: Goalkeeper O. Mosquera's +2.9 goals prevented and Al-Nassr finishing variance could hold the visitors to a share of the points (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603109",
+      "league": "Pro League",
+      "homeTeam": "Al-Fayha",
+      "awayTeam": "Al-Nassr",
+      "match_time": "16:00",
+      "match_highlight": "Depleted Al-Nassr backline faces resilient Al-Fayha at Al Majma'ah.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603109,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Al-Nassr's probable 1:2 attacking win against 2.25 xGA while protecting against a 1:1 draw driven by visiting defensive injuries, avoiding a single away call that ignores clean-sheet fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.11 combined lambda, 60.1% baseline Over 2.5 probability, and Al-Fayha's 85.7% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Fayha scored in 85.7% of home games while Al-Nassr scored in all 15 league fixtures yet hold a 28.6% away clean-sheet rate amid defensive absences."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 balances Al-Nassr's elite attack against their depleted defense, while 1:1 reflects Mosquera's shot-stopping and visiting finishing variance."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the top two Dixon-Coles total-goal densities (22.4% for 3 goals, 22.0% for 2 goals) and the 1:2 and 1:1 scorelines."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss captures Al-Nassr's 42.9% away half-time lead rate with 100% conversion, while Draw-Draw matches Al-Fayha's 66.7% half-time draw tendency and the 1:1 branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 04:12:14 UTC"
+}
