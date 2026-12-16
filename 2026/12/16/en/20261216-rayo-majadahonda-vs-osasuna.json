@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654372,
+    "matchup": "Rayo Majadahonda vs Osasuna",
+    "home_team": "Rayo Majadahonda",
+    "away_team": "Osasuna",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-16 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-rayo-majadahonda-vs-osasuna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rayo Majadahonda vs Osasuna Prediction & Preview: Can Rotated Osasuna Crack a Low Block?",
+    "meta": {
+      "matchId": "1654372",
+      "league": "Copa del Rey",
+      "matchup": "Rayo Majadahonda vs Osasuna",
+      "matchTime": "2026-12-16 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Osasuna's two-division Elo class advantage and deep bench support a controlled away victory in regulation time despite confirmed cup rotation.",
+    "possibilityAssessment": [
+      "Away Win backed by a 336-point Elo edge and superior La Liga squad depth (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by Rayo Majadahonda's compact 4-4-2 low block and Osasuna's rotated creative midfield (Confidence: Moderate, Value: Moderate)",
+      "90-minute stalemate contingency if rotated visitors fail to breach Cerro del Espino early (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654372",
+      "league": "Copa del Rey",
+      "homeTeam": "Rayo Majadahonda",
+      "awayTeam": "Osasuna",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Osasuna test Rayo Majadahonda's resilient home 4-4-2 block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654372,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Supported by a 0:2 primary projection as Osasuna's La Liga bench and 336-point Elo gap break down third-tier resistance over 90 minutes."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Rayo Majadahonda kept clean sheets in three straight home 90-minute ties while Osasuna manage rotation ahead of Villarreal."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Rayo Majadahonda averaged under 0.60 league goals per game and face an Osasuna side with clean sheets in both cup ties."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "0:1"
+        ],
+        "comment": "Both scores reflect Osasuna shutting out a low-output third-tier attack while winning either comfortably after halftime or by a single goal."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Tier-adjusted goal expectancy clusters around two or one total goals given home defensive compactness and away energy management."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "A level first half against Osasuna's rotated XI before second-half separation leads, with an early away breakthrough as the alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 08:26:26 UTC"
+}
