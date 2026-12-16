@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647902,
+    "matchup": "Liverpool vs Bournemouth",
+    "home_team": "Liverpool",
+    "away_team": "Bournemouth",
+    "league": "League Cup",
+    "kickoff_utc": "2026-12-16 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-liverpool-vs-bournemouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Liverpool vs Bournemouth Prediction & Match Analysis: Van Dijk Absence & Cup xG — Scoreline Preview",
+    "meta": {
+      "matchId": "1647902",
+      "league": "League Cup",
+      "matchup": "Liverpool vs Bournemouth",
+      "matchTime": "2026-12-16 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bournemouth are well positioned to avoid defeat inside 90 minutes at Anfield against a Liverpool side missing its confirmed defensive spine.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by a 90-minute stalemate or transition upset (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals driven by combined cup xG and depleted back lines (Confidence: High, Value: Moderate)",
+      "Both Teams To Score: Yes backed by Bournemouth set-piece efficiency and returning Liverpool creators (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:2",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647902",
+      "league": "League Cup",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Bournemouth",
+      "match_time": "20:00",
+      "match_highlight": "Van Dijk absence tests Liverpool against Bournemouth cup attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647902,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both a 2:2 regulation stalemate and a 1:2 Bournemouth upset because Van Dijk, Gravenberch, and Endo are confirmed out while Liverpool have wasted 83.3% of big cup chances."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Liverpool (2.00 xG, 2.05 xGA) and Bournemouth (2.60 xG, 2.42 decayed goals against) project an open scoring contest corroborated by 7 of the last 10 H2H meetings."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bournemouth's 42.9% set-piece threat and clinical forwards meet a Van Dijk-less Liverpool defense, while returning Mac Allister and Barcola unlock a fatigued Cherries back four."
+      },
+      "score": {
+        "selection": [
+          "2:2",
+          "1:2"
+        ],
+        "comment": "2:2 reflects balanced second-half exchanges into penalties, while 1:2 captures Bournemouth capitalizing if Liverpool's big-chance waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Combined cup expected-goal volume and mutual defensive vulnerabilities concentrate scoring around three to four total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Low first-half cup goal shares (33.3% Liverpool, 28.6% Bournemouth) point to a level break before second-half transitions decide either a 2:2 stalemate or 1:2 away win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 08:12:55 UTC"
+}
