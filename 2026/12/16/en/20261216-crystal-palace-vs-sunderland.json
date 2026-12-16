@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1647901,
+    "matchup": "Crystal Palace vs Sunderland",
+    "home_team": "Crystal Palace",
+    "away_team": "Sunderland",
+    "league": "League Cup",
+    "kickoff_utc": "2026-12-16 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261216-crystal-palace-vs-sunderland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Crystal Palace vs Sunderland Prediction & Match Analysis: Rotation vs Midfield Crisis — xG Preview",
+    "meta": {
+      "matchId": "1647901",
+      "league": "League Cup",
+      "matchup": "Crystal Palace vs Sunderland",
+      "matchTime": "2026-12-16 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Crystal Palace carry the edge to win or at least avoid 90-minute defeat against a midfield-depleted Sunderland in a controlled, sub-2.5-goal cup tie.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — Crystal Palace hold superior progression and home Elo edge while Draw covers cup rotation (Confidence: Moderate, Value: Moderate)",
+      "Total Goals Projection: Under 2.5 — Compressed 2-goal and 1-goal scoring bands supported by workload management and Sunderland's creative absences (Confidence: Moderate, Value: High)",
+      "BTTS Assessment: No — Sunderland's depleted attacking spine favors a 2:0 Palace shutout over an open two-way exchange (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1647901",
+      "league": "League Cup",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Sunderland",
+      "match_time": "19:30",
+      "match_highlight": "Rotated Palace press tests Sunderland's Xhaka-less midfield",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1647901,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a leading Crystal Palace win against Sunderland's depleted midfield alongside a 1:1 draw script if home cup rotation blunts finishing and concedes once."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Mutual pre-weekend squad management and Sunderland's missing midfield creators suppress scoring expectancy below 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Palace's two League Cup clean sheets and 1.15 xGA meet a Sunderland side missing Xhaka, Le Fée, Browne, and Talbi."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "2:0 reflects Palace's progression edge over Sunderland's 1.85 cup xGA, while 1:1 hedges against rotated home defensive lapses."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Both 2-goal and 1-goal bands capture a tight cup tie shaped by rotation and Sunderland's reduced attacking supply."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "A cautious rotated first half keeps the interval level before Palace's second-half depth either breaks through or settles for a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 07:38:40 UTC"
+}
