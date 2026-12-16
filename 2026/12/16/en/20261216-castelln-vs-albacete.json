@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654366,
+    "matchup": "Castellón vs Albacete",
+    "home_team": "Castellón",
+    "away_team": "Albacete",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-16 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-castellón-vs-albacete/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Castellón vs Albacete Tactical Breakdown & Match Analysis: Rotation Depth vs Depleted Road Attack",
+    "meta": {
+      "matchId": "1654366",
+      "league": "Copa del Rey",
+      "matchup": "Castellón vs Albacete",
+      "matchTime": "2026-12-16 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Castellón are projected to defeat a severely depleted Albacete side inside 90 minutes at Castalia, leaning on superior squad depth and second-half bench quality.",
+    "possibilityAssessment": [
+      "Home Win via superior second-half bench depth and Castalia home edge (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals driven by mutual cup rotations and recent scoring momentum (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes as Castellón rotate their starting goalkeeper and backline (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654366",
+      "league": "Copa del Rey",
+      "homeTeam": "Castellón",
+      "awayTeam": "Albacete",
+      "match_time": "18:00",
+      "match_highlight": "Rotated Castellón depth tests depleted Albacete in Copa del Rey clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654366,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Castellón's unbeaten Castalia foundation and superior bench depth should overcome mutual midweek rotation against an Albacete squad missing six first-team players."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both teams cleared Over 2.5 in 100% of their prior Copa del Rey ties, and rotated backlines with backup goalkeepers lift expected goal volume toward three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Castellón project to score multiple times against Albacete's 1.56 goals-conceded defense, while resting starting goalkeeper R. Matthys opens a narrow window for Albacete to score once."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "A 2:1 home win reflects rotated defensive vulnerability alongside Castellón's second-half superiority, while 2:0 covers a repeat of September's league shutout if Albacete's missing forwards stall."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals serves as the primary expectation in an open cup tie with rotated defenses, closely followed by a controlled two-goal home victory."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Castellón's rotated XI may probe through a level first half before bench quality seals victory, while an early breakthrough against Albacete's makeshift defense keeps Win-Win in play."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 06:09:12 UTC"
+}
