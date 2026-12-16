@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654371,
+    "matchup": "Mirandes vs Deportivo La Coruna",
+    "home_team": "Mirandes",
+    "away_team": "Deportivo La Coruna",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-16 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-mirandes-vs-deportivo-la-coruna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Mirandes vs Deportivo La Coruna Prediction & Match Analysis: Can Cup Rotation Unlock Anduva? — xG Preview",
+    "meta": {
+      "matchId": "1654371",
+      "league": "Copa del Rey",
+      "matchup": "Mirandes vs Deportivo La Coruna",
+      "matchTime": "2026-12-16 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Draw / Away Win leaning toward a 1:2 Deportivo La Coruna victory alongside Over 2.5 goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Primary 1:2 away win with 1:1 draw branch) (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals & BTTS: Yes driven by Deportivo's 1.73 cup xG and five-match conceding streak (Confidence: Moderate, Value: High)",
+      "HT/FT Reversal hedge (Loss-Draw) if early Deportivo pressure fades under rotation fatigue (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654371",
+      "league": "Copa del Rey",
+      "homeTeam": "Mirandes",
+      "awayTeam": "Deportivo La Coruna",
+      "match_time": "20:00",
+      "match_highlight": "Deportivo cup rotation tests leaky defense against Anduva press.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654371,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Deportivo's two-division class edge supports a 1:2 away win, while confirmed cup rotation and five consecutive games conceding justify covering the 1:1 regulation draw."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Deportivo average 1.73 xG in the cup and have cleared 2.5 goals in four of their last five matches while conceding 12 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Deportivo have both scored and conceded in five straight outings, while Mirandes's fit playmaker Javier Hernandez faces a rotated visiting defense."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Deportivo's superior finishing depth prevailing late; 1:1 covers the stalemate branch if rotation blunts visiting precision."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the 1:2 primary script, while two goals cover a tighter 1:1 knockout deadlock."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Mirandes's fresh legs hold a rotated Deportivo XI level at the break before either visiting bench quality breaks through (Draw-Loss) or the stalemate holds (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 08:21:20 UTC"
+}
