@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1639883,
+    "matchup": "Napoli vs Fiorentina",
+    "home_team": "Napoli",
+    "away_team": "Fiorentina",
+    "league": "Coppa Italia",
+    "kickoff_utc": "2026-12-16 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-napoli-vs-fiorentina/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Napoli vs Fiorentina Tactical Breakdown & Probabilistic Modeling: Injury Clouds vs Viola Away Leaks",
+    "meta": {
+      "matchId": "1639883",
+      "league": "Coppa Italia",
+      "matchup": "Napoli vs Fiorentina",
+      "matchTime": "2026-12-16 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project Napoli to advance via a 2:1 90-minute win or 1:1 regulation draw (Home Win / Draw) in an open contest clearing Over 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — Prioritize Napoli's home superiority and midfield thrust over a leaking Viola backline while retaining the 90-minute draw against rotation risk (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & BTTS Angle: Over 2.5 & BTTS Yes — 2.90 derived lambda_total and depleted defenses on both sides favor both teams finding the net (Confidence: Moderate, Value: High)",
+      "Alternative Stalemate Script: 2 Goals / 1:1 — If De Bruyne and Neres miss out and Napoli rotate heavily, a cautious tempo points toward a 1:1 cup deadlock (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1639883",
+      "league": "Coppa Italia",
+      "homeTeam": "Napoli",
+      "awayTeam": "Fiorentina",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Napoli defense hosts leaky Fiorentina in Coppa Italia clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1639883,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Napoli's 2:1 home-win edge over Fiorentina's 2.13 away goals-conceded rate alongside the 1:1 draw script created by home defensive absences and cup rotation, where a single call would ignore realistic stalemate risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.90 derived lambda_total, Fiorentina's 2.07 Serie A goals conceded per match, and 7 of the last 10 H2Hs exceeding 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Fiorentina hold zero Serie A clean sheets and miss Pongračić, while Napoli miss Buongiorno, Beukema, and Meret after conceding in 4 of their last 5 games."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Napoli's home scoring edge over Fiorentina's road leaks, while 1:1 covers rotation-induced stalemates similar to their 2026-09-20 league meeting."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals tracks the 2.90 derived expectancy and recent 2:1 H2Hs in Naples, while 2 goals accounts for the 1:1 cup draw or 2:0 home win."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects a cautious rotated opening half before Napoli's depth prevails, while Win-Draw covers an early home lead undone by a patched backline late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 08:09:15 UTC"
+}
