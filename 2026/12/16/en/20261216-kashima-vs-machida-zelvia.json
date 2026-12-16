@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556159,
+    "matchup": "Kashima vs Machida Zelvia",
+    "home_team": "Kashima",
+    "away_team": "Machida Zelvia",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-16 10:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-kashima-vs-machida-zelvia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kashima vs Machida Zelvia Tactical Breakdown & Probabilistic Modeling: xG Divergence Meets Road Steel",
+    "meta": {
+      "matchId": "1556159",
+      "league": "J1 League",
+      "matchup": "Kashima vs Machida Zelvia",
+      "matchTime": "2026-12-16 10:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Machida Zelvia's 6W-2D-0L away record, 0.72 league goals-conceded rate, and 41.3% modeled win probability anchor a Draw / Away Win direction in a high-scoring BTTS encounter.",
+    "possibilityAssessment": [
+      "Machida Zelvia's 1.80 xG per match, 14 set-piece goals, and +24-hour rest edge target Kashima's 1.78 actual goals conceded per match (Confidence: Moderate, Value: High)",
+      "Over 2.5 total goals is supported by a 2.87 combined statistical lambda, 3.42 combined xG, and 61.1% seasonal Over 2.5 rate for Kashima (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) aligns with a 58.4% model baseline as Kashima have scored in 8 of 9 home league fixtures while keeping clean sheets in just 16.7% overall (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556159",
+      "league": "J1 League",
+      "homeTeam": "Kashima",
+      "awayTeam": "Machida Zelvia",
+      "match_time": "10:00",
+      "match_highlight": "Machida's unbeaten away defense tests Kashima's leaky high-possession structure.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556159,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Machida Zelvia lead at 41.3% modeled win probability behind a 6W-2D-0L road record, while Draw covers the 12.2% modal 1:1 script against Kashima's 77.8% home unbeaten rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.87 combined lambda, 3.42 combined xG, and Kashima's 1.78 league goals conceded per game support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kashima have scored in 8 of 9 home league games (16.7% clean-sheet rate overall) while Machida carry a 78.3% modeled scoring probability."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Machida's second-half transition edge over a fatigued host, while 1:1 mirrors the modal Poisson outcome and May's H2H result."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects Kashima's open defensive transitions and Machida's recent high-scoring run, with 2 goals covering a tighter 1:1 road stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Machida draw 50.0% of their first halves and score 67.6% of their goals after the break, pointing to level intervals resolving toward an away win or draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 01:14:53 UTC"
+}
