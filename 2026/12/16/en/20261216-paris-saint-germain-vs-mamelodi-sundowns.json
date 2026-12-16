@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1657014,
+    "matchup": "Paris Saint Germain vs Mamelodi Sundowns",
+    "home_team": "Paris Saint Germain",
+    "away_team": "Mamelodi Sundowns",
+    "league": "FIFA Intercontinental Cup",
+    "kickoff_utc": "2026-12-16 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-paris-saint-germain-vs-mamelodi-sundowns/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Paris Saint Germain vs Mamelodi Sundowns Prediction & Match Analysis: Can PSG Break Sundowns' Low Block?",
+    "meta": {
+      "matchId": "1657014",
+      "league": "FIFA Intercontinental Cup",
+      "matchup": "Paris Saint Germain vs Mamelodi Sundowns",
+      "matchTime": "2026-12-16 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Paris Saint Germain's midfield progression and defensive discipline should produce a comfortable ordinary-time shutout victory over a depleted, post-extra-time Mamelodi Sundowns.",
+    "possibilityAssessment": [
+      "Ordinary full-time PSG victory anchored by Vitinha and Nuno Mendes supply against a fatigued back three (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals paired with BTTS: No driven by a one-sided 3:0 attacking projection (Confidence: Moderate, Value: Moderate)",
+      "Controlled 2:0 PSG shutout branch if Sundowns' compact 5-3-2 delays the opening breakthrough (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1657014",
+      "league": "FIFA Intercontinental Cup",
+      "homeTeam": "Paris Saint Germain",
+      "awayTeam": "Mamelodi Sundowns",
+      "match_time": "16:00",
+      "match_highlight": "PSG midfield progression tests depleted Sundowns low block after 120-minute semifinal.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1657014,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "PSG's Vitinha-led ball progression, 0.48 decayed goals conceded, and Sundowns' 120-minute fatigue concentrate probability cleanly on a 3:0 or 2:0 ordinary-time home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Market totals at 1.30 and PSG's 1.76 decayed scoring output against elite European opposition point to three home goals against a tiring African back line."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "PSG's three clean sheets in four matches meet a Sundowns attack missing Tashreeq Matthews, Nuno Santos, and Brayan León after a 0:0 draw with Palmeiras."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects PSG breaking down Sundowns' tired back three late, while 2:0 accounts for PSG managing tempo without injured wingers Kvaratskhelia and Doué."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total goal output concentrates on 2 to 3 PSG goals, with Sundowns' depleted attack unlikely to contribute to the tally."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "PSG's passing tempo favors leading before the break, though Sundowns' compact 5-3-2 could hold until half-time before 120-minute fatigue tells late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 04:08:25 UTC"
+}
