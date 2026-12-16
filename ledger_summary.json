@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15 07:03 UTC",
+  "updated_at_utc": "2026-12-16 07:03 UTC",
   "terminal_url": "https://xgmind.com",
   "telegram_url": "https://t.me/xgmind_ai",
   "all_time": {
@@ -15,13 +15,13 @@
     "rate_btts": 55.4
   },
   "rolling_30d": {
-    "total": 1617,
-    "hits_1x2": 1142,
+    "total": 1478,
+    "hits_1x2": 1043,
     "rate_1x2": 70.6,
-    "hits_ou": 900,
-    "rate_ou": 55.7,
-    "hits_score": 346,
-    "rate_score": 21.4,
+    "hits_ou": 827,
+    "rate_ou": 56.0,
+    "hits_score": 323,
+    "rate_score": 21.9,
     "hits_btts": 764,
     "btts_total": 1378,
     "rate_btts": 55.4
