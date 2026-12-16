@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556160,
+    "matchup": "Kyoto Sanga vs Vissel Kobe",
+    "home_team": "Kyoto Sanga",
+    "away_team": "Vissel Kobe",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-16 11:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-kyoto-sanga-vs-vissel-kobe/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Kyoto Sanga vs Vissel Kobe: Expected Goals (xG), Defensive Gaps & Match Intelligence",
+    "meta": {
+      "matchId": "1556160",
+      "league": "J1 League",
+      "matchup": "Kyoto Sanga vs Vissel Kobe",
+      "matchTime": "2026-12-16 11:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win led by Vissel Kobe's 1:2 away script best aligns with the visitors' xG and set-piece supremacy while respecting Kyoto Sanga's resilient home scoring floor.",
+    "possibilityAssessment": [
+      "Draw / Away Win — Vissel Kobe lead on 1.59 xG/game, 32.7% set-piece output, and 75.0% away second-half conversion from level halves, while 1:1 covers Kyoto's 88.9% home scoring rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes — Supported by a 2.82 lambda total, 77.8% home Over 2.5 and BTTS rates for Kyoto Sanga, and both teams' 72.7%-78.1% scoring probabilities (Confidence: Moderate, Value: Moderate)",
+      "Early Kyoto Sanga Lead Resistance — Kyoto lead at half-time in 55.6% of home matches against a Kobe side with 0.0% recovery from half-time deficits (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556160",
+      "league": "J1 League",
+      "homeTeam": "Kyoto Sanga",
+      "awayTeam": "Vissel Kobe",
+      "match_time": "11:00",
+      "match_highlight": "Vissel Kobe's set-piece edge tests Kyoto Sanga's fragile home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556160,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Vissel Kobe lead on xG, set-piece threat, and rest advantage for a 1:2 away win, while Draw covers the 1:1 script given Kobe's 44.4% away loss rate and Kyoto's 88.9% home scoring floor."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.82 lambda total, 53.5% Over 2.5 model probability, and Kyoto's 77.8% home Over 2.5 rate support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kobe's 1.59 xG against Kyoto's 11.1% clean-sheet rate meets Kyoto's 88.9% home scoring floor and Kobe's 1.36 xGA."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Vissel Kobe's second-half away edge over a leaky host defense, while 1:1 reflects the highest-density Dixon-Coles stalemate script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 1:2 tactical convergence ahead of the tight 2-goal (1:1) branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Vissel Kobe draw 44.4% of away first halves and win 75.0% of them after the break (Draw-Loss), with Draw-Draw covering a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 01:19:34 UTC"
+}
