@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654370,
+    "matchup": "Arosa vs Atletico Madrid",
+    "home_team": "Arosa",
+    "away_team": "Atletico Madrid",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-16 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-arosa-vs-atletico-madrid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arosa vs Atletico Madrid Prediction & Match Analysis: Can Rotated Atleti Unlock A Lomba?",
+    "meta": {
+      "matchId": "1654370",
+      "league": "Copa del Rey",
+      "matchup": "Arosa vs Atletico Madrid",
+      "matchTime": "2026-12-16 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atletico Madrid are projected to avoid regulation-time defeat behind their superior La Liga squad depth, led by a 0:2 away victory while formally covering a 90-minute stalemate.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Atletico Madrid's midfield quality and Arosa's second-half fade, with the Draw retained for heavy visitor rotation (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals driven by Arosa's four-match low-scoring run and Atletico's four confirmed attacking absences (Confidence: Moderate, Value: High)",
+      "BTTS: No as Arosa's recent scoring drought meets international-grade center-backs Cristian Romero and Robin Le Normand (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654370",
+      "league": "Copa del Rey",
+      "homeTeam": "Arosa",
+      "awayTeam": "Atletico Madrid",
+      "match_time": "20:00",
+      "match_highlight": "Injury-hit rotated Atletico Madrid test Arosa's home Copa del Rey clean-sheet streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654370,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Away Win leads via 0:2 on three-tier class superiority, while Draw (1:1) is formally retained because four confirmed attacking absences and rotation leave Atletico vulnerable to 90-minute cup frustration."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Arosa's last four matches all stayed under 2.5 goals, and Atletico's depleted, rotated attack points toward a measured 1–2 goal cup contest."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Arosa enter off back-to-back scoreless league games (0.58 decayed goals for) and face a top-flight defensive core capable of holding a shutout."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:1"
+        ],
+        "comment": "0:2 reflects Atletico breaking down fourth-tier resistance after half-time, while 1:1 covers the risk of their five-match conceding streak extending in a tight 90-minute stalemate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Goal density centers on two goals (0:2 or 1:1) with a one-goal grind (0:1) as the secondary low-scoring cup branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Arosa held 0-0 half-times in both prior Copa ties, making a level interval before either a second-half Atletico breakthrough or a full-time stalemate the primary fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 08:16:39 UTC"
+}
