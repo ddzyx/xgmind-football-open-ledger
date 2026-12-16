@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603114,
+    "matchup": "Al Shabab vs NEOM",
+    "home_team": "Al Shabab",
+    "away_team": "NEOM",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-16 14:45:00",
+    "source_url": "https://xgmind.com/matches/20261216-al-shabab-vs-neom/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Shabab vs NEOM Prediction & Match Analysis: Can Midfield Edge Break Galtier's Block? — xG Preview",
+    "meta": {
+      "matchId": "1603114",
+      "league": "Pro League",
+      "matchup": "Al Shabab vs NEOM",
+      "matchTime": "2026-12-16 14:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Shabab hold the stronger midfield progression and home unbeaten floor against a low-scoring NEOM side, pointing to Home Win / Draw in a tight Under 2.5 contest.",
+    "possibilityAssessment": [
+      "Al Shabab's 62.7 midfield threat index and four-win-in-five surge challenge NEOM's 28.6% away clean-sheet rate (Confidence: Moderate, Value: High)",
+      "NEOM's 1.15 xGA defensive suppression and 85.7% away Under 2.5 trend point toward a low-scoring 1:1 or 1:0 outcome (Confidence: Moderate, Value: Moderate)",
+      "Al Shabab's 1.65 xGA defensive exposure gives Benrahma and Lacazette a viable path to score once in transition (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603114",
+      "league": "Pro League",
+      "homeTeam": "Al Shabab",
+      "awayTeam": "NEOM",
+      "match_time": "14:45",
+      "match_highlight": "Carrasco and Adli test NEOM's compact road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603114,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 1:1 modal draw against NEOM's 1.15 xGA block and a 1:0 Al Shabab win led by their 36.4% home edge, whereas a single call leaves one major script uncovered."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 51.6% Poisson Under 2.5 baseline, NEOM's 85.7% away Under 2.5 rate, and both clubs wasting over 65% of big chances."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 53.7% BTTS model baseline as Al Shabab's 1.62 xG attack meets a 1.65 xGA defense exposed to Benrahma and Lacazette."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads at 13.1% model density on two-way single-goal expectancy, with 1:0 (9.0%) capturing Al Shabab's clean-sheet win script if NEOM's away drought continues."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (25.7%) and 1 goal (17.9%) reflect the expected low-scoring ceiling around NEOM's 0.93 goals conceded per match."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Both sides draw heavily at half-time before Al Shabab push late for Draw-Win, while Win-Draw captures Al Shabab's fast start meeting their 33.3% lead-erosion rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 03:08:57 UTC"
+}
