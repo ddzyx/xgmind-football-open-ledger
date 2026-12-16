@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654373,
+    "matchup": "Sant Andreu vs Valencia",
+    "home_team": "Sant Andreu",
+    "away_team": "Valencia",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-16 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261216-sant-andreu-vs-valencia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sant Andreu vs Valencia: Expected Goals (xG), Rotation & Cup Preview",
+    "meta": {
+      "matchId": "1654373",
+      "league": "Copa del Rey",
+      "matchup": "Sant Andreu vs Valencia",
+      "matchTime": "2026-12-16 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Valencia's retained La Liga attacking firepower supports a 1:2 away win projection alongside Over 2.5 goals and Both Teams To Score, with the 90-minute Draw formally covered due to four rested defensive starters.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Valencia's attacking depth and Elo gap, covering a 1:1 stalemate from defensive rotation (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals driven by Valencia's 1.98 cup xG rate and both teams' recent home/away defensive openings (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes backed by Sant Andreu's Narcís Sala transition threat against an unshielded backup goalkeeper (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654373",
+      "league": "Copa del Rey",
+      "homeTeam": "Sant Andreu",
+      "awayTeam": "Valencia",
+      "match_time": "20:00",
+      "match_highlight": "Valencia's four rested starters test their attacking depth at Narcís Sala.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654373,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the leading 1:2 Valencia win via superior attacking class alongside the 1:1 draw script created by resting four defensive starters, whereas a single call would ignore verified rotation risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Valencia's 1.98 cup xG per match meets a Sant Andreu backline beaten 0:6 by Alcorcón, while Valencia's rotated spine raises concession risk toward three total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Valencia's La Liga forwards hold a high scoring floor while missing Dimitrievski, Copete, Gayà, and Guido Rodríguez compromises their clean-sheet shield."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Projects Valencia's attacking quality deciding a competitive cup tie 1:2, with 1:1 covering a tight 90-minute stalemate if rotation dulls early cohesion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Centers on a 3-goal 1:2 outcome with a 2-goal 1:1 branch if Valencia manages tempo ahead of weekend league action."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Anticipates an even opening half against Sant Andreu's fresh legs before Valencia's bench forces a second-half win or settles for a regulation draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 08:30:38 UTC"
+}
