@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603108,
+    "matchup": "Al-Fateh vs Al Kholood",
+    "home_team": "Al-Fateh",
+    "away_team": "Al Kholood",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-16 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261216-al-fateh-vs-al-kholood/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Fateh vs Al Kholood Tactical Breakdown & Probabilistic Modeling: High-xG Chaos Meets Defensive Fragility",
+    "meta": {
+      "matchId": "1603108",
+      "league": "Pro League",
+      "matchup": "Al-Fateh vs Al Kholood",
+      "matchTime": "2026-12-16 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Kholood's superior vertical attack (1.91 xG per match) positions the visitors to avoid defeat against 17th-placed Al-Fateh in a high-scoring encounter where both teams find the net.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by Al Kholood's 1.91 xG output and Al-Fateh's 71.4% home loss rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes anchored by 3.62 combined lambda and Al Kholood's 0.0% clean-sheet rate (Confidence: High, Value: High)",
+      "2:2 High-Scoring Draw hedges visiting defensive exposure if E. Utkus misses out with his ankle bruise (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603108",
+      "league": "Pro League",
+      "homeTeam": "Al-Fateh",
+      "awayTeam": "Al Kholood",
+      "match_time": "14:30",
+      "match_highlight": "Al Kholood's 1.91 xG attack targets 17th-placed Al-Fateh despite zero visiting clean sheets.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603108,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains the 1:2 away win led by Al Kholood's 1.91 xG edge alongside the 2:2 draw because Al Kholood have won just once in eight away games with zero clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.62 combined lambda and two defenses conceding 2.01 and 1.89 xGA per match yield a 70.1% Over 2.5 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al Kholood hold a 0.0% clean-sheet rate across 15 league games (87.5% away BTTS) while scoring in 87.5% of road fixtures against a 2.01-xGA host."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Al Kholood's transition edge against a thin Al-Fateh bench, while 2:2 covers the open road-draw script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.2%) and four (19.2%) total goals represent the top two probability peaks around the 3.62 expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Al Kholood have been tied at half-time in 75.0% of away games, pointing to a level opening 45 minutes before second-half quality decides between a 1:2 away win and a 2:2 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-16 02:39:38 UTC"
+}
