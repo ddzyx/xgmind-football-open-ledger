@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636481,
+    "matchup": "Universitatea Craiova vs FC Copenhagen",
+    "home_team": "Universitatea Craiova",
+    "away_team": "FC Copenhagen",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-universitatea-craiova-vs-fc-copenhagen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Universitatea Craiova vs FC Copenhagen Tactical Breakdown: Suspended Stoppers Threaten Home Streak",
+    "meta": {
+      "matchId": "1636481",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Universitatea Craiova vs FC Copenhagen",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win is projected as the most balanced full-time trajectory as FC Copenhagen's elite European prevention exploits Universitatea Craiova's depleted backline.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Copenhagen's 0.61 xGA defensive floor and 80% European road unbeaten rate (Confidence: Moderate, Value: High)",
+      "Under 2.5 & BTTS: Yes supported by 53.4% Under 2.5 and 52.3% BTTS Yes model alignment around a 1:1 central script (Confidence: Moderate, Value: Moderate)",
+      "Narrow 0:1 Away Win contingency if Diant Ramaj anchors Copenhagen's block against Craiova's 68.4% big-chance waste rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636481",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Universitatea Craiova",
+      "awayTeam": "FC Copenhagen",
+      "match_time": "20:00",
+      "match_highlight": "Craiova's suspended center-backs face Copenhagen's structured European defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636481,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the modal 1:1 stalemate and a 0:1 away steal, as Craiova's dual center-back suspensions negate their home edge enough to prevent a reliable single-outcome call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.54 combined lambda, 53.4% model Under probability, Copenhagen's 0.61 xGA/match prevention, and >68% big-chance waste from both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Craiova's 73.6% scoring probability meets Copenhagen's 70.2% scoring floor with both clubs missing starting center-backs in Europe."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 leads at 13.3% model density as mutual attacks breach patched defenses, while 0:1 (8.9%) covers a clinical shutout if Copenhagen contains Craiova's transitions."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.1%) and 3 goals (21.5%) represent the top two Poisson expectations, balancing tactical containment against late-game defensive fatigue."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "A tight, cautious first half favors level parity at the break before either remaining deadlocked at 1:1 or tipping late toward Copenhagen."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 10:14:15 UTC"
+}
