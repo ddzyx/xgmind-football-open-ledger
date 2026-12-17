@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636458,
+    "matchup": "FC Nordsjaelland vs KuPS",
+    "home_team": "FC Nordsjaelland",
+    "away_team": "KuPS",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-fc-nordsjaelland-vs-kups/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling FC Nordsjaelland vs KuPS: Expected Goals (xG), Lineup Absences & Match Preview",
+    "meta": {
+      "matchId": "1636458",
+      "league": "UEFA Europa Conference League",
+      "matchup": "FC Nordsjaelland vs KuPS",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project FC Nordsjaelland to secure a clean-sheet Home Win in regulation time against eliminated, captain-less KuPS, with total scoring reaching 3 goals (Over 2.5, BTTS No).",
+    "possibilityAssessment": [
+      "Home Win behind Ibrahim Adel and Alexander Lind exploiting KuPS's 2.42 xGA per match (Confidence: High, Value: Moderate)",
+      "Over 2.5 Goals & BTTS No via one-sided Danish dominance against an attack missing Petteri Pennanen (Confidence: Moderate, Value: Moderate)",
+      "Conservative 2:0 home victory if FCN manages fatigue after 74 hours of rest (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636458",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "FC Nordsjaelland",
+      "awayTeam": "KuPS",
+      "match_time": "20:00",
+      "match_highlight": "Unbeaten FCN home attack faces KuPS without suspended captain Pennanen.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636458,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a projected 3:0 clean-sheet victory as FC Nordsjaelland's progressive attack exploits KuPS's 2.42 xGA per match and Petteri Pennanen's suspension."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.17 combined lambda, 61.4% Dixon-Coles Over 2.5 probability, FCN's 80% home UECL Over 2.5 rate, and 1.33 market pricing."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "KuPS averages 0.40 goals per league-stage match with an 85.7% big-chance waste rate and misses suspended Petteri Pennanen against FCN's 60% home UECL clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 captures FCN's top-eight goal-difference push without conceding; 2:0 covers conservative second-half rotation after a 74-hour cup turnaround."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.6%) represent the two highest-density buckets in the Dixon-Coles total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "FCN led at half-time in 60% of home UECL ties and converted all five HT leads overall; Draw-Win covers KuPS's 42.9% HT draw rate before FCN's second-half surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 09:30:16 UTC"
+}
