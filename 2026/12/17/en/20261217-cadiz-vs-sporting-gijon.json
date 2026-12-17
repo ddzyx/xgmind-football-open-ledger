@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654374,
+    "matchup": "Cadiz vs Sporting Gijon",
+    "home_team": "Cadiz",
+    "away_team": "Sporting Gijon",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-17 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-cadiz-vs-sporting-gijon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cadiz vs Sporting Gijon Prediction & Match Analysis: Can Depleted Visitors Halt Home xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1654374",
+      "league": "Copa del Rey",
+      "matchup": "Cadiz vs Sporting Gijon",
+      "matchTime": "2026-12-17 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cadiz hold the tactical edge to win or draw in 90 minutes against an injury-depleted Sporting Gijon side inside a compact, low-scoring Copa del Rey contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by Cadiz's 2.40 cup xG/match and Sporting's five confirmed injuries (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals aligned with Sporting's three consecutive clean sheets and four-game league scoring drought (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: No driven by Sporting's depleted road attack missing Alex Corredera and Alejo Sarco (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654374",
+      "league": "Copa del Rey",
+      "homeTeam": "Cadiz",
+      "awayTeam": "Sporting Gijon",
+      "match_time": "18:00",
+      "match_highlight": "Injury-hit Sporting midfield visits Cadiz in tight Copa del Rey tie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654374,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both a narrow 1:0 Cadiz breakthrough against Sporting's depleted midfield and a 1:1 stalemate given Sporting's three-match shutout streak and Cadiz's rotational risk, avoiding an overcommitted single call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Sporting's 0.40 cup xG/match, four straight scoreless league games, and three consecutive clean sheets point strongly toward a low-scoring 90-minute tie."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Missing key midfielder Alex Corredera and forwards Alejo Sarco and Konrad de la Fuente, Sporting's away scoring floor is heavily constrained against Cadiz."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 captures Cadiz's superior home creation breaking down a compact visitor late, while 1:1 covers Cadiz's recurring second-half defensive fragility."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Both total-goal counts sit squarely under 2.5, reflecting tight knockout margins and Sporting's conservative road structure."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams skew heavily toward second-half goals in cup play, projecting a level interval before Cadiz push late or Sporting hold for extra time."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 06:14:41 UTC"
+}
