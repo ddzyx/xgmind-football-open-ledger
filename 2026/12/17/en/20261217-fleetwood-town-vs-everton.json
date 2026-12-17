@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1648238,
+    "matchup": "Fleetwood Town vs Everton",
+    "home_team": "Fleetwood Town",
+    "away_team": "Everton",
+    "league": "League Cup",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-fleetwood-town-vs-everton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fleetwood Town vs Everton Tactical Breakdown & Probabilistic Modeling: Can Low Block Stop Everton xG?",
+    "meta": {
+      "matchId": "1648238",
+      "league": "League Cup",
+      "matchup": "Fleetwood Town vs Everton",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Everton's verified Premier League midfield quality and superior cup chance creation support an ordinary full-time Away Win at Highbury Stadium.",
+    "possibilityAssessment": [
+      "Away Win driven by Everton's sustained second-half pressure and clear territorial dominance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals backed by Everton's 2.85 League Cup xG per match against tiring fourth-tier legs (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals (0:2) contingency if Fleetwood's compact shape delays the opener and Everton manage the late lead (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1648238",
+      "league": "League Cup",
+      "homeTeam": "Fleetwood Town",
+      "awayTeam": "Everton",
+      "match_time": "20:00",
+      "match_highlight": "Everton line-breaking midfield tests Fleetwood Town's resilient cup low block",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1648238,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Anchored on the 0:3 projection, Everton's 2.85 League Cup xG per match and senior squad commitment outweigh Fleetwood's 0.60 xG output."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Everton's 2.85 xG per cup tie and second-half scoring surge against League Two opposition point above the 2.5 goal threshold."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Fleetwood's 0.60 cup xG per game and zero set-piece goals struggle to breach Everton's 0.35 xGA cup defensive structure."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:2"
+        ],
+        "comment": "Both scorelines reflect Everton clean-sheet control, splitting between late second-half expansion (0:3) and conservative lead management (0:2)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals captures Everton's dominant cup scoring rate, with two goals covering a tighter low-block containment script."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Loss-Loss covers Everton asserting early control, while Draw-Loss accounts for Fleetwood holding until half-time before tiring late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 10:17:40 UTC"
+}
