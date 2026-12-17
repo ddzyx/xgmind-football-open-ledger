@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1657301,
+    "matchup": "Kongsvinger vs Ham-Kam",
+    "home_team": "Kongsvinger",
+    "away_team": "Ham-Kam",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-17 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-kongsvinger-vs-ham-kam/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kongsvinger vs Ham-Kam Prediction & Match Analysis: Home Fortress vs Injury-Hit Visitors — Scoreline Preview",
+    "meta": {
+      "matchId": "1657301",
+      "league": "Eliteserien",
+      "matchup": "Kongsvinger vs Ham-Kam",
+      "matchTime": "2026-12-17 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kongsvinger's 11-day recovery edge and Gjemselund home firepower position them to edge or hold an injury-hit Ham-Kam side in a lively first leg.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on Kongsvinger's 11W-2D-2L home league record and Ham-Kam's 97-hour turnaround (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by Ham-Kam's 78.6% away Over 2.5 frequency and Kongsvinger's 5.40 average home match goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes as Kongsvinger's 17% clean-sheet rate meets Ham-Kam's 26.2% set-piece scoring threat (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1657301",
+      "league": "Eliteserien",
+      "homeTeam": "Kongsvinger",
+      "awayTeam": "Ham-Kam",
+      "match_time": "17:00",
+      "match_highlight": "Rested Kongsvinger home attack tests Ham-Kam's depleted road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1657301,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home edge from Kongsvinger's Gjemselund scoring power and a 1:1 stalemate from Ham-Kam's two-legged caution, since Eliteserien tier parity prevents excluding the draw."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Ham-Kam conceded in 13 of 14 away games (78.6% Over 2.5) while Kongsvinger scored 56 goals in 15 home league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kongsvinger scored in 15 of 15 home matches with a 17% overall clean-sheet rate, while Ham-Kam's set pieces exploit porous transition defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Kongsvinger's superior freshness and home finishing against Ham-Kam's -4.7 goalkeeper goals prevented, with 1:1 covering a compact two-legged deadlock."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals capture the 2:1 primary path across two porous defenses, while two goals reflect the 1:1 tactical containment branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects a tight freezing first half before rested Kongsvinger pull clear late, while Win-Draw covers Ham-Kam's 28.6% deficit recovery rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 05:09:37 UTC"
+}
