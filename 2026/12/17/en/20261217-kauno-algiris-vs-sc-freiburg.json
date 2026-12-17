@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636436,
+    "matchup": "Kauno Žalgiris vs SC Freiburg",
+    "home_team": "Kauno Žalgiris",
+    "away_team": "SC Freiburg",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-kauno-algiris-vs-sc-freiburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kauno Žalgiris vs SC Freiburg Prediction & Match Analysis: Can Hosts Exploit Matanović Absence?",
+    "meta": {
+      "matchId": "1636436",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Kauno Žalgiris vs SC Freiburg",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back SC Freiburg for an ordinary full-time Away Win as their midfield progression, set-piece efficiency, and top-eight urgency outweigh confirmed forward absences against a porous Kauno Žalgiris defense.",
+    "possibilityAssessment": [
+      "Away Win for SC Freiburg driven by midfield control, set-piece superiority, and host defensive fragility (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and 1:2 Away Win supported by 3.21 combined lambda and both teams' high-scoring European profiles (Confidence: Moderate, Value: Moderate)",
+      "0:2 Away Shutout contingency if missing attackers slow tempo and Kauno's five-week domestic hiatus blunts counter-attacks (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636436",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Kauno Žalgiris",
+      "awayTeam": "SC Freiburg",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Freiburg chase top-eight Round of 16 berth against leaky Kauno defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636436,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Freiburg's 1.98 away goal expectancy, set-piece edge, and Kauno's 2.80 conceded-goals rate support a 1:2 away victory despite Matanović's absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.21 lambda and Over 2.5 rates of 80.0% for Kauno and 85.7% for Freiburg in Europe support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Kauno scored in both home European ties while Freiburg carry just a 14.3% Conference League clean-sheet rate and five straight games without a shutout."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 reflects Freiburg's second-half quality overcoming leaky defending (9.7%), while 0:2 covers controlled away dominance if Kauno's layoff blunts their attack."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three (22.2%) and two (21.3%) total goals lead the Poisson distribution, balancing Kauno's 2.80 goals conceded against Freiburg's missing forwards."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Freiburg draw 42.9% of European first halves before winning second halves (66.7% second-half goal share), while Kauno trailed at half-time in four of five ties."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 09:13:48 UTC"
+}
