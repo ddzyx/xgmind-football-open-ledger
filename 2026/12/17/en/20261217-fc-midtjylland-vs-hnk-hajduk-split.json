@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636450,
+    "matchup": "FC Midtjylland vs HNK Hajduk Split",
+    "home_team": "FC Midtjylland",
+    "away_team": "HNK Hajduk Split",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-fc-midtjylland-vs-hnk-hajduk-split/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Midtjylland vs HNK Hajduk Split Prediction & Match Analysis: Injury Crisis Meets Home Momentum",
+    "meta": {
+      "matchId": "1636450",
+      "league": "UEFA Europa Conference League",
+      "matchup": "FC Midtjylland vs HNK Hajduk Split",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Midtjylland are projected to secure a clean-sheet Home Win against a severely depleted HNK Hajduk Split side, anchored by a 2:0 scoreline under Under 2.5 and BTTS: No.",
+    "possibilityAssessment": [
+      "Thesis 1: FC Midtjylland Home Win driven by vertical progression, 145-point Elo advantage, and four-match winning streak (Confidence: High, Value: Moderate)",
+      "Thesis 2: Under 2.5 & BTTS: No as Hajduk Split's injury-hit attack faces four recent home clean sheets (Confidence: Moderate, Value: High)",
+      "Thesis 3: Secondary 3:0 expansion if late-game chasing opens transition space behind Hajduk's suspended backline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "3:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636450",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "FC Midtjylland",
+      "awayTeam": "HNK Hajduk Split",
+      "match_time": "20:00",
+      "match_highlight": "Midtjylland's home momentum faces depleted Hajduk missing Livaja and Hadžikadunić.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636450,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Midtjylland's superior Elo baseline, vertical transition speed, and recent clean-sheet streak overwhelm a Hajduk Split squad missing key defensive and attacking starters."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Adjusted downward from the 2.74 goal lambda because Hajduk Split's depleted attack has failed to score in three straight European matches, keeping total expectancy contained around 2 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "With Marko Livaja, Abdoulie Sanyang, Marin Šotiček, and Roko Brajković sidelined, Hajduk lack a reliable scoring route against Elias Ólafsson and Midtjylland's organized defence."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "3:0"
+        ],
+        "comment": "2:0 reflects Midtjylland's 55.6% two-goal winning margin rate alongside a shutout, while 3:0 covers late second-half expansion if Hajduk open up chasing qualification."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (24.8%) and 3 goals (22.1%) lead the Poisson total-goal distribution, reflecting controlled one-sided home dominance."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Midtjylland have converted all five European half-time leads into wins, while Draw-Win covers early resistance before second-half separation."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 09:21:54 UTC"
+}
