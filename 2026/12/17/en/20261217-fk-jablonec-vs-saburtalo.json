@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636432,
+    "matchup": "FK Jablonec vs Saburtalo",
+    "home_team": "FK Jablonec",
+    "away_team": "Saburtalo",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-fk-jablonec-vs-saburtalo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FK Jablonec vs Saburtalo Tactical Breakdown & Probabilistic Modeling: Home Shutout Form vs Low Block",
+    "meta": {
+      "matchId": "1636432",
+      "league": "UEFA Europa Conference League",
+      "matchup": "FK Jablonec vs Saburtalo",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back FK Jablonec via Home Win / Draw alongside Under 2.5 Goals and BTTS: No, leaning on a 1:0 home shutout or 0:0 stalemate.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by 1:0 shutout win or 0:0 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals and BTTS: No backed by 2.00 combined lambda and 4/4 home clean sheets (Confidence: High, Value: Moderate)",
+      "Draw-Win HT/FT script driven by 66.7% second-half home goal distribution (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "0:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636432",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "FK Jablonec",
+      "awayTeam": "Saburtalo",
+      "match_time": "20:00",
+      "match_highlight": "Jablonec's home clean-sheet streak meets Saburtalo's depleted counter-attacking front line.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636432,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Jablonec's primary 1:0 home-shutout script and the 0:0 stalemate branch created by a 58.3% big-chance waste rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.00 goal lambda and 11 of 15 combined UECL fixtures finishing below 2.5 goals strongly restrict scoring volume."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Jablonec's 4/4 home UECL clean sheets and Saburtalo's 0.6 goals-per-game output with three attackers absent favor a shutout."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "0:0"
+        ],
+        "comment": "1:0 (16.3%) and 0:0 (14.2%) represent the two highest-density outcomes in the Dixon-Coles matrix."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.7%) and one goal (25.8%) dominate the Poisson distribution for a low-scoring tactical battle."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Jablonec draw 50% of UECL first halves before either breaking through late or remaining locked by Saburtalo's block."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 09:09:12 UTC"
+}
