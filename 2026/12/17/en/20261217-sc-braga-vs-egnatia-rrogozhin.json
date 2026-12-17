@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636390,
+    "matchup": "SC Braga vs Egnatia Rrogozhinë",
+    "home_team": "SC Braga",
+    "away_team": "Egnatia Rrogozhinë",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-sc-braga-vs-egnatia-rrogozhin/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SC Braga vs Egnatia Rrogozhinë Prediction & Match Analysis: Can Braga Crack Egnatia's Block?",
+    "meta": {
+      "matchId": "1636390",
+      "league": "UEFA Europa Conference League",
+      "matchup": "SC Braga vs Egnatia Rrogozhinë",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SC Braga projects to defeat Egnatia Rrogozhinë at home in a controlled, low-to-moderate scoring match shaped by Braga's five-match European home shutout streak.",
+    "possibilityAssessment": [
+      "Home Win: SC Braga's 5-0-0 home Conference League record and superior progressive creators outweigh a 71-hour turnaround against an Egnatia defense with zero league-phase clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals / 2:0 Scoreline: The 2.27 lambda total (60.4% Under 2.5) and Braga's 64.7% big-chance waste rate support a two-goal ceiling over an open shootout (Confidence: Moderate, Value: High)",
+      "BTTS: No / Clean-Sheet Hedge: Braga has kept a clean sheet in 9 of 11 European outings (0 of 11 BTTS) while Egnatia misses forward Soumaila Bakayoko (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636390",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "SC Braga",
+      "awayTeam": "Egnatia Rrogozhinë",
+      "match_time": "20:00",
+      "match_highlight": "Braga's unbeaten home European defense tests Egnatia's resilient counterattacking block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636390,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Braga's 5-for-5 home Conference League wins and clean sheets anchor a 2:0 or 1:0 victory over an Egnatia side missing Eljon Sota."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.27 lambda total (60.4% Under 2.5), Braga's 8-of-11 Under 2.5 European trend, and a 64.7% big-chance waste rate point under three goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Braga kept clean sheets in 5 of 5 home European games (0 of 11 BTTS overall) while Egnatia lost 2:0 at Craiova and lacks Soumaila Bakayoko."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 reflects Braga's 4-of-5 home wins by two or more goals without conceding, while 1:0 covers post-Benfica fatigue and conversion waste."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (27.3%) and 1 goal (22.2%) lead the Dixon-Coles goal distribution and match Braga's controlled home winning scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Braga led at half-time in 5 of 5 European home games (Win-Win), while Draw-Win covers early resistance after a 71-hour domestic turnaround."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 08:22:07 UTC"
+}
