@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603113,
+    "matchup": "Al Riyadh vs Al-Ittihad FC",
+    "home_team": "Al Riyadh",
+    "away_team": "Al-Ittihad FC",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-17 14:45:00",
+    "source_url": "https://xgmind.com/matches/20261217-al-riyadh-vs-al-ittihad-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Riyadh vs Al-Ittihad FC Prediction & Match Analysis: Can Hosts Survive Lekhal's Ban? — xG Preview",
+    "meta": {
+      "matchId": "1603113",
+      "league": "Pro League",
+      "matchup": "Al Riyadh vs Al-Ittihad FC",
+      "matchTime": "2026-12-17 14:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Ittihad FC is projected to secure an ordinary full-time Away Win in an open Over 2.5 and BTTS Yes contest driven by superior expected-goal creation against a suspended home midfield pivot.",
+    "possibilityAssessment": [
+      "Away Win thesis driven by Al-Ittihad's 2.09 xG/match firepower exploiting Victor Lekhal's absence in central midfield (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes angle supported by 3.11 combined lambda and identical 28.6% season clean-sheet rates (Confidence: Moderate, Value: High)",
+      "Draw-Loss HT/FT contingency covering a compact first-half stalemate before Al-Ittihad's bench depth tilts the final half-hour (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603113",
+      "league": "Pro League",
+      "homeTeam": "Al Riyadh",
+      "awayTeam": "Al-Ittihad FC",
+      "match_time": "14:45",
+      "match_highlight": "Suspended Lekhal leaves Al Riyadh exposed to Aouar and Ilenikhena.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603113,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Al-Ittihad's 2.09 xG/match attack holds a decisive structural advantage over a home defense conceding 2.29 goals per game without suspended midfielder Victor Lekhal."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.11 combined lambda total, 60.1% Over 2.5 model probability, and Al Riyadh's 66.7% home Over 2.5 rate support at least three total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Ittihad allows 1.50 xGA/match with BTTS landing in 71.4% of league games amid defensive doubts, while Trézéguet's return boosts Al Riyadh's home scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "1:2 sits atop the Poisson matrix at 9.9%, while 1:3 captures late-game widening if Lekhal's suspension triggers another multi-goal home concession."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals leads the distribution at 22.4%, with four goals covering the high-tempo branch against Al Riyadh's porous home defense."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Al Riyadh has trailed at half-time in 50% of home games (Loss-Loss), while Draw-Loss covers Al-Ittihad's 57.1% away half-time draw rate before second-half dominance."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 03:09:05 UTC"
+}
