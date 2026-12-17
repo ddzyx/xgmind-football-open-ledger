@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654376,
+    "matchup": "Real Ávila vs Real Madrid",
+    "home_team": "Real Ávila",
+    "away_team": "Real Madrid",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-real-vila-vs-real-madrid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Real Ávila vs Real Madrid Prediction & Match Analysis: Can Cup Giant-Killers Resist? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1654376",
+      "league": "Copa del Rey",
+      "matchup": "Real Ávila vs Real Madrid",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Real Madrid are projected to break down Real Ávila's compact cup block for a clean-sheet 90-minute victory via superior rotated depth and second-half stamina.",
+    "possibilityAssessment": [
+      "Real Madrid Away Win in regulation time driven by elite rotation quality and fourth-tier defensive vulnerability (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals with BTTS: No led by a 0:3 scoreline as Arda Güler and Endrick unlock a tired home defense (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals compact 0:2 Away Win if Real Ávila's 3-4-3 cup block slows early Madrid rhythm (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654376",
+      "league": "Copa del Rey",
+      "homeTeam": "Real Ávila",
+      "awayTeam": "Real Madrid",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Real Madrid attack tests Real Ávila's compact home cup defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654376,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Supported by a 0:3 primary scoreline and 0:2 secondary branch as Real Madrid's 2.20 cup xG and 613-point Elo advantage overwhelm fourth-tier hosts."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Real Madrid's 2.20 cup xG and 3.37 decayed goals-for average target a Real Ávila back line conceding 26 goals across 15 league matches."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Real Ávila's 0.60 cup xG, 35.1% possession, and Antonio Molina's suspension face a Real Madrid defense anchored by Éder Militão, Antonio Rüdiger, and Andriy Lunin."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:2"
+        ],
+        "comment": "Models both a clean three-goal assertion of Real Madrid's depth and a slower-burning two-goal win if Ávila hold tight until after half-time."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals reflect Madrid's multi-goal away output against fourth-tier opposition, with two goals covering early cup-block resistance."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Covers Real Madrid leading before half-time to control full-time, alongside the secondary script where Ávila hold 0:0 to the break before tiring."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 10:26:18 UTC"
+}
