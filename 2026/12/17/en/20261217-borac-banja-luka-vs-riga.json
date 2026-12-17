@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636387,
+    "matchup": "Borac Banja Luka vs Riga",
+    "home_team": "Borac Banja Luka",
+    "away_team": "Riga",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-borac-banja-luka-vs-riga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Borac Banja Luka vs Riga Preview & Tactical Breakdown: Can Depleted Hosts Breach Leaky Visitors?",
+    "meta": {
+      "matchId": "1636387",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Borac Banja Luka vs Riga",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Home Win / Draw alongside Over 2.5 goals and BTTS: Yes as depleted Borac Banja Luka host a porous Riga side in a projected 2:1 or 1:1 contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Borac Banja Luka (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals in a two-way scoring exchange (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by defensive absences and 2.2 GA/game (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636387",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Borac Banja Luka",
+      "awayTeam": "Riga",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Borac host porous Riga in decisive Conference League duel.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636387,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Borac's 2:1 home-win edge over winless Riga while covering a 1:1 draw after Juričić's injury and two defensive suspensions weaken a single home call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Total lambda of 2.75, Riga's 2.2 league-phase goals conceded per game, and Borac's defensive suspensions align with market Over 2.5 support."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Borac scored in all five European home ties while Herrera and Meijers's suspensions open a scoring route for Riga."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Borac's home quality overcoming a leaky Riga defense despite conceding once, while 1:1 captures finishing waste without Juričić."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals leads via a 2:1 open finish, with 2 goals covering a tighter 1:1 split under Borac's frontline absences."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Riga's 60% European away half-time draw rate points to a level interval before Borac either breaks through late or settles level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 08:17:50 UTC"
+}
