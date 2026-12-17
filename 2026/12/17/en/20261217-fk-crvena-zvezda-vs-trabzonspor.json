@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636398,
+    "matchup": "FK Crvena Zvezda vs Trabzonspor",
+    "home_team": "FK Crvena Zvezda",
+    "away_team": "Trabzonspor",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-fk-crvena-zvezda-vs-trabzonspor/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FK Crvena Zvezda vs Trabzonspor Prediction & Match Analysis: Can Home Pressure Exploit Salah's Absence?",
+    "meta": {
+      "matchId": "1636398",
+      "league": "UEFA Europa Conference League",
+      "matchup": "FK Crvena Zvezda vs Trabzonspor",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FK Crvena Zvezda hold the primary edge on a Home Win / Draw dual direction, led by a projected 2:1 victory over a depleted Trabzonspor side.",
+    "possibilityAssessment": [
+      "FK Crvena Zvezda Home Win / Draw driven by +70 hours rest and visitor midfield absences (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes anchored by 2.91 combined lambda and 20% host clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw (Draw-Draw) contingency if Trabzonspor's intact defensive spine slows second-half penetration (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636398",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "FK Crvena Zvezda",
+      "awayTeam": "Trabzonspor",
+      "match_time": "20:00",
+      "match_highlight": "Rested FK Crvena Zvezda test a Salah-less Trabzonspor in Belgrade.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636398,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the 2:1 Home Win primary script fueled by rest and visitor absences alongside the 1:1 Draw branch given Zvezda's 20% European clean-sheet rate and 0% two-goal win margin."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.91 combined expected-goal lambda and Trabzonspor's missing central midfield screen."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by Crvena Zvezda's 0% failed-to-score rate and 20% clean-sheet rate against Trabzonspor's transition outlets."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Reflects Crvena Zvezda's one-goal winning pattern in Europe and the baseline Poisson modal 1:1 draw alternative."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Captures the 2:1 three-goal main scenario and the tight two-goal 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Accounts for both sides' low first-half goal shares before Crvena Zvezda's freshness either breaks the deadlock late or settles level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 08:26:17 UTC"
+}
