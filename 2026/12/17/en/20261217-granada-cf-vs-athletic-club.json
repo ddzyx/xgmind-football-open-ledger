@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654375,
+    "matchup": "Granada CF vs Athletic Club",
+    "home_team": "Granada CF",
+    "away_team": "Athletic Club",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-granada-cf-vs-athletic-club/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Granada CF vs Athletic Club Prediction & Match Analysis: Can Rotated Lions Break Fatigued Hosts? — xG Preview",
+    "meta": {
+      "matchId": "1654375",
+      "league": "Copa del Rey",
+      "matchup": "Granada CF vs Athletic Club",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Athletic Club's superior attacking depth and second-half substitution quality should overcome a fatigued Granada CF side, though rotated cup lineups and visiting central-defensive absences merit covering Draw / Away Win alongside a 1:2 primary projection.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Athletic Club exploiting second-half fatigue after 60 minutes, with Draw retained for 1:1 cup-rotation variance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 2.70 combined lambda and 50.6% Poisson expectancy as depleted defenses open late (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes supported by a 52.9% baseline rate against Athletic's three missing center-backs (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654375",
+      "league": "Copa del Rey",
+      "homeTeam": "Granada CF",
+      "awayTeam": "Athletic Club",
+      "match_time": "20:00",
+      "match_highlight": "Granada's 60-minute fatigue ceiling vs Athletic's bench depth",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654375,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored on the 1:2 away win as Athletic's depth wears down fatigued hosts, while covering the 1:1 draw script because Terzić rotates without three center-backs."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.70 lambda and 50.6% Over 2.5 baseline align with late-game fatigue openings and missing visiting defenders."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Athletic's 81.0% scoring floor pairs with Granada's 1.73 cup xG/game against an injury-hit visiting center-back unit."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Athletic's second-half breakthrough over tired hosts, while 1:1 reflects the 12.2% modal baseline draw."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.1%) and 3 goals (22.0%) represent the two highest-density Poisson bins matching 1:1 and 1:2."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Level opening half against Granada's fresh block before Athletic's bench drives a second-half win or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 10:22:28 UTC"
+}
