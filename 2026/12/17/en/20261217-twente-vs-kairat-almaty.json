@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636479,
+    "matchup": "Twente vs Kairat Almaty",
+    "home_team": "Twente",
+    "away_team": "Kairat Almaty",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-twente-vs-kairat-almaty/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Twente vs Kairat Almaty Prediction & Match Analysis: Can Depleted Hosts Break Low Block? — xG Preview",
+    "meta": {
+      "matchId": "1636479",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Twente vs Kairat Almaty",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Home Win / Draw (Twente primary, Draw secondary) alongside Over 2.5 Goals and BTTS: Yes as Twente's creative edge meets severe defensive attrition.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Twente's 2.88 xG attack leads, while the Draw covers finishing waste without Wout Weghorst (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: BTTS: Yes — Twente's makeshift backline gives Kairat a clear transition route to extend their 2-for-2 away scoring run (Confidence: Moderate, Value: High)",
+      "Contingency Angle: Over 2.5 Goals — Kairat's 2.05 xGA defense and Twente's 72.2% second-half goal share push total expectancy to 3+ goals (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636479",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Twente",
+      "awayTeam": "Kairat Almaty",
+      "match_time": "20:00",
+      "match_highlight": "Twente's 2.88 xG press tests Kairat's low block amid defensive crisis.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636479,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Twente's 2:1 home breakthrough led by Ørjasæter and Weidmann alongside the 1:1 stalemate risk created by Weghorst's absence and defensive injuries, where a single call would ignore verified home attrition."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.69 total lambda, 71.3% baseline Over probability, and Kairat's 2.05 xGA per match against Twente's relentless home pressure."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Twente create 2.88 xG/match but keep clean sheets in only 20% of league-stage games and miss four defenders plus goalkeeper Unnerstall against a Kairat side that scored in both UECL away matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Twente's midfield superiority offset by defensive absences, while 1:1 captures Kairat's proven road draw blueprint if Twente's 66.7% big-chance waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 Goals leads the Poisson distribution at 20.9% and matches 2:1, with 2 Goals reflecting downward pressure from Weghorst's absence."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Twente score 72.2% of their European goals in the second half and Kairat were level at half-time in both away ties, making Draw-Win primary and Draw-Draw the natural deadlock branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 10:09:26 UTC"
+}
