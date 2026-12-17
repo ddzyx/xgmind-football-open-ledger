@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603111,
+    "matchup": "Al-Hilal Saudi FC vs Abha",
+    "home_team": "Al-Hilal Saudi FC",
+    "away_team": "Abha",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-17 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-al-hilal-saudi-fc-vs-abha/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Hilal Saudi FC vs Abha Prediction & Match Analysis: Can Abha's New Coach Slow 3.43 xG? — Model Preview",
+    "meta": {
+      "matchId": "1603111",
+      "league": "Pro League",
+      "matchup": "Al-Hilal Saudi FC vs Abha",
+      "matchTime": "2026-12-17 16:00 UTC"
+    },
+    "recommendationLevel": "High",
+    "coreRecommendation": "Back Al-Hilal Saudi FC for an ordinary full-time Home Win anchored by their 3.43 xG home firepower and Abha's 85.7% away loss rate.",
+    "possibilityAssessment": [
+      "Home Win — Intact core of Watkins, Martinelli, Summerville, and Neves creates decisive box dominance against an 18th-placed away defense (Confidence: High, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: No — Combined 3.60 lambda expectancy driven by one-sided home scoring against a visitor with a 46.7% failed-to-score rate (Confidence: Moderate, Value: High)",
+      "Draw-Win HT/FT Contingency — New manager Ben Zekri's compact block could delay the breakthrough until second-half pressure tells (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "4:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603111",
+      "league": "Pro League",
+      "homeTeam": "Al-Hilal Saudi FC",
+      "awayTeam": "Abha",
+      "match_time": "16:00",
+      "match_highlight": "Al-Hilal's 3.43 xG attack tests Ben Zekri's Abha debut.",
+      "ai_confidence": "High",
+      "fixtureId": 1603111,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Al-Hilal's 85.7% home win rate, 3.43 xG average, and fully available attacking core strongly support a multi-goal home victory over winless Abha."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.60 total lambda, Al-Hilal's 71.4% season Over 2.5 rate, and Abha's 71.4% away Over 2.5 rate align on three or more goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Al-Hilal's 57.1% home clean-sheet rate and Abha's 0.75 xG with a 46.7% failed-to-score rate support a one-sided home shutout."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "4:0"
+        ],
+        "comment": "Lambda expectations of 2.92 to 0.68 and Al-Hilal's 64.3% two-plus margin win rate point to 3:0 with 4:0 as the higher-conversion branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "The Dixon-Coles distribution peaks at 3 goals (21.3%) and 4 goals (19.1%), matching a dominant multi-goal home control script."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Al-Hilal lead at half-time in 71.4% of home games while Abha trail in 85.7% of road halves, with Draw-Win covering an early low-block resistance."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 04:08:57 UTC"
+}
