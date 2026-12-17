@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636461,
+    "matchup": "Pafos vs Heart Of Midlothian",
+    "home_team": "Pafos",
+    "away_team": "Heart Of Midlothian",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-pafos-vs-heart-of-midlothian/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Pafos vs Heart Of Midlothian Prediction & Match Analysis: Can Hearts Exploit 3.08 xGA? — xG Preview",
+    "meta": {
+      "matchId": "1636461",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Pafos vs Heart Of Midlothian",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Heart Of Midlothian are projected to avoid defeat in a high-tempo Matchday 6 decider, led by an away victory built on superior European chance creation and dead-ball efficiency.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Hearts' 41.7% win projection and 1.28 vs 0.92 xG superiority (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals supported by 3.0 combined lambda, 57.7% model probability, and mutual must-win urgency (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes backed by 60.7% model probability and 16.7% European clean-sheet rates for both clubs (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636461",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Pafos",
+      "awayTeam": "Heart Of Midlothian",
+      "match_time": "20:00",
+      "match_highlight": "Hearts' 80% set-piece threat meets Pafos's 3.08 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636461,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Aligned with the 1:2 primary and 1:1 secondary projections, covering Hearts' 41.7% away-win edge against Pafos's 3.08 xGA alongside a score-draw hedge given Hearts' defensive absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.0 combined lambda, a 57.7% Over 2.5 baseline, and both clubs' need for a Matchday 6 victory."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold 16.7% Conference League clean-sheet rates and 66.7% BTTS frequencies, aligning with a 60.7% model projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Hearts' 1.6 away lambda and set-piece edge point to 1:2, with 1:1 capturing the top raw Poisson outcome if finishing variance holds."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the 1:2 primary script and Over 2.5 trajectory, while 2 goals covers the 23.0% Poisson modal count via 1:1."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides score roughly 57–60% of goals after half-time, projecting a level interval before Hearts' 26-hour rest edge tells late or finishes 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 09:34:38 UTC"
+}
