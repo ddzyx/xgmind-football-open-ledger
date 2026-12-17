@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636446,
+    "matchup": "FC Lugano vs St. Truiden",
+    "home_team": "FC Lugano",
+    "away_team": "St. Truiden",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-fc-lugano-vs-st-truiden/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling FC Lugano vs St. Truiden: Expected Goals (xG), Press Trap & Match Analysis",
+    "meta": {
+      "matchId": "1636446",
+      "league": "UEFA Europa Conference League",
+      "matchup": "FC Lugano vs St. Truiden",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Blended Elo-Poisson modeling (40.88% home win, 26.29% draw) and mutual scoring floors (>77% each) point toward FC Lugano avoiding defeat in a 2:1 or 1:1 contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by AIL Arena control and 1662-vs-1635 Elo advantage (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by 3.02 combined lambda and 58.1% Poisson probability (Confidence: Moderate, Value: High)",
+      "BTTS: Yes supported by 61.3% model probability and mutual defensive xGA exposure (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636446",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "FC Lugano",
+      "awayTeam": "St. Truiden",
+      "match_time": "20:00",
+      "match_highlight": "Lugano's 100% home European record tests St. Truiden's xGA-fragile rearguard.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636446,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers FC Lugano's 2:1 home-control script (40.88% model win rate) and St. Truiden's 1:1 unbeaten European stalemate branch, as the near-even 37.8% vs 36.9% Dixon-Coles split makes a single call overly narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda of 3.02 and 58.1% model probability align with 1.82 and 1.28 xGA per game conceded by the two defenses."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks exceed 77% projected scoring probability (61.3% BTTS Yes) while neither defense holds a reliable clean-sheet floor against high-tempo transitions."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Elo-adjusted home advantage tilts the 1:1 modal Poisson scoreline (11.7%) toward a narrow 2:1 FC Lugano victory."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.8%) dominate the Poisson distribution, matching the 2:1 primary and 1:1 secondary scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "St. Truiden's 0% half-time deficit rate favors a level first half before second-half fatigue decides between a 2:1 home breakthrough or 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 09:17:52 UTC"
+}
