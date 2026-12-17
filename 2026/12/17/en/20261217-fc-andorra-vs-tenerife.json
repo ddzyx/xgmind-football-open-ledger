@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1654369,
+    "matchup": "FC Andorra vs Tenerife",
+    "home_team": "FC Andorra",
+    "away_team": "Tenerife",
+    "league": "Copa del Rey",
+    "kickoff_utc": "2026-12-17 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-fc-andorra-vs-tenerife/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling FC Andorra vs Tenerife: Expected Goals (xG), Rotation Risks & Copa Preview",
+    "meta": {
+      "matchId": "1654369",
+      "league": "Copa del Rey",
+      "matchup": "FC Andorra vs Tenerife",
+      "matchTime": "2026-12-17 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back FC Andorra Win / Draw (Home Win primary) alongside Under 2.5 Goals and BTTS: No in a low-scoring Copa del Rey Round of 32 clash.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw led by FC Andorra's 56.4 MF-OTI edge and home momentum (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & BTTS Angle: Under 2.5 Goals and BTTS: No driven by Tenerife resting Nacho Gil and Andorra's back-to-back 1:0 home wins (Confidence: Moderate, Value: High)",
+      "Contingency Set-Piece Angle: 1:1 Draw if Enric Gallego exploits Gael Alonso's absence from dead-ball situations (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1654369",
+      "league": "Copa del Rey",
+      "homeTeam": "FC Andorra",
+      "awayTeam": "Tenerife",
+      "match_time": "18:00",
+      "match_highlight": "Andorra midfield progression meets Cervera's depleted low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1654369,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Home Win leads via Andorra's 56.4 MF-OTI and Tenerife's heavy absences, while Draw covers Cervera's low-block containment after Andorra's 70-hour turnaround."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Tenerife's depleted attack (0.55 Copa xG/gm without rested Nacho Gil) against Andorra's back-to-back 1:0 home shutouts keeps total expectancy below 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Missing Nacho Gil and multiple injured forwards severely limits Tenerife's scoring floor against Andorra's organized home structure."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Andorra breaking down Tenerife's makeshift defense in the second half; 1:1 covers a Tenerife set-piece equalizer forcing extra time."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "Tight knockout pacing and reduced visitor firepower concentrate outcomes at 1 or 2 regulation-time goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Recent H2H trends and Cervera's compact early shape favor a 0:0 interval before Andorra's bench pushes for a winner or settles level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 06:09:21 UTC"
+}
