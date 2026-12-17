@@ -1,4 +1,30 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-17,Copa del Rey,Real Ávila,Real Madrid,1-3,0-1,A,1,2.5,OVER,1,0,0,1,0,0,2026-12-17 10:26:18,https://xgmind.com/matches/20261217-real-vila-vs-real-madrid/
+2026-12-17,Copa del Rey,Granada CF,Athletic Club,0-6,0-3,A,1,2.5,OVER,1,0,0,0,0,0,2026-12-17 10:22:28,https://xgmind.com/matches/20261217-granada-cf-vs-athletic-club/
+2026-12-17,League Cup,Fleetwood Town,Everton,0-4,0-1,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-17 10:17:40,https://xgmind.com/matches/20261217-fleetwood-town-vs-everton/
+2026-12-17,UEFA Europa Conference League,Universitatea Craiova,FC Copenhagen,0-3,0-1,A,1,2.5,OVER,0,0,1,0,0,0,2026-12-17 10:14:15,https://xgmind.com/matches/20261217-universitatea-craiova-vs-fc-copenhagen/
+2026-12-17,UEFA Europa Conference League,Twente,Kairat Almaty,1-0,1-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-12-17 10:09:25,https://xgmind.com/matches/20261217-twente-vs-kairat-almaty/
+2026-12-17,UEFA Europa Conference League,Panathinaikos,Brighton,1-1,0-1,D,1,2.5,UNDER,0,1,1,0,0,1,2026-12-17 09:37:48,https://xgmind.com/matches/20261217-panathinaikos-vs-brighton/
+2026-12-17,UEFA Europa Conference League,Pafos,Heart Of Midlothian,0-2,0-1,A,1,2.5,UNDER,0,0,1,0,0,0,2026-12-17 09:34:38,https://xgmind.com/matches/20261217-pafos-vs-heart-of-midlothian/
+2026-12-17,UEFA Europa Conference League,FC Nordsjaelland,KuPS,5-1,2-0,H,1,2.5,OVER,1,0,0,1,0,0,2026-12-17 09:30:15,https://xgmind.com/matches/20261217-fc-nordsjaelland-vs-kups/
+2026-12-17,UEFA Europa Conference League,Monaco,Lincoln Red Imps FC,6-0,5-0,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-17 09:26:02,https://xgmind.com/matches/20261217-monaco-vs-lincoln-red-imps-fc/
+2026-12-17,UEFA Europa Conference League,FC Midtjylland,HNK Hajduk Split,0-0,0-0,D,0,2.5,UNDER,1,0,0,0,0,1,2026-12-17 09:21:54,https://xgmind.com/matches/20261217-fc-midtjylland-vs-hnk-hajduk-split/
+2026-12-17,UEFA Europa Conference League,FC Lugano,St. Truiden,2-0,2-0,H,1,2.5,UNDER,0,0,1,0,0,0,2026-12-17 09:17:52,https://xgmind.com/matches/20261217-fc-lugano-vs-st-truiden/
+2026-12-17,UEFA Europa Conference League,Kauno Žalgiris,SC Freiburg,0-3,0-2,A,1,2.5,OVER,1,0,1,1,0,0,2026-12-17 09:13:47,https://xgmind.com/matches/20261217-kauno-algiris-vs-sc-freiburg/
+2026-12-17,UEFA Europa Conference League,FK Jablonec,Saburtalo,1-0,0-0,H,1,2.5,UNDER,1,1,1,1,1,1,2026-12-17 09:09:12,https://xgmind.com/matches/20261217-fk-jablonec-vs-saburtalo/
+2026-12-17,UEFA Europa Conference League,Inter Club d'Escaldes,Aarhus,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-12-17 08:38:34,https://xgmind.com/matches/20261217-inter-club-d-escaldes-vs-aarhus/
+2026-12-17,UEFA Europa Conference League,Gent,Brann,2-0,1-0,H,0,2.5,UNDER,0,0,1,0,0,0,2026-12-17 08:34:22,https://xgmind.com/matches/20261217-gent-vs-brann/
+2026-12-17,UEFA Europa Conference League,CSKA Sofia,FC Thun,4-1,1-0,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-17 08:30:12,https://xgmind.com/matches/20261217-cska-sofia-vs-fc-thun/
+2026-12-17,UEFA Europa Conference League,FK Crvena Zvezda,Trabzonspor,2-1,0-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-17 08:26:17,https://xgmind.com/matches/20261217-fk-crvena-zvezda-vs-trabzonspor/
+2026-12-17,UEFA Europa Conference League,SC Braga,Egnatia Rrogozhinë,4-2,2-2,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-17 08:22:07,https://xgmind.com/matches/20261217-sc-braga-vs-egnatia-rrogozhin/
+2026-12-17,UEFA Europa Conference League,Borac Banja Luka,Riga,0-6,0-1,A,0,2.5,OVER,1,0,0,0,0,0,2026-12-17 08:17:50,https://xgmind.com/matches/20261217-borac-banja-luka-vs-riga/
+2026-12-17,UEFA Europa Conference League,Atalanta,Mjallby AIF,4-0,3-0,H,1,2.5,OVER,1,0,1,1,0,0,2026-12-17 08:12:38,https://xgmind.com/matches/20261217-atalanta-vs-mjallby-aif/
+2026-12-17,UEFA Europa Conference League,Ajax,Getafe,1-2,1-0,A,0,2.5,OVER,1,0,1,0,0,1,2026-12-17 08:09:07,https://xgmind.com/matches/20261217-ajax-vs-getafe/
+2026-12-17,Copa del Rey,Cadiz,Sporting Gijon,1-1,1-0,D,1,2.5,UNDER,1,1,1,0,0,0,2026-12-17 06:14:41,https://xgmind.com/matches/20261217-cadiz-vs-sporting-gijon/
+2026-12-17,Copa del Rey,FC Andorra,Tenerife,1-1,1-0,D,1,2.5,UNDER,1,1,1,0,0,0,2026-12-17 06:09:21,https://xgmind.com/matches/20261217-fc-andorra-vs-tenerife/
+2026-12-17,Eliteserien,Kongsvinger,Ham-Kam,1-1,0-1,D,1,2.5,UNDER,0,1,1,0,0,1,2026-12-17 05:09:37,https://xgmind.com/matches/20261217-kongsvinger-vs-ham-kam/
+2026-12-17,Pro League,Al-Hilal Saudi FC,Abha,1-0,0-0,H,1,2.5,UNDER,0,0,0,1,0,1,2026-12-17 04:08:57,https://xgmind.com/matches/20261217-al-hilal-saudi-fc-vs-abha/
+2026-12-17,Pro League,Al Riyadh,Al-Ittihad FC,0-2,0-2,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-17 03:09:05,https://xgmind.com/matches/20261217-al-riyadh-vs-al-ittihad-fc/
 2026-12-16,Copa del Rey,Sant Andreu,Valencia,1-2,1-0,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-16 08:30:38,https://xgmind.com/matches/20261216-sant-andreu-vs-valencia/
 2026-12-16,Copa del Rey,Rayo Majadahonda,Osasuna,2-1,0-0,H,0,2.5,OVER,0,0,0,0,0,0,2026-12-16 08:26:25,https://xgmind.com/matches/20261216-rayo-majadahonda-vs-osasuna/
 2026-12-16,Copa del Rey,Mirandes,Deportivo La Coruna,1-2,0-0,A,1,2.5,OVER,1,1,1,1,1,1,2026-12-16 08:21:20,https://xgmind.com/matches/20261216-mirandes-vs-deportivo-la-coruna/
