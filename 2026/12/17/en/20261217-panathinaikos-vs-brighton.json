@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636463,
+    "matchup": "Panathinaikos vs Brighton",
+    "home_team": "Panathinaikos",
+    "away_team": "Brighton",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-panathinaikos-vs-brighton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Panathinaikos vs Brighton Prediction & Match Analysis: Can Dunk-Less Seagulls Halt Greens' xG? — Preview",
+    "meta": {
+      "matchId": "1636463",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Panathinaikos vs Brighton",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Panathinaikos's undefeated home European scoring machine meets a rotated, Dunk-less Brighton backline, favoring a Home Win / Draw trajectory anchored on a 2:1 win or 1:1 draw.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw captures Panathinaikos's 1.56 home lambda and Brighton's unbeaten European resilience (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes backed by 2.97 lambda_total and Panathinaikos's 100% UECL BTTS rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: 1:1 Stalemate covers Brighton's 69.4% possession control and Verbruggen's +6.1 goals prevented (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636463",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Panathinaikos",
+      "awayTeam": "Brighton",
+      "match_time": "20:00",
+      "match_highlight": "Unbeaten home Panathinaikos attack tests Dunk-less, rotated Brighton defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636463,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the 2:1 home edge against a Dunk-less Brighton defense and the 1:1 draw driven by Brighton's unbeaten European record, as neither single direction alone covers both high-probability scripts."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.97 combined lambda (57.0% Over 2.5 probability), Panathinaikos's 88.9% UECL Over 2.5 rate, and defensive absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aligned with 60.3% model BTTS probability, Panathinaikos's 0% UECL clean-sheet rate across nine matches, and Dunk's absence weakening Brighton's box organization."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Panathinaikos's 70.1 FW-OTI home edge against a rotated visitor, while 1:1 captures the top 11.8% modal Dixon-Coles draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Covers the two highest-density Poisson total-goal outcomes (22.4% at 3 goals and 23.2% at 2 goals) around 2.97 expected total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides show high half-time stalemate rates in their UECL venue splits (80% home HT draw, 100% away HT draw) before diverging into a late home push or shared points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 09:37:49 UTC"
+}
