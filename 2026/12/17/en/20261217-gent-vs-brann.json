@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636413,
+    "matchup": "Gent vs Brann",
+    "home_team": "Gent",
+    "away_team": "Brann",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-gent-vs-brann/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gent vs Brann Tactical Breakdown & Probabilistic Modeling: Burgess Absence Tests Home Fortress",
+    "meta": {
+      "matchId": "1636413",
+      "league": "UEFA Europa Conference League",
+      "matchup": "Gent vs Brann",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Brann is well positioned to avoid defeat at Planet Group Arena as Gent's depleted back line and finishing inefficiency clash with the visitors' superior expected-goal output.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures both Brann's 1.73 xG per match attack against a reshuffled host defense and Gent's 50% Conference League draw tendency (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals aligns with a 2.78 combined lambda baseline, Brann's 3.20 League Stage match-goal average, and missing defensive pivots on both sides (Confidence: Moderate, Value: High)",
+      "BTTS: Yes reflects Brann scoring in 9 of 10 European fixtures against a Burgess-less defense and Gent facing a 10%-clean-sheet opponent (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636413",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "Gent",
+      "awayTeam": "Brann",
+      "match_time": "20:00",
+      "match_highlight": "Gent miss Burgess and De Vlieger against Brann's top-eight attack.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1636413,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "This compound covers the primary 1:2 Brann breakthrough and the 1:1 stalemate, as a single away call carries too much clean-sheet risk without Sørensen while Gent's Burgess absence undermines its short home price."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.78 lambda total, Brann's 1.73 xG and 1.39 xGA per game, and confirmed central-defensive absences support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Brann has scored in 9 of 10 Conference League matches while keeping just one clean sheet, and Gent generates 1.54 xG per game at home."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Brann's superior finishing and set-piece threat against a weakened Gent spine, while 1:1 covers Gent's high home draw frequency and D. Roef's shot-stopping."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals is favored once defensive absences are priced in, with two goals standing as the primary lower-scoring draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss captures Brann's 61.1% second-half scoring surge after a level interval, whereas Win-Draw reflects Gent's fast starts fading late without Burgess."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 08:34:22 UTC"
+}
