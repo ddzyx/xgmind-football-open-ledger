@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1636400,
+    "matchup": "CSKA Sofia vs FC Thun",
+    "home_team": "CSKA Sofia",
+    "away_team": "FC Thun",
+    "league": "UEFA Europa Conference League",
+    "kickoff_utc": "2026-12-17 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261217-cska-sofia-vs-fc-thun/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling CSKA Sofia vs FC Thun: Expected Goals (xG), Defensive Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1636400",
+      "league": "UEFA Europa Conference League",
+      "matchup": "CSKA Sofia vs FC Thun",
+      "matchTime": "2026-12-17 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back CSKA Sofia to avoid defeat (Home Win / Draw, led by Home Win) in an open Matchday 6 contest favoring Over 2.5 goals and Both Teams To Score.",
+    "possibilityAssessment": [
+      "CSKA Sofia's 98.4th-percentile press exploits FC Thun's four confirmed defensive and midfield absences toward a 2:1 home victory (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals backed by a 3.12 combined expected-goal anchor and both clubs' 1.70+ xGA European averages (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) supported by CSKA Sofia's 5-for-5 European scoring streak and FC Thun's available transition attackers (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1636400",
+      "league": "UEFA Europa Conference League",
+      "homeTeam": "CSKA Sofia",
+      "awayTeam": "FC Thun",
+      "match_time": "20:00",
+      "match_highlight": "CSKA Sofia high press tests FC Thun's injury-hit backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1636400,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains CSKA Sofia's Home Win edge against a depleted defense alongside the Draw script, as CSKA Sofia lost both prior home European ties and failed to hold two of three half-time leads."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.12 combined lambda (60.3% Over 2.5 probability), CSKA Sofia's 4-of-5 Over 2.5 European record, and FC Thun's 2.01 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "CSKA Sofia have scored in every Conference League tie (85.8% scoring model) while conceding 1.70 xGA per match against a Thun attack averaging 59.7% BTTS probability."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects CSKA Sofia's pressing superiority over Thun's depleted defense, while 1:1 captures the 10.6% modal Poisson draw branch if home chance waste or late fatigue strikes."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.0%) lead the total-goal distribution around the 3.12 combined expected-goal baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Both clubs average over 66% first-half goal shares, making a home half-time lead likely while accounting for CSKA Sofia's 66.7% lead-not-won rate in the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-17 08:30:12 UTC"
+}
