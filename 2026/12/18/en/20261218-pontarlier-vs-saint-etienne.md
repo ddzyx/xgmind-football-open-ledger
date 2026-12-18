@@ -1,0 +1,83 @@
+# Pontarlier vs Saint Etienne Prediction & Match Analysis: Can Injury-Hit Leaders Crack the Low Block?
+
+> **Competition**: Coupe de France
+> **Kickoff**: 2026-12-18 20:00 UTC
+> **Source**: [XG Mind AI — Predictive Football Terminal](https://xgmind.com)
+
+---
+
+This Coupe de France Round of 64 clash pits fifth-tier overachievers Pontarlier against Ligue 2 pacesetters Saint Etienne in a tie relocated from Stade Paul-Robbe to Stade Léo-Lagrange in Besançon because the amateur club&#x27;s home ground lacks homologation for professional opposition. At the heart of this contest lies a sharp structural contrast: a disciplined, unbeaten fifth-tier unit enjoying 20.2 days of rest confronts a top-ranked professional attack stripped of four verified regulars and coming off a taxing 3-3 draw just six days earlier. XG Mind AI synthesizes verified league and cup output, squad availability updates, and tactical tempo profiles to separate genuine upset potential from simple margin uncertainty across the 90 minutes.
+
+📌 Pontarlier vs Saint Etienne: Match Intelligence Brief
+
+Fixture ID
+
+: 1653666
+
+Matchup
+
+: Pontarlier vs Saint Etienne
+
+Competition
+
+: Coupe de France, Round of 64
+
+Kickoff Time
+
+: 2026-12-18 20:00 UTC (Relocated to Stade Léo-Lagrange, Besançon; scheduled venue in feed: Stade Paul Robbe)
+
+Key Tactical Watchpoint
+
+: Whether Pontarlier&#x27;s compact three-center-back low block can exploit Saint Etienne&#x27;s missing first-choice defenders and poor away clean-sheet record before second-half fitness tilts the tie.
+
+📊 1. Pontarlier Attacking Structure vs Saint Etienne Defensive Counter
+
+⚔️ Head-to-Head History: First Competitive Meeting in Recent Seasons
+
+No competitive head-to-head matches have occurred between Pontarlier and Saint Etienne in recent seasons (0 recorded meetings in the match tracking history).
+
+Date
+
+Competition
+
+Home Team
+
+Score (HT)
+
+Away Team
+
+N/A
+
+N/A
+
+No recent meetings
+
+N/A
+
+N/A
+
+📈 Team Form &amp; Tactical Style Breakdown: Disciplined Five-Back Compactness vs Possession-Driven Vertical Progression
+
+Home Team (Pontarlier):
+
+Under long-serving manager Jean-Luc Courtet, who has surpassed 25 years and 9,302 tracked days on the bench, Pontarlier arrive unbeaten through 10 league matches in fifth-tier National 2/3 Group F with 6 wins, 4 draws, 14 goals scored (1.40 per match), and just 5 conceded (0.50 per match). Their Coupe de France run has been prolific against lower-tier opposition, sweeping past Montigny-lès-Metz 5:0 away on November 15 and Siroco Les Abymes 6:1 at home on November 28, giving them a weighted cup form index of 64.3 (3.38 decayed goals scored and 1.13 conceded). Tactically, Courtet sets up with three central defenders and active midfield runners featuring Quentin Deniaud, Julien Chapit, Jeremie Courtet, and Xavier Marques, prioritizing compact spacing and quick vertical transitions. Last season they pushed regional neighbors Sochaux to a 2:2 cup draw before falling 0:3 to Lyon in January 2024.
+
+Because almost the entire squad balances amateur training with full-time jobs—including construction work across the Swiss border—relocating this Friday night tie to Besançon strips away familiar pitch dimensions, yet their defensive discipline makes them dangerous on transition.
+
+Away Team (Saint Etienne):
+
+Managed by Ian Cathro, Saint Etienne lead Ligue 2 after 15 matches with 10 wins, 3 draws, 2 losses (33 points), boasting the division&#x27;s top attack at 29 goals scored (1.93 per match) alongside 14 conceded (0.93 per match). In league play, Les Verts average roughly 54% possession, 13.4 shots per match (5.2 on target), and around 5.0 corners won, relying on midfield progression from Jens Breum (team-high 86.4 OTI, 7 big chances created, 6.4 line-breaking passes per 90) and Ákos Csongvai (12.6 line-breaking passes per 90), alongside forward Zuriko Davitashvili (4.5 touches in the opposition box per 90). However, their away defensive metrics expose clear vulnerability: in 8 Ligue 2 road fixtures, Saint Etienne have kept just 1 clean sheet and conceded 12 goals (1.50 per away match), including last week&#x27;s chaotic 3:3 draw at Pau on December 12. Earlier cup ties saw a 2:1 away win at Rumilly Vallières and a 5:0 home victory over Villefranche.
+
+Saint Etienne&#x27;s road scoring floor remains formidable against fifth-tier opposition, but their 12.5% away clean-sheet rate in league play creates a realistic concession window.
+
+🔍 Core Statistical Comparison: Ligue 2 Firepower vs Fifth-Tier Defensive Stinginess
+
+(Note: Because team expected-goals tracking cannot be aligned across National 2/3 and Ligue 2 for the 2026–27 season, aligned xG and xGA values are omitted as N/A, and attacking/defensive strength is anchored on verified season goals and clean-sheet data. Package Coupe de France sample rates cover only 2 matches per team and are indicative only).
+
+Metric
+
+---
+
+*This match preview is generated by XG Mind AI quant model for sports analytical research.*
+
+👉 [Read Full Tactical Breakdown & Probability Matrix on XG Mind AI](https://xgmind.com/matches/20261218-pontarlier-vs-saint-etienne/)
