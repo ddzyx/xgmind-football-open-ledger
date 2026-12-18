@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575257,
+    "matchup": "Bayern München vs Werder Bremen",
+    "home_team": "Bayern München",
+    "away_team": "Werder Bremen",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-18 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261218-bayern-m-nchen-vs-werder-bremen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bayern München vs Werder Bremen Prediction & Match Analysis: Can Injury-Hit Hosts Overcome Kane Loss?",
+    "meta": {
+      "matchId": "1575257",
+      "league": "Bundesliga",
+      "matchup": "Bayern München vs Werder Bremen",
+      "matchTime": "2026-12-18 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bayern München are projected to secure a home Bundesliga victory against depleted Werder Bremen through territorial dominance and superior chance creation, albeit with conceding risk.",
+    "possibilityAssessment": [
+      "Home Win driven by Bayern München's 2.83 xG per game attacking process against Werder Bremen's zero away clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes as both sides combine for 4.01 total lambda amid depleted defensive and goalkeeping units (Confidence: High, Value: Moderate)",
+      "Werder Bremen exploit Manuel Neuer and Joshua Kimmich's absences via Niclas Füllkrug and set plays to force a draw (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575257",
+      "league": "Bundesliga",
+      "homeTeam": "Bayern München",
+      "awayTeam": "Werder Bremen",
+      "match_time": "19:30",
+      "match_highlight": "Depleted Bayern attack tests Werder's winless away clean-sheet defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575257,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Bayern München's 2.83 xG per game and unbeaten home record should overcome a Werder Bremen defense missing suspended captain Marco Friedl and sporting zero away clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 4.01 expected-goal lambda, 76.3% Over 2.5 model probability, and depleted defensive units on both sides strongly support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bayern have scored in every home league match against Werder's zero away shutouts, while Manuel Neuer and Joshua Kimmich's absences leave room for Niclas Füllkrug and set-piece threats."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "The top two Dixon-Coles scorelines (8.3% and 8.2%) reflect Bayern winning through sustained box pressure without Harry Kane while conceding once in transition or from a dead ball."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three and four goals share the highest total-goal probability density at 19.5% each, matching the expected 2:1 and 3:1 winning home scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Bayern have led at half-time in five of six home league matches, while Draw-Win covers a slower opening without Harry Kane and Jamal Musiala before breaking through late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 07:38:15 UTC"
+}
