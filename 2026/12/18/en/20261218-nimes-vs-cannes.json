@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653663,
+    "matchup": "Nimes vs Cannes",
+    "home_team": "Nimes",
+    "away_team": "Cannes",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-18 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261218-nimes-vs-cannes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Nimes vs Cannes Tactical Breakdown & Probabilistic Modeling: Can Depleted Hosts Hold Ligue 3 Rivals?",
+    "meta": {
+      "matchId": "1653663",
+      "league": "Coupe de France",
+      "matchup": "Nimes vs Cannes",
+      "matchTime": "2026-12-18 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Side with Draw / Away Win in regulation time anchored on a 1:1 stalemate, Under 2.5 goals, and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on 1:1 stalemate and 1:2 road edge (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals driven by Cannes's 0.60 Ligue 3 conceding average and Nimes's four-of-five cup Under run (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes as Nimes's 27-goal league attack meets a home defense missing Pablo Martinez and Moussa Diallo (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653663",
+      "league": "Coupe de France",
+      "homeTeam": "Nimes",
+      "awayTeam": "Cannes",
+      "match_time": "17:00",
+      "match_highlight": "Depleted Nimes backline faces Ligue 3 Cannes's 0.60-conceded defensive wall.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653663,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:1 cup stalemate and a 1:2 Cannes win, as Nimes's missing defenders prevent relying on a single home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Cannes concedes just 0.60 goals per match in Ligue 3 and four of Nimes's five recent cup ties finished under 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Nimes's 2.25 league goals-per-game frontline faces a tight defense, while Nimes's suspended and injured defenders aid Cannes's scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "Projects a balanced 1:1 regulation draw as the core outcome, with 1:2 capturing late visiting transition superiority."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Centers on two goals in a disciplined knockout exchange, with three goals representing the stretched late-game branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Anticipates a cautious level opening half before either ending in a 1:1 draw or tilting late toward a Cannes victory."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 05:13:33 UTC"
+}
