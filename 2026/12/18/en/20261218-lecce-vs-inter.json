@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550243,
+    "matchup": "Lecce vs Inter",
+    "home_team": "Lecce",
+    "away_team": "Inter",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-18 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261218-lecce-vs-inter/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lecce vs Inter Prediction & Match Analysis: Can Leaky Inter Contain Set-Piece Lecce? — xG Preview",
+    "meta": {
+      "matchId": "1550243",
+      "league": "Serie A",
+      "matchup": "Lecce vs Inter",
+      "matchTime": "2026-12-18 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and structural attacking-versus-defensive metrics favor Inter to secure an away Serie A victory alongside Over 2.5 goals and both teams finding the net.",
+    "possibilityAssessment": [
+      "Away Win (Inter) anchored by 2.67 xG per match against a host without a home clean sheet (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes driven by a 3.84 combined lambda and Inter's 28.6% away shutout rate (Confidence: High, Value: Moderate)",
+      "Two-goal Inter margin (1:3) if second-half attacking depth exploits Lecce's four confirmed squad absences (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550243",
+      "league": "Serie A",
+      "homeTeam": "Lecce",
+      "awayTeam": "Inter",
+      "match_time": "19:45",
+      "match_highlight": "Inter's 2.67 xG attack meets Lecce's 0% home clean-sheet defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550243,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Inter's 2.67 xG per match and 100% league scoring rate converge on a 1:2 away win against a Lecce host with six defeats and zero clean sheets in seven home games."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.84 combined lambda, 73.7% Over 2.5 model projection, and Inter's 80.0% season Over 2.5 rate strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Inter's 92.8% scoring expectancy meets Lecce's 0.0% home clean-sheet rate, while Inter's 28.6% away shutout rate leaves space for Lecce's set-piece threat."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "Top Poisson densities of 9.0% (1:2) and 7.9% (1:3) reflect Inter's two-to-three-goal ceiling paired with Lecce's ability to score once against an adjusted defense."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (20.3%) and four goals (19.5%) hold the highest total-goal probabilities in the Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Lecce have trailed at half-time in 85.7% of home league games, while Inter have won all six Serie A matches when tied at the interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 08:08:39 UTC"
+}
