@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576275,
+    "matchup": "1. FC Nürnberg vs VfL Osnabrück",
+    "home_team": "1. FC Nürnberg",
+    "away_team": "VfL Osnabrück",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-18 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261218-1-fc-nurnberg-vs-vfl-osnabruck/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "1. FC Nürnberg vs VfL Osnabrück Prediction: Can Home xG Overcome Zoma's Absence? — Scoreline Preview",
+    "meta": {
+      "matchId": "1576275",
+      "league": "2. Bundesliga",
+      "matchup": "1. FC Nürnberg vs VfL Osnabrück",
+      "matchTime": "2026-12-18 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "1. FC Nürnberg hold a clear territorial and squad-depth edge to avoid defeat (Home Win / Draw) in an open contest with goals at both ends.",
+    "possibilityAssessment": [
+      "Home Win / Draw leads as Nürnberg's 59.6% possession and 18.1 shots/match target Osnabrück's 57.1% away loss rate while covering a 1:1 draw branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals and BTTS Yes align with 2.04 and 1.75 xGA per game across both defenses despite key attacking absences (Confidence: Moderate, Value: Moderate)",
+      "High-press transition disruption and Osnabrück's 26.7% set-piece goal share present a live 1:1 containment path if Nürnberg waste chances (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576275",
+      "league": "2. Bundesliga",
+      "homeTeam": "1. FC Nürnberg",
+      "awayTeam": "VfL Osnabrück",
+      "match_time": "17:30",
+      "match_highlight": "Nürnberg's 59.6% possession tests Osnabrück's press without Zoma or Kyereh.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576275,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Nürnberg's superior chance creation supports a 2:1 home win while Zoma and Otto's confirmed absences plus 2.04 xGA warrant covering the 1:1 draw script over a single Home Win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.71 combined lambda, 75.0% home Over 2.5 rate for Nürnberg, and dual defensive xGA above 1.75 support Over 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Nürnberg have scored in 14 of 15 league games while conceding 2.04 xGA, keeping both scoring floors active even without Zoma and Kyereh."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects home territorial superiority against a leaky away defense, while 1:1 captures the Zoma-less finishing drag and Osnabrück's set-piece threat."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals represent the Poisson mode (20.8%), with two goals serving as the tighter conversion branch following Zoma and Kyereh's absences."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides are level at half-time in 53.3% of league matches, pointing to a tight opening half before Nürnberg's home depth either breaks through (Draw-Win) or stalls (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 05:46:07 UTC"
+}
