@@ -1,39 +1,59 @@
-# XG Mind AI — Open Football Forecast & Verification Ledger
+# XG Mind — Open Football Forecast Ledger & Audit
 
-![Settled Matches](https://img.shields.io/badge/Settled%20Matches-5129-059669?style=flat-square) ![All-Time 1X2](https://img.shields.io/badge/All--Time%201X2-68.0%25-059669?style=flat-square) ![30-Day 1X2](https://img.shields.io/badge/30D%201X2-70.2%25-0284C7?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026-12-18%2007%3A07%20UTC-slate?style=flat-square)
+[![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
+[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,734-blue)](https://xgmind.com/performance/)
+[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
+[![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
 
-Non-retrospective, pre-match timestamped football match intelligence archive powered by Poisson expected goals (xG) modeling and multivariable player ratings.
-Every fixture is published before kickoff and settled automatically against official full-time results—losses are never deleted or edited.
+> **Compiled from pre-match timestamped briefings and post-match official results by [XG Mind](https://xgmind.com/).**
 
-## Live Verified Performance Summary
+This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
 
-| Window | Settled Matches | 1X2 Direction | Over/Under 2.5 | BTTS (Tracked) | Exact Score |
-|---|---:|---:|---:|---:|---:|
-| **All-Time Public Ledger** | 5,129 | **68.0%** (3,489/5,129) | 54.4% | 55.4% (1,420) | 20.0% |
-| **Rolling 30 Days** | 1,385 | **70.2%** (972/1,385) | 56.3% | 55.3% (1,378) | 22.1% |
+- **Last Updated (UTC)**: 2026-12-18 22:30 UTC
+- **Total Settled Matches**: **4,734**
+- **Cumulative 1X2 Hit Rate**: **68.4%**
+- **Cumulative Over/Under 2.5 Hit Rate**: **54.3%**
+- **Cumulative Exact Score Hit Rate**: **20.3%**
 
-## Recent Settled Fixtures (Audit Sample)
+## Monthly Verification Breakdown
 
-| Date (UTC) | Fixture | Competition | FT Score | 1X2 | O/U 2.5 | Exact Score | Report |
-|---|---|---|---|---|---|---|---|
-| 2026-12-17 | Real Ávila vs Real Madrid | Copa del Rey | `1-3` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261217-real-vila-vs-real-madrid/) |
-| 2026-12-17 | Granada CF vs Athletic Club | Copa del Rey | `0-6` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261217-granada-cf-vs-athletic-club/) |
-| 2026-12-17 | Fleetwood Town vs Everton | League Cup | `0-4` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261217-fleetwood-town-vs-everton/) |
-| 2026-12-17 | Universitatea Craiova vs FC Copenhagen | UEFA Europa Conference League | `0-3` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261217-universitatea-craiova-vs-fc-copenhagen/) |
-| 2026-12-17 | Twente vs Kairat Almaty | UEFA Europa Conference League | `1-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261217-twente-vs-kairat-almaty/) |
-| 2026-12-17 | Panathinaikos vs Brighton | UEFA Europa Conference League | `1-1` | HIT | MISS | HIT | [Audit](https://xgmind.com/matches/20261217-panathinaikos-vs-brighton/) |
-| 2026-12-17 | Pafos vs Heart Of Midlothian | UEFA Europa Conference League | `0-2` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261217-pafos-vs-heart-of-midlothian/) |
-| 2026-12-17 | FC Nordsjaelland vs KuPS | UEFA Europa Conference League | `5-1` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261217-fc-nordsjaelland-vs-kups/) |
-| 2026-12-17 | Monaco vs Lincoln Red Imps FC | UEFA Europa Conference League | `6-0` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261217-monaco-vs-lincoln-red-imps-fc/) |
-| 2026-12-17 | FC Midtjylland vs HNK Hajduk Split | UEFA Europa Conference League | `0-0` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261217-fc-midtjylland-vs-hnk-hajduk-split/) |
+| Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
+| :--- | ---: | ---: | ---: | ---: |
+| 2026-12 | 598 | 71.2% | 59.4% | 22.6% |
+| 2026-11 | 2,058 | 69.6% | 53.5% | 20.6% |
+| 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
+| 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
 
-## Terminal & Open Research Links
+## Latest 15 Settled Fixtures
 
-- **Full Public Track Record**: [https://xgmind.com/performance/](https://xgmind.com/performance/)
-- **Live Pre-Match Screener**: [https://xgmind.com/screener/](https://xgmind.com/screener/)
-- **Empirical Methodology & Audits**: [https://xgmind.com/blog/](https://xgmind.com/blog/)
-- **Open Datasets (Zenodo / Figshare / CSV)**: [https://xgmind.com/data/](https://xgmind.com/data/)
-- **Daily Top 3 Briefings (Telegram)**: [https://t.me/xgmind_ai](https://t.me/xgmind_ai)
+| Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| 2026-12-18 | Coupe de France | Pontarlier vs Saint Etienne | `1-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261218-pontarlier-vs-saint-etienne/) |
+| 2026-12-18 | Championship | West Brom vs Sheffield Utd | `2-0` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261218-west-brom-vs-sheffield-utd/) |
+| 2026-12-18 | Coupe de France | Versailles vs Nantes | `3-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261218-versailles-vs-nantes/) |
+| 2026-12-18 | Coupe de France | Stade Bordelais vs Lorient | `1-5` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261218-stade-bordelais-vs-lorient/) |
+| 2026-12-18 | Coupe de France | Oberlauterbach vs Strasbourg | `0-8` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261218-oberlauterbach-vs-strasbourg/) |
+| 2026-12-18 | Coupe de France | Clermont Foot vs RED Star FC 93 | `6-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261218-clermont-foot-vs-red-star-fc-93/) |
+| 2026-12-18 | Coupe de France | Bayonne vs Angers | `3-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261218-bayonne-vs-angers/) |
+| 2026-12-18 | Jupiler Pro League | Antwerp vs OH Leuven | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261218-antwerp-vs-oh-leuven/) |
+| 2026-12-18 | Serie A | Lecce vs Inter | `1-5` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261218-lecce-vs-inter/) |
+| 2026-12-18 | Serie B | Hellas Verona vs Cremonese | `2-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261218-hellas-verona-vs-cremonese/) |
+| 2026-12-18 | Bundesliga | Bayern München vs Werder Bremen | `2-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261218-bayern-m-nchen-vs-werder-bremen/) |
+| 2026-12-18 | Eredivisie | Telstar vs Willem II | `2-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261218-telstar-vs-willem-ii/) |
+| 2026-12-18 | 2. Bundesliga | 1. FC Nürnberg vs VfL Osnabrück | `2-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261218-1-fc-nurnberg-vs-vfl-osnabruck/) |
+| 2026-12-18 | 2. Bundesliga | Energie Cottbus vs Holstein Kiel | `1-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261218-energie-cottbus-vs-holstein-kiel/) |
+| 2026-12-18 | Serie A | Frosinone vs Lazio | `2-6` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261218-frosinone-vs-lazio/) |
 
----
-*Disclaimer: All reports and datasets are statistical research outputs for analytical purposes only, never financial or betting advice.*
+## Repository Files
+
+- [`ledger/settled_predictions.csv`](ledger/settled_predictions.csv) — Full settled verification ledger in UTF-8 CSV format.
+- [`ledger/summary.json`](ledger/summary.json) — Machine-readable summary metrics.
+- `YYYY/MM/DD/en/*.json` & `*.md` — Individual pre-match briefings and post-match settlements synced in real time.
+
+## Official Resources
+
+- **Live Terminal**: https://xgmind.com/
+- **Interactive Public Performance Ledger**: https://xgmind.com/performance/
+- **Quantitative Methodology & Poisson Modeling**: https://xgmind.com/methodology/
+- **Empirical Research Blog**: https://xgmind.com/blog/
+- **Public Read-Only MCP Endpoint**: `https://xgmind.com/mcp`
