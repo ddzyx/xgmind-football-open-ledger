@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556193,
+    "matchup": "Gamba Osaka vs Machida Zelvia",
+    "home_team": "Gamba Osaka",
+    "away_team": "Machida Zelvia",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 07:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-gamba-osaka-vs-machida-zelvia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Gamba Osaka vs Machida Zelvia Prediction & Preview: Home Clean Sheets vs Away xG Edge — XG Mind AI",
+    "meta": {
+      "matchId": "1556193",
+      "league": "J1 League",
+      "matchup": "Gamba Osaka vs Machida Zelvia",
+      "matchTime": "2026-12-19 07:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Machida Zelvia's superior 1.83 xG attack, 1.05 xGA defense, and 6W-2D-1L away record anchor a Draw / Away Win projection led by a tight Under 2.5 visitor victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Machida Zelvia, capturing their 48.60% blended win probability and 88.9% road unbeaten rate alongside Gamba's three straight home league clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals, backed by Gamba's 70.0% home Under 2.5 rate, five straight Under 2.5 matches overall, and shared 69-hour recovery fatigue (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No contingency, reflecting Gamba's 50.0% home failed-to-score rate and 75.8% big-chance waste against Kosei Tani's 82.2% save percentage (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556193",
+      "league": "J1 League",
+      "homeTeam": "Gamba Osaka",
+      "awayTeam": "Machida Zelvia",
+      "match_time": "07:00",
+      "match_highlight": "Resolute home defense tests Machida's prolific away attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556193,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Machida Zelvia's superior xG and 6W-2D-1L away form alongside Gamba's three straight home league clean sheets, as 69-hour fatigue keeps a single Away Win call vulnerable to 1:1 parity."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 50.3% model edge, Gamba's 70.0% home Under 2.5 rate across 10 league matches, and heavy second-half scoring concentration."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Gamba failed to score in 50.0% of home league fixtures (1.16 xG/match), confronting Machida's 44.4% away clean-sheet rate and Kosei Tani's +2.3 goals prevented."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 captures Machida's clinical edge over Gamba's narrow home margin profile, while 1:1 covers the top-density draw script if fatigue opens late spaces."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals leads the distribution at 25.3% for tight 0:2 or 1:1 finishes, with 3 goals (21.9%) covering Machida's 55.6% away Over 2.5 upside."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs draw over half their first halves with second-half goal bias, pointing to a level interval resolved late by Machida or held to parity."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 19:08:30 UTC"
+}
