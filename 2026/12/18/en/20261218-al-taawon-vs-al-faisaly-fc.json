@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603115,
+    "matchup": "Al Taawon vs Al-Faisaly FC",
+    "home_team": "Al Taawon",
+    "away_team": "Al-Faisaly FC",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-18 14:45:00",
+    "source_url": "https://xgmind.com/matches/20261218-al-taawon-vs-al-faisaly-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Taawon vs Al-Faisaly FC Tactical Breakdown & Match Analysis: Home Scoring Floor vs Away Fragility",
+    "meta": {
+      "matchId": "1603115",
+      "league": "Pro League",
+      "matchup": "Al Taawon vs Al-Faisaly FC",
+      "matchTime": "2026-12-18 14:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Faisaly FC hold the attacking edge on 1.27 goals per match, yet Al Taawon's 71.4% home unbeaten record warrants retaining the Draw alongside an Away Win in a low-scoring Under 2.5 contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Al-Faisaly FC's superior scoring floor and full squad availability lead the matchup, with the Draw covered for Al Taawon's home resilience (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5: Supported by a 2.33 combined goal lambda, a 58.8% Under 2.5 baseline, and five Under 2.5 outcomes in seven Al Taawon home games (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No (0:1 Away Shutout): Anchored by Al Taawon's 71.4% home failed-to-score rate and 79.3% big-chance waste ratio (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603115",
+      "league": "Pro League",
+      "homeTeam": "Al Taawon",
+      "awayTeam": "Al-Faisaly FC",
+      "match_time": "14:45",
+      "match_highlight": "Al Taawon's home scoring drought tests Al-Faisaly FC's leaky away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603115,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Al-Faisaly FC's 44.1% win expectancy driven by superior scoring output alongside a 1:1 draw script given Al Taawon's 71.4% home unbeaten rate and Al-Faisaly's single away win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by 2.33 combined goal lambda (58.8% Under 2.5 probability) and five Under 2.5 finishes in Al Taawon's seven home league fixtures."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Al Taawon average 0.60 goals per match and failed to score in 71.4% of home games while wasting 79.3% of big chances, keeping BTTS: No ahead at 53.0%."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects the leading away-win script with an Al Taawon blank, while 1:1 captures the highest-density modal stalemate (13.6%) if Al-Faisaly's 1.93 GA/match defense concedes once."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (27.1%) and 1 goal (21.4%) lead the Dixon-Coles total-goal distribution under a 2.33 lambda_total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Al-Faisaly FC have 0 half-time leads in 7 away games while Al Taawon draw 57.1% of home first halves, setting up a level interval resolved late or held level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 03:08:43 UTC"
+}
