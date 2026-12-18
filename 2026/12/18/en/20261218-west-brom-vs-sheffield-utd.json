@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563345,
+    "matchup": "West Brom vs Sheffield Utd",
+    "home_team": "West Brom",
+    "away_team": "Sheffield Utd",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-18 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261218-west-brom-vs-sheffield-utd/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling West Brom vs Sheffield Utd: Expected Goals, Midfield Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1563345",
+      "league": "Championship",
+      "matchup": "West Brom vs Sheffield Utd",
+      "matchTime": "2026-12-18 20:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Sheffield Utd are projected to avoid defeat against an injury-hit West Brom midfield, with a tight 1:1 draw or 1:2 away victory emerging as the sharpest paths.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Under 2.5 & BTTS: Yes (Confidence: Moderate, Value: High)",
+      "1:2 Sheffield Utd Away Win Contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563345",
+      "league": "Championship",
+      "homeTeam": "West Brom",
+      "awayTeam": "Sheffield Utd",
+      "match_time": "20:00",
+      "match_highlight": "Depleted West Brom midfield faces Sheffield Utd's relentless first-half press.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1563345,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Anchored on 1:1 and 1:2 scripts, covering both a stalemate and an away win because West Brom's confirmed losses of Price, Diakité, and Townsend weaken home control without erasing their 90% home scoring floor."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "West Brom's 70% home Under 2.5 rate, Price's creative absence, and O'Leary's +6.3 goals prevented keep total scoring tight despite Sheffield Utd's away threat."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sheffield Utd's 80% away BTTS rate and 90% road scoring floor meet a reshuffled West Brom defense, while Cooper's 20% away clean-sheet rate leaves the hosts a clear path to score."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the statistical matrix (12.3%) and aligns with both sides' draw habits, while 1:2 captures Sheffield Utd's early pressing edge against West Brom's depleted pivot."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.3%) and 3 goals (22.0%) dominate the Poisson distribution and span the primary 1:1 stalemate and secondary 1:2 away-win scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Loss-Loss"
+        ],
+        "comment": "Draw-Draw aligns with West Brom's 50% home half-time draw rate and cautious early control, while Loss-Loss covers Sheffield Utd's 66.7% away first-half goal share striking early."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 08:38:12 UTC"
+}
