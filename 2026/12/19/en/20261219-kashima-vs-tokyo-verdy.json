@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556194,
+    "matchup": "Kashima vs Tokyo Verdy",
+    "home_team": "Kashima",
+    "away_team": "Tokyo Verdy",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-kashima-vs-tokyo-verdy/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kashima vs Tokyo Verdy Prediction & Match Analysis: xG Dominance vs 68-Hour Fatigue — Preview",
+    "meta": {
+      "matchId": "1556194",
+      "league": "J1 League",
+      "matchup": "Kashima vs Tokyo Verdy",
+      "matchTime": "2026-12-19 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kashima are projected to secure an ordinary full-time Home Win built on superior box creation against a blunt Tokyo Verdy attack.",
+    "possibilityAssessment": [
+      "Ordinary full-time Home Win backed by 1.63 vs 0.76 xG and 60.0% home league win rate (Confidence: Moderate, Value: High)",
+      "Under 2.5 total goals and BTTS: No aligned with Verdy's 47.4% failed-to-score rate and Kashima's short-rest control (Confidence: Moderate, Value: Moderate)",
+      "Tight 1:0 margin or second-half breakthrough script reflecting Kashima's 68-hour turnaround (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556194",
+      "league": "J1 League",
+      "homeTeam": "Kashima",
+      "awayTeam": "Tokyo Verdy",
+      "match_time": "06:00",
+      "match_highlight": "Léo Ceará and Čavrić test depleted Verdy despite 68-hour turnaround.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556194,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 1.94 vs 0.76 lambda gap, 62.9 vs 39.9 FW-OTI, and Tokyo Verdy missing loan-ineligible creator Shuhei Mizoguchi."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Kashima's 60.0% home Under 2.5 rate, Verdy's 0.76 xG per game, and a 68-hour home turnaround favor controlled scoring below 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Verdy have failed to score in 47.4% of league games without Mizoguchi's creation, while Kashima hold a 30.0% home clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 leads the Poisson matrix at 12.6% and matches both 2026 wins over Verdy, with 1:0 at 12.5% covering short-rest game management."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 Goals (25.0%) anchors the controlled shutout script, while 3 Goals (22.0%) covers a 3:0 extension or single-goal fatigue concession."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Kashima have won all four home league games when leading at half-time, while Draw-Win covers a patient second-half breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 18:10:18 UTC"
+}
