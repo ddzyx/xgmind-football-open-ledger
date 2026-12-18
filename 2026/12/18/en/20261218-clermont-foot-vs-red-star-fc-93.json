@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653653,
+    "matchup": "Clermont Foot vs RED Star FC 93",
+    "home_team": "Clermont Foot",
+    "away_team": "RED Star FC 93",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-18 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261218-clermont-foot-vs-red-star-fc-93/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Clermont Foot vs RED Star FC 93 Prediction & Match Analysis: Can Depleted Defenses Hold? — Scoreline Preview",
+    "meta": {
+      "matchId": "1653653",
+      "league": "Coupe de France",
+      "matchup": "Clermont Foot vs RED Star FC 93",
+      "matchTime": "2026-12-18 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "The optimal 90-minute projection is Draw / Away Win anchored on a 1:1 stalemate, pairing Under 2.5 goals with Both Teams To Score: Yes.",
+    "possibilityAssessment": [
+      "90-minute Draw / Away Win corridor led by a 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals backed by 2.57 combined goal expectancy and bilateral finishing waste (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes given identical 26.7% league clean-sheet rates and defensive absences (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653653",
+      "league": "Coupe de France",
+      "homeTeam": "Clermont Foot",
+      "awayTeam": "RED Star FC 93",
+      "match_time": "19:45",
+      "match_highlight": "Clermont's missing center-backs face RED Star without suspended top scorer Ikanga.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653653,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the modal 1:1 draw driven by Clermont's stalemate profile and RED Star's 1:2 away-win edge against a Salmier-less defense, avoiding a brittle single call with Ikanga suspended."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.57 combined goal lambda, Ikanga's suspension, and high big-chance waste (65.0% and 62.1%) keeping the primary script at two goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides keep clean sheets in only 26.7% of league games and miss starting defenders, allowing each attack to clear a one-goal floor."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 reflects balanced goal expectancy and knockout caution, while 1:2 captures RED Star exploiting Clermont's depleted center-back pairing late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals is the top Poisson density outcome at 25%, with three goals covering a late decisive breakthrough."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Reflects historical half-time deadlocks at Stade Gabriel Montpied either holding to 1:1 or breaking late in RED Star's favor as in their last two visits."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 08:21:08 UTC"
+}
