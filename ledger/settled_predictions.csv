@@ -1,4 +1,25 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-18,Coupe de France,Pontarlier,Saint Etienne,1-2,0-1,A,1,2.5,OVER,1,1,1,1,1,1,2026-12-18 09:08:55,https://xgmind.com/matches/20261218-pontarlier-vs-saint-etienne/
+2026-12-18,Championship,West Brom,Sheffield Utd,2-0,1-0,H,0,2.5,UNDER,1,0,1,0,0,0,2026-12-18 08:38:12,https://xgmind.com/matches/20261218-west-brom-vs-sheffield-utd/
+2026-12-18,Coupe de France,Versailles,Nantes,3-0,2-0,H,1,2.5,OVER,0,0,1,0,0,0,2026-12-18 08:34:02,https://xgmind.com/matches/20261218-versailles-vs-nantes/
+2026-12-18,Coupe de France,Stade Bordelais,Lorient,1-5,0-3,A,1,2.5,OVER,1,0,0,1,0,0,2026-12-18 08:28:39,https://xgmind.com/matches/20261218-stade-bordelais-vs-lorient/
+2026-12-18,Coupe de France,Oberlauterbach,Strasbourg,0-8,0-4,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-18 08:25:12,https://xgmind.com/matches/20261218-oberlauterbach-vs-strasbourg/
+2026-12-18,Coupe de France,Clermont Foot,RED Star FC 93,6-1,2-0,H,0,2.5,OVER,0,0,0,0,0,1,2026-12-18 08:21:08,https://xgmind.com/matches/20261218-clermont-foot-vs-red-star-fc-93/
+2026-12-18,Coupe de France,Bayonne,Angers,3-0,0-0,H,0,2.5,OVER,0,0,1,0,0,1,2026-12-18 08:16:53,https://xgmind.com/matches/20261218-bayonne-vs-angers/
+2026-12-18,Jupiler Pro League,Antwerp,OH Leuven,1-0,1-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-12-18 08:12:41,https://xgmind.com/matches/20261218-antwerp-vs-oh-leuven/
+2026-12-18,Serie A,Lecce,Inter,1-5,0-3,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-18 08:08:38,https://xgmind.com/matches/20261218-lecce-vs-inter/
+2026-12-18,Serie B,Hellas Verona,Cremonese,2-2,0-1,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-18 07:42:28,https://xgmind.com/matches/20261218-hellas-verona-vs-cremonese/
+2026-12-18,Bundesliga,Bayern München,Werder Bremen,2-0,1-0,H,1,2.5,UNDER,0,0,0,1,0,0,2026-12-18 07:38:15,https://xgmind.com/matches/20261218-bayern-m-nchen-vs-werder-bremen/
+2026-12-18,Eredivisie,Telstar,Willem II,2-0,2-0,H,1,2.5,UNDER,0,0,1,0,0,0,2026-12-18 07:09:14,https://xgmind.com/matches/20261218-telstar-vs-willem-ii/
+2026-12-18,2. Bundesliga,1. FC Nürnberg,VfL Osnabrück,2-2,1-0,D,1,2.5,OVER,1,0,0,0,0,1,2026-12-18 05:46:06,https://xgmind.com/matches/20261218-1-fc-nurnberg-vs-vfl-osnabruck/
+2026-12-18,2. Bundesliga,Energie Cottbus,Holstein Kiel,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-18 05:42:00,https://xgmind.com/matches/20261218-energie-cottbus-vs-holstein-kiel/
+2026-12-18,Serie A,Frosinone,Lazio,2-6,0-2,A,1,2.5,OVER,1,0,0,0,0,1,2026-12-18 05:38:17,https://xgmind.com/matches/20261218-frosinone-vs-lazio/
+2026-12-18,Coupe de France,Reims,Rouen,2-2,0-1,D,1,2.5,OVER,0,0,0,0,0,0,2026-12-18 05:17:52,https://xgmind.com/matches/20261218-reims-vs-rouen/
+2026-12-18,Coupe de France,Nimes,Cannes,1-1,1-0,D,1,2.5,UNDER,1,1,1,0,0,1,2026-12-18 05:13:33,https://xgmind.com/matches/20261218-nimes-vs-cannes/
+2026-12-18,Coupe de France,Nice,Toulouse,3-1,1-0,H,0,2.5,OVER,1,0,0,0,0,1,2026-12-18 05:08:13,https://xgmind.com/matches/20261218-nice-vs-toulouse/
+2026-12-18,Pro League,Al Taawon,Al-Faisaly FC,2-0,1-0,H,0,2.5,UNDER,1,0,1,0,0,1,2026-12-18 03:08:43,https://xgmind.com/matches/20261218-al-taawon-vs-al-faisaly-fc/
+2026-12-18,Pro League,Al Khaleej Saihat,Al Diriyah,1-5,0-3,A,1,2.5,OVER,0,0,0,1,0,1,2026-12-18 01:08:33,https://xgmind.com/matches/20261218-al-khaleej-saihat-vs-al-diriyah/
+2026-12-18,A-League,Sydney,Perth Glory,2-1,0-0,H,1,2.5,OVER,0,0,0,1,0,0,2026-12-17 21:09:12,https://xgmind.com/matches/20261218-sydney-vs-perth-glory/
 2026-12-17,Copa del Rey,Real Ávila,Real Madrid,1-3,0-1,A,1,2.5,OVER,1,0,0,1,0,0,2026-12-17 10:26:18,https://xgmind.com/matches/20261217-real-vila-vs-real-madrid/
 2026-12-17,Copa del Rey,Granada CF,Athletic Club,0-6,0-3,A,1,2.5,OVER,1,0,0,0,0,0,2026-12-17 10:22:28,https://xgmind.com/matches/20261217-granada-cf-vs-athletic-club/
 2026-12-17,League Cup,Fleetwood Town,Everton,0-4,0-1,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-17 10:17:40,https://xgmind.com/matches/20261217-fleetwood-town-vs-everton/
