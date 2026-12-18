@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653649,
+    "matchup": "Bayonne vs Angers",
+    "home_team": "Bayonne",
+    "away_team": "Angers",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-18 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261218-bayonne-vs-angers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bayonne vs Angers Tactical Breakdown & Probabilistic Modeling: Depleted Defense Tested",
+    "meta": {
+      "matchId": "1653649",
+      "league": "Coupe de France",
+      "matchup": "Bayonne vs Angers",
+      "matchTime": "2026-12-18 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Angers SCO are projected to avoid defeat in regulation time, with an away victory leading a tight Under 2.5 contest alongside a credible 90-minute draw cover.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Angers's Ligue 1 midfield progression and intact starting attackers, balanced by a realistic 90-minute stalemate route (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by Angers's 0.93 Ligue 1 scoring average and Bayonne's 0.83 goals-conceded rate in National 2 (Confidence: Moderate, Value: Moderate)",
+      "Contingency BTTS breach if Angers's reshuffled central defense concedes a set-piece or transition goal in a 1:1 or 1:2 finish (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653649",
+      "league": "Coupe de France",
+      "homeTeam": "Bayonne",
+      "awayTeam": "Angers",
+      "match_time": "19:45",
+      "match_highlight": "Angers's reshaped defense faces organized fourth-tier hosts seeking a cup shock.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653649,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Angers's Ligue 1 midfield quality points toward a 0:2 away win, while center-back absences and a 2.14 Ligue 1 concession rate make retaining a 1:1 draw safer than a single away call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Angers's 0.93 goals per game in Ligue 1 and Bayonne's compact 0.83 goals conceded per match in National 2 point toward a controlled two-goal contest."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Ligue 1 midfield control and Anthony Lopes's presence favor an Angers shutout in the leading 0:2 script despite Bayonne's lower-tier scoring form."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:1"
+        ],
+        "comment": "0:2 reflects Angers breaking down Bayonne after halftime, while 1:1 covers a home set-piece or transition breach against an improvised back line."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Both the 0:2 away victory and 1:1 draw land on 2 total goals, with 3 goals covering a 1:2 branch if Bayonne score once."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Bayonne's 20-day rest and home organization support a level first half before Angers either pull away late for Draw-Loss or settle for a 90-minute Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 08:16:53 UTC"
+}
