@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556197,
+    "matchup": "Mito Hollyhock vs FC Tokyo",
+    "home_team": "Mito Hollyhock",
+    "away_team": "FC Tokyo",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-mito-hollyhock-vs-fc-tokyo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Mito Hollyhock vs FC Tokyo: Expected Goals, Low-Block Resilience & Match Intelligence",
+    "meta": {
+      "matchId": "1556197",
+      "league": "J1 League",
+      "matchup": "Mito Hollyhock vs FC Tokyo",
+      "matchTime": "2026-12-19 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Tokyo hold a clear two-way structural and second-half scoring edge over Mito Hollyhock that supports a controlled away victory.",
+    "possibilityAssessment": [
+      "Away Win backed by FC Tokyo's +1.01 xG/match gap, 0.94 xGA/match defense, and 6W-3D-0L away record (Confidence: Moderate, Value: High)",
+      "Under 2.5 goals and BTTS: No anchored by FC Tokyo's 68.4% clean-sheet rate against Mito's 0.95 xG/match attack (Confidence: Moderate, Value: Moderate)",
+      "Second-half breakthrough script (Draw-Loss) with a 1:2 branch if Mito's 40.9% set-piece share breaches Tokyo once (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556197",
+      "league": "J1 League",
+      "homeTeam": "Mito Hollyhock",
+      "awayTeam": "FC Tokyo",
+      "match_time": "05:00",
+      "match_highlight": "League leaders FC Tokyo's second-half surge tests Mito's compact home low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556197,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "FC Tokyo's 1.96 xG/match attack and 6W-3D-0L road record align cleanly with a 0:2 away win over 16th-placed Mito."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined expectancy of 2.64 lambda and Mito's 66.7% home Under 2.5 rate favor a controlled two-goal total over an open shootout."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "FC Tokyo's 68.4% league clean-sheet rate and 0.94 xGA/match prevention suppress Mito's 0.95 xG/match attack."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:2"
+        ],
+        "comment": "0:2 reflects FC Tokyo's two-plus-goal away winning margin with a clean sheet, while 1:2 covers a Mito set-piece goal."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.4%) and three goals (21.9%) dominate the Poisson distribution between a shutout 0:2 and a 1:2 contest."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Mito's 66.7% home half-time draw rate against Tokyo's 74.4% second-half goal share favors Draw-Loss, with Loss-Loss covering an early away lead."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 17:08:10 UTC"
+}
