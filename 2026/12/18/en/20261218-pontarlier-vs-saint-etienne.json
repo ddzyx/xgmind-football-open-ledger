@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653666,
+    "matchup": "Pontarlier vs Saint Etienne",
+    "home_team": "Pontarlier",
+    "away_team": "Saint Etienne",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-18 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261218-pontarlier-vs-saint-etienne/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Pontarlier vs Saint Etienne Prediction & Match Analysis: Can Injury-Hit Leaders Crack the Low Block?",
+    "meta": {
+      "matchId": "1653666",
+      "league": "Coupe de France",
+      "matchup": "Pontarlier vs Saint Etienne",
+      "matchTime": "2026-12-18 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Saint Etienne hold a decisive three-tier professional and progressive-passing edge over Pontarlier for a regulation-time Away Win despite four verified absences.",
+    "possibilityAssessment": [
+      "Saint Etienne Away Win via superior midfield progression and second-half conditioning on a wider Besançon pitch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by Saint Etienne's 1.93 Ligue 2 goals per match and 12.5% away clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "0:2 controlled away shutout contingency if returning goalkeeper Gautier Larsonneur stabilizes the reshuffled backline (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653666",
+      "league": "Coupe de France",
+      "homeTeam": "Pontarlier",
+      "awayTeam": "Saint Etienne",
+      "match_time": "20:00",
+      "match_highlight": "Depleted Ligue 2 leaders face unbeaten fifth-tier block on relocated pitch.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653666,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Saint Etienne's three-division quality gap, returning goalkeeper Gautier Larsonneur, and Jens Breum's progressive supply anchor a 1:2 or 0:2 regulation-time away victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Saint Etienne's 1.93 goals per Ligue 2 game combined with 12 goals conceded in 8 away league outings supports a 3-goal 1:2 primary script over 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Saint Etienne have kept only 1 clean sheet in 8 away Ligue 2 games and miss defenders Julien Le Cardinal and João Ferreira against an unbeaten fifth-tier side."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 captures Saint Etienne's away cup pattern with defensive absences, while 0:2 covers Gautier Larsonneur anchoring a cleaner second-half shutout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals fits the primary 1:2 transition script, while two goals covers a controlled 0:2 win if Pontarlier's low block limits space without scoring."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Draw-Loss reflects Pontarlier's fresh-legged three-center-back resistance before tiring late, while Loss-Loss covers an early Saint Etienne breakthrough on the wider Besançon pitch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 09:08:56 UTC"
+}
