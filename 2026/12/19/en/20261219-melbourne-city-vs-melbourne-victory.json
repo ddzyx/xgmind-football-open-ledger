@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593723,
+    "matchup": "Melbourne City vs Melbourne Victory",
+    "home_team": "Melbourne City",
+    "away_team": "Melbourne Victory",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-19 08:40:00",
+    "source_url": "https://xgmind.com/matches/20261219-melbourne-city-vs-melbourne-victory/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Melbourne City vs Melbourne Victory: Expected Goals (xG), Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1593723",
+      "league": "A-League",
+      "matchup": "Melbourne City vs Melbourne Victory",
+      "matchTime": "2026-12-19 08:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Melbourne City's territorial control and set-piece edge against a Lockyer-less Victory defense make Home Win / Draw alongside Under 2.5 and BTTS: No the balanced match projection.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by City's 1.16 xG and Mabil's return against Victory's zero clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 supported by 2.26 combined lambda and Victory's 0.75 xG attacking creation (Confidence: Moderate, Value: High)",
+      "BTTS: No backed by 55.1% model probability and City's 1.08 xGA home prevention (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593723",
+      "league": "A-League",
+      "homeTeam": "Melbourne City",
+      "awayTeam": "Melbourne Victory",
+      "match_time": "08:40",
+      "match_highlight": "City's high press meets Lockyer-less Victory backline in tight derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593723,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers City's 1:0 home control edge against a depleted Victory defense and the 1:1 draw script driven by City's 73.3% big-chance waste rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined lambda of 2.26, Victory's 0.75 xG per match, and City's finishing waste support Under 2.5 at 60.7% model probability."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Victory's 0.75 xG attacking output against City's 1.08 xGA prevention and 40.3% clean-sheet projection gives BTTS: No a 55.1% edge."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects City's one-goal win pattern (all three league wins) and Lockyer's absence, while 1:1 captures Victory's draw resilience."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.3%) and one goal (22.3%) lead the Poisson total-goals distribution around the 2.26 lambda baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "City have zero half-time leads and score 71.4% of goals late (Draw-Win), while Victory lead early in 57.1% of games before drawing 75% of those leads (Loss-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 21:09:14 UTC"
+}
