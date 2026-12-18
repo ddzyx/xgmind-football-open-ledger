@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593722,
+    "matchup": "Brisbane Roar vs Western Sydney Wanderers",
+    "home_team": "Brisbane Roar",
+    "away_team": "Western Sydney Wanderers",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-19 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-brisbane-roar-vs-western-sydney-wanderers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Brisbane Roar vs Western Sydney Wanderers Tactical Breakdown: Can 0.50 GA Defense Contain 2.28 xG?",
+    "meta": {
+      "matchId": "1593722",
+      "league": "A-League",
+      "matchup": "Brisbane Roar vs Western Sydney Wanderers",
+      "matchTime": "2026-12-19 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Brisbane Roar's Home Win / Draw corridor is the primary statistical projection, led by a 2:1 home edge over Western Sydney's depleted backline.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Brisbane Roar exploiting two missing away defenders while covering the stalemate risk (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes driven by Western Sydney's 2.28 xG attack and compromised backline (Confidence: Moderate, Value: Moderate)",
+      "1:1 draw hedge if Brisbane's 71.4% big-chance waste meets Western Sydney's late second-half surge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593722",
+      "league": "A-League",
+      "homeTeam": "Brisbane Roar",
+      "awayTeam": "Western Sydney Wanderers",
+      "match_time": "06:00",
+      "match_highlight": "Unbeaten Brisbane defense faces Western Sydney's 2.28 xG depleted-backline attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593722,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Brisbane Roar edging a 2:1 win against two missing away defenders alongside the 1:1 draw script driven by Brisbane's home draw tendency and Western Sydney's 2.28 xG creation, whereas a single call would ignore strong stalemate metrics."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.70 combined lambda (50.6% Over 2.5 baseline) paired with Western Sydney's two confirmed defensive absentees tilts the scoring distribution just above 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides show low failed-to-score rates (16.7% home, 14.3% away) and high individual scoring probabilities (76.8% home, 71.1% away), supporting a 55.2% BTTS Yes baseline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Brisbane exploiting Western Sydney's depleted defense while conceding once to their 2.28 xG midfield; 1:1 captures the 12.8% modal Poisson scoreline."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals align with our primary 2:1 projection following away defensive absences, while 2 goals remain close behind at a 25.1% Poisson baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Western Sydney have drawn at half-time in all three away games (71.4% overall) before second-half adjustments decide between a Brisbane breakthrough (2:1) or shared points (1:1)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 18:19:00 UTC"
+}
