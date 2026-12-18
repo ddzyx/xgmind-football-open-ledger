@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603112,
+    "matchup": "Al Khaleej Saihat vs Al Diriyah",
+    "home_team": "Al Khaleej Saihat",
+    "away_team": "Al Diriyah",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-18 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261218-al-khaleej-saihat-vs-al-diriyah/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Khaleej Saihat vs Al Diriyah Prediction & Match Analysis: Finishing Wastage Meets Home Grit — xG Preview",
+    "meta": {
+      "matchId": "1603112",
+      "league": "Pro League",
+      "matchup": "Al Khaleej Saihat vs Al Diriyah",
+      "matchTime": "2026-12-18 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Retain Draw / Away Win as the primary direction behind 1:1 and 1:2 scorelines, with Under 2.5 goals and BTTS Yes capturing the balance between Al Diriyah's xG edge and finishing deficit.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals with 2 Goals primary and 3 Goals secondary (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes led by 1:1 and 1:2 scripts (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603112",
+      "league": "Pro League",
+      "homeTeam": "Al Khaleej Saihat",
+      "awayTeam": "Al Diriyah",
+      "match_time": "13:00",
+      "match_highlight": "Diriyah's 1.44 xG creation tests Al Khaleej's 85.7% home unbeaten streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603112,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Away Win leads at 42.9% via Al Diriyah's 1.44 xG edge, while Draw covers Al Khaleej's 6-of-7 home unbeaten record and the visitors' 74.4% big-chance waste rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.49 expected goals and shared finishing inefficiency give Under 2.5 a 54.6% model edge despite a live 3-goal secondary branch."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al Khaleej's five-match scoring run against 28.6% away clean sheets aligns with Al Diriyah's 1.44 xG attack testing a 1.65 xGA home defense."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads at 13.3% density from home resilience and visitor chance wastage, while 1:2 covers Al Diriyah's superior xG breaking through."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.3%) and 3 goals (21.3%) represent the two highest-density totals around the 2.49 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss captures Al Diriyah's 57.1% away half-time lead rate and 0% lead-lost record, while Draw-Draw covers Al Khaleej's 57.1% home half-time draw profile."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 01:08:33 UTC"
+}
