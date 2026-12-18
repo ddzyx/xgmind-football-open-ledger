@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556196,
+    "matchup": "Kyoto Sanga vs Fagiano Okayama",
+    "home_team": "Kyoto Sanga",
+    "away_team": "Fagiano Okayama",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 04:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-kyoto-sanga-vs-fagiano-okayama/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Kyoto Sanga vs Fagiano Okayama Prediction & Match Analysis: Can Sanga Break Okayama Without Alex Souza?",
+    "meta": {
+      "matchId": "1556196",
+      "league": "J1 League",
+      "matchup": "Kyoto Sanga vs Fagiano Okayama",
+      "matchTime": "2026-12-19 04:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Expect a tight contest favoring Home Win / Draw, anchored by Under 2.5 goals and Both Teams To Score as a depleted Kyoto defense meets an Okayama back line with one clean sheet in ten road matches.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw led by a 1:1 stalemate script alongside a 2:1 home breakthrough (Confidence: Moderate, Value: Moderate)",
+      "Goals & Scoring Profile: Under 2.5 goals paired with BTTS Yes on a 2.37 total lambda and 90% away BTTS frequency (Confidence: Moderate, Value: Moderate)",
+      "Chronological Contingency: Win-Win HT/FT branch if Kyoto converts its 55.6% home half-time lead rate early (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556196",
+      "league": "J1 League",
+      "homeTeam": "Kyoto Sanga",
+      "awayTeam": "Fagiano Okayama",
+      "match_time": "04:00",
+      "match_highlight": "Suspended Alex Souza tests Kyoto attack against Okayama's fragile away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556196,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Home Win / Draw to cover both the primary 1:1 stalemate triggered by Alex Souza's suspension and Okayama's road draws, and the 2:1 home win exploiting Okayama's one-in-ten away clean-sheet record, where a single outcome would leave either clear script uncovered."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A restrained 2.37 combined lambda, 57.8% Poisson Under 2.5 probability, Alex Souza's suspension, and Okayama's 40.4% possession low-block tempo converge on a two-goal ceiling."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams project to score as Kyoto's 77.8% home BTTS rate and Rafael Elias-led attack meet an Okayama side that has scored in all 10 away games while keeping just one road clean sheet against Kyoto's injury-hit back line."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.7% given Okayama's recent draw streak and Kyoto's missing wing creator, while 2:1 captures the primary home-win alternative."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two total goals hold the highest individual probability at 26.9%, with three goals (20.7%) serving as the logical secondary branch if Kyoto breaches Okayama early."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Win-Win"
+        ],
+        "comment": "Draw-Draw aligns with Okayama's 70.0% away half-time draw rate and Kyoto's blunted opening punch, while Win-Win covers Kyoto's 55.6% home half-time lead tendency and Okayama's zero half-time recovery rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 16:14:41 UTC"
+}
