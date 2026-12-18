@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556192,
+    "matchup": "JEF United Chiba vs Cerezo Osaka",
+    "home_team": "JEF United Chiba",
+    "away_team": "Cerezo Osaka",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 04:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-jef-united-chiba-vs-cerezo-osaka/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "JEF United Chiba vs Cerezo Osaka Prediction & Match Analysis: Can Interim Boss Oshima Fix Road Leaks?",
+    "meta": {
+      "matchId": "1556192",
+      "league": "J1 League",
+      "matchup": "JEF United Chiba vs Cerezo Osaka",
+      "matchTime": "2026-12-19 04:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "JEF United Chiba's December attacking momentum and Cerezo Osaka's winless road defensive record anchor a Home Win / Draw projection led by a 2:1 home victory.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by JEF United Chiba (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: High)",
+      "Second-Half Equalization Branch / 1:1 Draw (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556192",
+      "league": "J1 League",
+      "homeTeam": "JEF United Chiba",
+      "awayTeam": "Cerezo Osaka",
+      "match_time": "04:00",
+      "match_highlight": "In-form JEF attack tests depleted Cerezo's zero-clean-sheet road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556192,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers JEF United Chiba's primary 2:1 home-win script against Cerezo's winless road defense while retaining the 1:1 draw script given JEF's half-time lead erosion and Cerezo's late away resilience."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined expected goals of 2.93 and both teams conceding over 1.50 xGA per game favor a three-goal outcome."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cerezo Osaka have zero clean sheets in nine away matches while scoring in seven of nine, and JEF concede 1.52 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects JEF's superior attacking continuity against Cerezo's road fragility, with 1:1 covering Cerezo's second-half recovery pattern."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 script and 2.93 lambda total, while 2 goals aligns with the highest single Poisson cell (1:1)."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Cerezo have trailed at half-time in 7 of 9 away matches, making an early JEF lead ending in either Win-Win or a late-equalized Win-Draw the primary fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 16:09:15 UTC"
+}
