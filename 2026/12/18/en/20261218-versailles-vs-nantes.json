@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653680,
+    "matchup": "Versailles vs Nantes",
+    "home_team": "Versailles",
+    "away_team": "Nantes",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-18 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261218-versailles-vs-nantes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Versailles vs Nantes Tactical Breakdown & Probabilistic Modeling: Suspended Coach & Defensive Gaps",
+    "meta": {
+      "matchId": "1653680",
+      "league": "Coupe de France",
+      "matchup": "Versailles vs Nantes",
+      "matchTime": "2026-12-18 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Versailles are well positioned to avoid regulation-time defeat against a disrupted Nantes side, with a 1:1 draw leading a Home Win / Draw projection.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by a 1:1 regulation stalemate and a secondary 2:1 Versailles breakthrough (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals with Both Teams To Score Yes as knockout caution meets mutual defensive leaks (Confidence: Moderate, Value: Moderate)",
+      "Draw-Win second-half breakthrough scenario if Balthazar Pierret misses out for Nantes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653680",
+      "league": "Coupe de France",
+      "homeTeam": "Versailles",
+      "awayTeam": "Nantes",
+      "match_time": "19:45",
+      "match_highlight": "Suspended Nantes coach and defensive absences test Ligue 2 visitors.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653680,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 1:1 stalemate and a 2:1 Versailles win because Nantes' touchline suspension and defensive absences neutralize their one-tier Elo edge."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Knockout caution at Stade Charléty and Nantes' 20% big-chance waste rate anchor a primary two-goal projection despite a three-goal secondary branch."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Nantes have conceded in four of their last five matches and face Versailles' 1.67-goal-per-game National attack without Tati and Sow, while Corredor and Robinet sustain Nantes' scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 reflects Elo equilibrium and Nantes' recent Ligue 2 draw pattern, while 2:1 captures Versailles' proven late-goal threat if Nantes' depleted defense tires."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals aligns with the primary 1:1 stalemate, while 3 goals covers a late second-half breakthrough."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "A cagey opening half points to a level interval before either holding 1:1 or breaking late in Versailles' favor."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 08:34:02 UTC"
+}
