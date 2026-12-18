@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558707,
+    "matchup": "Antwerp vs OH Leuven",
+    "home_team": "Antwerp",
+    "away_team": "OH Leuven",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-18 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261218-antwerp-vs-oh-leuven/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Antwerp vs OH Leuven Prediction & Match Analysis: Can OHL Exploit Home 2.28 xGA? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1558707",
+      "league": "Jupiler Pro League",
+      "matchup": "Antwerp vs OH Leuven",
+      "matchTime": "2026-12-18 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Antwerp are projected to avoid defeat (Home Win / Draw) in a high-scoring encounter clearing Over 2.5 goals with Both Teams To Score (Yes), anchored on a 2:1 primary scoreline.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Combines Antwerp's 1.88 home lambda and OH Leuven's Óscar Gil suspension against OHL's 1.88 xGA road defense with a secondary 2:2 shootout share-of-spoils script (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 & BTTS Yes — Backed by 3.48 combined lambda, 67.5% Over 2.5 and 68.1% BTTS model probabilities, and both clubs' 14.3% venue clean-sheet rates (Confidence: High, Value: High)",
+      "Contingency Angle: Late Transition Hedge — Accounts for Antwerp's 2.28 xGA vulnerability and Daam Foulon's injury concern if Dirk Kuyt's 97.1st-percentile defensive-action press sparks a late 1:2 away counter (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558707",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Antwerp",
+      "awayTeam": "OH Leuven",
+      "match_time": "19:45",
+      "match_highlight": "Antwerp's 1.88 lambda box attack targets OHL missing suspended Óscar Gil",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558707,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Antwerp's 2:1 home breakthrough against a weakened OHL road backline and the 2:2 shootout draw branch, as Antwerp's 2.28 xGA and five-game winless run make a single home call too exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.48 combined lambda, 67.5% model Over 2.5 probability, and 11 of 14 Antwerp league games clearing three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Anchored by 68.1% BTTS probability, 84.7%/79.8% single-side scoring expectations, and 14.3% clean-sheet rates in both clubs' respective venue splits."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Antwerp's superior big-chance efficiency against OHL without Óscar Gil, while 2:2 mirrors Antwerp's three recent 2:2 league draws and 2.28 xGA concession."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals leads the Poisson distribution (21.6%) and 4 goals captures the open transition shootout branch aligned with 3.48 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "OH Leuven have drawn 6 of 7 away league first halves (85.7%) with low first-half scoring shares, pushing decisive action into the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 08:12:41 UTC"
+}
