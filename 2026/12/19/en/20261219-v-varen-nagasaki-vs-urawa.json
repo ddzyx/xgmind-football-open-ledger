@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556200,
+    "matchup": "V-varen Nagasaki vs Urawa",
+    "home_team": "V-varen Nagasaki",
+    "away_team": "Urawa",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 05:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-v-varen-nagasaki-vs-urawa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling V-varen Nagasaki vs Urawa: Expected Goals, Goalkeeping Gaps & Match Analysis",
+    "meta": {
+      "matchId": "1556200",
+      "league": "J1 League",
+      "matchup": "V-varen Nagasaki vs Urawa",
+      "matchTime": "2026-12-19 05:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the optimal 1X2 direction alongside Over 2.5 Goals and Both Teams To Score (Yes) in an open J1 League Round 20 clash.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures Urawa's +0.74 net xGD edge and second-half conversion while covering their road concession risk (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligns with a 2.96 combined lambda and 70%+ venue Over 2.5 trends for both clubs (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) reflects a 60.1% statistical projection driven by mutual defensive fragility and home scoring consistency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556200",
+      "league": "J1 League",
+      "homeTeam": "V-varen Nagasaki",
+      "awayTeam": "Urawa",
+      "match_time": "05:30",
+      "match_highlight": "Urawa's xG edge faces Nishikawa's shot-stopping deficit in Nagasaki",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556200,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Derived from the 1:2 primary and 1:1 secondary scripts, pairing Urawa's 1.62 xG superiority with draw coverage because their 60% away loss rate makes a single Away Win fragile."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.96 combined lambda, 56.8% Over 2.5 model projection, and >70% venue Over 2.5 rates for both teams support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 60.1% BTTS Yes baseline, Nagasaki's 88.9% home scoring rate, and both clubs' sub-22% season clean-sheet percentages."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reconciles Urawa's chance-creation edge with mutual scoring, while 1:1 covers the densest standalone Poisson scoreline (11.9%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (23.3%) represent the two peak exact-total outcomes in the 2.96-lambda distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Three of the last four meetings were 0:0 at half-time, pointing to a level interval before either an Urawa breakthrough (44.4% wins from HT draws) or a stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 17:43:43 UTC"
+}
