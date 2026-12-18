@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653662,
+    "matchup": "Nice vs Toulouse",
+    "home_team": "Nice",
+    "away_team": "Toulouse",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-18 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261218-nice-vs-toulouse/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Nice vs Toulouse Prediction & Match Analysis: Can Cup Rotation Resist xG Pressure? — Scoreline Preview",
+    "meta": {
+      "matchId": "1653662",
+      "league": "Coupe de France",
+      "matchup": "Nice vs Toulouse",
+      "matchTime": "2026-12-18 17:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Toulouse are strongly positioned to avoid defeat in a competitive, goal-trading Coupe de France tie where quantitative output diverges sharply from mainstream home-favourite pricing.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures the +14.58% composite model-to-market edge on Toulouse alongside their 1.60 xG/match and five-match H2H unbeaten streak (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes align behind 2.87 combined expected goals and 1.65 / 1.57 market support (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw / Draw-Draw script hedges the stalemate pathway if Sofiane Diop's return sharpens Nice at home (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653662",
+      "league": "Coupe de France",
+      "homeTeam": "Nice",
+      "awayTeam": "Toulouse",
+      "match_time": "17:00",
+      "match_highlight": "Rotated Nice defense tests Toulouse's 1.60 xG and set-piece edge.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1653662,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Toulouse hold a 45.50% composite win probability and five-match H2H unbeaten run against a rotated Nice defense, while a single away-win call is tempered by Sofiane Diop's return and Nice's home Elo boost."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined expectancy of 2.87 goals (1.55 vs 1.60 xG/match), depleted defenses, and 1.65 Over 2.5 market support favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Toulouse carry an 84.4% scoring projection with zero clean sheets in five games, while Diop's return boosts Nice's 63.6% home scoring floor."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Toulouse's 1.86 lambda edge and Nice's restored creativity via Diop, while 1:1 covers the 11.2% modal Poisson stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the Over 2.5 1:2 trajectory, while two goals covers the tight 1:1 cup branch representing the 23.9% modal Poisson bin."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "A cautious first half mirroring recent 0:0 H2H intervals at Allianz Riviera gives way either to Toulouse's second-half breakthrough or a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 05:08:14 UTC"
+}
