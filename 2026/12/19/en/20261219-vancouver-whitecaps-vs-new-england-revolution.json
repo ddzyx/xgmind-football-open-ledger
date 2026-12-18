@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1657004,
+    "matchup": "Vancouver Whitecaps vs New England Revolution",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "New England Revolution",
+    "league": "Major League Soccer",
+    "kickoff_utc": "2026-12-19 02:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-vancouver-whitecaps-vs-new-england-revolution/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Vancouver Whitecaps vs New England Revolution Prediction & Match Analysis: Press vs Turner — xG Preview",
+    "meta": {
+      "matchId": "1657004",
+      "league": "Major League Soccer",
+      "matchup": "Vancouver Whitecaps vs New England Revolution",
+      "matchTime": "2026-12-19 02:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Vancouver Whitecaps are projected to capture the 2026 MLS Cup in regulation time through superior territorial pressing and half-space creation in an open 2:1 script.",
+    "possibilityAssessment": [
+      "Home Win — Vancouver's 64.7% win projection, 98.3rd-percentile high press, and 12 multi-goal home victories outweigh New England's road resistance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals — Combined 3.14 expected-goal total and high Over 2.5 frequencies (65.0% home for Vancouver, 72.2% away for New England) support three or more goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes — Carles Gil's playmaking and New England's 24.0% set-piece share give the visitors a realistic path to one reply despite defeat (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1657004",
+      "league": "Major League Soccer",
+      "homeTeam": "Vancouver Whitecaps",
+      "awayTeam": "New England Revolution",
+      "match_time": "02:00",
+      "match_highlight": "Vancouver's high press collides with Matt Turner's elite shot-stopping.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1657004,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored by a 2:1 primary projection, Vancouver's home chance-creation surplus and healthy attacking core outmatch a travel-vulnerable New England back line."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.14 combined lambda and 60.7% model probability align with Vancouver's 2.18 home scoring average and New England's 1.48 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Vancouver's 88.7% scoring floor pairs with New England's 66.7% away BTTS rate and Carles Gil's transition threat to support a 55.2% BTTS: Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Vancouver's home pressure meeting one New England transition or set-piece strike, while 2:0 covers a clean-sheet control script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (21.8%) lead the Poisson total-goal distribution around the 3.14 lambda_total anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Vancouver led at half-time and won in 55% of home games (Win-Win), while Draw-Win covers Matt Turner keeping the first 45 minutes level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 14:08:39 UTC"
+}
