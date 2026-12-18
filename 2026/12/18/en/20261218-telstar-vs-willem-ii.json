@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552268,
+    "matchup": "Telstar vs Willem II",
+    "home_team": "Telstar",
+    "away_team": "Willem II",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-18 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261218-telstar-vs-willem-ii/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Telstar vs Willem II Prediction & Match Analysis: Set Pieces vs Road Fragility — xG Preview",
+    "meta": {
+      "matchId": "1552268",
+      "league": "Eredivisie",
+      "matchup": "Telstar vs Willem II",
+      "matchTime": "2026-12-18 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Telstar or Draw (Home Win / Draw) in a goal-rich relegation clash where home set-piece superiority meets mutual defensive fragility.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: High)",
+      "Draw-Draw 1:1 Stalemate Hedge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552268",
+      "league": "Eredivisie",
+      "homeTeam": "Telstar",
+      "awayTeam": "Willem II",
+      "match_time": "19:00",
+      "match_highlight": "Telstar's set-piece edge tests injury-hit Willem II's winless away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552268,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Telstar win against Willem II's winless, injury-hit away defense and a 1:1 draw given Telstar's zero home clean sheets and Thorisson's absence, as a single Home Win carries excess risk at a 12.5% home win rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.06 combined lambda (1.70 home, 1.36 away), 59.0% model probability, and 87.5% home / 75.0% away Over 2.5 venue rates."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 61.3% model expectancy and 87.5% BTTS rates (0.0% clean sheets) for both sides in tonight's respective home and away roles."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 captures Telstar's set-piece edge over Willem II's depleted defense, while 1:1 reflects the top 11.4% Poisson outcome if Telstar's absences dull conversion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Poisson peaks tightly at 2 goals (22.5%) and 3 goals (22.4%), with Willem II's Hoogma/Delanghe absences tilting primary expectancy toward 3 goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Willem II drew half-time in 50% of away games and lost all four after the break (Draw-Win), while Draw-Draw covers a full-time 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 07:09:14 UTC"
+}
