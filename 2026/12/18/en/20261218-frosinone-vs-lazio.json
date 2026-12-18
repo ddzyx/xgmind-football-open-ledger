@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550241,
+    "matchup": "Frosinone vs Lazio",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-18 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261218-frosinone-vs-lazio/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Frosinone vs Lazio Prediction & Match Analysis: Can Unbeaten Lazio Survive High-Press Chaos?",
+    "meta": {
+      "matchId": "1550241",
+      "league": "Serie A",
+      "matchup": "Frosinone vs Lazio",
+      "matchTime": "2026-12-18 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Unbeaten Serie A leaders Lazio are projected to avoid defeat at PSC Arena in a high-scoring encounter, with a narrow 1:2 away win leading over a 2:2 draw.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Lazio's 100% scoring streak and Frosinone's loss of suspended defender Ilario Monterisi support an away win, while Lazio's 5.2-day turnaround before the Supercoppa Final justifies covering the draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: A 3.54 combined goal expectancy and bilateral attacking floors point toward three or more goals with both teams scoring (Confidence: High, Value: Moderate)",
+      "2:2 Draw Contingency: Frosinone's 1.84 xG home pressing and eight set-piece goals can force a high-scoring stalemate if Mattia Zaccagni's knee restricts Lazio's left flank (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550241",
+      "league": "Serie A",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Lazio",
+      "match_time": "17:30",
+      "match_highlight": "Monterisi's suspension tests Frosinone's high press against unbeaten Lazio.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550241,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Lazio's unbeaten road efficiency and clinical finishing lead toward 1:2, while Frosinone's 6-1-1 home record and Lazio's pre-Supercoppa workload make a 2:2 draw necessary to cover alongside the away win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.54 combined lambda and Frosinone's 2.04 xGA per match against Lazio's 15-game scoring run strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Frosinone's 1.84 xG home attack and eight set-piece goals meet a Lazio side allowing 1.25 xGA per game without Josip Sutalo, while Lazio have scored in every league match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Both 1:2 (8.5%) and 2:2 (7.1%) capture Lazio's superior efficiency against a Monterisi-less backline alongside Frosinone's high-volume home scoring floor."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (21.5%) and four goals (19.0%) represent the highest-probability bins in the 3.54-lambda goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Frosinone's early home press frequently keeps the opening half competitive before Lazio's second-half quality pushes toward a 1:2 win or a 2:2 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 05:38:18 UTC"
+}
