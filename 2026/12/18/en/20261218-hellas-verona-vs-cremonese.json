@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601672,
+    "matchup": "Hellas Verona vs Cremonese",
+    "home_team": "Hellas Verona",
+    "away_team": "Cremonese",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-18 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261218-hellas-verona-vs-cremonese/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hellas Verona vs Cremonese Prediction & Match Analysis: Can Mosquera Exploit Flank Gaps? — xG Preview",
+    "meta": {
+      "matchId": "1601672",
+      "league": "Serie B",
+      "matchup": "Hellas Verona vs Cremonese",
+      "matchTime": "2026-12-18 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Hellas Verona to avoid defeat (Home Win / Draw) alongside Over 2.5 and BTTS Yes as Daniel Mosquera's home attacking volume meets Cremonese's unbeaten transition form.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction Home Win / Draw anchored by Verona's 1.71 xG home process and Cremonese's 5-match unbeaten run (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes supported by 2.77 total lambda expectancy and mutual defensive concessions (Confidence: Moderate, Value: High)",
+      "1:1 Draw stalemate branch if Fulignati's +1.9 goals-prevented buffer neutralizes Verona's Bradaric-less build-up (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601672",
+      "league": "Serie B",
+      "homeTeam": "Hellas Verona",
+      "awayTeam": "Cremonese",
+      "match_time": "19:30",
+      "match_highlight": "Mosquera targets Barbieri-less Cremonese flank in tight Bentegodi battle.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601672,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Verona's 77.8% home unbeaten record and 1.71 xG process favor a 2:1 home win, while Cremonese's five-match unbeaten streak and Elo edge make protecting the 1:1 draw branch stronger than a single home call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.77 combined lambda expectancy, Verona's 66.7% home Over 2.5 rate, and Cremonese's 1.38 xGA/match support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Verona have scored in 8 of 9 home league fixtures while Cremonese have netted in five straight matches against a host defense keeping only 33.3% home clean sheets."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Verona's superior chance creation breaching a reshuffled Cremonese right flank while conceding on the break, with 1:1 covering Fulignati's shot-stopping resistance."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the 2.77 lambda and 2:1 primary script, while 2 goals captures the 24.6% modal Poisson peak for a 1:1 draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Low first-half goal shares at both venues (35.3% Verona home, 38.5% Cremonese away) point to a level interval before Verona either break through late or settle level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 07:42:28 UTC"
+}
