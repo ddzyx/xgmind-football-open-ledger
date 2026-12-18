@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556198,
+    "matchup": "Nagoya Grampus vs Sanfrecce Hiroshima",
+    "home_team": "Nagoya Grampus",
+    "away_team": "Sanfrecce Hiroshima",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 05:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-nagoya-grampus-vs-sanfrecce-hiroshima/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Nagoya Grampus vs Sanfrecce Hiroshima: Expected Goals, Defense Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1556198",
+      "league": "J1 League",
+      "matchup": "Nagoya Grampus vs Sanfrecce Hiroshima",
+      "matchTime": "2026-12-19 05:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sanfrecce Hiroshima are projected to claim an away victory behind a 2.11 xG attack and decisive second-half finishing edge.",
+    "possibilityAssessment": [
+      "Away Win via second-half territorial dominance and superior shot conversion (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals supported by 2.73 combined lambda and Nagoya's 11.1% home clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by Nagoya's 7-of-9 home scoring floor against Hiroshima's 50% away clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556198",
+      "league": "J1 League",
+      "homeTeam": "Nagoya Grampus",
+      "awayTeam": "Sanfrecce Hiroshima",
+      "match_time": "05:00",
+      "match_highlight": "Nagoya's depleted center-back unit faces Hiroshima's 2.11 xG attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556198,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Sanfrecce Hiroshima's 2.11 xG output and 51.9% big-chance miss rate overwhelm a Nagoya defense missing Haruya Fujii toward a 1:2 or 0:2 victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.73 lambda, Hiroshima's 68.4% Over 2.5 rate, and Nagoya's central defensive absences push total expectancy above 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Nagoya's 7-of-9 home scoring record and 11.1% home clean-sheet rate align with both sides finding the net."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 captures Hiroshima's second-half quality plus a home response, while 0:2 covers Hiroshima's 50% away clean-sheet shutout ceiling."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "The Poisson distribution peaks across 2 and 3 goals, with 3 goals favored by Nagoya's compromised backline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Hiroshima score 67.5% of their goals after half-time supporting Draw-Loss, with Loss-Loss covering an early defensive collapse."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 17:13:42 UTC"
+}
