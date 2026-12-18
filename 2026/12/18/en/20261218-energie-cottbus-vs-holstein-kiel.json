@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576270,
+    "matchup": "Energie Cottbus vs Holstein Kiel",
+    "home_team": "Energie Cottbus",
+    "away_team": "Holstein Kiel",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-18 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261218-energie-cottbus-vs-holstein-kiel/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Energie Cottbus vs Holstein Kiel Prediction & Match Analysis: Can Kiel's Surge Crack a 2.29 xGA Defense?",
+    "meta": {
+      "matchId": "1576270",
+      "league": "2. Bundesliga",
+      "matchup": "Energie Cottbus vs Holstein Kiel",
+      "matchTime": "2026-12-18 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Holstein Kiel is projected to avoid defeat in a high-scoring encounter, with Draw / Away Win capturing both Kiel's attacking edge over Cottbus's 2.29 xGA defense and the Draw risk from Kiel's 1W-1D-5L away record.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals (Confidence: High, Value: Moderate)",
+      "HT/FT Reversal Win-Loss contingency (Confidence: Low, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576270",
+      "league": "2. Bundesliga",
+      "homeTeam": "Energie Cottbus",
+      "awayTeam": "Holstein Kiel",
+      "match_time": "17:30",
+      "match_highlight": "Harres and Kiel's 41% set-piece threat target Cottbus's 2.29 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576270,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Backed by the 1:2 primary and 1:1 secondary scripts, Draw / Away Win pairs Kiel's 38.64% model-leading win edge against a 2.29 xGA defense with Draw coverage for Kiel's 1W-1D-5L away split and Kapralik's absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda_total of 3.38, a 65.6% model probability, and Cottbus's 71.4% home Over 2.5 rate support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 67.0% BTTS model probability, Cottbus's 85.7% home BTTS rate with zero home clean sheets, and Kiel's 1.61 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with the 3-goal mode and Kiel's superior finishing quality, while 1:1 reflects the highest single-score Poisson density (10.2%) if Kiel's road attack stalls."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (21.9%) and 2 goals (19.9%) represent the top two outcomes in the Poisson total-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs share a 57.1% venue half-time draw rate, pointing toward a level interval before Kiel either wins late (Draw-Loss) or shares the points (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 05:42:00 UTC"
+}
