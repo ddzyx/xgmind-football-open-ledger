@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653675,
+    "matchup": "Stade Bordelais vs Lorient",
+    "home_team": "Stade Bordelais",
+    "away_team": "Lorient",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-18 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261218-stade-bordelais-vs-lorient/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Stade Bordelais vs Lorient Tactical Breakdown & Probabilistic Modeling: Can Rotation Blunt Ligue 1 Edge?",
+    "meta": {
+      "matchId": "1653675",
+      "league": "Coupe de France",
+      "matchup": "Stade Bordelais vs Lorient",
+      "matchTime": "2026-12-18 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lorient's five-division class gap and disciplined defensive organization project a clean-sheet Away Win in regulation time, anchored around a 0:3 primary scoreline despite expected Coupe de France squad rotation.",
+    "possibilityAssessment": [
+      "Away Win (Confidence: Moderate, Value: Moderate) — Lorient's Ligue 1 defensive structure and five-tier quality advantage project a controlled clean-sheet victory over 90 minutes.",
+      "Over 2.5 Goals & BTTS: No (Confidence: Moderate, Value: Moderate) — Late physical separation favors a 0:3 scoreline while Lorient's organized backline restricts the sixth-tier hosts.",
+      "Secondary 0:2 Controlled Win (Confidence: Moderate, Value: Low) — Expected cup rotation could slow Lorient's early rhythm, yielding a measured two-goal margin instead of a blowout."
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653675",
+      "league": "Coupe de France",
+      "homeTeam": "Stade Bordelais",
+      "awayTeam": "Lorient",
+      "match_time": "19:45",
+      "match_highlight": "Lorient's Ligue 1 defensive wall tests sixth-tier Stade Bordelais despite cup rotation.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653675,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Lorient's five-division quality advantage and recent Ligue 1 clean-sheet solidity support a 0:3 Away Win over rotated cup opposition."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Second-half fitness separation against a sixth-tier backline favors Lorient reaching three goals, while 0:2 remains a secondary controlled-rotation branch."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Lorient conceded just 0.53 decayed goals per match across their last five Ligue 1 outings, leaving injured-hit Stade Bordelais minimal route to score."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:2"
+        ],
+        "comment": "0:3 captures late physical dominance by Ligue 1 professionals, whereas 0:2 covers an early-rhythm slowdown from heavy cup rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals reflect Lorient pulling away after the hour mark; two goals reflect conservative game management after securing a cushion."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Lorient's quality favors leading at the break and closing out victory, with Draw-Loss covering a stubborn first-half amateur block before late fatigue."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 08:28:39 UTC"
+}
