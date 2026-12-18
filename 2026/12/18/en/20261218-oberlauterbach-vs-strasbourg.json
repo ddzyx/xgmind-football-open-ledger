@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653664,
+    "matchup": "Oberlauterbach vs Strasbourg",
+    "home_team": "Oberlauterbach",
+    "away_team": "Strasbourg",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-18 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261218-oberlauterbach-vs-strasbourg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Oberlauterbach vs Strasbourg Prediction & Match Analysis: Can Regional Minnows Resist Ligue 1 Rotation?",
+    "meta": {
+      "matchId": "1653664",
+      "league": "Coupe de France",
+      "matchup": "Oberlauterbach vs Strasbourg",
+      "matchTime": "2026-12-18 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Strasbourg's five-division class gap and home-turf familiarity at Stade de la Meinau support an ordinary regulation-time Away Win with a clean sheet.",
+    "possibilityAssessment": [
+      "Strasbourg dominate territory and pull away after the interval for a multi-goal shutout win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals clears via late second-half fatigue on the wide Stade de la Meinau surface (Confidence: Moderate, Value: Moderate)",
+      "Rotated Ligue 1 attackers struggle for an early breakthrough before striking decisively after half-time (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:4"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653664",
+      "league": "Coupe de France",
+      "homeTeam": "Oberlauterbach",
+      "awayTeam": "Strasbourg",
+      "match_time": "19:45",
+      "match_highlight": "Five-tier gap at Strasbourg's own Stade de la Meinau despite cup rotation.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653664,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Derived from the 0:3 shutout script, Strasbourg's Ligue 1 physicality and Stade de la Meinau familiarity overwhelm seventh-tier Oberlauterbach."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Strasbourg's progressive midfield and late-game stamina against a tiring Régional 2 block project three to four unanswered goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Oberlauterbach face a steep five-tier jump onto a wide Ligue 1 pitch with minimal sustained box-entry routes against professional defenders."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:4"
+        ],
+        "comment": "Both scorelines reflect professional territorial dominance breaking open an organized seventh-tier block in the second half without conceding."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Expect one-way scoring output concentrated between three and four Strasbourg goals as amateur legs fade after the hour mark."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Strasbourg should lead by half-time and extend the margin, while Draw-Loss covers slow early finishing by a rotated XI."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 08:25:12 UTC"
+}
