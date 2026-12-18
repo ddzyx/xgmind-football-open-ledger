@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556199,
+    "matchup": "Vissel Kobe vs Yokohama F. Marinos",
+    "home_team": "Vissel Kobe",
+    "away_team": "Yokohama F. Marinos",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 06:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-vissel-kobe-vs-yokohama-f-marinos/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Vissel Kobe vs Yokohama F. Marinos Prediction & Match Analysis: Can Home xG Crack an Unbeaten Backline?",
+    "meta": {
+      "matchId": "1556199",
+      "league": "J1 League",
+      "matchup": "Vissel Kobe vs Yokohama F. Marinos",
+      "matchTime": "2026-12-19 06:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Vissel Kobe Win or Draw leads as the balanced pre-break projection, anchored by a 2:1 home victory with 1:1 as the primary stalemate branch.",
+    "possibilityAssessment": [
+      "Thesis 1: Home Win / Draw — Vissel Kobe's 1.59 xG creation and set-piece edge target an unbeaten Marinos side that relies on away draws (Confidence: Moderate, Value: Moderate)",
+      "Thesis 2: Over 2.5 Goals & BTTS: Yes — Kobe's 77.8% home Over 2.5 and BTTS profile aligns with a 2.77 total lambda against a disrupted away defense (Confidence: Moderate, Value: Moderate)",
+      "Thesis 3: Draw-Draw HT/FT — Should Osako remain sidelined and Yokohama hold their compact low block through the final half-hour, a cagey stalemate remains live (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556199",
+      "league": "J1 League",
+      "homeTeam": "Vissel Kobe",
+      "awayTeam": "Yokohama F. Marinos",
+      "match_time": "06:00",
+      "match_highlight": "Kobe's 1.59 home xG tests Suwama-less Marinos' 15-match unbeaten streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556199,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 Kobe home-control script against suspended-hit Marinos and the 1:1 stalemate path given Yokohama's 60% away draw rate and Kobe's unconfirmed Osako status."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 2.77 total lambda (52.3% Over 2.5), Kobe's 77.8% home Over 2.5 rate, and Marinos' 1.45 xGA without suspended center-back Suwama."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 55.1% model probability, Kobe's 77.8% home BTTS rate (only two home clean sheets), and Marinos' 1.45 xGA defensive exposure."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 captures Kobe's home attacking and set-piece edge over a depleted away defense, while 1:1 reflects the top matrix density (12.2%) and Marinos' unbeaten draw resilience."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Reflects the top two exact-goal model buckets (24.6% for 2 goals, 22.2% for 3 goals), balancing Marinos' low-scoring away control with Kobe's open home profile."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams record high first-half draw rates (55.6% home for Kobe, 50.0% away for Marinos), with Kobe converting 60.0% of home interval ties into wins and Marinos holding 60.0% away interval ties to draws."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 18:15:08 UTC"
+}
