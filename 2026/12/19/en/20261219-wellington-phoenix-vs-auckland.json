@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593721,
+    "matchup": "Wellington Phoenix vs Auckland",
+    "home_team": "Wellington Phoenix",
+    "away_team": "Auckland",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-19 04:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-wellington-phoenix-vs-auckland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Wellington Phoenix vs Auckland: Expected Goals (xG), Pijnaker's Absence & Match Intelligence",
+    "meta": {
+      "matchId": "1593721",
+      "league": "A-League",
+      "matchup": "Wellington Phoenix vs Auckland",
+      "matchTime": "2026-12-19 04:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wellington Phoenix hold a decisive home-win edge behind 0.98 xGA defensive prevention and second-half attacking depth against an Auckland side entering under interim coach Luke Casserly without Nando Pijnaker and Jake Brimmer.",
+    "possibilityAssessment": [
+      "Home Win — Wellington Phoenix transition structure and second-half acceleration overpower a depleted away backline (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals / 2:1 Scoreline — High home conversion meets Auckland's 0% away clean-sheet rate and 30.6% set-piece threat (Confidence: Moderate, Value: Moderate)",
+      "2:0 Home Shutout — Auckland's 71.4% big-chance waste leaves the visitors scoreless against Wellington's 0.98 xGA block (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593721",
+      "league": "A-League",
+      "homeTeam": "Wellington Phoenix",
+      "awayTeam": "Auckland",
+      "match_time": "04:00",
+      "match_highlight": "Table-topping Wellington exploit Pijnaker-less Auckland defense under interim coach.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593721,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 2:1 primary projection, Wellington's 1.61 vs 1.13 xG and 0.98 vs 1.39 xGA superiority outweigh Auckland's weak counter-attacking waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.80 baseline lambda, Wellington's 71.4% season Over 2.5 rate, and Auckland's 0% away clean-sheet record favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wellington's 85.0% scoring expectancy pairs with a 25.0% home clean-sheet rate against an Auckland side that scored in all three away matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Wellington's home attacking edge alongside Auckland's 30.6% set-piece threat, while 2:0 covers a shutout if away chance waste continues."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total-goal distribution concentrates tightly around 3 goals (22.2% baseline, boosted by Pijnaker's absence) and 2 goals (24.4% baseline)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Wellington have drawn 57.1% of first halves while scoring 68.8% of goals after the break, with Win-Win covering an early home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 16:18:43 UTC"
+}
