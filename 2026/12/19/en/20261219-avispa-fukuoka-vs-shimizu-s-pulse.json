@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556191,
+    "matchup": "Avispa Fukuoka vs Shimizu S-pulse",
+    "home_team": "Avispa Fukuoka",
+    "away_team": "Shimizu S-pulse",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 05:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-avispa-fukuoka-vs-shimizu-s-pulse/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Avispa Fukuoka vs Shimizu S-pulse Tactical Breakdown & Probabilistic Modeling: Second-Half Asymmetry",
+    "meta": {
+      "matchId": "1556191",
+      "league": "J1 League",
+      "matchup": "Avispa Fukuoka vs Shimizu S-pulse",
+      "matchTime": "2026-12-19 05:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Avispa Fukuoka to avoid defeat (Home Win / Draw) in a tight, Under 2.5 contest centered on a 1:1 draw or narrow 1:0 home win.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on 67.2% blended model share and venue clean-sheet patterns (Confidence: Moderate, Value: High)",
+      "Under 2.5 goals supported by 2.17 combined lambda and 63.1% Poisson probability (Confidence: High, Value: Moderate)",
+      "BTTS Yes driven by sub-12% venue clean-sheet rates within a low-scoring 1:1 framework (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556191",
+      "league": "J1 League",
+      "homeTeam": "Avispa Fukuoka",
+      "awayTeam": "Shimizu S-pulse",
+      "match_time": "05:30",
+      "match_highlight": "Avispa home xGA control faces Shimizu's second-half set-piece surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556191,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the modal 1:1 stalemate and narrow 1:0 home win, as Shimizu's 11.1% away clean-sheet rate and Avispa's high home xGA containment prevent trusting an outright road win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 2.17 total lambda, 63.1% model probability, sub-0.90 scoring averages for both sides, and four straight Under 2.5 head-to-head meetings."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Avispa's 70% home BTTS rate and 10% home clean-sheet rate meet Shimizu's 11.1% road clean-sheet rate, tilting the primary 1:1 script toward both teams scoring."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "Top two Poisson scorelines (14.0% and 12.7%), capturing a shared second-half exchange or a narrow Avispa shutout if Shimizu's road scoring drought recurs."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Top two total-goal counts (27.6% and 23.4%) aligned with the 2.17 combined lambda and recent low-scoring head-to-head history."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Win-Win"
+        ],
+        "comment": "Draw-Draw aligns with four straight 0:0 H2H half-times and Shimizu's 57.9% HT draw rate, while Win-Win reflects Avispa's only winning path and Shimizu's 0% away recovery rate when trailing at HT."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 17:38:44 UTC"
+}
