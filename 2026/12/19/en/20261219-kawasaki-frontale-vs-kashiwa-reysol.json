@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556195,
+    "matchup": "Kawasaki Frontale vs Kashiwa Reysol",
+    "home_team": "Kawasaki Frontale",
+    "away_team": "Kashiwa Reysol",
+    "league": "J1 League",
+    "kickoff_utc": "2026-12-19 07:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-kawasaki-frontale-vs-kashiwa-reysol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Kawasaki Frontale vs Kashiwa Reysol: Expected Goals, Rest Asymmetry & Tactical Preview",
+    "meta": {
+      "matchId": "1556195",
+      "league": "J1 League",
+      "matchup": "Kawasaki Frontale vs Kashiwa Reysol",
+      "matchTime": "2026-12-19 07:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kawasaki Frontale are projected to win or draw (2:1 primary, 1:1 secondary) in an Over 2.5, both-teams-to-score contest driven by their 76-hour rest advantage and unbeaten-in-seven-of-nine home scoring floor.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Kawasaki's 38.49% blended win probability and 145h-vs-69h recovery edge (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals supported by 3.12 combined lambda, 60.3% model probability, and 88.9% home Over 2.5 rate for Kawasaki (Confidence: Moderate, Value: High)",
+      "BTTS: Yes backed by 62.8% model probability, Kawasaki's 11.1% home clean-sheet rate, and 9-of-10 H2H BTTS history (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556195",
+      "league": "J1 League",
+      "homeTeam": "Kawasaki Frontale",
+      "awayTeam": "Kashiwa Reysol",
+      "match_time": "07:00",
+      "match_highlight": "Kawasaki's six-day rest edge tests fatigued Kashiwa in high-xG clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556195,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the leading 2:1 home-win script driven by Kawasaki's 76-hour rest surplus alongside the 11.3%-density 1:1 draw, as neither single direction captures both Kashiwa's 1.20 xGA containment and late-game fatigue."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.12 combined lambda, 60.3% Over 2.5 model probability, and eight of Kawasaki's nine home league matches clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Driven by 62.8% model probability, Kawasaki's 100% home scoring and 11.1% home clean-sheet rates, and Kashiwa's 1.63 xG per match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Kawasaki's second-half stamina breakthrough over tired Kashiwa legs, while 1:1 holds the top 11.3% single-scoreline density if Kashiwa's defense limits chances."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.0%) lead the Dixon-Coles total-goals distribution around the 3.12 lambda_total baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Kashiwa's 55.6% away half-time draw rate points toward a level interval before Kawasaki's freshness forces a 2:1 breakthrough or Kashiwa hold on for 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-18 19:12:46 UTC"
+}
