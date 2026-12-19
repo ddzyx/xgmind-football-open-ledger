@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558709,
+    "matchup": "Cercle Brugge vs Zulte Waregem",
+    "home_team": "Cercle Brugge",
+    "away_team": "Zulte Waregem",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-19 17:15:00",
+    "source_url": "https://xgmind.com/matches/20261219-cercle-brugge-vs-zulte-waregem/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cercle Brugge vs Zulte Waregem Prediction & Match Analysis: Home xG vs Defensive Crisis — Scoreline Preview",
+    "meta": {
+      "matchId": "1558709",
+      "league": "Jupiler Pro League",
+      "matchup": "Cercle Brugge vs Zulte Waregem",
+      "matchTime": "2026-12-19 17:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Blended expected-goal modeling (1.84 vs 1.33 lambdas) and a 61.4% Over 2.5 projection support Cercle Brugge avoiding defeat in an open, both-teams-to-score contest.",
+    "possibilityAssessment": [
+      "Cercle Brugge win or draw driven by a 1.66 vs 1.31 xG/game baseline and 70.67% combined model density (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and BTTS Yes anchored by 3.17 total lambda and both clubs conceding over 1.60 xGA per game (Confidence: Moderate, Value: High)",
+      "Zulte Waregem late counter-attacking upset if Ementa and Hedl exploit Cercle's reshaped defense (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558709",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Cercle Brugge",
+      "awayTeam": "Zulte Waregem",
+      "match_time": "17:15",
+      "match_highlight": "Cercle's home xG edge meets Zulte's counter threat amid key absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558709,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Cercle Brugge's 2:1 home-xG breakthrough script and the 1:1 stalemate branch because Cercle's goalkeeper and defensive absences make a single win call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.17 total lambda, 61.4% model Over 2.5 probability, and both sides clearing 2.5 goals in 64.3% of league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 62.4% model BTTS probability, Cercle's 14.3% clean-sheet rate with backup keeper Lienard, and Lofolomo's suspension weakening Zulte's midfield shield."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 captures Cercle's home attacking edge alongside a conceded transition goal, while 1:1 reflects the 10.8% modal Poisson density if finishing waste caps output."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals leads the Poisson distribution at 22.3%, with two goals (21.6%) covering the tight 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Zulte have never led at half-time away (0 of 7) and Cercle score 60% of home goals after the break, pointing to a level interval before second-half separation or deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:51:31 UTC"
+}
