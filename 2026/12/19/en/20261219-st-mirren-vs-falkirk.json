@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556741,
+    "matchup": "ST Mirren vs Falkirk",
+    "home_team": "ST Mirren",
+    "away_team": "Falkirk",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-st-mirren-vs-falkirk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling ST Mirren vs Falkirk: Expected Goals (xG), Defensive Fragility & Match Intelligence",
+    "meta": {
+      "matchId": "1556741",
+      "league": "Premiership",
+      "matchup": "ST Mirren vs Falkirk",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backing Draw / Away Win led by Falkirk alongside Over 2.5 Goals and BTTS: Yes captures the gap between ST Mirren's 2.00 goals-conceded rate and Falkirk's returning core while accounting for both clubs' ~2.0 xGA defensive exposure.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: High)",
+      "1:1 Draw Stalemate Contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556741",
+      "league": "Premiership",
+      "homeTeam": "ST Mirren",
+      "awayTeam": "Falkirk",
+      "match_time": "15:00",
+      "match_highlight": "Both clubs surrender ~2.0 xGA per game as Bain and Murrell return.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556741,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains Falkirk's superior Elo and returning spine (1:2) alongside the 1:1 draw branch, as Falkirk's 1.98 xGA/game makes a single clean-sheet away call less reliable."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Driven by a 3.14 combined lambda, 60.7% Over 2.5 probability, and both sides conceding roughly 2.00 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 62.9% BTTS Yes probability, ST Mirren's 11.1% home clean-sheet rate, and Falkirk's 22.2% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Over 2.5 and Falkirk's attacking boost, while 1:1 carries the top raw Poisson density at 11.1%."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (21.9%) represent the two highest-probability nodes in the total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams score 66.7% of venue goals in the first half; Falkirk convert away half-time leads against a home side with 0% deficit recovery, while level intervals lean Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:09:12 UTC"
+}
