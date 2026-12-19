@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653651,
+    "matchup": "Chambly Thelle FC vs Epinal",
+    "home_team": "Chambly Thelle FC",
+    "away_team": "Epinal",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-chambly-thelle-fc-vs-epinal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Chambly Thelle FC vs Epinal Tactical Breakdown & Probabilistic Modeling: Solving Epinal's Low Block",
+    "meta": {
+      "matchId": "1653651",
+      "league": "Coupe de France",
+      "matchup": "Chambly Thelle FC vs Epinal",
+      "matchTime": "2026-12-19 14:30 UTC"
+    },
+    "recommendationLevel": "Low",
+    "coreRecommendation": "Chambly Thelle FC's superior National 2 baseline and home-ground composure support a narrow win or 90-minute draw against an Epinal side built for low-scoring knockout resistance.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Chambly's 22-point league standing and Epinal's five-match unbeaten head-to-head record (Confidence: Low, Value: Moderate)",
+      "Under 2.5 Goals backed by five consecutive head-to-head meetings averaging one goal per game (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No supported by four shutouts across the last five meetings and Epinal's two consecutive Coupe de France clean sheets (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653651",
+      "league": "Coupe de France",
+      "homeTeam": "Chambly Thelle FC",
+      "awayTeam": "Epinal",
+      "match_time": "14:30",
+      "match_highlight": "Chambly's home league surge meets Epinal's five-match unbeaten head-to-head wall.",
+      "ai_confidence": "Low",
+      "fixtureId": 1653651,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Chambly's home-driven 1:0 winning path alongside the 1:1 stalemate script rather than relying on a single outcome against an unbeaten H2H rival."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Five straight head-to-head fixtures under 2.5 goals and disciplined cup defending point to a tight regulation-time total."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Epinal kept clean sheets in both 2026 cup ties and four of the last five meetings against Chambly ended with at least one shutout."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Converges on Chambly's patient home breakthrough versus Epinal's proven road containment."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two-goal outcomes cover both 1:1 and 2:0 branches while one goal mirrors the 1:0 H2H norm."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides post low first-half cup goal shares, pushing the decisive separation into the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:59:54 UTC"
+}
