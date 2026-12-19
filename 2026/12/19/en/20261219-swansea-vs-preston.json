@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563343,
+    "matchup": "Swansea vs Preston",
+    "home_team": "Swansea",
+    "away_team": "Preston",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-swansea-vs-preston/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Swansea vs Preston Prediction & Match Analysis: High-Press Edge vs Relegation Strain — xG Preview",
+    "meta": {
+      "matchId": "1563343",
+      "league": "Championship",
+      "matchup": "Swansea vs Preston",
+      "matchTime": "2026-12-19 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Swansea's high-pressing home efficiency against a 24th-placed, injury-depleted Preston defense supports a regulation-time Home Win despite Swansea's midfield absences.",
+    "possibilityAssessment": [
+      "Home Win — Swansea's 58.4% possession, 1.67 xG per match, and 50.0% home clean-sheet rate target a Preston road defense conceding in 9 of 10 away fixtures (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals — Combined 3.29 goal expectancy (63.9% model probability) supported by Swansea's 71.4% season Over 2.5 frequency points to three or more goals (Confidence: Moderate, Value: High)",
+      "BTTS: Yes Contingency — Preston's 23.8% dead-ball goal share and Swansea's 1.58 overall xGA allow the visitors a realistic route to one consolation goal (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563343",
+      "league": "Championship",
+      "homeTeam": "Swansea",
+      "awayTeam": "Preston",
+      "match_time": "12:30",
+      "match_highlight": "Swansea's 97.9th-percentile press tests Preston's depleted away backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563343,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Swansea's home xG superiority and Preston's 60.0% away defeat rate anchor a single Home Win projection around 2:1 and 2:0 scripts."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.29 lambda and 63.9% Over 2.5 model probability align with Swansea's 71.4% Over 2.5 season rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Preston's 67.7% scoring-floor expectancy and set-piece threat meet Swansea's 1.58 overall xGA without Moussa Yeo."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 captures Swansea's home firepower with an away set-piece concession, while 2:0 reflects their 50.0% home clean-sheet rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.1%) and two goals (20.6%) are the top two exact buckets in the Poisson matrix."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Swansea wins 100% of home half-time leads, with Draw-Win covering early low-block resistance before second-half separation."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:52:26 UTC"
+}
