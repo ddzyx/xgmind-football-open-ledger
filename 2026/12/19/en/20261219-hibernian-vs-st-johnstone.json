@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556738,
+    "matchup": "Hibernian vs ST Johnstone",
+    "home_team": "Hibernian",
+    "away_team": "ST Johnstone",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-hibernian-vs-st-johnstone/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hibernian vs ST Johnstone Prediction & Match Analysis: Can Hibs' xG Crack Fragile Saints?",
+    "meta": {
+      "matchId": "1556738",
+      "league": "Premiership",
+      "matchup": "Hibernian vs ST Johnstone",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Hibernian are projected to avoid defeat at Easter Road as superior expected-goal creation meets a depleted ST Johnstone side missing ineligible Josh Campbell.",
+    "possibilityAssessment": [
+      "Home Win / Draw driven by Hibernian's 1.51 xG and Elo advantage against a Saints defense conceding 1.89 xGA without Josh Campbell and Zach Mitchell (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals backed by 3.15 combined lambda, 61.0% Poisson density, and 77.8% / 66.7% venue Over 2.5 rates (Confidence: Moderate, Value: Moderate)",
+      "2:1 / 1:1 Scoreline coverage balancing Hibernian's second-half acceleration against home defensive fragility and big-chance waste (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556738",
+      "league": "Premiership",
+      "homeTeam": "Hibernian",
+      "awayTeam": "ST Johnstone",
+      "match_time": "15:00",
+      "match_highlight": "Hibs' superior xG meets Saints' leaky defense without ineligible Josh Campbell.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556738,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Hibernian's 2:1 expected-goal rebound against an undermanned Saints backline and the 1:1 stalemate risk given Hibs' 1W-1D-7L home record, as a single win call leaves home defensive doubts unhedged."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.15 combined lambda, 61.0% Poisson probability, and both sides conceding over 1.6 goals per game with only one clean sheet each in 17 league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear 76% scoring expectancy against defenses holding a 5.9% clean-sheet rate, yielding a 63.1% BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Hibernian's 45.92% blended win probability and second-half scoring bias, while 1:1 covers the 11.1% modal stalemate if finishing waste recurs."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (21.8%) represent the top two probability nodes around the 3.15 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Hibernian score 65.0% of their goals after half-time against a ST Johnstone side that draws 41.2% of first halves, making a level interval followed by a home push or stalemate the core paths."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:00:36 UTC"
+}
