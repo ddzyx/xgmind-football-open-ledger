@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563338,
+    "matchup": "Derby vs Lincoln",
+    "home_team": "Derby",
+    "away_team": "Lincoln",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-derby-vs-lincoln/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Derby vs Lincoln Prediction & Match Analysis: Can Depleted Rams Contain Set-Piece Threat? — xG Preview",
+    "meta": {
+      "matchId": "1563338",
+      "league": "Championship",
+      "matchup": "Derby vs Lincoln",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Derby County are projected to avoid defeat at Pride Park, leaning toward a 1:1 draw with a 2:1 home win as the key secondary branch.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on Derby's four-match unbeaten run and Lincoln's 60% away loss rate without Deji Elerewe (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by Lincoln's set-piece efficiency and George Wickens's -5.0 goals prevented (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored on 2 total goals due to Patrick Agyemang's absence and Derby's recent defensive tightening (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563338",
+      "league": "Championship",
+      "homeTeam": "Derby",
+      "awayTeam": "Lincoln",
+      "match_time": "15:00",
+      "match_highlight": "Derby's defensive revival faces Lincoln's set-piece attack without Deji Elerewe.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563338,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains the 1:1 draw and 2:1 home-win scripts because Derby's missing striker Patrick Agyemang caps home ceiling while Lincoln's depleted road defense prevents backing an away win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Despite a 2.75 total lambda, Derby's recent 1.5 goals-per-game tightening, Agyemang's absence, and four of six H2Hs staying low favor a 2-goal Under 2.5 script."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 56.4% Poisson expectancy as Lincoln's 47.6% set-piece reliance targets Derby's 2.08 season xGA while Derby's fit creators test an Elerewe-less Lincoln defense."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads at 12.7% modal density given balanced lambdas and mutual absences, with 2:1 covering Derby breaking through Lincoln's leaky away unit late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals holds the highest Poisson share at 24.8%, while 3 goals (22.2%) covers a second-half Derby breakthrough into a 2:1 finish."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Lincoln have drawn half of their away first halves, pointing to a level interval before either a 1:1 stalemate or a late Derby surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:20:14 UTC"
+}
