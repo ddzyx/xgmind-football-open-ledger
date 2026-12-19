@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576269,
+    "matchup": "VfL Bochum vs 1. FC Magdeburg",
+    "home_team": "VfL Bochum",
+    "away_team": "1. FC Magdeburg",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-19 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-vfl-bochum-vs-1-fc-magdeburg/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "VfL Bochum vs 1. FC Magdeburg Prediction & Match Analysis: Can Hosts Break Unbeaten Run? — xG Preview",
+    "meta": {
+      "matchId": "1576269",
+      "league": "2. Bundesliga",
+      "matchup": "VfL Bochum vs 1. FC Magdeburg",
+      "matchTime": "2026-12-19 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "VfL Bochum are projected to win or draw at Vonovia Ruhrstadion, led by a 2:1 home victory in an open Over 2.5 and BTTS Yes contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576269",
+      "league": "2. Bundesliga",
+      "homeTeam": "VfL Bochum",
+      "awayTeam": "1. FC Magdeburg",
+      "match_time": "19:30",
+      "match_highlight": "Bochum wide supply meets Magdeburg early efficiency",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576269,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "A 2:1 home win leads via Bochum's 1.59 xG and 43.84% model probability, while 1:1 draw coverage stays warranted against Magdeburg's 93.3% scoring rate and Bochum's Meyer/Holtmann absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.96 expected-goal lambda and reciprocal defensive concession rates near 1.45 xGA per game yield a 56.8% Over 2.5 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bochum's 12.5% home clean-sheet rate against Magdeburg's 93.3% scoring frequency aligns with Magdeburg's 28.6% away clean-sheet rate to support BTTS Yes at 59.4%."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Bochum's 1.67 vs 1.29 lambda edge and second-half home surge, while 1:1 captures the single highest 11.7% Poisson density cell."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 Over 2.5 script (22.4% density), with 2 goals covering the 1:1 stalemate branch (23.3% density)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Bochum's 36.4% first-half home goal share favors a level interval before their 66.7% home Draw-Win conversion or Magdeburg's 66.7% away Draw-Draw resilience holds."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 07:38:44 UTC"
+}
