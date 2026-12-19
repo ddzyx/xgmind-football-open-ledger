@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563341,
+    "matchup": "Norwich vs Wolves",
+    "home_team": "Norwich",
+    "away_team": "Wolves",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-norwich-vs-wolves/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Norwich vs Wolves Tactical Breakdown & Probabilistic Modeling: High-Press Chaos vs Elite xGA",
+    "meta": {
+      "matchId": "1563341",
+      "league": "Championship",
+      "matchup": "Norwich vs Wolves",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wolves' 1.83 xG and 0.93 xGA structural edge favors Draw / Away Win alongside Over 2.5 Goals and BTTS Yes at Carrow Road.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: High)",
+      "1:1 Draw / Second-Half Stalemate Branch (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563341",
+      "league": "Championship",
+      "homeTeam": "Norwich",
+      "awayTeam": "Wolves",
+      "match_time": "15:00",
+      "match_highlight": "Norwich's 0% home clean-sheet rate confronts Wolves' elite xGA and creators.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563341,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the leading 1:2 Wolves win driven by +0.90 xGD superiority and the 1:1 draw branch given Norwich's 5-game draw streak and 40.6% vs 26.8% model split."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.91 expected goal total and Norwich's 71.4% Over 2.5 season rate support 55.6% probability for three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Norwich have 0% home clean sheets while scoring in 80% at Carrow Road, and Wolves concede in 70% of away fixtures despite 1.83 xG/g."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Wolves' superior chance prevention and second-half depth, while 1:1 covers the top 12.1% raw Poisson stalemate."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (23.6%) and 3 goals (22.4%) lead the discrete distribution alongside a 3+ goal tail pushing Over 2.5 to 55.6%."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Wolves draw 70% of away half-times and Norwich draw 60% at home before either losing second halves or holding 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:27:26 UTC"
+}
