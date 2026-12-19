@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556739,
+    "matchup": "Motherwell vs Dundee",
+    "home_team": "Motherwell",
+    "away_team": "Dundee",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-motherwell-vs-dundee/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Motherwell vs Dundee Prediction & Match Analysis: Can Interim Dundee Survive Fir Park? — xG Preview",
+    "meta": {
+      "matchId": "1556739",
+      "league": "Premiership",
+      "matchup": "Motherwell vs Dundee",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Motherwell are projected to claim a full-time home win at Fir Park by exploiting Dundee's 1.96 xGA per match defensive leakage and midweek coaching upheaval.",
+    "possibilityAssessment": [
+      "Motherwell Home Win driven by 1.51 vs 1.27 xG superiority, 106-point Elo gap, and Dundee's 77.8% away loss rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes anchored by combined 3.56 xGA per match and Dundee's 46.3% set-piece scoring threat (Confidence: Moderate, Value: Moderate)",
+      "Motherwell 2:0 home clean-sheet branch should Dundee's Simon Murray-less frontline fail to breach Fir Park (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556739",
+      "league": "Premiership",
+      "homeTeam": "Motherwell",
+      "awayTeam": "Dundee",
+      "match_time": "15:00",
+      "match_highlight": "Possession-heavy Motherwell face depleted, interim-led Dundee at Fir Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556739,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Motherwell's 48.6% blended win probability, 1.51 xG per match, and midfield progression outweigh their finishing variance against an away side with seven road losses in nine."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Lambda_total of 3.02 and 58.1% Over 2.5 model expectancy align with Dundee's 66.7% away Over 2.5 rate and 1.96 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams project strong scoring floors (81.4% home, 73.8% away) as Dundee's 46.3% set-piece threat faces Motherwell's 1.60 xGA per game."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 (9.2% density) reflects Motherwell breaking Dundee's leaky backline while conceding via dead balls; 2:0 (6.9%) covers Fir Park's 44.4% home shutout rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Poisson totals cluster tightly at 3 goals (22.4%, matching 2:1) and 2 goals (22.8%, matching the 2:0 clean-sheet branch)."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Dundee trailed at half-time in 55.6% of away games favoring Win-Win, while Draw-Win covers Motherwell needing second-half pressure to break through."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:04:39 UTC"
+}
