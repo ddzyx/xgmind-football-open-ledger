@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557522,
+    "matchup": "Leeds vs Fulham",
+    "home_team": "Leeds",
+    "away_team": "Fulham",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-leeds-vs-fulham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Leeds vs Fulham Tactical Breakdown & Probabilistic Modeling: Set-Piece Edge vs Away Draw Streak",
+    "meta": {
+      "matchId": "1557522",
+      "league": "Premier League",
+      "matchup": "Leeds vs Fulham",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Leeds hold a structural home and set-piece advantage over injury-hit Fulham in a low-scoring contest governed by defensive containment.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on Leeds' unbeaten seven-match Elland Road record and set-piece volume (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals backed by a 2.48 combined lambda and 66.7% seasonal Under 2.5 rate for both sides (Confidence: Moderate, Value: High)",
+      "BTTS: No supported by Fulham's 0.89 away lambda, missing creative starters, and James Trafford's +5.2 goals prevented (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557522",
+      "league": "Premier League",
+      "homeTeam": "Leeds",
+      "awayTeam": "Fulham",
+      "match_time": "15:00",
+      "match_highlight": "Leeds' unbeaten home fortress meets Fulham's depleted away draw streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557522,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 1:0 Leeds home breakthrough led by set-piece pressure and the 1:1 draw script given Fulham's four consecutive away stalemates and Leeds' missing wide finishers."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.48 lambda, 54.9% model Under 2.5 probability, and 10-of-15 Under 2.5 season records for both clubs suppress high-scoring expectations."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Fulham's 0.89 away lambda and five injured creative/attacking midfielders struggle against Leeds' 42.9% home clean-sheet rate and Trafford's shot-stopping."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Top two Poisson scorelines (12.7% and 12.4%) capturing a narrow Leeds shutout victory and Fulham's stubborn road draw tendency."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Aligns directly with the modal 2-goal Poisson bucket (26.3%) and the 1-goal shutout branch (19.6%) within Under 2.5."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Fulham's 62.5% away half-time draw rate and three straight 0:0 H2H intervals point to a level break before Leeds push for a late winner or share points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 03:41:25 UTC"
+}
