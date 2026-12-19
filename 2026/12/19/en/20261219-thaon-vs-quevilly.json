@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653677,
+    "matchup": "Thaon vs Quevilly",
+    "home_team": "Thaon",
+    "away_team": "Quevilly",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-thaon-vs-quevilly/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Thaon vs Quevilly Tactical Breakdown & Probabilistic Modeling: Cup Grit vs Ligue 3 Firepower",
+    "meta": {
+      "matchId": "1653677",
+      "league": "Coupe de France",
+      "matchup": "Thaon vs Quevilly",
+      "matchTime": "2026-12-19 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quevilly-Rouen hold the higher-tier attacking edge to prevail in a competitive tie, with the regulation draw retained against Thaon's strong home cup resilience.",
+    "possibilityAssessment": [
+      "Draw / Away Win prioritizing Quevilly-Rouen over 90 minutes (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & Both Teams To Score driven by Thaon's league fragility and home cup scoring floor (Confidence: Moderate, Value: High)",
+      "1:1 Regulation Draw if winter conditions slow QRM's December attacking rhythm (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653677",
+      "league": "Coupe de France",
+      "homeTeam": "Thaon",
+      "awayTeam": "Quevilly",
+      "match_time": "14:30",
+      "match_highlight": "Thaon's cup home grit meets Quevilly's sharper Ligue 3 attacking firepower.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653677,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers QRM's higher-tier 1:2 away win as the leading script alongside a 1:1 draw given Thaon's home cup pedigree and QRM's December league dip."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by QRM's two three-goal away cup wins and Thaon's 20 goals conceded across seven tracked National 2 matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Thaon have scored in five straight tracked cup games while QRM concede 1.20 goals per Ligue 3 match, supporting goals at both ends."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures QRM's superior Ligue 3 quality breaking down Thaon's leaky defense, while 1:1 reflects Thaon's home cup stubbornness."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the primary 1:2 away victory, while two goals cover a tighter 1:1 winter stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Thaon's home intensity should keep the first half level before QRM's second-half scoring edge decides the tie or settles at 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 03:52:31 UTC"
+}
