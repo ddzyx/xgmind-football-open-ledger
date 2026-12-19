@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550238,
+    "matchup": "AS Roma vs Juventus",
+    "home_team": "AS Roma",
+    "away_team": "Juventus",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-19 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261219-as-roma-vs-juventus/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AS Roma vs Juventus Prediction & Match Analysis: Can Roma's Patched Backline Hold? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1550238",
+      "league": "Serie A",
+      "matchup": "AS Roma vs Juventus",
+      "matchTime": "2026-12-19 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AS Roma's intact attacking core and relentless high press hold the primary edge against a Juventus midfield stripped of Manuel Locatelli and Khéphren Thuram, though defensive absences warrant covering the draw.",
+    "possibilityAssessment": [
+      "AS Roma Home Win / Draw driven by unbeaten Olimpico attacking volume and Juventus midfield absences (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes supported by 2.76 combined expected goals and compromised defensive spines (Confidence: Moderate, Value: High)",
+      "Win-Draw half-time lead erosion capturing Juventus's late scoring share against Roma's makeshift defense (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550238",
+      "league": "Serie A",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Juventus",
+      "match_time": "19:45",
+      "match_highlight": "Roma's intact front three tests Juventus's depleted midfield without Mancini.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550238,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home win built on Roma's 6W-1D Olimpico record and intact attack alongside a 1:1 draw branch driven by Roma's defensive absences and three consecutive Olimpico H2H stalemates, as a single win call leaves the patched-up backline unhedged."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.76 expected goals, Roma's 85.7% home Over 2.5 rate, and key midfield/defensive absences on both sides push expectations above 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Roma's 0% home failed-to-score rate meets a Juventus away defense at 28.6% clean sheets, while Juventus's 29.2% set-piece threat targets Roma's 1.36 xGA backline without Mancini."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Reflects Roma's 1.63 vs 1.13 expected-goal superiority for a 2:1 win alongside the modal 12.2% 1:1 draw density if Juventus's 0.73 xGA containment limits conversion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the primary 2:1 Over 2.5 script (22.2% baseline with strong 4+ goal tail), while two goals covers the 24.7% modal 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Roma lead at half-time in 71.4% of home games against Juventus's 42.9% away half-time deficit rate, with Win-Draw covering Juventus's 70.8% second-half scoring surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 08:07:56 UTC"
+}
