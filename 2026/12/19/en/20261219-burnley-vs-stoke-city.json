@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563337,
+    "matchup": "Burnley vs Stoke City",
+    "home_team": "Burnley",
+    "away_team": "Stoke City",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-burnley-vs-stoke-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Burnley vs Stoke City: Expected Goals (xG), Turf Moor Deadlocks & Match Analysis",
+    "meta": {
+      "matchId": "1563337",
+      "league": "Championship",
+      "matchup": "Burnley vs Stoke City",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Stoke City carry the clinical efficiency and defensive structure to avoid defeat at Turf Moor, led by a 1:2 away win alongside a draw-protected 1:1 script.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Stoke City's 1.38 goals-per-game efficiency against Burnley's 1.90 xGA defensive clip drives the away win, while Turf Moor's seven draws anchor the draw branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: A 2.76 combined lambda and 10.0% home and away clean-sheet rates support both sides scoring in a 1:2 or 1:1 finish (Confidence: Moderate, Value: High)",
+      "HT/FT Loss-Loss / Draw-Draw Contingency: A cautious opening half or midfield disruption from late injury doubts shifts decisive control into the second 45 minutes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563337",
+      "league": "Championship",
+      "homeTeam": "Burnley",
+      "awayTeam": "Stoke City",
+      "match_time": "15:00",
+      "match_highlight": "Winless at Turf Moor, Burnley's leaky defense tests Stoke's away composure.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563337,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a clinical 1:2 Stoke City victory alongside Burnley's persistent 1:1 home draw pattern, as Stoke's 10.0% away clean-sheet rate and midfield doubts argue against an unhedged away win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.76 combined expected-goal anchor, Burnley's 1.90 xGA per game, and 60.0% Over 2.5 frequency in Stoke's away fixtures point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs have kept a clean sheet in just 10.0% of their respective home and away league matches, aligning with a 56.6% baseline BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Stoke's superior chance conversion against Burnley's 1.90 conceded rate favors 1:2, while Burnley's seven Turf Moor stalemates keep 1:1 as the primary alternative."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the leading 1:2 script and 52.1% Over 2.5 baseline, while two goals capture the modal 1:1 deadlock branch."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Stoke lead at half-time in 47.6% of matches and hold 90.0% of those leads, whereas a level opening half against Burnley's home pattern opens the 1:1 Draw-Draw path."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:16:08 UTC"
+}
