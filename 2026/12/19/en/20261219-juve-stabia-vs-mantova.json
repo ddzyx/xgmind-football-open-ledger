@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601668,
+    "matchup": "Juve Stabia vs Mantova",
+    "home_team": "Juve Stabia",
+    "away_team": "Mantova",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-19 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-juve-stabia-vs-mantova/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Juve Stabia vs Mantova Prediction & Match Analysis: Absences Tilt xG Balance — Scoreline Preview",
+    "meta": {
+      "matchId": "1601668",
+      "league": "Serie B",
+      "matchup": "Juve Stabia vs Mantova",
+      "matchTime": "2026-12-19 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Juve Stabia are projected to win or draw (Home Win / Draw) in an Over 2.5 and BTTS Yes contest shaped by Mantova's confirmed defensive and attacking absences.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Juve Stabia leverage Stadio Romeo Menti set-piece efficiency against a Castellini-less backline while covering Mantova's road scoring streak (Confidence: Moderate, Value: High)",
+      "Over 2.5 & BTTS Yes: Combined 2.87 goal expectancy and weak clean-sheet rates support goals at both ends (Confidence: Moderate, Value: Moderate)",
+      "2 Goals Exact Total (1:1 Script): Defensive fatigue or open-play wastefulness caps scoring after an early goal exchange (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601668",
+      "league": "Serie B",
+      "homeTeam": "Juve Stabia",
+      "awayTeam": "Mantova",
+      "match_time": "14:00",
+      "match_highlight": "Castellini's suspension exposes Mantova's 1.44 xGA defense at Stadio Romeo Menti.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601668,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home set-piece victory and a 1:1 draw, as Elo parity and Castellini's ban offset Mantova's table lead while Douglas's absence keeps the draw live."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.87 lambda, Juve Stabia's five-match Over 2.5 streak, and defensive absences on both sides favor 3+ goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Mantova have scored in all 8 away league games against a 17.6% home clean-sheet rate, while Castellini's ban weakens a 1.44 xGA visiting defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Juve Stabia's second-half home surge against a depleted backline, with 1:1 as the primary modal draw alternative."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 2:1 base script and 54.7% Over 2.5 expectancy, with two goals covering the 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Juve Stabia score 70% of home goals after half-time (Draw-Win), whereas Mantova's 75% away HT lead rate can force a Loss-Draw rally."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:19:07 UTC"
+}
