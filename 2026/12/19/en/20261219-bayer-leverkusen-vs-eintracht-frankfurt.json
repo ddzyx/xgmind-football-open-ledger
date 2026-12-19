@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575259,
+    "matchup": "Bayer Leverkusen vs Eintracht Frankfurt",
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Eintracht Frankfurt",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-19 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-bayer-leverkusen-vs-eintracht-frankfurt/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bayer Leverkusen vs Eintracht Frankfurt Prediction & Match Analysis: Can Koch-Less Eagles Survive BayArena?",
+    "meta": {
+      "matchId": "1575259",
+      "league": "Bundesliga",
+      "matchup": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "matchTime": "2026-12-19 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bayer Leverkusen's intact progressive core and superior BayArena chance creation project to overpower an Eintracht Frankfurt defense missing captain Robin Koch in an open, multi-goal Bundesliga contest.",
+    "possibilityAssessment": [
+      "Leverkusen control territory through Aleix García and Miguel Gutiérrez to secure a multi-goal home victory (Confidence: Moderate, Value: High)",
+      "Combined 4.23 goal expectancy and weak clean-sheet rates drive Over 2.5 goals with both teams scoring (Confidence: High, Value: Moderate)",
+      "Frankfurt's 59.1% first-half goal share challenges Leverkusen early before second-half fatigue decides the margin (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575259",
+      "league": "Bundesliga",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "Eintracht Frankfurt",
+      "match_time": "14:30",
+      "match_highlight": "Leverkusen's 2.47 xG attack targets Koch-less Frankfurt in a high-tempo BayArena finale.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575259,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by Leverkusen's 5-0-1 home league record, 2.96 expected home goals, and Frankfurt's zero away clean sheets without Robin Koch."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 4.23 goal expectancy, 79.4% model Over 2.5 probability, and both sides averaging above 1.50 xGA point firmly above 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Leverkusen have scored in every home match while Frankfurt's 1.79 xG attack and 36.2% set-piece share threaten a 1.53 xGA defense missing Robert Andrich."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "2:1"
+        ],
+        "comment": "3:1 matches the 2.96 to 1.27 expected-goal profile and recent H2H results, while 2:1 covers tighter finishing variance."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Four goals (19.4%) and three goals (18.4%) represent the top two probability bins in the full goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Leverkusen have led at half-time in half of their home league matches, while Frankfurt's 57.1% away half-time draw rate makes a second-half home breakthrough the main alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:38:05 UTC"
+}
