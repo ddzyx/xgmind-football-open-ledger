@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653654,
+    "matchup": "Union Cosnoise vs Auxerre",
+    "home_team": "Union Cosnoise",
+    "away_team": "Auxerre",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-union-cosnoise-vs-auxerre/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Union Cosnoise vs Auxerre Prediction & Match Analysis: Rotated Attack vs Five-Tier Gap",
+    "meta": {
+      "matchId": "1653654",
+      "league": "Coupe de France",
+      "matchup": "Union Cosnoise vs Auxerre",
+      "matchTime": "2026-12-19 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Auxerre is projected to secure a controlled regulation-time cup victory via its superior professional depth and second-half territorial dominance.",
+    "possibilityAssessment": [
+      "Auxerre Away Win supported by five-tier quality gap and second-half physicality (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by late-game space opening against tiring sixth-tier legs (Confidence: Moderate, Value: Moderate)",
+      "BTTS No anchored by Auxerre retaining its Ligue 1 defensive core in its home stadium (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653654",
+      "league": "Coupe de France",
+      "homeTeam": "Union Cosnoise",
+      "awayTeam": "Auxerre",
+      "match_time": "17:00",
+      "match_highlight": "Rotated Ligue 1 attack meets sixth-tier underdog at Stade de l'Abbé-Deschamps.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653654,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Five-division class gap, venue relocation to Abbé-Deschamps, and a retained Ligue 1 defensive spine back Auxerre to win in 90 minutes."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Professional stamina, bench depth, and set-piece pressure should produce three Auxerre goals as sixth-tier legs tire late."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Auxerre's seasoned Ligue 1 defenders and holding midfielders provide strong protection against a Régional 1 attack away from its own pitch."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:2"
+        ],
+        "comment": "0:3 leads if Auxerre pulls away after the hour mark, while 0:2 covers slower early cohesion from a rotated frontline."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total output centers on two to three unanswered Auxerre goals depending on how quickly the sixth-tier low block cracks."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Auxerre can lead by half-time through wide overloads and set plays, with Draw-Loss capturing an initially patient opening 45 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:16:37 UTC"
+}
