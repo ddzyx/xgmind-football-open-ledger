@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601669,
+    "matchup": "Vicenza Virtus vs Sudtirol",
+    "home_team": "Vicenza Virtus",
+    "away_team": "Sudtirol",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-19 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-lr-vicenza-vs-sudtirol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Vicenza Virtus vs Sudtirol Prediction & Match Analysis: Can Visitors Exploit Home Leaks? — xG Preview",
+    "meta": {
+      "matchId": "1601669",
+      "league": "Serie B",
+      "matchup": "Vicenza Virtus vs Sudtirol",
+      "matchTime": "2026-12-19 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sudtirol are projected to avoid defeat at the Stadio Romeo Menti in a competitive match leaning toward an away win or score draw with goals at both ends.",
+    "possibilityAssessment": [
+      "Draw / Away Win remains the balanced 1X2 trajectory against Vicenza's porous home defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligns with a 3.03 combined lambda and both sides' home/away BTTS profiles (Confidence: Moderate, Value: Moderate)",
+      "A 1:1 draw covers the primary stalemate risk if Vicenza's depleted attack is contained after a level half (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601669",
+      "league": "Serie B",
+      "homeTeam": "Vicenza Virtus",
+      "awayTeam": "Sudtirol",
+      "match_time": "14:00",
+      "match_highlight": "Sudtirol's road precision meets Vicenza's leaky defense and depleted attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601669,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Sudtirol lead via superior defensive prevention and Vicenza's striker absences, while retaining the draw covers Sudtirol's high road stalemate rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda of 3.03 and Vicenza's 2.35 xGA per game with zero home clean sheets favor three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Vicenza have scored in 6 of 8 home games while Sudtirol kept just one clean sheet in 8 away trips, supporting goals at both ends."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Sudtirol's second-half edge over a porous host, while 1:1 covers Sudtirol's frequent away draws."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the 1:2 primary script and 58.3% Over 2.5 projection, with two goals hedging the 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw 50% of half-times at their respective venues and Sudtirol's away games see 81.8% of goals after the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:23:03 UTC"
+}
