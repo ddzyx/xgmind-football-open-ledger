@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576274,
+    "matchup": "Karlsruher SC vs Dynamo Dresden",
+    "home_team": "Karlsruher SC",
+    "away_team": "Dynamo Dresden",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-19 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-karlsruher-sc-vs-dynamo-dresden/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Karlsruher SC vs Dynamo Dresden Prediction & Match Analysis: Can KSC Exploit Away Road Woes?",
+    "meta": {
+      "matchId": "1576274",
+      "league": "2. Bundesliga",
+      "matchup": "Karlsruher SC vs Dynamo Dresden",
+      "matchTime": "2026-12-19 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Karlsruher SC are projected to avoid defeat in an open, multi-goal 2. Bundesliga clash at the BBBank Wildpark.",
+    "possibilityAssessment": [
+      "Primary Direction: Karlsruher SC Win or Draw (Confidence: Moderate, Value: High)",
+      "Total Goals & Scoring Angle: Over 2.5 Goals and Both Teams To Score Yes (Confidence: Moderate, Value: High)",
+      "Contingency Volatility: Dynamo Dresden First-Half Lead Erosion (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576274",
+      "league": "2. Bundesliga",
+      "homeTeam": "Karlsruher SC",
+      "awayTeam": "Dynamo Dresden",
+      "match_time": "12:00",
+      "match_highlight": "Wildpark home urgency tests Dresden's winless away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576274,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers KSC's 2:1 home-win script led by Wanitzek and the 1:1 draw script given Dresden's 0-4-4 away record and KSC's 2.20 goals conceded per game."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.13 combined lambda, 60.5% model Over 2.5 probability, and defensive xGA averages of 1.90 and 1.81."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 62.8% BTTS probability, KSC's 20.0% clean-sheet rate, and Dresden's 12.5% away clean-sheet rate amid defensive absences."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Balances KSC's primary home attacking edge against the modal 1:1 stalemate reflecting KSC's high chance waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Targets the top two Dixon-Coles goal buckets at 22.3% (3 goals) and 21.9% (2 goals) around a 3.13 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Captures KSC's 100% home Win-Win pattern alongside Dresden's 100% away failure rate when protecting half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:08:33 UTC"
+}
