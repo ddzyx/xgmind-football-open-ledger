@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570072,
+    "matchup": "Burgos vs Girona",
+    "home_team": "Burgos",
+    "away_team": "Girona",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-19 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-burgos-vs-girona/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Burgos vs Girona Prediction & Match Analysis: Can El Plantío Exploit Girona's xGA? — Scoreline Preview",
+    "meta": {
+      "matchId": "1570072",
+      "league": "Segunda División",
+      "matchup": "Burgos vs Girona",
+      "matchTime": "2026-12-19 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Burgos hold the edge to win or draw at El Plantío behind superior home chance creation, a 73-hour rest advantage, and Girona's 1.48 xGA exposure.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Burgos victory on 40.92% blended win probability and 90.0% home unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes supported by 2.85 combined lambda and high xGA on both sides (Confidence: Moderate, Value: High)",
+      "Second-Half Burgos Recovery driven by 61.1% home second-half scoring share against Girona's 71-hour turnaround (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570072",
+      "league": "Segunda División",
+      "homeTeam": "Burgos",
+      "awayTeam": "Girona",
+      "match_time": "17:30",
+      "match_highlight": "Burgos's home set-piece edge tests Girona's 1.48 xGA and Gazzaniga's shot-stopping.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570072,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Burgos's 70.0% home win rate leads the 2:1 script, while Draw covers the 1:1 stalemate branch given Gazzaniga's +6.2 goals prevented and Burgos's confirmed absences of González and Sierra."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.85 lambda (1.48 home xG vs 1.48 away xGA) and second-half fatigue align with a 54.2% Over 2.5 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Burgos score in 90.0% of home league games while Grego Sierra's absence leaves them open to Asprilla and Vanat (57.2% BTTS Yes)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Six of Burgos's seven home wins came by one goal (2:1), while 1:1 is the 12.1% modal stalemate if Gazzaniga limits home conversion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) aligns with the 2:1 primary script, while two goals (24.1%) captures the tight 1:1 alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Burgos draw 60.0% of home first halves and win 66.7% of those after the break, making Draw-Win primary and Draw-Draw the stalemate fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:55:00 UTC"
+}
