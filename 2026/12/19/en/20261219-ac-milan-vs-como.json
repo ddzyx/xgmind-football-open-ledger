@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550237,
+    "matchup": "AC Milan vs Como",
+    "home_team": "AC Milan",
+    "away_team": "Como",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-19 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-ac-milan-vs-como/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AC Milan vs Como Prediction & Match Analysis: Can Amorim's Depleted Core Hold Como? — xG Preview",
+    "meta": {
+      "matchId": "1550237",
+      "league": "Serie A",
+      "matchup": "AC Milan vs Como",
+      "matchTime": "2026-12-19 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and San Siro venue splits favor AC Milan Win or Draw, led by a 2:1 home victory with a 1:1 stalemate retained as the primary alternative.",
+    "possibilityAssessment": [
+      "AC Milan Win / Draw driven by 6-0-1 San Siro league form and Como's zero away clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & Both Teams To Score (Yes) anchored by 2.61 combined expected goals and Milan's 71.4% home Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "First-half stalemate Draw-Draw (1:1) if Como's 63.4% possession slows Milan's injury-hit midfield early (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550237",
+      "league": "Serie A",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Como",
+      "match_time": "17:00",
+      "match_highlight": "Pulisic's home finishing meets Como's 63.4% possession without Rabiot or Kean.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550237,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Milan's 6-0-1 San Siro record and Como's zero away clean sheets anchor the 2:1 home-win lead, while five confirmed home absences justify retaining the 1:1 draw script over a single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.61 combined expected-goal baseline, Milan's 71.4% home Over 2.5 rate, and three of four head-to-head meetings clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Milan have scored in all 15 Serie A games against Como's 0-for-8 away clean-sheet record, while Como scored in all four prior meetings."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Milan's San Siro finishing edge over Como's porous road defense, while 1:1 captures the top Poisson density if absences stall Milan's midfield."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals leads under the primary 2:1 home-win projection, with 2 goals covering the tight 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Milan have led at half-time in 71.4% of home league games while Como trailed in 62.5% away, leaving Draw-Draw as the main stalemate alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:08:15 UTC"
+}
