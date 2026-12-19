@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563339,
+    "matchup": "Middlesbrough vs Portsmouth",
+    "home_team": "Middlesbrough",
+    "away_team": "Portsmouth",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-middlesbrough-vs-portsmouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Middlesbrough vs Portsmouth Prediction: Can Boro Overcome Lankshear's Absence? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1563339",
+      "league": "Championship",
+      "matchup": "Middlesbrough vs Portsmouth",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Middlesbrough are projected to secure a controlled full-time Home Win built on midfield dominance and defensive shutout discipline.",
+    "possibilityAssessment": [
+      "Full-Time Home Win (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: No (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563339",
+      "league": "Championship",
+      "homeTeam": "Middlesbrough",
+      "awayTeam": "Portsmouth",
+      "match_time": "15:00",
+      "match_highlight": "League leaders Middlesbrough test Portsmouth's depleted low block without Will Lankshear.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563339,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Middlesbrough's 1.96 xG/match home engine and Portsmouth's severe attacking absences converge on a 2:0 home victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Confirmed absences for Will Lankshear, Josh Murphy, and Colby Bishop reinforce Portsmouth's 80% away Under 2.5 profile and the 51.8% statistical lean."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Portsmouth's 40% away failed-to-score rate and two-goal five-match output clash with Middlesbrough's 0.95 xGA/match prevention."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "Sustained second-half home pressure against an injury-stretched away block points to a two-goal or single-goal clean-sheet win."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals leads the Poisson distribution at 25.6%, with key striker absences shifting secondary density toward a tight 1:0 outcome."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Portsmouth draw 60% of away first halves while Boro score 68.2% of home-match goals after the break, making a second-half breakthrough lead ahead of an early home advantage."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:23:53 UTC"
+}
