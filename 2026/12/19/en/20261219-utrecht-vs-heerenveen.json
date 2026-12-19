@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552269,
+    "matchup": "Utrecht vs Heerenveen",
+    "home_team": "Utrecht",
+    "away_team": "Heerenveen",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-19 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-utrecht-vs-heerenveen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Utrecht vs Heerenveen Prediction & Match Analysis: Can Otten's Defense Hold? — xG Preview",
+    "meta": {
+      "matchId": "1552269",
+      "league": "Eredivisie",
+      "matchup": "Utrecht vs Heerenveen",
+      "matchTime": "2026-12-19 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Heerenveen carry the superior statistical and tactical profile to avoid defeat at Stadion Galgenwaard, with an away win leading a draw-covered projection in an open contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals (Confidence: Moderate, Value: High)",
+      "1:1 Draw / Second-Half Decider (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552269",
+      "league": "Eredivisie",
+      "homeTeam": "Utrecht",
+      "awayTeam": "Heerenveen",
+      "match_time": "20:00",
+      "match_highlight": "Heerenveen's 1.65 xG attack targets Utrecht's 2.00 xGA defense without Meerveld.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552269,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Heerenveen's leading 1:2 away-win script against Utrecht's 2.00 xGA defense alongside the 1:1 draw branch created by Meerveld's injury and Utrecht's 8-for-8 home scoring floor, avoiding an exposed single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.43 combined lambda, 66.6% model Over 2.5 probability, Utrecht's 87.5% season Over 2.5 rate, and Heerenveen's 85.7% away Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 64.1% model probability as Utrecht's 100% home scoring rate meets Heerenveen's 14.3% away clean-sheet rate and Utrecht's 6.2% season shutout rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Reflects the top two Poisson modal scorelines (9.6% and 9.3%), pairing Heerenveen's finishing edge against Utrecht's reliable home goal threat."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Captures the two highest Poisson goal buckets (21.8% and 19.5%), bridging the primary 1:2 victory and tighter 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Pairs Utrecht's 62.5% home half-time deficit rate and Heerenveen's 42.9% away half-time lead conversion with the secondary level-throughout draw script."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 08:21:53 UTC"
+}
