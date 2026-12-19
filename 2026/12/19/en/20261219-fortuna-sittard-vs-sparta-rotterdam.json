@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552267,
+    "matchup": "Fortuna Sittard vs Sparta Rotterdam",
+    "home_team": "Fortuna Sittard",
+    "away_team": "Sparta Rotterdam",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-19 17:45:00",
+    "source_url": "https://xgmind.com/matches/20261219-fortuna-sittard-vs-sparta-rotterdam/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fortuna Sittard vs Sparta Rotterdam Prediction & Match Analysis: Can Sparta's xG Break Home Form?",
+    "meta": {
+      "matchId": "1552267",
+      "league": "Eredivisie",
+      "matchup": "Fortuna Sittard vs Sparta Rotterdam",
+      "matchTime": "2026-12-19 17:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sparta Rotterdam's 1.86 xG attacking output and 3.28 combined lambda expectancy favor Draw / Away Win alongside Over 2.5 goals and Both Teams To Score.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Blended Dixon-Coles and Elo modeling assigns 64.18% combined probability to Sparta avoiding defeat across open second-half transitions (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals: Combined 3.28 expected goals and Sparta's 14 Over 2.5 finishes in 15 league fixtures back at least three total goals (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes): Sparta's 100% away scoring rate meets a 2.06 xGA home defense while Sparta's zero-shutout backline misses goalkeeper Michael Brouwer (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552267",
+      "league": "Eredivisie",
+      "homeTeam": "Fortuna Sittard",
+      "awayTeam": "Sparta Rotterdam",
+      "match_time": "17:45",
+      "match_highlight": "Sparta's 1.86 xG attack tests Fortuna's 2.06 xGA without suspended 't Zand.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552267,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Sparta's 1.86 xG attacking edge in a 1:2 away win and the 1:1 draw branch forced by Sparta's zero-shutout defense, whereas a single Away Win leaves unhedged risk against 60.8% big-chance waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.28 total lambda (63.7% Over 2.5 density), Sparta's 14 Over 2.5 matches in 15 games, and Fortuna's 2.06 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sparta have scored in all 7 away games yet kept 0 clean sheets in 15 matches while losing starting goalkeeper Michael Brouwer, yielding 64.4% BTTS density."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Sparta's superior xG and 166-hour rest edge against Fortuna's depleted midfield, while 1:1 covers Fortuna's home compactness if Sparta misfire."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.1%) and 2 goals (20.7%) lead the Poisson total-goals distribution around the 1:2 primary and 1:1 secondary scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Fortuna drew at half-time in 6 of 8 home games while 64.3% of goals in Sparta's away fixtures arrive after the break, pointing to level intervals followed by an away win or draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 06:09:20 UTC"
+}
