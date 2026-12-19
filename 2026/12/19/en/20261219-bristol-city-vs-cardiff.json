@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563336,
+    "matchup": "Bristol City vs Cardiff",
+    "home_team": "Bristol City",
+    "away_team": "Cardiff",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-bristol-city-vs-cardiff/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bristol City vs Cardiff Match Analysis & Prediction: Can Robins Exploit Away xG Flaws? — XG Mind AI",
+    "meta": {
+      "matchId": "1563336",
+      "league": "Championship",
+      "matchup": "Bristol City vs Cardiff",
+      "matchTime": "2026-12-19 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bristol City are backed via Home Win / Draw in an open Over 2.5 and BTTS: Yes derby fueled by Cardiff's winless away defensive crisis.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Bristol City set-piece pressure and Cardiff road fragility (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes driven by 3.43 combined lambda and sub-10% clean-sheet rates (Confidence: Moderate, Value: High)",
+      "Draw / 1:1 Stalemate contingency if Bristol City big-chance wastefulness persists (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563336",
+      "league": "Championship",
+      "homeTeam": "Bristol City",
+      "awayTeam": "Cardiff",
+      "match_time": "12:30",
+      "match_highlight": "Set-piece reliant Robins target winless Cardiff's depleted away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563336,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Bristol City's 2:1 home rebound and a 1:1 derby stalemate against 0-3-7 away side Cardiff, as Bristol City's own scoring slump prevents an isolated single win call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.43 combined lambda (66.6% Over 2.5 probability), Cardiff's 1.91 xGA/game, and Bristol City's 1.56 xGA/game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 67.7% BTTS probability, Cardiff's 0.0% away clean-sheet rate, and Bristol City's 9.5% season clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on Bristol City exploiting Cardiff's 1.91 xGA/game for 2:1 while covering the 10.0%-probability 1:1 derby branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Targets the model's top two exact-total buckets at 21.8% (3 goals) and 19.5% (2 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Pairs a cagey opening half into second-half home pressure (Draw-Win) with Cardiff's 100% away half-time lead erosion (Loss-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:45:19 UTC"
+}
