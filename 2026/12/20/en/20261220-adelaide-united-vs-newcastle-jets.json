@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593724,
+    "matchup": "Adelaide United vs Newcastle Jets",
+    "home_team": "Adelaide United",
+    "away_team": "Newcastle Jets",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-20 08:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-adelaide-united-vs-newcastle-jets/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Adelaide United vs Newcastle Jets Prediction & Match Analysis: xGA Leaks vs Finishing Waste — xG Preview",
+    "meta": {
+      "matchId": "1593724",
+      "league": "A-League",
+      "matchup": "Adelaide United vs Newcastle Jets",
+      "matchTime": "2026-12-20 08:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Both winless clubs exhibit high xGA exposure and finishing regression, projecting a Draw / Away Win trajectory in an open Over 2.5 and BTTS Yes contest.",
+    "possibilityAssessment": [
+      "Newcastle Jets capitalize on second-half freshness and superior xG creation to overturn an early home push (Confidence: Moderate, Value: Moderate)",
+      "Combined 4.10 xGA per match and zero clean sheets produce an Over 2.5 and BTTS Yes scoring exchange (Confidence: High, Value: High)",
+      "Adelaide United's dead-ball precision exploits Newcastle's negative goalkeeper prevention to force a multi-goal stalemate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593724",
+      "league": "A-League",
+      "homeTeam": "Adelaide United",
+      "awayTeam": "Newcastle Jets",
+      "match_time": "08:00",
+      "match_highlight": "Adelaide's half-time lead fragility meets Newcastle's second-half surge.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593724,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Newcastle's 1:2 away breakthrough driven by xG and rest superiority alongside the 2:2 draw branch created by their 84.2% big-chance waste, avoiding a single call given both sides' winless domestic records."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.57 lambda total, 69.2% Over 2.5 projection, and 0.0% league clean-sheet rates for both clubs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 80.8% and 85.3% single-side scoring projections against defenses conceding 2.22 and 1.88 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Newcastle's superior open-play xG and fresher second-half legs, while 2:2 reflects Adelaide's set-piece scoring floor against an equally porous defense."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Aligns with the top two Poisson total-goals densities (21.4% and 19.1%) around a 3.57 expected-goal anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Adelaide's 66.7% first-half goal share and 100% half-time lead collapse rate pair directly with Newcastle's 80% second-half scoring concentration."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 20:08:29 UTC"
+}
