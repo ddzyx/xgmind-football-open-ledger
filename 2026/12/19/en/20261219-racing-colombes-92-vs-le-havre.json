@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653667,
+    "matchup": "Racing Colombes 92 vs Le Havre",
+    "home_team": "Racing Colombes 92",
+    "away_team": "Le Havre",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-racing-colombes-92-vs-le-havre/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Racing Colombes 92 vs Le Havre Tactical Breakdown & Probabilistic Modeling: Cup Momentum vs Ligue 1 Revival",
+    "meta": {
+      "matchId": "1653667",
+      "league": "Coupe de France",
+      "matchup": "Racing Colombes 92 vs Le Havre",
+      "matchTime": "2026-12-19 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Le Havre's recent defensive tightening under Valérien Ismaël points toward a controlled, low-scoring away triumph or regulation stalemate rather than an open shootout.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Le Havre's top-flight control in a tight under-2.5 contest (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by Racing's compact fourth-tier defense and Le Havre's back-to-back clean-sheet structure (Confidence: Moderate, Value: Moderate)",
+      "1:1 regulation draw if Racing convert an early transition before Le Havre's superior depth levels late (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653667",
+      "league": "Coupe de France",
+      "homeTeam": "Racing Colombes 92",
+      "awayTeam": "Le Havre",
+      "match_time": "17:00",
+      "match_highlight": "Ismaël's tightened Ligue 1 defense tests rested fourth-tier cup hosts.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653667,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Le Havre breaking down a tiring fourth-tier block late (0:2) alongside the risk of Racing's 14-day rest edge holding out for a 1:1 regulation stalemate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Le Havre's recent 1:0 and 2:0 league wins and Racing's 0.67 goals-conceded rate in National 2 support a controlled, sub-2.5 goal total."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Back-to-back top-flight shutouts under Valérien Ismaël give Le Havre the structural floor to deny a fourth-tier attack stepping up three divisions."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:1"
+        ],
+        "comment": "Balances Le Havre's second-half quality pulling clear after a tight opening half against a live regulation draw script."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Total goal expectancy concentrates heavily on one or two strikes given Le Havre's modest league scoring output and Racing's defensive organization."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Racing's rested defense can keep the first half level before Le Havre either pull away late or get held to a 90-minute stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:25:56 UTC"
+}
