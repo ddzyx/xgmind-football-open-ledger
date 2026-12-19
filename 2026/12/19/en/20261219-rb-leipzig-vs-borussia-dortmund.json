@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575258,
+    "matchup": "RB Leipzig vs Borussia Dortmund",
+    "home_team": "RB Leipzig",
+    "away_team": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-19 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-rb-leipzig-vs-borussia-dortmund/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling RB Leipzig vs Borussia Dortmund: Expected Goals, Kobel Absence & Match Intelligence",
+    "meta": {
+      "matchId": "1575258",
+      "league": "Bundesliga",
+      "matchup": "RB Leipzig vs Borussia Dortmund",
+      "matchTime": "2026-12-19 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "RB Leipzig are projected to avoid defeat against Borussia Dortmund in an open, high-scoring Bundesliga contest where both teams are expected to find the net.",
+    "possibilityAssessment": [
+      "Home Win / Draw: RB Leipzig's 2.62 xG/game home firepower targets a depleted Dortmund spine, though the visitors' unbeaten away record keeps the draw in play (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: Combined 3.60 statistical lambda and leaky recent defensive metrics favor three or more goals with both attacks scoring (Confidence: High, Value: Moderate)",
+      "1:1 Tactical Stalemate Hedge: If Dortmund's 3-4-2-1 block contains early pressure, a disciplined second-half equalizer remains a viable branch (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575258",
+      "league": "Bundesliga",
+      "homeTeam": "RB Leipzig",
+      "awayTeam": "Borussia Dortmund",
+      "match_time": "17:30",
+      "match_highlight": "Leipzig's 2.62 xG home attack tests Kobel-less Dortmund's unbeaten away streak.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575258,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both a 2:1 home victory exploiting Dortmund's missing spine and a 1:1 draw reflecting the visitors' unbeaten road resilience, as Leipzig's five-match winless run makes an unhedged single call riskier."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.60 combined lambda, 69.7% model probability, and Leipzig's 100% Over 2.5 rate across six Bundesliga home games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks project strongly against 1.56 and 1.48 xGA/game defenses, with Kobel out for Dortmund and Leipzig winless in clean sheets over five straight matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 (9.4%) captures Leipzig's home xG advantage against backup keeper Meyer, while 1:1 (8.5%) covers Dortmund's disciplined road containment script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.2%) and 4 goals (19.1%) lead the Poisson total-goals distribution alongside a 3.60 statistical lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Leipzig lead at half-time in 66.7% of home games to set up Win-Win, while Dortmund's 50.0% away half-time draw rate keeps Draw-Draw live."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:46:32 UTC"
+}
