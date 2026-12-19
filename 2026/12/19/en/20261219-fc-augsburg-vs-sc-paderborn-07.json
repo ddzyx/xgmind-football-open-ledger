@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575261,
+    "matchup": "FC Augsburg vs SC Paderborn 07",
+    "home_team": "FC Augsburg",
+    "away_team": "SC Paderborn 07",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-19 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-fc-augsburg-vs-sc-paderborn-07/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Augsburg vs SC Paderborn 07 Prediction & Match Analysis: Can Depleted Visitors Stop Home xG?",
+    "meta": {
+      "matchId": "1575261",
+      "league": "Bundesliga",
+      "matchup": "FC Augsburg vs SC Paderborn 07",
+      "matchTime": "2026-12-19 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Augsburg hold a clear final-third and tactical advantage against a depleted SC Paderborn 07 backline in a high-event Bundesliga clash.",
+    "possibilityAssessment": [
+      "Home Win projects as the leading 1X2 outcome backed by 57.08% blended win probability and Paderborn's winless away record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals aligns with a 4.06 combined goal expectancy and Augsburg's 84.6% season Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) remains live due to Augsburg's 2.22 xGA per match and Chrislain Matsima's absence (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575261",
+      "league": "Bundesliga",
+      "homeTeam": "FC Augsburg",
+      "awayTeam": "SC Paderborn 07",
+      "match_time": "14:30",
+      "match_highlight": "Augsburg's relentless attack tests Paderborn's depleted backline in high-tempo clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575261,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Augsburg's 13-match scoring streak and Paderborn's key absences of Curda and Hansen point toward a 2:1 or 3:1 home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 4.06 goal expectancy and both sides conceding roughly 2.0 xGA per game strongly favor Over 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Augsburg's 23.1% clean-sheet rate and Matsima's absence offer Paderborn's 1.51 xG attack a realistic scoring window."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 leads the Poisson matrix at 8.5%, while 3:1 reflects Augsburg's 100% two-plus-goal winning margin pattern."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Four goals (19.5%) and three goals (19.2%) form the twin statistical peaks of the 4.06 total-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Augsburg lead 57.1% of home halves against Paderborn's 0% comeback rate, with a second-half home surge as backup."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:45:36 UTC"
+}
