@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576277,
+    "matchup": "VfL Wolfsburg vs Arminia Bielefeld",
+    "home_team": "VfL Wolfsburg",
+    "away_team": "Arminia Bielefeld",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-19 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-vfl-wolfsburg-vs-arminia-bielefeld/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "VfL Wolfsburg vs Arminia Bielefeld Prediction: Striker Crisis Meets Compact Block — xG Preview",
+    "meta": {
+      "matchId": "1576277",
+      "league": "2. Bundesliga",
+      "matchup": "VfL Wolfsburg vs Arminia Bielefeld",
+      "matchTime": "2026-12-19 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back VfL Wolfsburg on the Home Win / Draw line alongside Over 2.5 goals and Both Teams To Score (Yes) as missing forwards narrow their margin against Arminia Bielefeld.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Wolfsburg's 1.99 xG home attack and Bielefeld's 4 away defeats (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals driven by a 3.09 combined lambda and Wolfsburg's 71.4% home over rate (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes supported by Wolfsburg's 1.55 xGA defensive exposure and Joel Grodowski's transition finishing (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576277",
+      "league": "2. Bundesliga",
+      "homeTeam": "VfL Wolfsburg",
+      "awayTeam": "Arminia Bielefeld",
+      "match_time": "12:00",
+      "match_highlight": "Glatzel's absence tests Wolfsburg's attack against Bielefeld's compact low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576277,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Wolfsburg's 2:1 home-dominance script alongside the 1:1 draw branch because confirmed absences for Robert Glatzel and Saël Kumbedi prevent treating a single home win as clean against Bielefeld's 1.17 xGA block."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.09 combined lambda, Wolfsburg's 1.99 xG attacking volume, and 1.55 xGA defensive concessions support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wolfsburg's 85.8% scoring projection meets Bielefeld's 66.7% season BTTS frequency against a vulnerable 1.55 xGA home backline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Both scores sit atop the Poisson-Elo matrix (9.9% and 10.6%), balancing Reese-led home creation against Glatzel's absence and Bielefeld's transition threat."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.2%) lead the model distribution and map directly to the 2:1 and 1:1 trajectories."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Wolfsburg lead at half-time in 57.1% of home games, while their 37.5% overall lead-not-won rate and Bielefeld's second-half away scoring surge keep Win-Draw live."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:16:50 UTC"
+}
