@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576276,
+    "matchup": "FC St. Pauli vs Hertha BSC",
+    "home_team": "FC St. Pauli",
+    "away_team": "Hertha BSC",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-19 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-fc-st-pauli-vs-hertha-bsc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC St. Pauli vs Hertha BSC Prediction & Match Analysis: Pyrka Ban Tests Home xG — Scoreline Preview",
+    "meta": {
+      "matchId": "1576276",
+      "league": "2. Bundesliga",
+      "matchup": "FC St. Pauli vs Hertha BSC",
+      "matchTime": "2026-12-19 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Hertha BSC are projected to stay unbeaten and hold the primary winning edge at Millerntor-Stadion in an open, both-teams-to-score contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Hertha BSC's 2.42 xG/game attack against a weakened home midfield (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals supported by a 3.08 combined goal expectancy and Hertha's 75.0% away Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes backed by St. Pauli's 100% home scoring rate and Hertha's 80.4% scoring expectancy (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576276",
+      "league": "2. Bundesliga",
+      "homeTeam": "FC St. Pauli",
+      "awayTeam": "Hertha BSC",
+      "match_time": "12:00",
+      "match_highlight": "Unbeaten leaders Hertha visit Millerntor against Pyrka-less St. Pauli.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576276,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:2 Hertha away win driven by superior xG and Pyrka's ban and the secondary 1:1 draw fueled by St. Pauli's 100% home scoring floor."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda_total of 3.08 and Hertha's 73.3% season Over 2.5 rate point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "St. Pauli's 0.0% home failed-to-score rate meets Hertha's 2.42 xG attack against a suspended home midfield."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Hertha's extra firepower against Pyrka-less St. Pauli, while 1:1 covers the primary baseline draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.3%) represent the two highest-density buckets in the Dixon-Coles goal matrix."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "St. Pauli's 20.0% home first-half goal share points to a level interval before Hertha's 75.0% post-draw win rate or a 1:1 split."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:12:30 UTC"
+}
