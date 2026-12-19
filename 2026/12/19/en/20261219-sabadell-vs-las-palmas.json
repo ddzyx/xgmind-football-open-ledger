@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570078,
+    "matchup": "Sabadell vs Las Palmas",
+    "home_team": "Sabadell",
+    "away_team": "Las Palmas",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-19 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-sabadell-vs-las-palmas/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sabadell vs Las Palmas: Expected Goals, Away Injury Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1570078",
+      "league": "Segunda División",
+      "matchup": "Sabadell vs Las Palmas",
+      "matchTime": "2026-12-19 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sabadell are projected to avoid defeat behind a 1.60-to-0.86 goal-expectancy advantage in a controlled Under 2.5 home fixture.",
+    "possibilityAssessment": [
+      "Sabadell Home Win / Draw driven by 71.53% blended model support and an unbeaten eight-game home league record (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals backed by a 2.46 combined lambda, 55.4% model support, and Sabadell's 75.0% home Under 2.5 frequency (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: No supported by Sabadell's 50.0% home clean-sheet rate and Las Palmas missing Miyashiro and Jesé (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570078",
+      "league": "Segunda División",
+      "homeTeam": "Sabadell",
+      "awayTeam": "Las Palmas",
+      "match_time": "13:00",
+      "match_highlight": "Sabadell high press targets depleted Las Palmas defense and backup goalkeeper.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570078,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 1:0 Sabadell home victory led by 1.34 xG and away absences, alongside the 1:1 draw branch given Sabadell's 68.8% big-chance waste."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.46 combined lambda, Sabadell's 75.0% home Under 2.5 rate, and missing forwards on both sides point toward two or fewer goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sabadell keep clean sheets in 50.0% of home league games with Diego Fuoli (+6.4 goals prevented) facing a Las Palmas attack missing Miyashiro and Jesé."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 leads the Poisson matrix at 13.1% via home defensive control, while 1:1 (12.3%) captures Sabadell's draw-heavy finishing friction."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals is the 26.4% modal total, with confirmed attacking absences shifting the secondary branch downward to one goal."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Sabadell draw 62.5% of home first halves and Las Palmas concede heavily after the break, making a level interval leading to Draw-Win or Draw-Draw the primary fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 01:12:56 UTC"
+}
