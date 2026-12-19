@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563342,
+    "matchup": "Southampton vs Blackburn",
+    "home_team": "Southampton",
+    "away_team": "Blackburn",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-southampton-vs-blackburn/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Southampton vs Blackburn: Expected Goals, Midfield Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1563342",
+      "league": "Championship",
+      "matchup": "Southampton vs Blackburn",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Southampton's unbeaten St. Mary's attacking structure and goalkeeping advantage position the Saints to overcome an injury-depleted Blackburn side in regulation time.",
+    "possibilityAssessment": [
+      "Southampton Home Win driven by 1.81 xG/match home volume and Blackburn's missing keeper Balázs Tóth (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 3.14 combined lambda and Blackburn's 70% away Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "2:0 Clean-Sheet Contingency if Daniel Peretz's +7.6 goals-prevented buffer shuts down Andri Guðjohnsen (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563342",
+      "league": "Championship",
+      "homeTeam": "Southampton",
+      "awayTeam": "Blackburn",
+      "match_time": "15:00",
+      "match_highlight": "Unbeaten Southampton host injury-hit Blackburn despite midfield absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563342,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Southampton's 8W-2D-0L home record, 1.81 xG/match attack, and Daniel Peretz's +7.6 goals prevented support a 2:1 or 2:0 home victory against a weakened Blackburn back line."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.14 goal-expectancy lambda and Blackburn's 1.58 xGA/match alongside Southampton's midfield absences push expected volume past 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Southampton have scored in 19 of 21 league games while Downes and Jander's absences create transition space for Andri Guðjohnsen to notch a visiting goal."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Southampton's home dominance tempered by midfield screening gaps, while 2:0 captures Peretz's clean-sheet shutout branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total-goal probability peaks tightly at 3 goals (22.3%) and 2 goals (21.8%), bridging the 2:1 primary and 2:0 secondary scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Southampton have converted all five home half-time leads into wins (Win-Win) and turned three of five home half-time draws into second-half victories (Draw-Win)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:31:00 UTC"
+}
