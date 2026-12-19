@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570499,
+    "matchup": "Osasuna vs Villarreal",
+    "home_team": "Osasuna",
+    "away_team": "Villarreal",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-19 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-osasuna-vs-villarreal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Osasuna vs Villarreal Prediction & Match Analysis: El Sadar Grit vs Road xG — Scoreline Preview",
+    "meta": {
+      "matchId": "1570499",
+      "league": "La Liga",
+      "matchup": "Osasuna vs Villarreal",
+      "matchTime": "2026-12-19 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Villarreal's superior chance creation and second-half progression give them the primary edge over Osasuna at El Sadar, with a 1:2 away win and 1:1 draw framing a competitive, goal-trading contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Win-Loss Second-Half Turnaround (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570499",
+      "league": "La Liga",
+      "homeTeam": "Osasuna",
+      "awayTeam": "Villarreal",
+      "match_time": "17:30",
+      "match_highlight": "Villarreal's road firepower tests Osasuna's unbeaten El Sadar home containment.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570499,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Villarreal win driven by superior xG and a 1:1 draw rooted in El Sadar resilience, as neither a single away win nor a single draw captures both strong counter-forces."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.78 lambda total, 52.6% model Over 2.5 probability, and Villarreal's 75% away Over 2.5 rate despite Osasuna's tight home unders."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 55.5% model BTTS probability, Villarreal's 0-for-8 away clean-sheet record without Renato Veiga, and an 80.4% away scoring expectancy."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Villarreal's attacking edge alongside an away concession, while 1:1 reflects Osasuna's three consecutive home league draws against Villarreal."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the 1:2 Over 2.5 script, while two goals cover the 24.6% baseline modal bucket in a tighter 1:1 El Sadar outcome."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss mirrors Villarreal's 62.5% half-time draw tendency before second-half acceleration, while Win-Draw tracks Osasuna's fast home starts and three straight home H2H stalemates."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:43:38 UTC"
+}
