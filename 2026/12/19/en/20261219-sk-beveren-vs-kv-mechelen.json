@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558708,
+    "matchup": "SK Beveren vs KV Mechelen",
+    "home_team": "SK Beveren",
+    "away_team": "KV Mechelen",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-sk-beveren-vs-kv-mechelen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SK Beveren vs KV Mechelen Prediction & Match Analysis: Home Clean Sheets vs Hollerbach — xG Preview",
+    "meta": {
+      "matchId": "1558708",
+      "league": "Jupiler Pro League",
+      "matchup": "SK Beveren vs KV Mechelen",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SK Beveren are projected to claim a disciplined home victory over KV Mechelen behind superior second-half efficiency and home defensive containment.",
+    "possibilityAssessment": [
+      "Ordinary Full-Time Result: Home Win (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & Scoreline Angle: Under 2.5 Goals / 2:0 Home Win (Confidence: Moderate, Value: Moderate)",
+      "Transition Contingency: 2:1 Home Win via M. van Brederode breakthrough (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558708",
+      "league": "Jupiler Pro League",
+      "homeTeam": "SK Beveren",
+      "awayTeam": "KV Mechelen",
+      "match_time": "15:00",
+      "match_highlight": "Beveren's home shutout streak faces Hollerbach's injury-hit Mechelen debut.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558708,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by SK Beveren's 2:0 and 2:1 home-win scripts against a KV Mechelen side conceding 2.29 goals per match on a five-game losing streak."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "SK Beveren's 71.4% home clean-sheet rate and 1.02 xG/gm align with KV Mechelen's 57.1% away failed-to-score rate and new-manager defensive focus to pull scoring below the 2.80 seasonal lambda."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "SK Beveren have kept five clean sheets in seven home league matches while KV Mechelen miss Confirmed Out forwards Benito Raman and Adeshina Ayodele alongside a 68.0% big-chance waste rate."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "2:1"
+        ],
+        "comment": "2:0 reflects Mechelen's four two-goal away defeats and Beveren's home shutout record, while 2:1 covers a lone creative breakthrough from M. van Brederode."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals is the modal outcome (24.4%) matching a 2:0 home win, with three goals (22.2%) covering a 2:1 transition branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Beveren score 75% of home goals after half-time and convert 75% of drawn home halves into wins, while Win-Win covers an early breakthrough against Mechelen's 57.1% away HT deficit rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:12:46 UTC"
+}
