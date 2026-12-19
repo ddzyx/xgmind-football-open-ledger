@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557519,
+    "matchup": "Brentford vs Newcastle",
+    "home_team": "Brentford",
+    "away_team": "Newcastle",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-19 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-brentford-vs-newcastle/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Brentford vs Newcastle Prediction & Match Analysis: Can Bees Exploit Away xGA? — Scoreline Preview",
+    "meta": {
+      "matchId": "1557519",
+      "league": "Premier League",
+      "matchup": "Brentford vs Newcastle",
+      "matchTime": "2026-12-19 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Brentford are favored to avoid defeat at Gtech Community Stadium with a 2:1 victory edging a 1:1 draw in an open contest.",
+    "possibilityAssessment": [
+      "Brentford Home Win / Draw driven by 1.66 home xG, 57.6 FW-OTI, and Newcastle's Livramento absence against a 46.7% Brentford draw rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes anchored by a 3.13 combined lambda and ~1.60 xGA per match on both sides (Confidence: Moderate, Value: High)",
+      "1:1 Goalkeeping Stalemate hedge if Kelleher (+4.7 goals prevented) and Horníček (+7.0 goals prevented) suppress high chance volume (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557519",
+      "league": "Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Newcastle",
+      "match_time": "12:30",
+      "match_highlight": "Brentford's 1.66 xG attacks Livramento-less Newcastle while both keepers shield 1.60+ xGA.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557519,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Brentford's dominant 2:1 home-win path alongside the 1:1 stalemate branch given seven draws in 15 league matches and four defensive absentees."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.13 combined lambda, 60.5% model Over 2.5 rate, and both clubs conceding ~1.60 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 100% home scoring for Brentford, 100% away scoring for Newcastle, and a 59.8% quantitative BTTS-Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 unifies the leading Home Win, Over 2.5, and BTTS-Yes probabilities, while 1:1 captures the top raw Poisson density if both keepers excel."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.9%) lead the Poisson total-goals distribution and map directly to the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win reflects Brentford's 50.0% home half-time lead rate, while Draw-Draw covers the back-loaded 1:1 stalemate script."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:37:45 UTC"
+}
