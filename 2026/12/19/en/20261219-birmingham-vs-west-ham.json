@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563335,
+    "matchup": "Birmingham vs West Ham",
+    "home_team": "Birmingham",
+    "away_team": "West Ham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-birmingham-vs-west-ham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Birmingham vs West Ham Prediction & Match Analysis: Can Home Tempo Exploit Key Absences? — xG Preview",
+    "meta": {
+      "matchId": "1563335",
+      "league": "Championship",
+      "matchup": "Birmingham vs West Ham",
+      "matchTime": "2026-12-19 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backing Birmingham on the Home Win / Draw double chance paired with Over 2.5 Goals and BTTS: Yes captures the hosts' unbeaten St. Andrew's scoring platform against West Ham's away defensive exposure and second-half resilience.",
+    "possibilityAssessment": [
+      "Home Win / Draw reflects Birmingham's 90.0% home unbeaten record and intact forward core against a depleted visitor (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes leverages a 3.32 lambda total and 90.0% home Over 2.5 frequency at St. Andrew's (Confidence: Moderate, Value: High)",
+      "1:1 Draw / Win-Draw HT/FT Reversal accounts for West Ham's 75.0% away deficit-recovery rate and late set-piece pressure (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563335",
+      "league": "Championship",
+      "homeTeam": "Birmingham",
+      "awayTeam": "West Ham",
+      "match_time": "12:30",
+      "match_highlight": "Birmingham's fast home starts meet West Ham's second-half set-piece threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563335,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Birmingham's 2:1 home-tempo victory script alongside the 1:1 draw branch driven by both teams' 50.0% venue draw rates and West Ham's Bowen-related attacking uncertainty."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.32 combined lambda, 64.5% model Over 2.5 probability, and 9 of 10 Birmingham home matches clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 66.0% model BTTS probability as Birmingham's 100.0% home scoring floor meets West Ham's 90.0% away scoring rate and mutual clean-sheet fragility."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Primary 2:1 reflects Birmingham's home edge with a visitor set-piece reply, while 1:1 captures the highest-density draw outcome if visitor injuries cap total scoring."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two Poisson goal counts (22.0% for 3 goals, 20.4% for 2 goals) aligned with the 2:1 and 1:1 scoreline projections."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Pairs Birmingham's 58.3% first-half home scoring bias and 80.0% home HT-lead conversion against West Ham's 75.0% away second-half deficit recovery."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:41:30 UTC"
+}
