@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653661,
+    "matchup": "Saint-Pierre Milizac vs Paris Saint Germain",
+    "home_team": "Saint-Pierre Milizac",
+    "away_team": "Paris Saint Germain",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-saint-pierre-milizac-vs-paris-saint-germain/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Saint-Pierre Milizac vs Paris Saint Germain Prediction & Match Analysis: Can Rotated PSG Break Milizac?",
+    "meta": {
+      "matchId": "1653661",
+      "league": "Coupe de France",
+      "matchup": "Saint-Pierre Milizac vs Paris Saint Germain",
+      "matchTime": "2026-12-19 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Paris Saint Germain are projected to secure a clean-sheet regulation victory over fifth-tier Saint-Pierre Milizac despite post-Qatar rotation and two wing absences.",
+    "possibilityAssessment": [
+      "Away Win for Paris Saint Germain anchored by a four-division talent gap and four recent clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by second-half physical separation on Brest's wide pitch (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Controlled 0:2 Margin if early rotation friction delays the opening breakthrough (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653661",
+      "league": "Coupe de France",
+      "homeTeam": "Saint-Pierre Milizac",
+      "awayTeam": "Paris Saint Germain",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Ligue 1 leaders test fifth-tier Milizac's compact low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653661,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Four-tier technical superiority, clean-sheet form, and a full-size Ligue 1 pitch point cleanly to a PSG regulation victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "PSG's 2.21 Ligue 1 goals per game and second-half bench depth should carry the total to three goals as amateur legs tire."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "PSG have kept four clean sheets in five games while Milizac went scoreless in two of their last three National 3 fixtures."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:2"
+        ],
+        "comment": "A 0:3 scoreline captures late separation, with 0:2 covering PSG's recent December shutout pattern under heavy rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "PSG's rotated attacking quality supports three goals, while post-travel game management keeps two goals as the secondary branch."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "PSG's superior quality favors an interval lead (Loss-Loss), while early host resistance creates a Draw-Loss secondary script."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 08:28:31 UTC"
+}
