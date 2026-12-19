@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601665,
+    "matchup": "Carrarese vs Avellino",
+    "home_team": "Carrarese",
+    "away_team": "Avellino",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-19 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-carrarese-vs-avellino/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Carrarese vs Avellino Prediction & Match Analysis: Can Home xGA Outlast Set Pieces? — Scoreline Preview",
+    "meta": {
+      "matchId": "1601665",
+      "league": "Serie B",
+      "matchup": "Carrarese vs Avellino",
+      "matchTime": "2026-12-19 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Carrarese hold the tactical platform to claim a Home Win or Draw at Stadio dei Marmi as their 1.09 xGA defensive structure meets an Avellino backline missing Armando Izzo and Filippo Missori.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Carrarese's second-half acceleration and home xGA edge (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored by a 2.45 combined lambda and Avellino's 75.0% away Under 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes driven by Avellino scoring in seven of eight away matches and Carrarese's 22.2% home clean-sheet rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601665",
+      "league": "Serie B",
+      "homeTeam": "Carrarese",
+      "awayTeam": "Avellino",
+      "match_time": "14:00",
+      "match_highlight": "Carrarese home xGA solidity tests depleted Avellino backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601665,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Carrarese's 1.09 xGA prevention and Ruggeri's return favor a home breakthrough (2:1), while Avellino's 87.5% away scoring rate preserves the 1:1 draw script."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.45 lambda and Avellino's 75.0% away Under 2.5 record support a controlled two-goal baseline."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Avellino have scored in 15 of 17 league matches while facing a Carrarese defense with just two home clean sheets, and the hosts face an Izzo-less backline."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads individual matrix density at 13.4%, with 2:1 capturing Carrarese's strong second-half home conversion against depleted visitors."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals holds the top Poisson probability (26.5%) with three goals (21.2%) covering a late 2:1 home breakthrough."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides score infrequently before the break away and at home respectively, placing the decisive split on Carrarese's 60.0% home Draw-Win second-half rate versus a level finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:15:13 UTC"
+}
