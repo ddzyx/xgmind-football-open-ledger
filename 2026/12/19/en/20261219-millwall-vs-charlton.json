@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563340,
+    "matchup": "Millwall vs Charlton",
+    "home_team": "Millwall",
+    "away_team": "Charlton",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-millwall-vs-charlton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Millwall vs Charlton Prediction & Match Analysis: Den xG Edge vs Road Fragility — Scoreline Preview",
+    "meta": {
+      "matchId": "1563340",
+      "league": "Championship",
+      "matchup": "Millwall vs Charlton",
+      "matchTime": "2026-12-19 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Millwall's superior home chance creation and Charlton's zero-clean-sheet away record favor a Home Win / Draw projection with Over 2.5 goals and both teams scoring.",
+    "possibilityAssessment": [
+      "Millwall Home Win / Draw leads as the core 1X2 direction (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 2.87 combined lambda and 70% Millwall home hit rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes backed by dual 19% clean-sheet rates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563340",
+      "league": "Championship",
+      "homeTeam": "Millwall",
+      "awayTeam": "Charlton",
+      "match_time": "12:30",
+      "match_highlight": "Millwall's Den attacking volume faces Charlton's winless recent away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563340,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Millwall lead on 1.71 xG/game against Charlton's 0% away clean sheets, while Millwall's 40% home HT-lead drop rate and Coburn's fitness doubt justify formally covering the 1:1 draw script alongside the 2:1 primary win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.87 total expected-goal baseline (54.7% Over 2.5), Millwall's 70% home Over 2.5 rate, and Charlton's conceded goals in all 10 away fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Charlton have failed to keep an away clean sheet in 10 trips while Millwall's 19% shutout rate and 1.67 goals conceded per match leave a realistic scoring floor for Grant and Campbell."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "A 2:1 Millwall victory captures home xG dominance with defensive leakage, while 1:1 represents the highest single Poisson matrix outcome if Millwall waste chances or drop another lead."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals reflects the primary 2:1 derby script, while two goals covers a tighter 1:1 draw or controlled 2:0 home outcome."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Millwall lead at half-time in 50% of home matches and convert 60% of those leads, while losing 40% of home interval leads into draws makes Win-Draw the exact secondary branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:49:03 UTC"
+}
