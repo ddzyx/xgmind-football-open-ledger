@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570077,
+    "matchup": "Real Sociedad II vs Cordoba",
+    "home_team": "Real Sociedad II",
+    "away_team": "Cordoba",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-19 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-real-sociedad-ii-vs-cordoba/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Real Sociedad II vs Cordoba Prediction & Match Analysis: Can Sanse Punish CB Absences? — Scoreline Preview",
+    "meta": {
+      "matchId": "1570077",
+      "league": "Segunda División",
+      "matchup": "Real Sociedad II vs Cordoba",
+      "matchTime": "2026-12-19 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backing Cordoba to avoid defeat via Draw / Away Win alongside Over 2.5 Goals aligns with their 2.00 goals-per-game attack and shared defensive concessions.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures Cordoba's 144-hour rest and attacking edge alongside their road defensive vulnerability (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by 3.72 combined lambda and Cordoba's 88.9% away Over 2.5 rate (Confidence: High, Value: High)",
+      "Both Teams To Score: Yes supported by Cordoba's 11.1% away clean-sheet rate and center-back suspensions (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570077",
+      "league": "Segunda División",
+      "homeTeam": "Real Sociedad II",
+      "awayTeam": "Cordoba",
+      "match_time": "17:30",
+      "match_highlight": "Cordoba's potent attack tests fatigued Sanse despite dual center-back suspensions.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570077,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Cordoba's superior attacking firepower and freshness in a 1:2 win while retaining the 2:2 draw branch created by their dual center-back suspensions, as a single away call would ignore their 11.1% road clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.72 combined goal lambda, 71.8% Over 2.5 model probability, and both sides conceding over 1.70 goals per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cordoba have scored in all nine away games while keeping just one road clean sheet, and two suspended center-backs leave them open to a Sanse reply."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 reflects Cordoba's attacking quality against a 70-hour fatigued host without Dani Diaz, while 2:2 captures the defensive-reshuffle draw risk."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.8%) and 4 goals (19.3%) lead the Poisson total-goal distribution around the 3.72 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Cordoba have drawn 55.6% of away first halves before opening games up after the interval, creating a clear fork between a second-half Cordoba win and a shared draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:58:27 UTC"
+}
