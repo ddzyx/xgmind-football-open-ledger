@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653674,
+    "matchup": "St-Pryvé St-Hilaire vs Orleans",
+    "home_team": "St-Pryvé St-Hilaire",
+    "away_team": "Orleans",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-st-pryv-st-hilaire-vs-orleans/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "St-Pryvé St-Hilaire vs Orleans Prediction & Match Analysis: Can Hosts Hold? — Scoreline Preview",
+    "meta": {
+      "matchId": "1653674",
+      "league": "Coupe de France",
+      "matchup": "St-Pryvé St-Hilaire vs Orleans",
+      "matchTime": "2026-12-19 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Orleans is projected to claim an away victory in regulation time against fourth-tier neighbor St-Pryvé St-Hilaire, driven by superior third-tier attacking depth and a five-match competitive winning streak.",
+    "possibilityAssessment": [
+      "Away Win via controlled second-half pressure against a compact fourth-tier block (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals and BTTS: No anchored by St-Pryvé St-Hilaire's cautious home setup and Orleans' defensive control (Confidence: Moderate, Value: Moderate)",
+      "1:2 Away Win if St-Pryvé St-Hilaire converts a rare derby transition or dead-ball opportunity (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653674",
+      "league": "Coupe de France",
+      "homeTeam": "St-Pryvé St-Hilaire",
+      "awayTeam": "Orleans",
+      "match_time": "14:30",
+      "match_highlight": "Third-tier Orleans face winless fourth-tier hosts in Loiret Cup derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653674,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Supported by a projected 0:2 road victory reflecting Orleans' full-division class edge and five-match winning run over winless National 2 hosts."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "St-Pryvé St-Hilaire's compact home league draws (0:0, 1:1) and Orleans' disciplined 0:1 road blueprint align with a controlled two-goal outcome."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Orleans kept clean sheets in three of four games prior to SM Caen, while winless-in-12 St-Pryvé St-Hilaire offers a limited scoring floor against third-tier defenders."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:2"
+        ],
+        "comment": "0:2 reflects third-tier control breaking a tired home low block after halftime, while 1:2 covers a single host transition or set-piece goal."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals is the primary convergence for a controlled 0:2 away win, with three goals capturing either a 1:2 reply or a late third."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "St-Pryvé St-Hilaire's tight home first-half structure points to Draw-Loss as Orleans' depth tells late, with Loss-Loss covering an early away strike."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 03:07:59 UTC"
+}
