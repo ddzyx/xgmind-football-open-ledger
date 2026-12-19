@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558710,
+    "matchup": "Charleroi vs Genk",
+    "home_team": "Charleroi",
+    "away_team": "Genk",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-19 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261219-charleroi-vs-genk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Charleroi vs Genk Prediction & Match Analysis: Can Genk Break Away Scoring Drought? — xG Preview",
+    "meta": {
+      "matchId": "1558710",
+      "league": "Jupiler Pro League",
+      "matchup": "Charleroi vs Genk",
+      "matchTime": "2026-12-19 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Charleroi are projected to avoid defeat in a high-tempo contest led by a home win, with second-half scoring pressure separating two sides with contrasting road conversion.",
+    "possibilityAssessment": [
+      "Charleroi Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558710",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Charleroi",
+      "awayTeam": "Genk",
+      "match_time": "19:45",
+      "match_highlight": "Charleroi's home scoring power tests winless-away Genk's wasteful attacking process.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558710,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Charleroi's home control (2:1) and a tight stalemate (1:1), as Genk's 1.95 xG and Charleroi's recent league stall make excluding the draw too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.01 lambda total and 64.3% Over 2.5 league frequency for both clubs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 60.2% BTTS probability, Charleroi's 28.6% home clean-sheet rate, and Genk's 14.3% away shutout rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Charleroi's home scoring edge over winless-away Genk, while 1:1 captures the top Poisson density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 and 2 goals combine for 45.3% of the Poisson distribution around a 3.01 expected-goal total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs post high half-time draw rates before Charleroi's 60.7% second-half scoring share tests Genk's resilience."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 08:14:19 UTC"
+}
