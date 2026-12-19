@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653658,
+    "matchup": "Limonest vs Annecy",
+    "home_team": "Limonest",
+    "away_team": "Annecy",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-limonest-vs-annecy/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Limonest vs Annecy Prediction & Match Analysis: Can Hosts Exploit Leaky Defense? — Scoreline Model",
+    "meta": {
+      "matchId": "1653658",
+      "league": "Coupe de France",
+      "matchup": "Limonest vs Annecy",
+      "matchTime": "2026-12-19 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lean toward Draw / Away Win led by Annecy's Ligue 2 attacking quality, paired with Over 2.5 and Both Teams To Score.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: High)",
+      "Half-Time / Full-Time Draw-Draw Stalemate Hedge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653658",
+      "league": "Coupe de France",
+      "homeTeam": "Limonest",
+      "awayTeam": "Annecy",
+      "match_time": "14:30",
+      "match_highlight": "Annecy's Ligue 2 firepower faces Limonest's upset bid at Stade Courtois Fillot.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653658,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Annecy's two-tier attacking edge for a 1:2 away win and a 2:2 draw branch driven by Annecy's 20.0% clean-sheet rate, as a single call would ignore documented defensive fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Both sides average over 1.5 goals scored and 1.67 goals conceded in league play, while Annecy's last four matches each produced four or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Annecy's 20.0% Ligue 2 clean-sheet ratio and defensive absences give Limonest's in-form attack a clear scoring floor alongside the visitors' second-tier firepower."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Projects Annecy's Ligue 2 forward quality edging an open contest 1:2, with 2:2 capturing the live stalemate path if defensive lapses persist."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Aligns directly with the 1:2 and 2:2 scorelines given both teams' 1.67 league concession rates and high-tempo recent outputs."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Expects Limonest's home energy to hold a level first half before either Annecy pull clear late or both sides finish deadlocked after 90 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 03:04:25 UTC"
+}
