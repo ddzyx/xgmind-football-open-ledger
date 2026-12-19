@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570495,
+    "matchup": "Barcelona vs Real Sociedad",
+    "home_team": "Barcelona",
+    "away_team": "Real Sociedad",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-19 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-barcelona-vs-real-sociedad/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Barcelona vs Real Sociedad Prediction & Match Analysis: Can Blaugrana Overcome Yamal Absence? — xG Preview",
+    "meta": {
+      "matchId": "1570495",
+      "league": "La Liga",
+      "matchup": "Barcelona vs Real Sociedad",
+      "matchTime": "2026-12-19 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Barcelona are projected to secure a multi-goal home victory over Real Sociedad in an open, high-scoring contest driven by central progression and visiting defensive exposure.",
+    "possibilityAssessment": [
+      "Home Win behind Barcelona's 3.26 xG per match and 8W-0D-1L Camp Nou record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Match Goals supported by a 4.88 combined lambda and 86.5% model probability (Confidence: High, Value: Moderate)",
+      "Both Teams to Score: Yes backed by Sociedad's 7-of-8 away scoring run and Barca's 22.2% home clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "5"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "4:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570495",
+      "league": "La Liga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Real Sociedad",
+      "match_time": "20:00",
+      "match_highlight": "Can Barcelona's midfield progression dismantle Real Sociedad's press without Yamal?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570495,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Barcelona's 3.82 home lambda, +286 Elo gap, and 16-0-1 league record support a single Home Win over Real Sociedad's zero-clean-sheet away defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 4.88 combined lambda, 86.5% model projection, and 16-of-17 Over 2.5 rate for Barcelona strongly support Over 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Real Sociedad have scored in 7 of 8 away league games while Barcelona conceded in 7 of 9 at home, aligning with a 64.1% BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "4:1"
+        ],
+        "comment": "3:1 and 4:1 lead the Poisson matrix at 7.5% and 7.2%, balancing Barcelona's multi-goal home output with Sociedad's transition scoring floor."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "5"
+        ],
+        "comment": "Four goals (18.0%) and five goals (17.6%) represent the highest-density exact integer outcomes below the 7+ tail in a 4.88-lambda matchup."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Barcelona led at half-time and won in 13 of 17 league matches (Win-Win), while Draw-Win covers early Sociedad resistance before second-half fatigue."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 08:10:50 UTC"
+}
