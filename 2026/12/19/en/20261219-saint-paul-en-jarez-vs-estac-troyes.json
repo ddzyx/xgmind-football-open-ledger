@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653673,
+    "matchup": "Saint Paul en Jarez vs Estac Troyes",
+    "home_team": "Saint Paul en Jarez",
+    "away_team": "Estac Troyes",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-saint-paul-en-jarez-vs-estac-troyes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Saint Paul en Jarez vs Estac Troyes Prediction & Match Analysis: Can Amateur Hosts Resist Ligue 1 Press?",
+    "meta": {
+      "matchId": "1653673",
+      "league": "Coupe de France",
+      "matchup": "Saint Paul en Jarez vs Estac Troyes",
+      "matchTime": "2026-12-19 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Estac Troyes are projected to secure a multi-goal away victory at Stade Geoffroy-Guichard, driven by their Ligue 1 pressing intensity and midfield chance creation against eighth-tier opposition.",
+    "possibilityAssessment": [
+      "Primary Thesis: Away Win (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 goals with visiting clean sheet (0:3 / 0:4) (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: Draw-Loss HT/FT if first-half finishing slows breakthrough (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:4"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653673",
+      "league": "Coupe de France",
+      "homeTeam": "Saint Paul en Jarez",
+      "awayTeam": "Estac Troyes",
+      "match_time": "17:00",
+      "match_highlight": "Ligue 1 high press meets eighth-tier spirit at Stade Geoffroy-Guichard.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653673,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Estac Troyes' seven-tier superiority, high-pressing structure, and spacious neutral-style venue underpin a clear 0:3 away-win projection."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Sustained Ligue 1 territory and late physical separation against eighth-tier defenders point toward three or four visiting goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Estac Troyes' top-flight backline coming off a shutout at Brest projects to stifle Régional 3 open-play scoring routes."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:4"
+        ],
+        "comment": "Both 0:3 and 0:4 reflect second-half professional pulling away alongside a visiting clean sheet."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Goal distribution clusters at three to four goals driven by Estac Troyes' attacking tempo after the hour mark."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Troyes are backed to lead by half-time and extend control, with Draw-Loss covering early amateur defensive resistance."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:29:22 UTC"
+}
