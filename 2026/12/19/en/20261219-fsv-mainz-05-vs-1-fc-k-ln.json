@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575265,
+    "matchup": "FSV Mainz 05 vs 1. FC Köln",
+    "home_team": "FSV Mainz 05",
+    "away_team": "1. FC Köln",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-19 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-fsv-mainz-05-vs-1-fc-k-ln/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling FSV Mainz 05 vs 1. FC Köln: Expected Goals (xG), Keeper Absence & Match Intelligence",
+    "meta": {
+      "matchId": "1575265",
+      "league": "Bundesliga",
+      "matchup": "FSV Mainz 05 vs 1. FC Köln",
+      "matchTime": "2026-12-19 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FSV Mainz 05 are projected to win or draw in a high-scoring Bundesliga encounter featuring goals from both sides.",
+    "possibilityAssessment": [
+      "FSV Mainz 05 Win or Draw led by Home Win against an injury-hit visiting defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals and BTTS Yes driven by a 3.41 combined goal expectancy and dual defensive absences (Confidence: Moderate, Value: High)",
+      "High-scoring 2:2 Draw or 5+ goal breakout if both depleted defensive spines concede repeatedly in the second half (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575265",
+      "league": "Bundesliga",
+      "homeTeam": "FSV Mainz 05",
+      "awayTeam": "1. FC Köln",
+      "match_time": "14:30",
+      "match_highlight": "Goal-rich clash as Schwäbe-less Köln visit Sano-less Mainz.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575265,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home win against Köln's winless, Schwäbe-less road defense alongside a 2:2 draw script should Sano and Kohr's absences expose Mainz on the break, making a single home call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.41 combined lambda, Mainz's 84.6% season Over 2.5 rate, and major defensive/goalkeeping absences on both teams."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 65.9% model probability, Köln's 0.0% away clean-sheet rate, Mainz's 14.3% home clean-sheet rate, and both clubs' intact attacking cores facing depleted defensive spines."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Mainz's 1.88 xG and set-piece edge against backup keeper Ron-Robert Zieler, while 2:2 captures Köln's counter threat against Mainz's unscreened back three."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.8%) and 4 goals (18.6%) bracket the 3.41 combined expected-goal projection and high-event defensive injury profiles."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs have zero half-time leads in their respective home and away Bundesliga samples this season, pointing to a level break before second-half separation or an equalizing exchange."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:56:19 UTC"
+}
