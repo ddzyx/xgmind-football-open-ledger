@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653652,
+    "matchup": "Châteaubriant vs Stade Brestois 29",
+    "home_team": "Châteaubriant",
+    "away_team": "Stade Brestois 29",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-ch-teaubriant-vs-stade-brestois-29/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Châteaubriant vs Stade Brestois 29 Preview & Match Analysis: Can Brest Break Down Hosts Without Ajorque?",
+    "meta": {
+      "matchId": "1653652",
+      "league": "Coupe de France",
+      "matchup": "Châteaubriant vs Stade Brestois 29",
+      "matchTime": "2026-12-19 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Stade Brestois 29 are projected to control territory and secure a clean 90-minute Coupe de France victory without conceding, anchored on a 0:2 under-2.5 script.",
+    "possibilityAssessment": [
+      "Stade Brestois 29 Away Win (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals & BTTS: No (Confidence: Moderate, Value: High)",
+      "0:3 Late-Expansion Away Win Scenario (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "0:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653652",
+      "league": "Coupe de France",
+      "homeTeam": "Châteaubriant",
+      "awayTeam": "Stade Brestois 29",
+      "match_time": "17:00",
+      "match_highlight": "Brest's Ligue 1 midfield tests Châteaubriant's low block without suspended Ajorque.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653652,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Brest's Ligue 1 midfield progression and defensive discipline outweigh Ajorque's suspension against a fourth-tier side averaging 0.73 league goals."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Ajorque's ban and Châteaubriant's low-scoring home containment compress scoring expectancy toward a controlled 0:2 away shutout."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Châteaubriant's 8 goals in 11 league matches and attacking absences point to a clean sheet for Brest's top-flight back line."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "0:3"
+        ],
+        "comment": "0:2 captures patient Ligue 1 control without Ajorque, while 0:3 covers late second-half separation if Brest strike early."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Brest's 1.64 Ligue 1 scoring average tempered by Ajorque's absence concentrates expectations on two or three total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Châteaubriant's rested low block can resist until half-time before Brest's Ligue 1 depth tells, unless an early opener yields Loss-Loss."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:12:53 UTC"
+}
