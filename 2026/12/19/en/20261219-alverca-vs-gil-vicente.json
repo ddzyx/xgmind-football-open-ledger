@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575572,
+    "matchup": "Alverca vs GIL Vicente",
+    "home_team": "Alverca",
+    "away_team": "GIL Vicente",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-19 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-alverca-vs-gil-vicente/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Alverca vs Gil Vicente Prediction & Match Analysis: Can Esgaio's Ban Tilt xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1575572",
+      "league": "Primeira Liga",
+      "matchup": "Alverca vs GIL Vicente",
+      "matchTime": "2026-12-19 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Alverca's vertical home counter-attack and Gil Vicente's disrupted right flank support a tight 1:1 stalemate or 2:1 home victory with both teams scoring.",
+    "possibilityAssessment": [
+      "Home Win / Draw direction anchored by home transition efficiency and visiting right-back suspension (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: Yes aligned with 2.50 combined lambda and 1:1 modal scoreline (Confidence: Moderate, Value: Moderate)",
+      "Second-half Gil Vicente acceleration threatening late parity or reversal (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575572",
+      "league": "Primeira Liga",
+      "homeTeam": "Alverca",
+      "awayTeam": "GIL Vicente",
+      "match_time": "18:00",
+      "match_highlight": "Alverca's pace targets Gil Vicente's Esgaio-less right flank.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575572,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 1:1 draw script backed by Gil Vicente's 0.97 xGA prevention and the 2:1 home-win script exploiting Ricardo Esgaio's suspension, where choosing a single call would ignore either Alverca's 7.1% clean-sheet rate or Gil Vicente's backline absences."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.50 lambda total, 54.4% Dixon-Coles Under 2.5 probability, and 64.3% season Under 2.5 rate for Gil Vicente."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Alverca have scored in six of seven home games but kept only one clean sheet in 14 matches, aligning with 50.8% baseline BTTS Yes."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.2%, while 2:1 captures Alverca exploiting Gil Vicente's defensive reshuffle."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.3%) and 3 goals (21.4%) are the two highest-density totals around the 2.50 expected-goal center."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Win-Win"
+        ],
+        "comment": "Draw-Draw reflects Gil Vicente's 50% HT draw rate and Alverca's 2/2 home Draw-Draw conversion, while Win-Win covers Alverca holding an early home lead."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 06:13:17 UTC"
+}
