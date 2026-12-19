@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558711,
+    "matchup": "Lommel United vs RAAL La Louvière",
+    "home_team": "Lommel United",
+    "away_team": "RAAL La Louvière",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-19 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261219-lommel-united-vs-raal-la-louviere/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lommel United vs RAAL La Louvière Tactical Breakdown & Probabilistic Modeling: Road Frailty Test",
+    "meta": {
+      "matchId": "1558711",
+      "league": "Jupiler Pro League",
+      "matchup": "Lommel United vs RAAL La Louvière",
+      "matchTime": "2026-12-19 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Model projections favor Lommel United to win or draw against RAAL La Louvière alongside Over 2.5 goals and both teams scoring.",
+    "possibilityAssessment": [
+      "Lommel United Win or Draw leads as the core 1X2 projection behind a 52.59% home-win model share and 25.30% draw coverage (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes reflect a 2.76 combined goal lambda and RAAL La Louvière's 2.07 goals conceded per league match (Confidence: Moderate, Value: Moderate)",
+      "A 1:1 stalemate via second-half transition response acts as the primary contingency branch if home finishing variance persists (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558711",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Lommel United",
+      "awayTeam": "RAAL La Louvière",
+      "match_time": "19:45",
+      "match_highlight": "Lommel midfield control tests RAAL La Louvière's fragile away backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558711,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 2:1 Lommel victory driven by RAAL's six-in-seven away losses and a 1:1 draw given Lommel's 57.1% home failed-to-score rate, where a single call leaves either script exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.76 combined goal lambda, a 52.1% model Over 2.5 share, and RAAL conceding 2.07 goals per game across 14 league fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model scoring floors give Lommel an 84.3% chance to score against RAAL's 14.3% away clean-sheet rate while RAAL carries a 59.7% scoring probability."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Aligns Lommel's 1.85 home lambda and RAAL's porous road defense in a 2:1 win with the 11.2% baseline 1:1 stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three and two total goals capture nearly half of the Dixon-Coles distribution and map directly onto the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides show low first-half away/home scoring rates (0.0% away 1H goal share for RAAL), pushing decisive outcomes into the second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 08:18:07 UTC"
+}
