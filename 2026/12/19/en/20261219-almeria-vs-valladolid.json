@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570070,
+    "matchup": "Almeria vs Valladolid",
+    "home_team": "Almeria",
+    "away_team": "Valladolid",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-19 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-almeria-vs-valladolid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Almeria vs Valladolid Prediction & Preview: Can Depleted Pucela Crack Home Fortress? — xG Analysis",
+    "meta": {
+      "matchId": "1570070",
+      "league": "Segunda División",
+      "matchup": "Almeria vs Valladolid",
+      "matchTime": "2026-12-19 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Unbeaten home side Almeria are projected to win or draw against a Valladolid squad missing two suspended starters and still seeking their first away clean sheet.",
+    "possibilityAssessment": [
+      "Almeria Home Win or Draw driven by 7W-2D-0L home scoring consistency and Valladolid's dual suspensions (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals anchored by a 2.91 combined lambda and Almeria's 77.8% home Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes backed by Valladolid's 1.60 season xG and 0% away clean sheets (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570070",
+      "league": "Segunda División",
+      "homeTeam": "Almeria",
+      "awayTeam": "Valladolid",
+      "match_time": "20:00",
+      "match_highlight": "Unbeaten Almeria hosts suspended Valladolid lacking key creator Julien Ponceau.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570070,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Home Win leads via Almeria's 7W-2D-0L home record and Valladolid's suspensions, while Draw covers the modal 1:1 script because a single Home Win omits Valladolid's four away draws."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.91 combined lambda and Almeria's 77.8% home Over 2.5 frequency support a three-goal outcome over a suppressed total."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Almeria have scored in all nine home matches while Valladolid carry 0% away clean sheets alongside 1.60 season xG per game."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Almeria's 44.4% home single-goal win rate points to 2:1 against suspended Valladolid, with 1:1 covering the raw Poisson peak."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the primary 2:1 home-win script while two goals reflects the secondary 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Almeria lead at half-time in 77.8% of home matches, creating a primary Win-Win trajectory with Win-Draw capturing their 28.6% home lead-not-won risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 08:25:39 UTC"
+}
