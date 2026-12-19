@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563344,
+    "matchup": "Watford vs Bolton",
+    "home_team": "Watford",
+    "away_team": "Bolton",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-watford-vs-bolton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Watford vs Bolton Prediction & Match Analysis: Depleted Defense Meets Trotters' Attack — xG Preview",
+    "meta": {
+      "matchId": "1563344",
+      "league": "Championship",
+      "matchup": "Watford vs Bolton",
+      "matchTime": "2026-12-19 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bolton's superior chance creation against Watford's depleted left flank supports a Draw or Away Win trajectory in an open, high-BTTS contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Bolton's 1.49 xG per match and Watford's defensive absences (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by both sides conceding over 1.80 xGA per match (Confidence: Moderate, Value: High)",
+      "1:1 Draw / Half-Time Draw Split reflecting 50% venue half-time stalemate rates and Bolton's missing focal striker (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563344",
+      "league": "Championship",
+      "homeTeam": "Watford",
+      "awayTeam": "Bolton",
+      "match_time": "12:30",
+      "match_highlight": "Bolton's progressive attack tests Watford's injury-hit backline at Vicarage Road.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563344,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Bolton's 1:2 attacking-edge script and the 1:1 draw script created by Bolton's 1.82 xGA without Famewo, whereas an outright single call overlooks Watford's 60% home unbeaten record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.10 combined goal expectancy, 59.9% Over 2.5 model probability, and both sides allowing over 1.80 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Aligned with a 62.5% BTTS model probability as both defenses hold sub-24% season clean-sheet rates and miss key starters."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Bolton's superior xG against Watford's depleted flanks, while 1:1 reflects the modal Dixon-Coles stalemate if Bolton miss Dalby's finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the top two exact-total buckets at 22.4% (3 goals) and 22.2% (2 goals) around a 3.10 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams draw 50% of first halves in tonight's venue splits before either Bolton's midfield quality tells late (Draw-Loss) or the sides share a 1:1 draw (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:56:15 UTC"
+}
