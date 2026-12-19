@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653657,
+    "matchup": "Les Ulis vs St Ouen l'Aumône",
+    "home_team": "Les Ulis",
+    "away_team": "St Ouen l'Aumône",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-les-ulis-vs-st-ouen-l-aum-ne/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Les Ulis vs St Ouen l'Aumône Tactical Breakdown & Probabilistic Modeling: R1 Leaders Test N2 Cup Grit",
+    "meta": {
+      "matchId": "1653657",
+      "league": "Coupe de France",
+      "matchup": "Les Ulis vs St Ouen l'Aumône",
+      "matchTime": "2026-12-19 12:00 UTC"
+    },
+    "recommendationLevel": "Low",
+    "coreRecommendation": "St Ouen l'Aumône's National 2 cup pedigree and Les Ulis's compact home structure converge toward a Draw or narrow Away Win in a low-scoring Coupe de France tie.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures both a tight 90-minute stalemate and St Ouen l'Aumône's higher-tier knockout execution (Confidence: Low, Value: Moderate)",
+      "Under 2.5 Goals aligns with three of both sides' four 2026 cup regulation ties finishing with zero or one goal (Confidence: Moderate, Value: Moderate)",
+      "St Ouen l'Aumône 0:1 Away Win reflects the risk that fourth-tier defensive discipline shuts down Les Ulis late on (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653657",
+      "league": "Coupe de France",
+      "homeTeam": "Les Ulis",
+      "awayTeam": "St Ouen l'Aumône",
+      "match_time": "12:00",
+      "match_highlight": "R1 leaders Les Ulis test cup-proven N2 strugglers St Ouen l'Aumône.",
+      "ai_confidence": "Low",
+      "fixtureId": 1653657,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both a 1:1 home stalemate driven by Les Ulis's compact organization and a 0:1 away win via ASSOA's fourth-tier depth, as neither script alone warrants exclusion."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by three of four 2026 cup ties for these clubs ending under 2.5 goals and cautious knockout structures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "ASSOA's bottom-place N2 defensive record offers Les Ulis a home scoring route alongside ASSOA's 1.56 decayed cup goals per match."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 balances home cup momentum against N2 quality, while 0:1 reflects ASSOA repeating their Boulogne shutout template."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals aligns with a 1:1 stalemate, while one goal captures a single-strike knockout margin."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "A cagey opening half favours a level interval before either remaining tied or ASSOA's higher-tier bench telling late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 00:20:50 UTC"
+}
