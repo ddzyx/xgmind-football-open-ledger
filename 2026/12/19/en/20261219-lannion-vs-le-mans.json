@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653656,
+    "matchup": "Lannion vs Le Mans",
+    "home_team": "Lannion",
+    "away_team": "Le Mans",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-19 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-lannion-vs-le-mans/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lannion vs Le Mans Prediction & Tactical Breakdown: Can 13 Absents & Synthetic Turf Spark a Cup Shock?",
+    "meta": {
+      "matchId": "1653656",
+      "league": "Coupe de France",
+      "matchup": "Lannion vs Le Mans",
+      "matchTime": "2026-12-19 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads on Le Mans's three-division quality advantage while formally covering a 90-minute stalemate driven by 13 visiting absentees and synthetic-pitch disruption.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Draw / Away Win — Le Mans's Ligue 1 attack leads over 90 minutes, with Draw retained for a third straight home cup stalemate (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Angle: Over 2.5 Goals & BTTS Yes — Le Mans's 7.1% Ligue 1 clean-sheet rate and defensive injuries meet Lannion's recent league concessions (Confidence: Moderate, Value: High)",
+      "Contingency Script: Exact Score 1:1 — Compact 5-4-1 home setup neutralizes a rotated Ligue 1 lineup into penalties (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653656",
+      "league": "Coupe de France",
+      "homeTeam": "Lannion",
+      "awayTeam": "Le Mans",
+      "match_time": "17:00",
+      "match_highlight": "Depleted Le Mans face synthetic-turf giant-killers Lannion in tricky cup tie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653656,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Le Mans's leading 1:2 professional quality edge alongside the 1:1 synthetic-turf cup stalemate script, because 13 visiting absentees make a single outcome unduly exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Le Mans's 1.71 Ligue 1 goals conceded per match and Lannion's six goals conceded in two December league games favor a three-goal 1:2 finish."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Le Mans's 7.1% Ligue 1 clean-sheet rate and defensive absences give Lannion a viable scoring route, while Ligue 1 attackers should breach a National 2 backline."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Le Mans's second-half class breakthrough with a defensive concession, while 1:1 mirrors Lannion's prior cup draw against Laval."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Primary 3-goal expectation aligns with a 1:2 away win, with 2 goals covering the tight 1:1 regulation stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Lannion's 5-4-1 setup and Le Mans's 13 absentees point to a level half-time before either Ligue 1 fitness decides it (Draw-Loss) or the hosts hold for 1:1 (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:21:22 UTC"
+}
