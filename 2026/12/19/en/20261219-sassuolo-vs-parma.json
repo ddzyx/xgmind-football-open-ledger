@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550244,
+    "matchup": "Sassuolo vs Parma",
+    "home_team": "Sassuolo",
+    "away_team": "Parma",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-19 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-sassuolo-vs-parma/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sassuolo vs Parma Prediction & Match Analysis: Will Parma's Absences Break Deadlock? — xG Preview",
+    "meta": {
+      "matchId": "1550244",
+      "league": "Serie A",
+      "matchup": "Sassuolo vs Parma",
+      "matchTime": "2026-12-19 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sassuolo hold the attacking and set-piece edge against a depleted Parma side with six away defeats, pointing toward a narrow 2:1 home win with the 1:1 draw formally protected.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Sassuolo's wide creation and 27.8% set-piece output target Parma's 2.00 xGA away defense, led by 2:1 with 1:1 retained (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: Two defenses allowing 2.09 and 2.00 xGA per match align with a 2.85 total lambda and open second-half scoring (Confidence: Moderate, Value: High)",
+      "Draw (1:1): Goalkeeper G. Daffara's +4.3 goals prevented and Sassuolo's 67.7% big-chance waste rate support a tight stalemate contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550244",
+      "league": "Serie A",
+      "homeTeam": "Sassuolo",
+      "awayTeam": "Parma",
+      "match_time": "14:00",
+      "match_highlight": "Sassuolo's front three target Parma's depleted defense after tight first half.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550244,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Sassuolo's 2:1 attacking-edge victory over depleted Parma alongside the 1:1 draw branch necessitated by Sassuolo's 2.09 xGA per match and lack of 2+ goal wins."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 4.09 xGA per match, 2.85 lambda total, and defensive absences support 3+ total goals (54.2% model probability)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sassuolo have kept just 2 clean sheets in 15 games (2.09 xGA) while Parma concede 2.00 xGA away, putting BTTS Yes at 56.8%."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Sassuolo's single-goal winning margin ceiling against Parma's leaky road defense, while 1:1 is the top Poisson mode (12.0%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) aligns with the primary 2:1 Over 2.5 script, while 2 goals (24.1%) covers the tight 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Sassuolo are level at halftime in 5 of 7 home games and Parma in 4 of 7 away games before losing all 4 after the break, making Draw-Win primary and Draw-Draw the stalemate fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:08:28 UTC"
+}
