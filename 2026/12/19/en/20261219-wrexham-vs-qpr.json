@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563346,
+    "matchup": "Wrexham vs QPR",
+    "home_team": "Wrexham",
+    "away_team": "QPR",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-wrexham-vs-qpr/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Wrexham vs QPR: Expected Goals, Lineup Vulnerabilities & Match Intelligence",
+    "meta": {
+      "matchId": "1563346",
+      "league": "Championship",
+      "matchup": "Wrexham vs QPR",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wrexham are projected to avoid defeat against a defensively depleted QPR side in a restrained, low-scoring Championship encounter.",
+    "possibilityAssessment": [
+      "Wrexham Home Win or Draw anchored by 100% home scoring consistency and QPR backline absences (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals backed by a 2.16 combined lambda and Wrexham's 71.4% season Under 2.5 rate (Confidence: High, Value: Moderate)",
+      "1:0 Home Shutout contingency if Wrexham's compact block neutralizes Chair and Vale while scoring from a set play (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563346",
+      "league": "Championship",
+      "homeTeam": "Wrexham",
+      "awayTeam": "QPR",
+      "match_time": "15:00",
+      "match_highlight": "Wrexham's 100% home scoring record tests QPR's injury-hit backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563346,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the leading 1:1 draw script driven by QPR's intact midfield creators and the 1:0 home win script exploiting QPR's three confirmed defensive absences, whereas a single call would prematurely discard one well-supported branch."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.16 lambda, 63.3% model Under 2.5 probability, and Wrexham's 71.4% season Under 2.5 rate align against an open goal-fest."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wrexham's 10-for-10 home scoring record meets QPR's 20.0% away clean-sheet rate, while QPR's 1.63 xG attack keeps them live for one goal."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 14.1% and matches both sides' 38.1% draw rates, while 1:0 captures Wrexham's recent home clean-sheet template."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (27.6%) and 1 goal (23.6%) together account for over half of the projected distribution around a 2.16 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Wrexham have drawn 50.0% of home first halves and score 62.5% of their goals after the interval, steering a tight opening half toward Draw-Draw or a late Draw-Win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:34:09 UTC"
+}
