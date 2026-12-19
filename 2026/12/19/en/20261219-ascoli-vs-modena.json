@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601663,
+    "matchup": "Ascoli vs Modena",
+    "home_team": "Ascoli",
+    "away_team": "Modena",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-19 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-ascoli-vs-modena/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Ascoli vs Modena: Expected Goals (xG), Midfield Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1601663",
+      "league": "Serie B",
+      "matchup": "Ascoli vs Modena",
+      "matchTime": "2026-12-19 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Ascoli are projected to protect their unbeaten home record (Home Win / Draw) in a tight 1:1 or 2:1 contest where both sides find the net.",
+    "possibilityAssessment": [
+      "Ascoli avoid defeat via Home Win / Draw (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes behind Ascoli's 100% home scoring run and Modena's 25% away clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals anchored by a 1:1 possession equilibrium (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601663",
+      "league": "Serie B",
+      "homeTeam": "Ascoli",
+      "awayTeam": "Modena",
+      "match_time": "18:30",
+      "match_highlight": "Ascoli's 100% home unbeaten run tests a Brugman-less Modena midfield.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601663,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the modal 1:1 draw script and Ascoli's 2:1 home-breakthrough route because Modena's midfield absences offset their defensive edge while Ascoli draw too often for a single call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 51.3% Under 2.5 baseline, Ascoli's 66.7% home Under 2.5 rate, and Modena's 0.87 xGA defensive baseline."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Ascoli have scored in all 9 home matches while Modena hold just a 25.0% away clean-sheet rate against a 53.5% BTTS Yes baseline."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "Reflects the modal 1:1 stalemate (13.0%) alongside a late-accelerating 2:1 home edge if Modena's depleted midfield fades."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Aligns with the top two Dixon-Coles total-goal densities (25.6% for 2 goals, 21.8% for 3 goals) around a 2.62 total lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Built on Ascoli's 66.7% home half-time draw frequency and 68.8% second-half home goal share."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 06:38:30 UTC"
+}
