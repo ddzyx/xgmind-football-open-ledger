@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550240,
+    "matchup": "Fiorentina vs Bologna",
+    "home_team": "Fiorentina",
+    "away_team": "Bologna",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-20 11:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-fiorentina-vs-bologna/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fiorentina vs Bologna Prediction & Match Analysis: Can Viola Exploit Depleted Midfield? — xG Preview",
+    "meta": {
+      "matchId": "1550240",
+      "league": "Serie A",
+      "matchup": "Fiorentina vs Bologna",
+      "matchTime": "2026-12-20 11:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Fiorentina hold the progression edge against Bologna's depleted midfield, yet the Viola's winless clean-sheet streak makes Home Win / Draw (2:1, 1:1) the balanced full-time call.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Fiorentina's 1.69 xG/game and Bologna's six confirmed absentees including Ferguson and Pobega (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 and BTTS: Yes supported by 2.93 combined lambda and Fiorentina's 85.7% home Over 2.5 and BTTS rate (Confidence: Moderate, Value: Moderate)",
+      "Draw-Draw (1:1) contingency if Fiorentina's 70.6% big-chance waste rate caps home finishing efficiency (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550240",
+      "league": "Serie A",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Bologna",
+      "match_time": "11:30",
+      "match_highlight": "Fiorentina's 1.69 xG attack tests Bologna's depleted central midfield.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550240,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Fiorentina win against Bologna's stripped midfield and a 1:1 draw given the hosts' 0% clean-sheet rate, where a single Home Win would ignore three home draws in seven."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 2.93 combined lambda (56.1% Over 2.5), Bologna's 1.47 xGA without Ferguson and Pobega, and Fiorentina's 85.7% home Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Fiorentina have zero clean sheets in 15 Serie A games (2.07 GA/match) while scoring in 85.7% of home outings against a Bologna side allowing 1.47 xGA."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Fiorentina's progression advantage meeting porous home defending, while 1:1 captures the 12.0% peak Poisson scoreline if chance waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) aligns with 2:1 and 2.93 lambda, while two goals (23.5%) captures the 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides are heavily second-half-weighted and Bologna have drawn at half-time in 62.5% of away games, pointing to a level interval before a decisive or shared finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 23:38:18 UTC"
+}
