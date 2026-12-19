@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570075,
+    "matchup": "AD Ceuta FC vs Eibar",
+    "home_team": "AD Ceuta FC",
+    "away_team": "Eibar",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-19 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261219-ad-ceuta-fc-vs-eibar/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling AD Ceuta FC vs Eibar: Expected Goals, Suspension Blows & Match Intelligence",
+    "meta": {
+      "matchId": "1570075",
+      "league": "Segunda División",
+      "matchup": "AD Ceuta FC vs Eibar",
+      "matchTime": "2026-12-19 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Eibar's midfield quality and Ceuta's confirmed defensive and creative suspensions point toward Draw / Away Win (led by Away Win), Over 2.5 goals, and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win with Eibar's transition game exploiting Ceuta's suspended spine, while covering Eibar's recent scoring drought (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals driven by a 3.16 combined lambda and Ceuta's 2.28 goals conceded per match (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) as Eibar's 33.3% away clean-sheet rate leaves room for a 1:2 or 1:1 exchange (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570075",
+      "league": "Segunda División",
+      "homeTeam": "AD Ceuta FC",
+      "awayTeam": "Eibar",
+      "match_time": "15:15",
+      "match_highlight": "Suspended Ceuta spine faces goal-shy Eibar midfield in Alfonso Murube clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570075,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Eibar's midfield advantage against a depleted Ceuta defense supports an away win (1:2), while Eibar's four-match scoreless run makes the draw (1:1) worth retaining over an unhedged single call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.16 combined lambda and Ceuta's 1.90 xGA per game with Carlos Hernández suspended support a three-goal trajectory."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Ceuta's 5.6% clean-sheet rate and Eibar's 33.3% away shutout rate support both sides scoring in a 1:2 or 1:1 script."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "A 1:2 away breakthrough reflects Eibar's midfield gap over depleted Ceuta, with 1:1 capturing Eibar's recent finishing stall."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three and two goals represent the top two baseline density buckets (22.3% and 21.7%) matching the 1:2 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Ceuta's five home half-time draws and Eibar's scoreless streak point to a level interval before Eibar pulls away or settles for 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:38:40 UTC"
+}
