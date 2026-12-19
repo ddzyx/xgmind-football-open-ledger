@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601664,
+    "matchup": "Benevento vs Pisa",
+    "home_team": "Benevento",
+    "away_team": "Pisa",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-19 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-benevento-vs-pisa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Benevento vs Pisa: Expected Goals (xG), Lineup Absences & Match Preview",
+    "meta": {
+      "matchId": "1601664",
+      "league": "Serie B",
+      "matchup": "Benevento vs Pisa",
+      "matchTime": "2026-12-19 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Benevento are projected to avoid defeat in an open, competitive Serie B contest anchored by their 100% home scoring rate and midfield progression edge.",
+    "possibilityAssessment": [
+      "Benevento to win or draw via home territorial control and midfield creation through Maita and Cherubini (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals and Both Teams To Score driven by a 2.86 combined lambda and Benevento's 77.8% home BTTS rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 draw contingency if Pisa's compact block and set-piece pressure offset Matteo Tramoni's creative absence (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601664",
+      "league": "Serie B",
+      "homeTeam": "Benevento",
+      "awayTeam": "Pisa",
+      "match_time": "14:00",
+      "match_highlight": "Benevento's home fortress tests Tramoni-less Pisa's set-piece threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601664,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home victory driven by Benevento's 88.9% home unbeaten rate and a 1:1 draw reflecting Pisa's dead-ball threat against depleted home flanks, avoiding single-win exposure given Benevento's 22.2% home clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.86 combined lambda, 54.5% model Over 2.5 probability, and 55.6% Over 2.5 frequency in Benevento's home fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 58.2% model BTTS expectancy, Benevento's 77.8% home BTTS rate, and Pisa's 23.5% season clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Benevento's home scoring consistency and conceding tendency, while 1:1 captures the highest standalone matrix density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 2:1 Over 2.5 projection, while two goals covers the high-density 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams draw over half of their first halves, pointing to a level interval before Benevento either break through late or share points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:12:12 UTC"
+}
