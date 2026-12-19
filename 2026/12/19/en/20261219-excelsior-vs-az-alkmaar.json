@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552262,
+    "matchup": "Excelsior vs AZ Alkmaar",
+    "home_team": "Excelsior",
+    "away_team": "AZ Alkmaar",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-19 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-excelsior-vs-az-alkmaar/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Excelsior vs AZ Alkmaar Prediction & Match Analysis: Can Rested Hosts Exploit AZ Fatigue? — xG Preview",
+    "meta": {
+      "matchId": "1552262",
+      "league": "Eredivisie",
+      "matchup": "Excelsior vs AZ Alkmaar",
+      "matchTime": "2026-12-19 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win led by AZ Alkmaar captures the visitors' superior territorial chance creation alongside verified fatigue and defensive-absence risks.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by AZ Alkmaar in an open contest (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes driven by 3.26 combined expected goals and fragile clean-sheet rates (Confidence: Moderate, Value: High)",
+      "1:1 draw contingency if AZ's 76.3% big-chance wastefulness persists under a 68-hour turnaround (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552262",
+      "league": "Eredivisie",
+      "homeTeam": "Excelsior",
+      "awayTeam": "AZ Alkmaar",
+      "match_time": "15:30",
+      "match_highlight": "AZ's elite chance creation tests depleted backline against rested Excelsior.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552262,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "AZ's 2.29 xG edge drives the 1:2 away win lead, while Draw covers a 1:1 finish given AZ's 68-hour fatigue, five confirmed absences, and finishing wastefulness."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.26 combined lambda, Excelsior's 73.3% Over 2.5 rate, and AZ's 17.2 shots per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Excelsior keep clean sheets in just 14.3% of home games while AZ hold a 12.5% away clean-sheet rate with Lewis Schouten out."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects AZ's second-half quality overcoming leaky home defense; 1:1 covers Excelsior's rest edge punishing AZ big-chance misses."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Model density peaks at 3 goals (22.2%) and 2 goals (20.8%) around the 3.26 lambda_total anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "AZ score 76.5% of away goals after half-time and win 100% of away HT draws, with Draw-Draw covering a full-time stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 04:42:05 UTC"
+}
