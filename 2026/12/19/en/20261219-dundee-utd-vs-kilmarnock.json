@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556737,
+    "matchup": "Dundee Utd vs Kilmarnock",
+    "home_team": "Dundee Utd",
+    "away_team": "Kilmarnock",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-19 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-dundee-utd-vs-kilmarnock/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Dundee Utd vs Kilmarnock: Expected Goals (xG), Midfield Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1556737",
+      "league": "Premiership",
+      "matchup": "Dundee Utd vs Kilmarnock",
+      "matchTime": "2026-12-19 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Kilmarnock are projected to avoid defeat in an open, both-teams-to-score contest leaning toward a 1:2 away victory.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Over 2.5 Total Goals (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw Stalemate Branch (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556737",
+      "league": "Premiership",
+      "homeTeam": "Dundee Utd",
+      "awayTeam": "Kilmarnock",
+      "match_time": "15:00",
+      "match_highlight": "Cameron absence tests porous Dundee Utd backline against resurgent Kiltie.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556737,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:2 Kilmarnock away win and the 1:1 draw branch, as Cameron's confirmed absence weakens Dundee Utd while both sides' defensive fragility makes a single away win call overly narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.41 combined lambda, 66.2% model Over 2.5 probability, and defensive xGA rates of 1.66 and 1.95 per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 67.0% baseline BTTS probability as Dundee Utd's 12.5% home clean-sheet rate meets Kilmarnock's 16.7% season clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Kilmarnock's second-half surge against a depleted host midfield, while 1:1 reflects Dundee Utd's 75.0% home Under 2.5 trend and near-level Elo."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals is the modal Poisson outcome (21.8%), with two goals (19.7%) covering the tighter 1:1 home draw scenario."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss pairs a cagey opening half with Kilmarnock's 63.6% second-half away scoring surge, while Win-Draw captures Dundee Utd's 66.7% home first-half goal share eroding late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 03:56:35 UTC"
+}
