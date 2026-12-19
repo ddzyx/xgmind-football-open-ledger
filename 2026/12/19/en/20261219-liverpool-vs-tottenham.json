@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557523,
+    "matchup": "Liverpool vs Tottenham",
+    "home_team": "Liverpool",
+    "away_team": "Tottenham",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-19 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261219-liverpool-vs-tottenham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Liverpool vs Tottenham Tactical Breakdown & Probabilistic Modeling: Fatigue vs Road Bluntness",
+    "meta": {
+      "matchId": "1557523",
+      "league": "Premier League",
+      "matchup": "Liverpool vs Tottenham",
+      "matchTime": "2026-12-19 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Liverpool carry the primary edge at Anfield on superior chance creation, though fatigue and midfield absences warrant pairing Home Win with the Draw in a low-scoring contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: No (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557523",
+      "league": "Premier League",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Tottenham",
+      "match_time": "17:30",
+      "match_highlight": "Fatigued Liverpool test Spurs' tight road defense without key starters.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557523,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 1:0 Liverpool victory led by superior xG creation alongside a 1:1 stalemate given Liverpool's 69-hour fatigue and Tottenham's 1.07 xGA away containment."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by 2.48 combined lambda (54.9% Under 2.5 probability), Tottenham's 85.7% away Under 2.5 rate, and Liverpool's 71.8% big-chance miss rate."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Tottenham have failed to score in 57.1% of away league games without four injured attackers, while Liverpool have kept clean sheets in 50.0% of Anfield league fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Liverpool's home breakthrough against a blunt road attack, while 1:1 (13.1% top model density) captures set-piece or fatigue slippage."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals is the modal 26.4% outcome aligning with 1:1, while one goal captures a disciplined 1:0 shutout win."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs draw at half-time in at least half of their respective home/away league games before Liverpool's second-half pressure decides a win or stalls level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 05:40:12 UTC"
+}
