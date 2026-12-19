@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570502,
+    "matchup": "Valencia vs Espanyol",
+    "home_team": "Valencia",
+    "away_team": "Espanyol",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-19 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261219-valencia-vs-espanyol/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Valencia vs Espanyol: Expected Goals, Lineup Vulnerabilities & Match Intelligence",
+    "meta": {
+      "matchId": "1570502",
+      "league": "La Liga",
+      "matchup": "Valencia vs Espanyol",
+      "matchTime": "2026-12-19 15:15 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Draw / Away Win is projected as Mestalla's winless hosts face a cohesive Espanyol side with a clear rest and away-scoring edge.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals (Confidence: High, Value: Moderate)",
+      "Both Teams To Score: Yes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570502",
+      "league": "La Liga",
+      "homeTeam": "Valencia",
+      "awayTeam": "Espanyol",
+      "match_time": "15:15",
+      "match_highlight": "Winless Mestalla hosts face unbeaten Espanyol with Duro suspended.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1570502,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:1 stalemate and 0:1 road upset because Valencia's 0-3-5 home record and Duro's suspension leave a single home or away win call overly narrow."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.00 lambda (0.99 vs 1.01) and 67.7% model density align with depleted home finishing and four Unders in Espanyol's last five league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Espanyol have scored in all eight away league matches against Valencia's 25% home clean-sheet rate, while Danjuma supports a narrow 1:1 reply."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 reflects parity across 2.00 expected goals and H2H draw frequency, while 0:1 captures Valencia's 62.5% home scoring-blank rate against Ángel Fortuño."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.7%) and one goal (25.7%) represent over half of the total-goals probability distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Both teams drew half-time in 62.5% of league matches, pointing to a level interval before either a 1:1 stalemate or a fatigued late concession."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 03:48:16 UTC"
+}
