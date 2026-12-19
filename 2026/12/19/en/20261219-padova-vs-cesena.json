@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601670,
+    "matchup": "Padova vs Cesena",
+    "home_team": "Padova",
+    "away_team": "Cesena",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-19 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261219-padova-vs-cesena/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Padova vs Cesena: Expected Goals (xG), Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1601670",
+      "league": "Serie B",
+      "matchup": "Padova vs Cesena",
+      "matchTime": "2026-12-19 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the most balanced full-time trajectory as Cesena's superior chance creation meets mutual defensive absences in a tight Under 2.5 and BTTS Yes profile.",
+    "possibilityAssessment": [
+      "Draw / Away Win covers Cesena's superior expected-goal output (1.35 vs 1.05) and high-press advantage alongside the modal 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals aligns with 62.5% venue-split under rates for both sides and combined +8.4 goals prevented from goalkeepers Sorrentino and Siano (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes reflects Padova's 88.2% season scoring rate facing a Cesena backline with just two clean sheets in 17 matches (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601670",
+      "league": "Serie B",
+      "homeTeam": "Padova",
+      "awayTeam": "Cesena",
+      "match_time": "14:00",
+      "match_highlight": "Depleted backlines collide as Cesena's high press tests Padova's home scoring floor.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601670,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the modal 1:1 draw script and a 1:2 Cesena road win, as Cesena's xG and pressing edge is tempered by their 11.8% clean-sheet rate and missing defenders."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Dixon-Coles probabilities (52.1% Under 2.5), 62.5% venue under rates, Padova's forward absences, and elite goalkeeping cap total scoring near two goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 53.1% model probability, 64.7% season BTTS frequency for both clubs, and confirmed central-defensive absences on both sides."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Poisson matrix (13.1%) via mutual defensive gaps, while 1:2 (8.7%) captures Cesena breaking through late against Padova's depleted backline."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (25.8%) anchors the 1:1 base script, while three goals (21.7%) covers the secondary 1:2 away-win extension."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Cesena score 75% of away goals in the first half to lead early, leaving the second-half fork between holding 1:2 or conceding a 1:1 equalizer."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-19 02:27:42 UTC"
+}
