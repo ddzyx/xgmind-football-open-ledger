@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558715,
+    "matchup": "KVC Westerlo vs Gent",
+    "home_team": "KVC Westerlo",
+    "away_team": "Gent",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-20 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261220-kvc-westerlo-vs-gent/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "KVC Westerlo vs Gent Prediction & Match Analysis: Fatigue vs Defensive Fragility — xG Preview",
+    "meta": {
+      "matchId": "1558715",
+      "league": "Jupiler Pro League",
+      "matchup": "KVC Westerlo vs Gent",
+      "matchTime": "2026-12-20 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Gent hold a decisive defensive-prevention advantage over league-leakiest KVC Westerlo, though a 70-hour European turnaround and Christian Burgess's absence make Draw / Away Win the balanced full-time direction.",
+    "possibilityAssessment": [
+      "Draw / Away Win: Gent's 1.02 xGA prevention and Tiago Araújo's creation lead toward an away victory, while visiting fatigue and defensive absences warrant retaining the Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS Yes: A 2.86 combined lambda and Westerlo's six-of-seven home Over 2.5 and BTTS record point toward goals at both ends (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw Contingency: If Thursday Conference League fatigue blunts Gent's late penetration, a 1:1 stalemate represents the single densest Poisson cell (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558715",
+      "league": "Jupiler Pro League",
+      "homeTeam": "KVC Westerlo",
+      "awayTeam": "Gent",
+      "match_time": "18:15",
+      "match_highlight": "Rested Westerlo attack tests short-rest Gent missing defensive anchor Christian Burgess.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558715,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 Gent victory driven by Westerlo's 2.50 goals-conceded rate alongside a 1:1 draw branch given Gent's 70-hour European turnaround and Christian Burgess's absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.86 combined lambda, 54.5% baseline Over 2.5 expectation, and Westerlo's 85.7% home Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Westerlo have scored in six of seven home games with zero home clean sheets, facing a Burgess-less Gent side conceding in recent road tests."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Converges on a 1:2 away win from Gent's superior finishing quality, with 1:1 as the top Poisson draw alternative if European fatigue slows Gent."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals reflects the primary 1:2 script above the 2.5 line, while two goals covers the dense 24.0% Poisson draw/shutout cluster."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Westerlo have drawn at half-time in five of seven home games before fading late, making a level interval followed by a Gent winner or shared stalemate primary."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 06:41:59 UTC"
+}
