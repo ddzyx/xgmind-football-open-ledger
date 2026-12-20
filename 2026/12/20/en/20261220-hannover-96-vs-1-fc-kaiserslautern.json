@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576272,
+    "matchup": "Hannover 96 vs 1. FC Kaiserslautern",
+    "home_team": "Hannover 96",
+    "away_team": "1. FC Kaiserslautern",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-20 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-hannover-96-vs-1-fc-kaiserslautern/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hannover 96 vs 1. FC Kaiserslautern Prediction & Match Analysis: Home xG vs Krahl — Scoreline Preview",
+    "meta": {
+      "matchId": "1576272",
+      "league": "2. Bundesliga",
+      "matchup": "Hannover 96 vs 1. FC Kaiserslautern",
+      "matchTime": "2026-12-20 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Hannover 96 is projected to avoid defeat at home in an open, multi-goal contest where both teams are expected to find the net.",
+    "possibilityAssessment": [
+      "Hannover 96 Win or Draw (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & Both Teams To Score: Yes (Confidence: Moderate, Value: High)",
+      "Exact Score 1:1 Defensive Stalemate Contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576272",
+      "league": "2. Bundesliga",
+      "homeTeam": "Hannover 96",
+      "awayTeam": "1. FC Kaiserslautern",
+      "match_time": "12:30",
+      "match_highlight": "Can Hannover's 1.69 xG home attack solve Krahl's shot-stopping wall?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576272,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 2:1 Hannover home victory driven by their 1.69 xG creation and a 1:1 stalemate if Julian Krahl and Benjamin Källman's absence contain home finishing, as neither single call alone captures the goalkeeping variance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.05 combined goal lambda (58.8% Over 2.5 model probability) and both defenses conceding above 1.50 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hannover has zero home clean sheets in seven league games while conceding 1.52 xGA, and Kaiserslautern concedes 1.68 xGA per match (60.3% BTTS Yes)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges Hannover's territorial home advantage (2:1, 9.5%) with the high-frequency draw branch if Krahl suppresses home conversion (1:1, 11.2%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) anchors the Over 2.5 2:1 thesis, while two goals (22.6%) captures the 1:1 goalkeeping-led secondary branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams back-load two-thirds of venue goals into the second half and FCK has drawn 75.0% of away first halves, pointing to a level break resolved or held late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 00:46:51 UTC"
+}
