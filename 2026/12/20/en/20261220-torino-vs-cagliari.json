@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550245,
+    "matchup": "Torino vs Cagliari",
+    "home_team": "Torino",
+    "away_team": "Cagliari",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-20 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-torino-vs-cagliari/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Torino vs Cagliari Prediction & Match Analysis: Can Depleted Hosts Unlock Caprile? — xG Preview",
+    "meta": {
+      "matchId": "1550245",
+      "league": "Serie A",
+      "matchup": "Torino vs Cagliari",
+      "matchTime": "2026-12-20 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Torino holds the territorial and expected-goal edge to avoid defeat, with a 1:1 draw or narrow 2:1 home win standing out as the primary tactical trajectories.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by Torino's 1.5 home lambda and Cagliari's 62.5% away loss rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored on 54.4% Poisson probability and Elia Caprile's +4.2 goals prevented (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by Torino's 0.0% home clean-sheet rate and Cagliari's 75% away scoring frequency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550245",
+      "league": "Serie A",
+      "homeTeam": "Torino",
+      "awayTeam": "Cagliari",
+      "match_time": "14:00",
+      "match_highlight": "Comuzzo-less Torino seek first home clean sheet against Caprile and Cagliari.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550245,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a narrow 2:1 Torino victory driven by superior xG and Elo and a modal 1:1 draw given Torino's zero home clean sheets, where a single call would ignore recurring lead-protection flaws."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.5 combined lambda, 54.4% Poisson Under probability, Cagliari's 0.73 goals-per-game output, and Elia Caprile's shot-stopping."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Torino has conceded in all seven home matches without Comuzzo available, while Cagliari has scored in six of eight away trips."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles distribution at 12.9% while 2:1 captures Torino's second-half pressure breaking Cagliari's 1.83 xGA per game."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.3%) anchors the modal 1:1 expectation, with three goals (21.4%) covering a 2:1 home breakthrough."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Cagliari has never led at half-time away (0/8) while Torino scores two-thirds of home goals after the break, making Draw-Win and Draw-Draw the main forks."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:08:24 UTC"
+}
