@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557525,
+    "matchup": "Nottingham Forest vs Everton",
+    "home_team": "Nottingham Forest",
+    "away_team": "Everton",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-20 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-nottingham-forest-vs-everton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Nottingham Forest vs Everton Prediction & Match Analysis: Murillo Ban & Wood Absence — xG Preview",
+    "meta": {
+      "matchId": "1557525",
+      "league": "Premier League",
+      "matchup": "Nottingham Forest vs Everton",
+      "matchTime": "2026-12-20 14:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Everton are well positioned to avoid defeat at the City Ground in a tight, low-margin contest led by a 1:1 draw script.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557525",
+      "league": "Premier League",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Everton",
+      "match_time": "14:00",
+      "match_highlight": "Murillo's ban and Wood's injury expose Forest to Everton's set-piece edge.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557525,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the primary 1:1 stalemate and Everton's 1:2 set-piece victory path because Forest's confirmed spine absences weaken a home-win-only stance."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Both sides waste over 74% of big chances and Wood's absence lowers Forest's home ceiling, aligning with 1.73 Under 2.5 market pricing."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Forest's 13.3% clean-sheet rate without Murillo boosts Everton's set-piece scoring floor, while Gibbs-White still threatens Everton's 1.58 xGA defense."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 reflects the leading Poisson density and mutual draw rates, with 1:2 capturing Everton's second-half dead-ball upside."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals leads the Poisson distribution at 24.6% under low-conversion baselines, while 3 goals covers a late set-piece decider."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Forest drew 71.4% of home first halves level and Everton score 83.3% of away goals after the break, pointing to a level half-time before either a draw or late away win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:18:05 UTC"
+}
