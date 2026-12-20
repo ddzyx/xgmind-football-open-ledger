@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653671,
+    "matchup": "Sablé vs Rennes",
+    "home_team": "Sablé",
+    "away_team": "Rennes",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 13:45:00",
+    "source_url": "https://xgmind.com/matches/20261220-sabl-vs-rennes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sablé vs Rennes Preview & Match Analysis: Regragui's Debut Amid Absences — Scoreline Model",
+    "meta": {
+      "matchId": "1653671",
+      "league": "Coupe de France",
+      "matchup": "Sablé vs Rennes",
+      "matchTime": "2026-12-20 13:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rennes' Ligue 1 attacking quality supports an Away Win in an open, multi-goal Coupe de France tie despite defensive absentees.",
+    "possibilityAssessment": [
+      "Away Win driven by Rennes' top-flight chance creation (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes fueled by Rennes' 12 goals conceded in five games (Confidence: Moderate, Value: High)",
+      "Controlled 0:3 Rennes shutout if high pressing suffocates Sablé transitions (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:3",
+        "0:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653671",
+      "league": "Coupe de France",
+      "homeTeam": "Sablé",
+      "awayTeam": "Rennes",
+      "match_time": "13:45",
+      "match_highlight": "Rennes debutant coach faces porous defense against prolific cup hosts.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653671,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Rennes' three-division class gap and intact attacking catalysts project a 1:3 or 0:3 victory over 90 minutes."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Rennes has five straight Over 2.5 matches (4.43 goals/game in Ligue 1) against a Sablé side with 12 goals in two cup rounds."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rennes has zero clean sheets in five outings and misses goalkeeper Brice Samba and left-back Quentin Merlin, opening a scoring window for Sablé."
+      },
+      "score": {
+        "selection": [
+          "1:3",
+          "0:3"
+        ],
+        "comment": "Primary 1:3 captures Rennes' firepower plus their defensive vulnerability, while 0:3 covers a clean top-flight shutout."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Recent Rennes fixtures average 5.0 total goals, making a 4-goal or controlled 3-goal contest the strongest volume band."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Rennes' early pressing favors leading at half-time (Loss-Loss), with Draw-Loss covering a stubborn 45-minute home block before late separation."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:33:51 UTC"
+}
