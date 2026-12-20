@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558713,
+    "matchup": "Standard Liege vs Anderlecht",
+    "home_team": "Standard Liege",
+    "away_team": "Anderlecht",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-20 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-standard-liege-vs-anderlecht/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Standard Liege vs Anderlecht Prediction & Match Analysis: Can Sclessin Resilience Overcome Key Absences?",
+    "meta": {
+      "matchId": "1558713",
+      "league": "Jupiler Pro League",
+      "matchup": "Standard Liege vs Anderlecht",
+      "matchTime": "2026-12-20 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Standard Liege's 2.03 xG per game and strong Sclessin unbeaten record support a Home Win / Draw projection leaning toward a 2:1 or 1:1 finish.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Adnane Abid's home creation and Anderlecht's away vulnerabilities (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by 2.87 combined lambda and mutual defensive absences (Confidence: Moderate, Value: High)",
+      "1:1 Draw hedge if Colin Coosemans's shot-stopping offsets Standard's territorial pressure without Dennis Eckert Ayensa (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558713",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Standard Liege",
+      "awayTeam": "Anderlecht",
+      "match_time": "12:30",
+      "match_highlight": "Standard's 2.03 xG home attack tests Anderlecht's fragile away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558713,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Standard's dominant 85.7% home unbeaten floor (2:1) alongside the 1:1 draw branch created by Dennis Eckert Ayensa and three Standard defenders being out."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.87 lambda, Standard's 71.4% league Over 2.5 rate, and defensive absences on both sides favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Quantitative modeling projects 58.6% BTTS Yes as Standard keep 21.4% clean sheets overall and Anderlecht hold only 28.6% shutouts away."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Standard's superior xG meeting depleted defenses, while 1:1 captures the 12.2% modal draw if Eckert's absence limits home conversion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the 2.87 combined lambda and Over 2.5 edge, with 2 goals covering the 23.9% modal integer branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs record 25% or fewer home/away match goals before halftime, pointing to a level interval before a decisive or shared second half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 00:39:30 UTC"
+}
