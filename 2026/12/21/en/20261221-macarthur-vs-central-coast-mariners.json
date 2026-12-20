@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593725,
+    "matchup": "Macarthur vs Central Coast Mariners",
+    "home_team": "Macarthur",
+    "away_team": "Central Coast Mariners",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-21 08:00:00",
+    "source_url": "https://xgmind.com/matches/20261221-macarthur-vs-central-coast-mariners/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Macarthur vs Central Coast Mariners: Expected Goals (xG), Defensive Gaps & Match Intelligence",
+    "meta": {
+      "matchId": "1593725",
+      "league": "A-League",
+      "matchup": "Macarthur vs Central Coast Mariners",
+      "matchTime": "2026-12-21 08:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Macarthur hold the decisive set-piece and personnel edge against a Sainsbury-less, caretaker-led Central Coast Mariners defense, making Home Win / Draw with Over 2.5 Goals and BTTS: Yes the optimal analytical projection.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw led by Macarthur set-piece superiority with Draw retained for 1:1 stalemate risk (Confidence: Moderate, Value: Moderate)",
+      "Total Goals & BTTS Angle: Over 2.5 Goals & BTTS: Yes driven by 2.75 combined lambda and leaky xGA profiles (Confidence: Moderate, Value: Moderate)",
+      "Contingency Script: 1:1 Draw / Under 2.5 stalemate if Mariners big-chance waste persists and Macarthur depth stalls (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593725",
+      "league": "A-League",
+      "homeTeam": "Macarthur",
+      "awayTeam": "Central Coast Mariners",
+      "match_time": "08:00",
+      "match_highlight": "Macarthur's set-piece craft targets Sainsbury-less Mariners amid 1.81 xG away threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593725,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 2:1 Macarthur win exploiting set pieces and Sainsbury's absence and the 1:1 draw script driven by Macarthur's 1.42 xGA, where a single win call understates stalemate risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.75 lambda, 1.42 home xGA, and 1.60 away xGA without Trent Sainsbury support clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides hold over 72% scoring probabilities (56.2% BTTS) as 1.81 away xG tests 1.42 home xGA and the Mariners hold zero away clean sheets."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Macarthur's superior finishing and set-piece edge over a depleted defense; 1:1 captures the 12.6% Poisson modal stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 2:1 projection; 2 goals reflects the 24.8% statistical mode under a tighter 1:1 script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Macarthur's 75% home half-time draw rate and Mariners' zero first-half away goals before a second-half decision or 1:1 deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 20:09:00 UTC"
+}
