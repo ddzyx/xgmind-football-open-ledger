@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575262,
+    "matchup": "Union Berlin vs 1899 Hoffenheim",
+    "home_team": "Union Berlin",
+    "away_team": "1899 Hoffenheim",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-20 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-union-berlin-vs-1899-hoffenheim/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Union Berlin vs 1899 Hoffenheim: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1575262",
+      "league": "Bundesliga",
+      "matchup": "Union Berlin vs 1899 Hoffenheim",
+      "matchTime": "2026-12-20 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Hoffenheim's superior attacking creation faces a compromised home spine, positioning Draw / Away Win alongside Over 2.5 Goals and BTTS Yes as the most balanced projection.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by 3.18 lambda_total and depleted defenses (Confidence: Moderate, Value: High)",
+      "1:1 Score Draw contingency via Union set-piece pressure and Hoffenheim road vulnerability (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575262",
+      "league": "Bundesliga",
+      "homeTeam": "Union Berlin",
+      "awayTeam": "1899 Hoffenheim",
+      "match_time": "16:30",
+      "match_highlight": "Hoffenheim's depleted back line faces Union's set-piece threat in Berlin.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575262,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Hoffenheim's superior 1.85 xG 1:2 winning script and the 1:1 draw branch created by their five confirmed defensive/midfield absences and 1W-1D-4L away record, whereas a single Away Win call ignores their 0% away clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.18 lambda_total, 61.6% model probability, and severe defensive absences on both sides (2.41 home xGA vs 1.61 away xGA)."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 62.8% model probability, Union's 85.7% home scoring rate, and Hoffenheim's zero clean sheets across six away Bundesliga games."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Hoffenheim's attacking edge over Union's depleted back line, while 1:1 accounts for Union's set-piece leverage against a Kabak-less defense."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Top two model goal buckets (22.3% for 3 goals, 21.5% for 2 goals) align directly with the 1:2 primary and 1:1 secondary projections."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Union's 57.1% home half-time draw rate points toward a level interval before Hoffenheim's second-half quality tilts a 1:2 win or stalls into a 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 04:41:50 UTC"
+}
