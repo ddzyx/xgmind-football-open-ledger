@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653669,
+    "matchup": "Lens vs Reipertswiller",
+    "home_team": "Lens",
+    "away_team": "Reipertswiller",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-lens-vs-reipertswiller/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lens vs Reipertswiller Prediction & Match Analysis: Can Sixth-Tier Visitors Resist Rotated Hosts?",
+    "meta": {
+      "matchId": "1653669",
+      "league": "Coupe de France",
+      "matchup": "Lens vs Reipertswiller",
+      "matchTime": "2026-12-20 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lens are projected to earn a comfortable shutout victory over sixth-tier Reipertswiller at Stade Bollaert-Delelis as superior squad depth overcomes first-half rotation adjustments.",
+    "possibilityAssessment": [
+      "Lens secure a controlled multi-goal win driven by wide progression and second-half athletic separation (Confidence: Moderate, Value: Moderate)",
+      "Total goals exceed 2.5 as Lens's sustained territorial siege breaks down tiring sixth-tier legs after the interval (Confidence: Moderate, Value: Moderate)",
+      "Lens keep a clean sheet with their Ligue 1 backline containing Reipertswiller's rare transitions (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "4:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653669",
+      "league": "Coupe de France",
+      "homeTeam": "Lens",
+      "awayTeam": "Reipertswiller",
+      "match_time": "20:00",
+      "match_highlight": "Rotated Lens host sixth-tier Reipertswiller without suspended captain Florian Thauvin.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653669,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "A single Home Win reflects the five-division quality and fitness gap at Stade Bollaert-Delelis, projecting a 3:0 or 4:0 Lens progression."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Lens's 1.79 Ligue 1 goals per match and 2.43 decayed recent goal output support at least three home strikes against sixth-tier defending."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Stepping up five tiers against Ligue 1 defenders leaves Reipertswiller with minimal scoring expectancy at Bollaert-Delelis."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "4:0"
+        ],
+        "comment": "3:0 captures measured dominance without Thauvin, while 4:0 reflects late-game separation if an early breakthrough opens spaces."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three or four total goals align with Lens's territorial dominance and Reipertswiller's expected second-half physical drop-off."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Lens's high press favors an early lead, with Draw-Win covering a stubborn first-half amateur low block before second-half separation."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 08:18:09 UTC"
+}
