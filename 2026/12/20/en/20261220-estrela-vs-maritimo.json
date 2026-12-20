@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575575,
+    "matchup": "Estrela vs Maritimo",
+    "home_team": "Estrela",
+    "away_team": "Maritimo",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-20 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-estrela-vs-maritimo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Estrela vs Maritimo Prediction & Match Analysis: Can Estrela Exploit Midfield Crisis? — xG Preview",
+    "meta": {
+      "matchId": "1575575",
+      "league": "Primeira Liga",
+      "matchup": "Estrela vs Maritimo",
+      "matchTime": "2026-12-20 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Estrela Win or Draw (Home Win / Draw) leads the projection, anchored by a narrow 2:1 home victory with Over 2.5 Goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Totals & BTTS Angle: Over 2.5 Goals with Both Teams To Score Yes (Confidence: Moderate, Value: High)",
+      "Contingency Scoreline: 1:1 Draw if missing wing creativity slows home conversion (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575575",
+      "league": "Primeira Liga",
+      "homeTeam": "Estrela",
+      "awayTeam": "Maritimo",
+      "match_time": "18:00",
+      "match_highlight": "Estrela's home tempo tests Maritimo's depleted midfield without four regulars.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575575,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Estrela's 2:1 breakthrough against a depleted midfield alongside a 1:1 draw script given Estrela's low clean-sheet rate and zero multi-goal wins."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.73 combined expected lambda, Estrela's 64.3% Over 2.5 season rate, and Maritimo's 83.3% Over 2.5 away rate with four midfielders sidelined."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses sit under an 8% league clean-sheet rate, while Maritimo have scored in five of six away league matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Estrela's one-goal winning profile against a leaky road defense; 1:1 covers the top Poisson density outcome if Marcus's absence limits cutting edge."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the 2:1 primary Over 2.5 script, while 2 goals retains the high-frequency 1:1 Poisson branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Estrela score 77.8% of home league goals after half-time, making a level interval followed by a second-half win or stalemate the dominant chronology."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 06:08:30 UTC"
+}
