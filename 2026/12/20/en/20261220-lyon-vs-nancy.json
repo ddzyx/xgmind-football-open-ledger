@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653659,
+    "matchup": "Lyon vs Nancy",
+    "home_team": "Lyon",
+    "away_team": "Nancy",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 13:45:00",
+    "source_url": "https://xgmind.com/matches/20261220-lyon-vs-nancy/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lyon vs Nancy Tactical Breakdown & Match Analysis: Depleted OL Test Ligue 2's Tightest Backline",
+    "meta": {
+      "matchId": "1653659",
+      "league": "Coupe de France",
+      "matchup": "Lyon vs Nancy",
+      "matchTime": "2026-12-20 13:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lyon hold the class and home territorial advantage against a Nahounou-less Nancy defense, but heavy OL squad absences justify backing Home Win / Draw alongside Under 2.5.",
+    "possibilityAssessment": [
+      "Lyon Win or Draw (Home Win / Draw): Ligue 1 quality and Corentin Tolisso's progression meet depleted finishing and backup goalkeeping (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals: Lyon's missing attackers and Nancy's 0.67 Ligue 2 goals-against rate anchor a two-goal ceiling (Confidence: Moderate, Value: Moderate)",
+      "1:1 Regulation Stalemate Hedge: Ilyes Housni exploits a Niakhaté-less backline if Lyon's shot-conversion slump continues (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653659",
+      "league": "Coupe de France",
+      "homeTeam": "Lyon",
+      "awayTeam": "Nancy",
+      "match_time": "13:45",
+      "match_highlight": "Depleted Lyon attack tests promotion-chasing Nancy's compact defense without Nahounou.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653659,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Lyon's +231 Elo and home territorial dominance (2:0) alongside the 90-minute stalemate risk (1:1) created by OL's widespread squad absences, as a single Home Win omits the real draw branch."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Calibrated around 2.25-2.40 expected goals given Lyon's missing finishers (Šulc, Openda, Nuamah) and Nancy's disciplined 0.67 GA/match Ligue 2 defensive base."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Lyon's 0.72 Coupe de France xGA and expected territorial control restrict Nancy's transition volume enough for a projected 2:0 home clean sheet."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "2:0 reflects Lyon gradually wearing down a Nahounou-less backline; 1:1 captures Nancy nicking one counter if OL's finishing struggles persist."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals aligns directly with both 2:0 and 1:1 primary scripts, while 1 goal covers a tight 1:0 attrition breakthrough."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Expect a cagey, level first half against Nancy's organized block before Lyon either break through after the interval (Draw-Win) or remain locked at 90 minutes (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:26:11 UTC"
+}
