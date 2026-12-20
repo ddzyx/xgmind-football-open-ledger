@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552264,
+    "matchup": "GO Ahead Eagles vs Ajax",
+    "home_team": "GO Ahead Eagles",
+    "away_team": "Ajax",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-20 15:45:00",
+    "source_url": "https://xgmind.com/matches/20261220-go-ahead-eagles-vs-ajax/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "GO Ahead Eagles vs Ajax Prediction & Match Analysis: Can Fatigue Halt Ajax's xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1552264",
+      "league": "Eredivisie",
+      "matchup": "GO Ahead Eagles vs Ajax",
+      "matchTime": "2026-12-20 15:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Ajax's superior chance creation and unbeaten away league record support a Draw / Away Win projection led by an Away Win in a high-scoring clash.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Ajax's 2.17 xG/match and 71.4% away win rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes backed by 3.57 combined lambda and 75.0% Over 2.5 season rates (Confidence: Moderate, Value: High)",
+      "1:1 Draw contingency covering GO Ahead Eagles' 70.6% second-half home goal share (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552264",
+      "league": "Eredivisie",
+      "homeTeam": "GO Ahead Eagles",
+      "awayTeam": "Ajax",
+      "match_time": "15:45",
+      "match_highlight": "Ajax's elite xG meets Deventer's home resilience after a 67-hour turnaround.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552264,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Ajax's 55.69% win projection drives the 1:2 away win script, while Draw covers the 1:1 fatigued-visitor stalemate because GO Ahead Eagles hold a 4-2-1 home record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.57 expected goals, 69.2% Over 2.5 probability, and 75.0% season Over 2.5 rates for both teams strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Ajax have scored in 100% of league matches against GO Ahead Eagles' 0% home clean-sheet rate, while the hosts hold an 85.7% home BTTS rate against Ajax's 1.42 xGA."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Top two matrix outcomes (9.5% and 8.6%), pairing Ajax's away attacking edge with Deventer's proven ability to find the net at home."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Highest-density totals in the Poisson distribution (21.4% and 19.1%), aligned with 3.57 combined lambda and open second-half transitions."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Ajax lead at half-time in 71.4% of away league games, while GO Ahead Eagles have recovered from both home half-time deficits to draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 04:08:33 UTC"
+}
