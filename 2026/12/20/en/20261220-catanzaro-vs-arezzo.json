@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601666,
+    "matchup": "Catanzaro vs Arezzo",
+    "home_team": "Catanzaro",
+    "away_team": "Arezzo",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-20 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-catanzaro-vs-arezzo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Catanzaro vs Arezzo Tactical Breakdown & Prediction: Can Home Firepower Breach Road Fragility?",
+    "meta": {
+      "matchId": "1601666",
+      "league": "Serie B",
+      "matchup": "Catanzaro vs Arezzo",
+      "matchTime": "2026-12-20 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Catanzaro's 100% home scoring floor and superior midfield progression against Arezzo's 1.65 xGA road defense support a Home Win / Draw projection led by 2:1.",
+    "possibilityAssessment": [
+      "Catanzaro Home Win / Draw via Dorval overlaps, Petriccione line-breaking passes, and 29.4% set-piece dependency (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes anchored by 2.91 combined lambda and both defenses conceding above 1.65 xGA per match (Confidence: Moderate, Value: High)",
+      "1:1 Draw contingency if Arezzo absorb first-half pressure and Mancuso converts a second-half transition (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601666",
+      "league": "Serie B",
+      "homeTeam": "Catanzaro",
+      "awayTeam": "Arezzo",
+      "match_time": "14:00",
+      "match_highlight": "Catanzaro's 100% home scoring streak tests Arezzo's fragile 1.65 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601666,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Catanzaro's leading 2:1 home breakthrough while retaining the 1:1 draw script given their 5.9% clean-sheet rate, where a single call would ignore defensive exposure."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.91 lambda, 55.6% model Over 2.5 probability, and both sides conceding over 1.65 xGA per match favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Catanzaro have scored in every home game while keeping just one clean sheet in 17 fixtures, supporting goals at both ends."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Catanzaro's 1.69 home lambda and 1.79 xGA vulnerability, with 1:1 covering the top Poisson modal draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals align with the primary 2:1 Over 2.5 script, while 2 goals cover the 23.6% Poisson peak via 1:1 or 2:0."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win captures Catanzaro's 100% home conversion from level halftimes, while Win-Draw covers their 50% rate of dropping half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:49:58 UTC"
+}
