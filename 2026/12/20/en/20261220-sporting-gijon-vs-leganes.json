@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570076,
+    "matchup": "Sporting Gijon vs Leganes",
+    "home_team": "Sporting Gijon",
+    "away_team": "Leganes",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-20 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-sporting-gijon-vs-leganes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sporting Gijon vs Leganes Prediction & Match Analysis: Midfield Absences Test El Molinon Control",
+    "meta": {
+      "matchId": "1570076",
+      "league": "Segunda División",
+      "matchup": "Sporting Gijon vs Leganes",
+      "matchTime": "2026-12-20 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sporting Gijon are positioned to avoid defeat against a weakened Leganes defense in a tight, low-scoring encounter where midfield absences and cup fatigue keep the draw live.",
+    "possibilityAssessment": [
+      "Sporting Gijon Win / Draw anchored by superior defensive prevention (1.17 vs 1.53 xGA) and Leganes missing Atienza, Morata, and Pena (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals supported by 66.7% home Under rate and confirmed absences of Corredera, Ferrari, and Morata (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No aligned with Sporting's 38.9% clean sheets and Leganes's 55.6% away blank rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570076",
+      "league": "Segunda División",
+      "homeTeam": "Sporting Gijon",
+      "awayTeam": "Leganes",
+      "match_time": "17:30",
+      "match_highlight": "Depleted midfields clash as fatigued Sporting host leaky Leganes.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570076,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Home Win / Draw covers both Sporting's home defensive edge over Leganes's 1.53 xGA road back line (1:0) and the stalemate branch driven by Sporting's 71-hour cup turnaround and Corredera's absence (1:1)."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Model leans Under 2.5 at 53.9%, reinforced by 12 of 18 Sporting league games going Under and key attacking absences on both sides."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sporting's 72.2% BTTS: No league rate and Leganes's 55.6% away blank rate combine with Morata's and Corredera's absences to favor a clean sheet for at least one side."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Sporting's one-goal home winning pattern against depleted visitors, while 1:1 captures a fatigue-driven draw."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 Goals leads the Dixon-Coles distribution at 26.2%, while missing attackers elevate the 1-goal attrition outcome."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "A cagey first half under strict officiating sets up either a late Sporting breakthrough via Gelabert/Otero (Draw-Win) or a full stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 05:52:48 UTC"
+}
