@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653660,
+    "matchup": "Marseille Endoume vs Bourg-en-bresse 01",
+    "home_team": "Marseille Endoume",
+    "away_team": "Bourg-en-bresse 01",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-marseille-endoume-vs-bourg-en-bresse-01/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Marseille Endoume vs Bourg-en-bresse 01 Prediction: Cup Momentum vs League Fragility — Model Preview",
+    "meta": {
+      "matchId": "1653660",
+      "league": "Coupe de France",
+      "matchup": "Marseille Endoume vs Bourg-en-bresse 01",
+      "matchTime": "2026-12-20 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bourg-en-bresse 01's three-division attacking quality favors a narrow edge or 90-minute stalemate in a goal-active Coupe de France tie where both sides are projected to score.",
+    "possibilityAssessment": [
+      "Draw / Away Win covering a narrow 1:2 away edge and a 1:1 stalemate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes backed by mutual scoring and defensive concessions (Confidence: Moderate, Value: High)",
+      "1:1 Draw / 2 Total Goals alternative if first-half containment slows the tempo (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653660",
+      "league": "Coupe de France",
+      "homeTeam": "Marseille Endoume",
+      "awayTeam": "Bourg-en-bresse 01",
+      "match_time": "16:30",
+      "match_highlight": "Sixth-tier giant-killers test National strugglers in sold-out Coupe de France clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653660,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:2 away win driven by Bourg-en-bresse 01's three-tier attacking edge and the 1:1 draw script created by their 1-3-11 league struggles against rested home giant-killers, as a single outcome would understate the opposite script."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "All four combined Coupe de France ties and Bourg's December league matches reached at least three goals amid recurring defensive concessions."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Marseille Endoume scored twice while conceding in both home cup ties, while Bourg-en-bresse 01 have conceded 26 goals across 15 Ligue 3 matches."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Projects third-tier finishing quality edging a competitive tie 1:2, with 1:1 capturing Bourg's league defensive vulnerability if Endoume equalize late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with Endoume's consecutive 2:1 cup results and Bourg's recent 1:2 league matches, with two goals as the tighter 1:1 alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Expects a competitive first half at Stade Malpasse to end level before either Bourg-en-bresse 01 pull away late or both sides remain locked after 90 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 04:57:46 UTC"
+}
