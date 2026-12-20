@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653670,
+    "matchup": "Riviera vs Monaco",
+    "home_team": "Riviera",
+    "away_team": "Monaco",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-riviera-vs-monaco/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Riviera vs Monaco Prediction & Match Analysis: Can Hosts Contain Ligue 1 Pressing? — Scoreline Preview",
+    "meta": {
+      "matchId": "1653670",
+      "league": "Coupe de France",
+      "matchup": "Riviera vs Monaco",
+      "matchTime": "2026-12-20 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AS Monaco are projected to secure a regulation-time Away Win over fourth-tier Riviera through superior pressing intensity and attacking depth despite expected cup rotation.",
+    "possibilityAssessment": [
+      "Away Win remains the primary directional call driven by Monaco's three-division quality advantage and progressive midfield control (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals projects strongly as Monaco's recent scoring surge meets a Riviera backline without a clean sheet in earlier cup rounds (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: No reflects Monaco's structural ability to suppress National 2 shot quality in a 0:3 base script, with 1:3 as the rotation-lapse hedge (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "1:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653670",
+      "league": "Coupe de France",
+      "homeTeam": "Riviera",
+      "awayTeam": "Monaco",
+      "match_time": "16:30",
+      "match_highlight": "Ligue 1 pressing depth faces fourth-tier cup resilience amid visitor rotation.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653670,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Monaco's top-flight progression and attacking depth project a decisive 0:3 or 1:3 regulation-time victory over National 2 hosts Riviera."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Monaco's 3.32 decayed goals per game across five recent outings and Riviera's porous cup defense point cleanly above 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Stepping down three divisions favors Monaco's Ligue 1 defensive structure to keep a clean sheet in the primary 0:3 projection."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "1:3"
+        ],
+        "comment": "A controlled 0:3 away shutout leads the projection, with 1:3 covering late defensive concentration lapses after a 68-hour visitor turnaround."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals anchors the 0:3 base scenario while four goals accommodates either extended late scoring or a 1:3 consolation branch."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Monaco's early pressing favors leading at both intervals, while Draw-Loss covers Riviera holding out until second-half fatigue sets in."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 05:00:52 UTC"
+}
