@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552263,
+    "matchup": "Feyenoord vs Twente",
+    "home_team": "Feyenoord",
+    "away_team": "Twente",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-20 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-feyenoord-vs-twente/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Feyenoord vs Twente Prediction & Match Analysis: Can Twente's Depleted Backline Hold? — xG Preview",
+    "meta": {
+      "matchId": "1552263",
+      "league": "Eredivisie",
+      "matchup": "Feyenoord vs Twente",
+      "matchTime": "2026-12-20 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Projecting Feyenoord to avoid defeat in an open, high-scoring contest driven by mutual defensive absences and a 3.15 combined goal expectancy.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Feyenoord's intact midfield-to-wing creation attacking backup keeper Joël Drommel with Draw protection for De Kuip stalemates (Confidence: Moderate, Value: High)",
+      "Over 2.5 Total Goals anchored by a 3.15 combined lambda, 61.0% Poisson probability, and nine combined defensive absentees across both rosters (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) with 1:1 stalemate coverage if Twente's midfield creators punish Feyenoord's 1.75 goals-conceded rate while home wastefulness persists (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552263",
+      "league": "Eredivisie",
+      "homeTeam": "Feyenoord",
+      "awayTeam": "Twente",
+      "match_time": "13:30",
+      "match_highlight": "Feyenoord's intact attack targets Twente's depleted backline and backup goalkeeper.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552263,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Feyenoord win driven by Twente's defensive absences alongside a 1:1 stalemate given Feyenoord's 1.75 goals-conceded average and four home draws."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.15 combined lambda, 61.0% Poisson Over 2.5 probability, and extensive defensive and goalkeeper absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Feyenoord have scored in 100% of home league matches while conceding 1.75 goals per game, aligning with a 62.5% BTTS model projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Feyenoord exploiting Twente's depleted defense with one away reply, while 1:1 preserves the top 11.0% baseline draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.8%) represent the two highest-probability Poisson goal buckets bridging our 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win captures Feyenoord's 53.3% home first-half scoring share holding out, while Draw-Draw covers a cagey opening half ending 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 01:42:23 UTC"
+}
