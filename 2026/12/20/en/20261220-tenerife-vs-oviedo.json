@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570079,
+    "matchup": "Tenerife vs Oviedo",
+    "home_team": "Tenerife",
+    "away_team": "Oviedo",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-20 15:15:00",
+    "source_url": "https://xgmind.com/matches/20261220-tenerife-vs-oviedo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Tenerife vs Oviedo Prediction & Match Analysis: Can Depleted Visitors Breach Home Fortress? — xG Preview",
+    "meta": {
+      "matchId": "1570079",
+      "league": "Segunda División",
+      "matchup": "Tenerife vs Oviedo",
+      "matchTime": "2026-12-20 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Tenerife's unbeaten-in-eight home record and superior defensive prevention position them to avoid defeat against an Oviedo squad missing seven first-team players.",
+    "possibilityAssessment": [
+      "Tenerife Home Win / Draw captures both early home control and late-fatigue draw scenarios (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals aligns with Tenerife's 88.9% home under rate and bilateral attacking absences (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Win-Draw reflects Tenerife's 80.0% home first-half goal share and 40.0% rate of dropping home interval leads (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570079",
+      "league": "Segunda División",
+      "homeTeam": "Tenerife",
+      "awayTeam": "Oviedo",
+      "match_time": "15:15",
+      "match_highlight": "Depleted Oviedo backline visits Tenerife's unbeaten-in-eight home fortress.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570079,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 1:0 Tenerife win exploiting Oviedo's seven absences and a 1:1 draw if 69-hour home fatigue tells late, avoiding risky single-side exposure."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by the 53.4% model baseline, Tenerife's 88.9% home Under 2.5 rate, and four confirmed Oviedo attacking absences."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Tenerife's 44.4% home clean-sheet rate and 1.20 xGA meet an Oviedo attack missing four forwards and primary set-piece threat Carlos Domínguez."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects early home control by Nacho Gil and Enric Gallego; 1:1 captures a late Oviedo equalizer against tired legs."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals is the Poisson mode (26.1%) while 1 goal rises on combined attacking absences and Tenerife's compact home tempo."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Tenerife score 80.0% of home goals before half-time and have never won after a level interval, making a fast start followed by hold or draw the key fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 03:42:35 UTC"
+}
