@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570493,
+    "matchup": "Alaves vs Elche",
+    "home_team": "Alaves",
+    "away_team": "Elche",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-20 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-alaves-vs-elche/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Alaves vs Elche Prediction & Match Analysis: Sivera Ban vs Midfield Crisis — xG Preview",
+    "meta": {
+      "matchId": "1570493",
+      "league": "La Liga",
+      "matchup": "Alaves vs Elche",
+      "matchTime": "2026-12-20 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Alaves holds the clear attacking and midfield availability edge to win or draw at Mendizorroza, led by a narrow 2:1 home success with 1:1 as the primary draw contingency.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Alaves's 1.49 vs 1.12 xG gap and Elche's depleted midfield (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 2.77 combined lambda and Alaves's 62.5% Over 2.5 league rate (Confidence: Moderate, Value: High)",
+      "BTTS: Yes supported by Sivera's suspension and both teams' 62.5% venue BTTS records (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570493",
+      "league": "La Liga",
+      "homeTeam": "Alaves",
+      "awayTeam": "Elche",
+      "match_time": "17:30",
+      "match_highlight": "Sivera suspension meets Elche's depleted midfield in pivotal Mendizorroza clash.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570493,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Alaves's 2:1 home edge over an injury- and ban-hit Elche midfield while covering 1:1 due to Sivera's suspension and Elche's away resilience; a single Home Win overlooks the goalkeeping and rest risks."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.77 combined lambda, Alaves's 1.49 xG (62.5% Over 2.5 rate), Elche's 1.66 xGA, and Sivera's absence in goal."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 62.5% BTTS rates in both teams' respective home/away roles, Elche's 1.66 xGA, and Alaves fielding an unproven league backup keeper."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Alaves's attacking superiority conceding once without Sivera, while 1:1 covers Elche's stubborn 2W-4D-2L away draw profile."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Model goal density concentrates on 2 (24.6%) and 3 (22.2%) goals, leaning toward 3 via the primary 2:1 script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides skew toward second-half scoring after frequent half-time stalemates, splitting between an Alaves late breakthrough and a 1:1 away hold."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 05:38:23 UTC"
+}
