@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556740,
+    "matchup": "Rangers vs Heart Of Midlothian",
+    "home_team": "Rangers",
+    "away_team": "Heart Of Midlothian",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-20 14:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-rangers-vs-heart-of-midlothian/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rangers vs Heart Of Midlothian Prediction & Match Analysis: Can Fatigued Hearts Crack Ibrox? — xG Preview",
+    "meta": {
+      "matchId": "1556740",
+      "league": "Premiership",
+      "matchup": "Rangers vs Heart Of Midlothian",
+      "matchTime": "2026-12-20 14:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rangers are projected to claim an ordinary Home Win at Ibrox in a high-scoring contest where both sides find the net.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction favors a Rangers Home Win backed by a 48.8% blended Dixon-Coles and Elo win probability (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and BTTS Yes align strongly with a 3.55 combined lambda and 17-match Premiership scoring streaks for both teams (Confidence: Moderate, Value: High)",
+      "A 3:1 high-margin home finish or late draw remains the secondary variance branch depending on Rangers' chance conversion (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556740",
+      "league": "Premiership",
+      "homeTeam": "Rangers",
+      "awayTeam": "Heart Of Midlothian",
+      "match_time": "14:30",
+      "match_highlight": "Rangers' Ibrox xG dominance meets fatigued yet clinical Hearts.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556740,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Rangers' 7-0-1 Ibrox record, 2.58 xG creation, and 101-hour rest edge support a 2:1 or 3:1 home victory over injury-hit Hearts."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.55 combined lambda, 4.71 combined xG per game, and Hearts' 88.2% Over 2.5 league rate strongly favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides have scored in 17 of 17 Premiership matches, leaving projected clean-sheet probabilities at just 21.7% for Rangers and 13.3% for Hearts."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 reflects Rangers' 50.0% one-goal home win margin against clinical visitors, while 3:1 captures late Hearts fatigue."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (21.4%) and four goals (19.0%) represent the two highest-probability outcomes in the total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Rangers have converted all four home half-time leads into wins while scoring two-thirds of home goals after the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:53:57 UTC"
+}
