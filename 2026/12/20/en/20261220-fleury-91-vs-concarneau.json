@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653655,
+    "matchup": "Fleury 91 vs Concarneau",
+    "home_team": "Fleury 91",
+    "away_team": "Concarneau",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-fleury-91-vs-concarneau/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fleury 91 vs Concarneau Prediction & Match Analysis: Can Injury-Hit Visitors Hold Firm in Coupe de France?",
+    "meta": {
+      "matchId": "1653655",
+      "league": "Coupe de France",
+      "matchup": "Fleury 91 vs Concarneau",
+      "matchTime": "2026-12-20 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Fleury 91 are projected to avoid defeat in a tightly controlled, sub-three-goal Coupe de France Round of 64 tie led by a 1:0 home win, with a 1:1 draw retained as the secondary defensive script.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Fleury 91 win leads via recent scoring momentum and full availability against an injury-depleted roster, while Concarneau's compact defense preserves a live draw path (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals: Adjusted goal expectancy near 2.25 and Concarneau's disciplined 0.93 goals-conceded league rate favor a low-scoring knockout tie (Confidence: Moderate, Value: Moderate)",
+      "Fleury 91 Clean Sheet / BTTS No: Five Concarneau absences and two recent league shutouts for Fleury point toward a shutout-leaning home performance (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653655",
+      "league": "Coupe de France",
+      "homeTeam": "Fleury 91",
+      "awayTeam": "Concarneau",
+      "match_time": "16:30",
+      "match_highlight": "Fleury momentum tests Concarneau's compact defense amid five confirmed away injuries.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653655,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 1:0 home victory driven by Fleury's recent form and Concarneau's five absences alongside a 1:1 draw rooted in Concarneau's 0.93 Ligue 3 goals-conceded structure, where a single win call leaves the tight knockout stalemate uncovered."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Derived Ligue 3 goal expectancy of 2.43 drops toward 2.25 after Concarneau's five injuries and aligns with cautious totals pricing."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Concarneau's depleted attack and 66.7% cup big-chance waste face a Fleury side coming off shutouts against Rouen and La Roche VF."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "Balances Fleury's patient home breakthrough potential against Concarneau's compact 0.93 goals-conceded league defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Adjusted Poisson distribution concentrates probability mass on 1-goal and 2-goal outcomes."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "A tight first half is expected before Fleury's superior bench depth either breaks through after the interval or Concarneau hold on for 90 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 04:53:49 UTC"
+}
