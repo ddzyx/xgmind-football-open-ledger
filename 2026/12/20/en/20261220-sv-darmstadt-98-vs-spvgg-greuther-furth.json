@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1576271,
+    "matchup": "SV Darmstadt 98 vs SpVgg Greuther Fürth",
+    "home_team": "SV Darmstadt 98",
+    "away_team": "SpVgg Greuther Fürth",
+    "league": "2. Bundesliga",
+    "kickoff_utc": "2026-12-20 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-sv-darmstadt-98-vs-spvgg-greuther-furth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SV Darmstadt 98 vs SpVgg Greuther Fürth Prediction & Match Analysis: Home Resilience vs Road Vulnerability",
+    "meta": {
+      "matchId": "1576271",
+      "league": "2. Bundesliga",
+      "matchup": "SV Darmstadt 98 vs SpVgg Greuther Fürth",
+      "matchTime": "2026-12-20 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SV Darmstadt 98's 87.5% home unbeaten rate and set-piece edge favor a Home Win / Draw trajectory, leaning 2:1 against a Fürth side with zero away clean sheets.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Darmstadt home victory (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and Both Teams To Score Yes driven by Fürth's 75% away BTTS/Over 2.5 profile (Confidence: Moderate, Value: Moderate)",
+      "2 total goals and 1:1 draw branch if Darmstadt's 77.3% big-chance waste caps home output (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1576271",
+      "league": "2. Bundesliga",
+      "homeTeam": "SV Darmstadt 98",
+      "awayTeam": "SpVgg Greuther Fürth",
+      "match_time": "12:30",
+      "match_highlight": "Darmstadt's home unbeaten fortress tests Fürth's winless away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1576271,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Darmstadt's leading 2:1 home-win script against Fürth's leaky road defense alongside the 1:1 draw branch caused by Darmstadt's 77.3% big-chance waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.54 combined lambda_total, mutual 1.55 xGA per game, and Fürth's 75.0% away Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Fürth hold a 0.0% away clean-sheet rate while Darmstadt keep just 13.3% clean sheets overall against Felix Klaus's 8.6 xGOT threat."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Darmstadt's home and set-piece advantage over a porous visitor, with 1:1 capturing finishing variance."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals align with the 2:1 primary script, while 2 goals remain the highest-density fallback at 26.1%."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides post a 50.0% half-time draw rate in tonight's venue splits, setting up a second-half Darmstadt breakthrough or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 00:43:15 UTC"
+}
