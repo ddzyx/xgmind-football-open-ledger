@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550246,
+    "matchup": "Venezia vs Monza",
+    "home_team": "Venezia",
+    "away_team": "Monza",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-20 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-venezia-vs-monza/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Venezia vs Monza Tactical Breakdown & Probabilistic Modeling: Finishing Gaps vs Counter Threat",
+    "meta": {
+      "matchId": "1550246",
+      "league": "Serie A",
+      "matchup": "Venezia vs Monza",
+      "matchTime": "2026-12-20 14:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Monza's clinical vertical transitions and superior xGA profile position the visitors to avoid defeat at Stadio Pier Luigi Penzo against a Venezia attack burdened by an 81.8% big-chance miss rate.",
+    "possibilityAssessment": [
+      "Monza avoid defeat (Draw / Away Win) via superior conversion and transition threat (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes & Over 2.5 Goals driven by 3.15 combined lambda and Monza's 0% away clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw if Venezia's second-half home pressure offsets Monza's counter-attacking edge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550246",
+      "league": "Serie A",
+      "homeTeam": "Venezia",
+      "awayTeam": "Monza",
+      "match_time": "14:00",
+      "match_highlight": "Monza's clinical vertical counters test Venezia's wasteful attack at the Penzo.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1550246,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Monza's 1.60 goals per match and +5.56% model edge support a 1:2 away win, while retaining Draw covers a 1:1 stalemate given Monza's 0% away clean-sheet rate and 1W-1D-6L road record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.15 combined lambda, 61.0% Over 2.5 model probability, and Monza's 87.5% away Over 2.5 rate favor three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Venezia's 1.56 xG meets Monza's winless away clean-sheet defense (0% across 8 road games), while Monza's 1.60 GPG attack faces 1.80 xGA."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Monza's finishing edge against Venezia's 1.80 xGA backs 1:2, with 1:1 holding the top 11.2% Poisson density if Venezia stay capped at one goal."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "The total-goals distribution peaks at 3 goals (22.3%) and 2 goals (21.8%), mirroring the 1:2 and 1:1 tactical branches."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Venezia have never led at half-time (0.0% HT lead rate, 75.0% home HT draw rate), making an interval stalemate before second-half separation toward 1:2 or 1:1 most coherent."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:11:45 UTC"
+}
