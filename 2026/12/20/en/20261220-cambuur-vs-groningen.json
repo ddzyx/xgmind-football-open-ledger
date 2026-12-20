@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552261,
+    "matchup": "Cambuur vs Groningen",
+    "home_team": "Cambuur",
+    "away_team": "Groningen",
+    "league": "Eredivisie",
+    "kickoff_utc": "2026-12-20 13:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-cambuur-vs-groningen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Cambuur vs Groningen: Expected Goals (xG), Goalkeeper Doubt & Match Intelligence",
+    "meta": {
+      "matchId": "1552261",
+      "league": "Eredivisie",
+      "matchup": "Cambuur vs Groningen",
+      "matchTime": "2026-12-20 13:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Groningen's 1.93 expected goals per match against a Cambuur defense missing suspended centre-back Ismaël Baouf favors Draw / Away Win alongside Over 2.5 Goals and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Groningen's superior frontline metrics and Cambuur's defensive suspension (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes supported by a 3.90 combined lambda and Groningen's 0-for-7 away clean-sheet record (Confidence: High, Value: Moderate)",
+      "HT/FT Loss-Draw contingency capturing Groningen's fast away starts and 60% away half-time lead-surrender rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552261",
+      "league": "Eredivisie",
+      "homeTeam": "Cambuur",
+      "awayTeam": "Groningen",
+      "match_time": "13:30",
+      "match_highlight": "Groningen's high-octane attack meets Cambuur's suspended defense amid goalkeeper fitness doubts.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552261,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "A Draw / Away Win covers both a 1:2 Groningen victory over a Baouf-less defense and a 2:2 stalemate driven by Groningen's zero away clean sheets and goalkeeper doubt, whereas a single Away Win leaves second-half lead erosion uncovered."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.90 combined expected-goal lambda, Cambuur's 8-for-8 home Over 2.5 record, and both defenses allowing over 1.65 xGA per game strongly support Over 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Groningen have scored in all 16 league games while keeping zero clean sheets in 7 away trips, and Cambuur have scored in 15 of 16 fixtures."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 and 2:2 reflect the top Poisson density projections around Groningen's edge in chance creation and mutual defensive vulnerability."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals (20.0%) and four goals (19.5%) lead the Poisson total-goal distribution at a 3.90 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Groningen have led at half-time in 5 of 7 away matches while Cambuur have trailed at half-time in half of their home games, making Loss-Loss primary with Loss-Draw covering Groningen's 60% away lead-surrender rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 01:38:34 UTC"
+}
