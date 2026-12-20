@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557526,
+    "matchup": "Sunderland vs Crystal Palace",
+    "home_team": "Sunderland",
+    "away_team": "Crystal Palace",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-20 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-sunderland-vs-crystal-palace/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sunderland vs Crystal Palace Prediction & Match Analysis: Can Injury-Hit Hosts Hold Palace?",
+    "meta": {
+      "matchId": "1557526",
+      "league": "Premier League",
+      "matchup": "Sunderland vs Crystal Palace",
+      "matchTime": "2026-12-20 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Crystal Palace are positioned to avoid defeat at the Stadium of Light against an injury-depleted Sunderland side, with 1:1 and 1:2 leading the match distribution.",
+    "possibilityAssessment": [
+      "Crystal Palace avoid defeat via superior Elo rating, sharper attacking conversion, and Sunderland's confirmed midfield and defensive absences (Confidence: Moderate, Value: High)",
+      "Under 2.5 goals aligns with Sunderland's six-of-seven home under trend and missing creative starters (Confidence: Moderate, Value: Moderate)",
+      "Both teams score as Palace's 6.7% clean-sheet rate meets a Sunderland defense missing Ballard and Alderete (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557526",
+      "league": "Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Crystal Palace",
+      "match_time": "14:00",
+      "match_highlight": "Xhaka-less Sunderland test leaky Crystal Palace backline in relegation battle",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557526,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the high-density 1:1 stalemate rooted in Sunderland's home containment and a 1:2 Crystal Palace victory driven by superior Elo and Wharton's return, as a single away call would ignore Palace's 6.7% clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by Sunderland's 85.7% home under-2.5 rate, 0.80 actual goals per game, and key attacking absences on both sides despite Palace's 2.12 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by Palace keeping only one clean sheet in 15 league matches and Sunderland missing two starting center-backs in front of a negative-performing goalkeeper."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 captures the modal Poisson outcome and mutual defensive gaps, while 1:2 reflects Palace punishing Sunderland's depleted spine late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Concentrated around a controlled two-goal draw with three goals as the primary open-transition branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Follows Sunderland's 71.4% home half-time draw rate before diverging between a held stalemate and a second-half Palace breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:21:50 UTC"
+}
