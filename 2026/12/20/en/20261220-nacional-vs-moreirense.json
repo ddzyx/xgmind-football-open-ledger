@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575577,
+    "matchup": "Nacional vs Moreirense",
+    "home_team": "Nacional",
+    "away_team": "Moreirense",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-20 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-nacional-vs-moreirense/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Nacional vs Moreirense Prediction & Match Analysis: Can Home Form Exploit Leaky Keeping? — xG Preview",
+    "meta": {
+      "matchId": "1575577",
+      "league": "Primeira Liga",
+      "matchup": "Nacional vs Moreirense",
+      "matchTime": "2026-12-20 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Nacional should avoid defeat against a Moreirense side winless in four with one clean sheet in 14 league matches, though modest attacking xG keeps a 1:1 stalemate central.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored on 1:1 parity and Moreirense's 7.1% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: Yes driven by sub-1.0 xG attacks meeting leaky defenses (Confidence: Moderate, Value: Moderate)",
+      "Home Win 1:0 clean-sheet hedge if Moreirense's 65.2% big-chance waste persists (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575577",
+      "league": "Primeira Liga",
+      "homeTeam": "Nacional",
+      "awayTeam": "Moreirense",
+      "match_time": "15:30",
+      "match_highlight": "Nacional midfield progression tests Moreirense keeper Andre Ferreira's -5.5 goals prevented.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575577,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the modal 1:1 draw script and Nacional's leading 37.15% win share because Léo Santos's absence keeps a single-goal home win uncertain."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Sub-1.0 xG per game for both attacks (0.99 and 0.90) and 53.4% Poisson Under 2.5 support outweigh a 2.54 lambda total."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Moreirense's 7.1% clean-sheet rate and Nacional's 23.1% shutout rate align with >71% single-side scoring probabilities."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 leads model density at 13.4% on shared defensive fragility, with 1:0 (9.5%) capturing Nacional's recent shutout blueprint."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (26.1%) leads the exact-total distribution, backed by 1 goal (18.8%) in tight mid-table attrition."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "High half-time draw rates (38.5% and 42.9%) favor level intervals, splitting between stalemate and Nacional's second-half home surge."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 03:46:55 UTC"
+}
