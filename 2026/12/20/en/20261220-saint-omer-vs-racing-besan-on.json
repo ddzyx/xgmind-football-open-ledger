@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653672,
+    "matchup": "Saint-Omer vs Racing Besançon",
+    "home_team": "Saint-Omer",
+    "away_team": "Racing Besançon",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-saint-omer-vs-racing-besan-on/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Saint-Omer vs Racing Besançon Prediction: Can R1 Hosts Frustrate N2 Visitors? — Scoreline Preview",
+    "meta": {
+      "matchId": "1653672",
+      "league": "Coupe de France",
+      "matchup": "Saint-Omer vs Racing Besançon",
+      "matchTime": "2026-12-20 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Racing Besançon's National 2 superiority favors an away breakthrough in regulation, though Saint-Omer's compact 5-3-2 home structure warrants covering the Draw in a low-scoring tie.",
+    "possibilityAssessment": [
+      "Draw / Away Win in regulation time driven by Besançon's two-tier class edge and 50% N2 draw rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals anchored by Besançon's cagey away cup profile and Saint-Omer's deep 5-3-2 block (Confidence: Moderate, Value: High)",
+      "HT/FT Draw-Draw contingency if fourth-tier possession stalls against five-man home containment (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653672",
+      "league": "Coupe de France",
+      "homeTeam": "Saint-Omer",
+      "awayTeam": "Racing Besançon",
+      "match_time": "16:30",
+      "match_highlight": "Saint-Omer's 5-3-2 low block faces Racing Besançon's National 2 attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653672,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Besançon's second-half N2 breakthrough (0:2) and Saint-Omer's proven low-block stalemate route (1:1), as Besançon's 50% league draw rate makes a single away call too narrow."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Besançon's low-scoring away outings and Saint-Omer's compact 5-3-2 cup defense suppress expected scoring below three goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Besançon's 0.49 decayed cup goals-against average and National 2 defensive structure give them the clean-sheet edge over sixth-tier opposition."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:1"
+        ],
+        "comment": "Balances a controlled second-half away win against a tight cup draw if Saint-Omer's late transition threat strikes once."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Both primary (0:2, 1:1) and secondary (0:1) game scripts cluster tightly around one to two total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Saint-Omer's 5-3-2 prioritizes a level first half before Besançon either break through late or settle for a regulation stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 05:04:57 UTC"
+}
