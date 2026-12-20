@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570069,
+    "matchup": "Albacete vs Mallorca",
+    "home_team": "Albacete",
+    "away_team": "Mallorca",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-20 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-albacete-vs-mallorca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Albacete vs Mallorca Prediction & Match Analysis: Home Firepower Tests Depleted Mallorca xG",
+    "meta": {
+      "matchId": "1570069",
+      "league": "Segunda División",
+      "matchup": "Albacete vs Mallorca",
+      "matchTime": "2026-12-20 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Albacete are projected to avoid defeat against a Mallorca side weakened by three key suspensions and a 55.6% away blank rate, favoring a narrow Under 2.5 outcome.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Albacete's 87.5% home scoring rate and Mallorca's 55.6% away draw rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals aligned with Mallorca's 100% away Under 2.5 profile and 58.0% baseline probability (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No supported by Adrián Fuentes's suspension and Mallorca's five consecutive clean-sheet or blank outings (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "1",
+        "2"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570069",
+      "league": "Segunda División",
+      "homeTeam": "Albacete",
+      "awayTeam": "Mallorca",
+      "match_time": "13:00",
+      "match_highlight": "Albacete fast home starts confront depleted Mallorca defense without Fuentes.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570069,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 1:0 Albacete home breakthrough against suspended Mallorca personnel and a 1:1 draw if Mallorca's second-half midfield pressure exploits Albacete's 1.56 xGA; a single call is weaker given Mallorca's 77.8% away unbeaten rate."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 2.36 lambda total, 58.0% Under 2.5 model probability, Mallorca's 9-of-9 away Under 2.5 record, and top scorer Fuentes's suspension."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Mallorca have failed to score in 55.6% of away league matches and travel without top scorer Fuentes while boasting a 55.6% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Albacete's 87.5% home scoring floor against a Fuentes-less visitor, while 1:1 covers Mallorca's second-half recovery potential."
+      },
+      "goals": {
+        "selection": [
+          "1",
+          "2"
+        ],
+        "comment": "1 and 2 goals capture the top-density Under 2.5 bins (21.0% and 27.0% baseline) once Mallorca's attacking suspension is factored in."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win tracks Albacete's 75.0% home half-time lead rate, whereas Draw-Draw reflects Mallorca's 66.7% away half-time draw rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 01:12:21 UTC"
+}
