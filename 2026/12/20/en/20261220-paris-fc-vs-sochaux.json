@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653665,
+    "matchup": "Paris FC vs Sochaux",
+    "home_team": "Paris FC",
+    "away_team": "Sochaux",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 13:45:00",
+    "source_url": "https://xgmind.com/matches/20261220-paris-fc-vs-sochaux/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Paris FC vs Sochaux Prediction & Match Analysis: Can Ligue 1 Hosts Crack Cup Block? — xG Preview",
+    "meta": {
+      "matchId": "1653665",
+      "league": "Coupe de France",
+      "matchup": "Paris FC vs Sochaux",
+      "matchTime": "2026-12-20 13:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Paris FC are projected to secure a controlled regulation-time Home Win with a clean sheet against an injury-hit Sochaux side.",
+    "possibilityAssessment": [
+      "Home Win — Paris FC's central progression and Ligue 1 quality outweigh cup rotation concerns (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No — Compact early defending and depleted away finishing keep scoring controlled (Confidence: Moderate, Value: High)",
+      "Draw-Win HT/FT — Patient hosts break down Sochaux's low block after halftime (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "3:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653665",
+      "league": "Coupe de France",
+      "homeTeam": "Paris FC",
+      "awayTeam": "Sochaux",
+      "match_time": "13:45",
+      "match_highlight": "Kebbal and Lopez test Sochaux's backup keeper after Jeannin absence.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653665,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Paris FC's superior top-flight progression, home form, and Sochaux's key absences point to a 2:0 home victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Paris FC's recent finishing restraint and Sochaux's low-scoring Ligue 2 output favor a two-goal contest."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sochaux average 0.67 Ligue 2 goals without Baghdadi and Nomel against a tidy Paris FC home defense."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "3:0"
+        ],
+        "comment": "A controlled 2:0 shutout leads, with 3:0 viable if an early goal forces Sochaux out of their shell."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals represent the central convergence, with three goals capturing late-fatigue expansion."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Early Sochaux resistance may hold until halftime before Paris FC pull away, though an early goal enables Win-Win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:30:01 UTC"
+}
