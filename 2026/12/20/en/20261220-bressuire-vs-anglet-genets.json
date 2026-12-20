@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653650,
+    "matchup": "Bressuire vs Anglet Genets",
+    "home_team": "Bressuire",
+    "away_team": "Anglet Genets",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-bressuire-vs-anglet-genets/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bressuire vs Anglet Genets Prediction & Match Analysis: Cup Grit vs N2 Depth — Scoreline Model",
+    "meta": {
+      "matchId": "1653650",
+      "league": "Coupe de France",
+      "matchup": "Bressuire vs Anglet Genets",
+      "matchTime": "2026-12-20 16:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win captures Anglet Genets' two-division edge and second-half scoring depth while protecting against Bressuire's stubborn home cup resilience.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653650",
+      "league": "Coupe de France",
+      "homeTeam": "Bressuire",
+      "awayTeam": "Anglet Genets",
+      "match_time": "16:30",
+      "match_highlight": "Two-tier division gap faces Bressuire's stubborn home Coupe de France momentum.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653650,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Anglet Genets' leading 1:2 National 2 quality edge and a 1:1 stalemate branch given Anglet's recent draws and Bressuire's home cup grit."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by eight of both sides' last ten tracked matches producing three or more goals and Anglet's 3.00 regulation goal rate in the cup."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bressuire scored in every tracked home cup and recent league match, while Anglet scored in six straight outings but conceded in four of their last five."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Anglet Genets' superior second-half depth overcoming a resilient host goal, with 1:1 serving as the primary stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the open 1:2 base projection, while two goals cover a tighter 1:1 knockout deadlock."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs produce most cup goals after half-time, pointing to a level interval before Anglet push ahead late or Bressuire hold for 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 04:49:17 UTC"
+}
