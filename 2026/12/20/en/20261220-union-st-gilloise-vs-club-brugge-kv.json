@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558712,
+    "matchup": "Union St. Gilloise vs Club Brugge KV",
+    "home_team": "Union St. Gilloise",
+    "away_team": "Club Brugge KV",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-20 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-union-st-gilloise-vs-club-brugge-kv/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Union St. Gilloise vs Club Brugge KV Prediction & Match Analysis: Can Press Neutralize 2.56 xG?",
+    "meta": {
+      "matchId": "1558712",
+      "league": "Jupiler Pro League",
+      "matchup": "Union St. Gilloise vs Club Brugge KV",
+      "matchTime": "2026-12-20 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Union St. Gilloise are backed on the Home Win / Draw double chance behind their unbeaten league press, while Club Brugge's 2.56 xG creation supports an Over 2.5 and BTTS Yes 2:1 or 1:1 contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Union St. Gilloise's 50.7% win model and unbeaten 14-match league run (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes supported by 3.13 combined lambda and Brugge's 100% league scoring rate (Confidence: Moderate, Value: High)",
+      "1:1 Draw hedge addressing Club Brugge's 65.5% possession and top 10.8% scoreline density (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558712",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Union St. Gilloise",
+      "awayTeam": "Club Brugge KV",
+      "match_time": "17:30",
+      "match_highlight": "Union's elite home press meets Club Brugge's 2.56 xG attacking machine.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558712,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Union St. Gilloise's unbeaten home control for a 2:1 win while covering a 1:1 draw driven by Club Brugge's 2.56 xG output and 100% league scoring floor, where a single win call leaves too much exposure to Brugge's chance creation."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.13 lambda, Union's 64.3% Over 2.5 rate, and Club Brugge's 85.7% away Over 2.5 rate point beyond 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Club Brugge have scored in 14 of 14 league matches (71.4% away BTTS) while preserving only a 28.6% away clean-sheet rate against Union's 1.86 home lambda."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on the top two Dixon-Coles matrix outcomes (1:1 at 10.8% and 2:1 at 9.6%) balancing Union's pressing edge with Brugge's scoring floor."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Targets the top two exact total-goal probabilities in the Poisson distribution (3 goals at 22.3% and 2 goals at 21.9%)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Union's second-half scoring concentration (68.4% of league goals after the break) emerging from a tight first half into either a 2:1 win or 1:1 draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 05:45:05 UTC"
+}
