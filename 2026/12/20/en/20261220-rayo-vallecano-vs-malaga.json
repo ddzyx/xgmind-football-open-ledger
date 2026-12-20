@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570500,
+    "matchup": "Rayo Vallecano vs Malaga",
+    "home_team": "Rayo Vallecano",
+    "away_team": "Malaga",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-20 13:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-rayo-vallecano-vs-malaga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rayo Vallecano vs Malaga Prediction & Match Analysis: Depleted Defenses Clash — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1570500",
+      "league": "La Liga",
+      "matchup": "Rayo Vallecano vs Malaga",
+      "matchTime": "2026-12-20 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rayo Vallecano are favored to avoid defeat at Vallecas against winless Malaga, though defensive absences point toward both teams scoring in a 2:1 or 1:1 contest.",
+    "possibilityAssessment": [
+      "Rayo Vallecano Win or Draw backed by Vallecas territorial dominance and Malaga's winless record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by 2.85 combined lambda and depleted backlines (Confidence: Moderate, Value: High)",
+      "1:1 Draw Scenario if Rayo's 75.8% big-chance waste meets a Malaga transition strike (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570500",
+      "league": "La Liga",
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Malaga",
+      "match_time": "13:00",
+      "match_highlight": "Rayo's intact attack faces winless Malaga despite Lejeune and Batalla absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570500,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Rayo Vallecano's superior home creation (2:1) alongside the 1:1 draw risk created by Lejeune, Batalla, and Pedro Díaz's absences, as a single home call ignores real defensive erosion."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.85 combined lambda, Rayo's 75.0% home Over 2.5 rate, and severe defensive absences in both squads."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Rayo's 12.5% clean-sheet rate without Batalla and Lejeune meets Malaga's 0% away shutout rate, giving both attacks clear scoring routes."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Reflects Rayo's one-goal home winning pattern against a porous Malaga backline, with 1:1 covering Rayo's finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the 2:1 primary and 1:1 secondary branches around the 2.85 combined goal-expectancy anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Pairs Rayo's strong fast starts against Malaga's 62.5% away half-time deficit rate with second-half lead-erosion risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 01:08:30 UTC"
+}
