@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653679,
+    "matchup": "Valenciennes vs Lille",
+    "home_team": "Valenciennes",
+    "away_team": "Lille",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 13:45:00",
+    "source_url": "https://xgmind.com/matches/20261220-valenciennes-vs-lille/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Valenciennes vs Lille Tactical Breakdown & Probabilistic Modeling: Two-Tier Gap vs Cup Derby Grit",
+    "meta": {
+      "matchId": "1653679",
+      "league": "Coupe de France",
+      "matchup": "Valenciennes vs Lille",
+      "matchTime": "2026-12-20 13:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Lille to secure a controlled regulation-time Away Win as their two-division Elo and midfield progression edge outweighs Valenciennes's third-tier home resistance.",
+    "possibilityAssessment": [
+      "Away Win (Lille) driven by a 359-point Elo class advantage and intact progression through André, Bentaleb, and Haraldsson (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals anchored by Lille's 1.14 Ligue 1 scoring rate and Ayase Ueda's injury absence (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No supported by Lille's 35.7% Ligue 1 clean-sheet rate and Berke Özer's shot-stopping edge over a 15th-place third-tier attack (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653679",
+      "league": "Coupe de France",
+      "homeTeam": "Valenciennes",
+      "awayTeam": "Lille",
+      "match_time": "13:45",
+      "match_highlight": "Lille's progressive midfield tests Le Frapper's compact cup low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653679,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Lille's 0:2 and 1:2 projected scripts reflect a two-division Elo and midfield-progression advantage that should prevail inside 90 minutes."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Lille's 1.14 goals per Ligue 1 match without injured forward Ayase Ueda favors a controlled two-goal cup win over a high-scoring shootout."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Against Berke Özer and Lille's top-flight structure (35.7% Ligue 1 clean sheets), third-tier Valenciennes projects below a 50% scoring floor."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "1:2"
+        ],
+        "comment": "Lille's defensive control yields 0:2 as the central equilibrium, with 1:2 covering a Valenciennes set-piece or transition breakthrough."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals fits Lille's disciplined road scoring profile, while three goals covers a single Valenciennes derby reply."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Rested Valenciennes can hold out until half-time before Lille's depth tells late, with Loss-Loss covering an early away breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:46:50 UTC"
+}
