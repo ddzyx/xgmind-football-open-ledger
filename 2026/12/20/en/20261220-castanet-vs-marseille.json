@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1653678,
+    "matchup": "Castanet vs Marseille",
+    "home_team": "Castanet",
+    "away_team": "Marseille",
+    "league": "Coupe de France",
+    "kickoff_utc": "2026-12-20 13:45:00",
+    "source_url": "https://xgmind.com/matches/20261220-castanet-vs-marseille/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Castanet vs Marseille Prediction & Match Analysis: Can Castanet Blunt OM's Attack? — Scoreline Preview",
+    "meta": {
+      "matchId": "1653678",
+      "league": "Coupe de France",
+      "matchup": "Castanet vs Marseille",
+      "matchTime": "2026-12-20 13:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Marseille are projected to secure a comfortable shutout Away Win at Stadium de Toulouse driven by superior Ligue 1 progression and attacking depth.",
+    "possibilityAssessment": [
+      "Marseille Away Win backed by Ligue 1 attacking output and wide-pitch control (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS No behind a 0:3 shutout as amateur legs fade late (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 contingency (0:2) if Castanet's low block delays the opener past half-time (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1653678",
+      "league": "Coupe de France",
+      "homeTeam": "Castanet",
+      "awayTeam": "Marseille",
+      "match_time": "13:45",
+      "match_highlight": "Marseille's Ligue 1 firepower tests Castanet's compact National 2 low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1653678,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Marseille's three-tier quality advantage, competitive lineup intent, and wide Stadium de Toulouse pitch support a decisive 0:3 or 0:2 victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Marseille's 2.07 Ligue 1 goals per game and deep attacking bench should breach three goals against fourth-tier legs over 90 minutes."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Castanet's modest National 2 scoring rate and two shutouts in five cup ties face Marseille's disciplined recent defense."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:2"
+        ],
+        "comment": "0:3 reflects late semi-professional fatigue on a full-size pitch, while 0:2 covers an early compact hold followed by controlled game management."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals capture Marseille's baseline multi-goal superiority, with two goals representing the conservative energy-saving shutout branch."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Marseille's high possession and early threat favor a Loss-Loss control script, with Draw-Loss covering a resilient first-half Castanet low block."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 02:42:29 UTC"
+}
