@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570071,
+    "matchup": "FC Andorra vs Cadiz",
+    "home_team": "FC Andorra",
+    "away_team": "Cadiz",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-20 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-fc-andorra-vs-cadiz/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Andorra vs Cadiz Prediction & Match Analysis: Can Hosts Hold Off Counter Threat? — xG Preview",
+    "meta": {
+      "matchId": "1570071",
+      "league": "Segunda División",
+      "matchup": "FC Andorra vs Cadiz",
+      "matchTime": "2026-12-20 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Andorra's 1.52 xG attacking volume and three-match league winning run establish Home Win / Draw as the primary direction in an open contest projected at 2:1.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind FC Andorra's 48.27% blended win probability and 26.15% draw share (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals supported by a 2.81 combined lambda and 61.1% league Over 2.5 rates for both teams (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by Cadiz's 75.0% away BTTS frequency and 55.5% model expectation (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570071",
+      "league": "Segunda División",
+      "homeTeam": "FC Andorra",
+      "awayTeam": "Cadiz",
+      "match_time": "17:30",
+      "match_highlight": "Andorra's home possession meets Cordero-led Cadiz counters and set pieces.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570071,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Andorra's 2:1 home-control script and the 1:1 modal draw script, as Andorra's 1.78 GA/g season rate makes a win-only call weaker against Cadiz's 87.5% road scoring floor."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 2.81 combined lambda, 53.3% model Over 2.5 probability, and 61.1% Over 2.5 rates for both clubs."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 55.5% model BTTS projection, Cadiz's 75.0% away BTTS rate, and both clubs' sub-23% overall clean-sheet records."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Reflects Andorra's 1.69 home goal expectancy and single-goal winning trend against Cadiz's 12.0% modal 1:1 draw threat."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Centres on the 2.81 expected-goal total, with 3 goals (22.3%) matching 2:1 and 2 goals (24.3%) covering the 1:1 or 2:0 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Pairs Andorra's 4-for-4 home half-time-lead conversion against Cadiz's 50.0% away half-time draw rate and 1:1 stalemate branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 05:48:45 UTC"
+}
