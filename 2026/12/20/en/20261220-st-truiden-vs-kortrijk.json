@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558714,
+    "matchup": "St. Truiden vs Kortrijk",
+    "home_team": "St. Truiden",
+    "away_team": "Kortrijk",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-20 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261220-st-truiden-vs-kortrijk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "St. Truiden vs Kortrijk Prediction & Match Analysis: Musliu Ban Tests Stayen — Scoreline Preview",
+    "meta": {
+      "matchId": "1558714",
+      "league": "Jupiler Pro League",
+      "matchup": "St. Truiden vs Kortrijk",
+      "matchTime": "2026-12-20 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Project St. Truiden to avoid defeat on Home Win / Draw alongside Over 2.5 Goals and Both Teams To Score: Yes, anchored on a 2:1 primary scoreline.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by St. Truiden's 2.05 xG attacking edge with Draw retained for short-rest variance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by 3.55 combined lambda and 78.6% home Over 2.5 frequency (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes supported by two 7.1% clean-sheet defenses and 58.6% model BTTS expectancy (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558714",
+      "league": "Jupiler Pro League",
+      "homeTeam": "St. Truiden",
+      "awayTeam": "Kortrijk",
+      "match_time": "15:00",
+      "match_highlight": "Musliu suspension and European fatigue test St. Truiden's firepower at Stayen.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558714,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the 2:1 home-win firepower script and the 1:1 draw branch, as a single home-win call would ignore Musliu's suspension and St. Truiden's 67-hour turnaround."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.55 combined lambda, St. Truiden's 2.05 xG attack, and Kortrijk's 1.88 xGA away fragility."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold 7.1% season clean-sheet rates, and Musliu's ban opens a scoring route for Kortrijk's 1.10 xG attack."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects St. Truiden's superior xG edge with a defensive concession, while 1:1 covers late fatigue and big-chance waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Matches the top two Poisson total-goal probabilities at 21.4% and 19.0% across open game states."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Kortrijk have trailed at half-time in 85.7% of away matches, while St. Truiden have surrendered half of their six half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 03:09:20 UTC"
+}
