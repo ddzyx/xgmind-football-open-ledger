@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550239,
+    "matchup": "Atalanta vs Napoli",
+    "home_team": "Atalanta",
+    "away_team": "Napoli",
+    "league": "Serie A",
+    "kickoff_utc": "2026-12-20 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261220-atalanta-vs-napoli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Atalanta vs Napoli Prediction & Match Analysis: Can Depleted Napoli Hold Sarri's Attack? — xG Preview",
+    "meta": {
+      "matchId": "1550239",
+      "league": "Serie A",
+      "matchup": "Atalanta vs Napoli",
+      "matchTime": "2026-12-20 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Atalanta hold the stronger attacking edge to win or draw against an injury-depleted Napoli side in a high-chance Serie A encounter.",
+    "possibilityAssessment": [
+      "Home Win / Draw leads as Atalanta's intact front four test Napoli's makeshift centre-backs, while Atalanta's 1.78 xGA keeps the draw relevant (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 3.15 combined lambda, 87.5% Over rate in Atalanta home games, and mutual defensive absences (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) supported by a 63.1% model baseline and both starting goalkeepers sidelined (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550239",
+      "league": "Serie A",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Napoli",
+      "match_time": "19:45",
+      "match_highlight": "Atalanta's surging attack tests Napoli's depleted defence without De Bruyne.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550239,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Atalanta's 2:1 victory over Napoli's patched-up backline and the 1:1 stalemate script driven by Atalanta's 1.78 xGA and missing goalkeeper Carnesecchi, where a single win call leaves the draw route unprotected."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.15 combined lambda, 61.0% Poisson probability, 7 of 8 Atalanta home games going Over 2.5, and major defensive absences on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model BTTS sits at 63.1% as Atalanta's 20.0% clean-sheet rate and missing Carnesecchi/Hien meet Napoli's depleted centre-back unit."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Atalanta's edge against Napoli's missing defensive spine; 1:1 covers Allegri's containment script and Atalanta's 42.9% half-time lead erosion."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.8%) lead the Poisson total distribution, matching the 2:1 primary and 1:1 secondary scorelines."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win captures Napoli's 85.7% away half-time draw discipline before Atalanta break through late; Win-Draw covers Atalanta's 42.9% lead-not-won rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 08:08:09 UTC"
+}
