@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575263,
+    "matchup": "FC Schalke 04 vs Borussia Mönchengladbach",
+    "home_team": "FC Schalke 04",
+    "away_team": "Borussia Mönchengladbach",
+    "league": "Bundesliga",
+    "kickoff_utc": "2026-12-20 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261220-fc-schalke-04-vs-borussia-m-nchengladbach/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Schalke 04 vs Borussia Mönchengladbach Prediction & Match Analysis: Home Scoring Drought vs Away Leaks",
+    "meta": {
+      "matchId": "1575263",
+      "league": "Bundesliga",
+      "matchup": "FC Schalke 04 vs Borussia Mönchengladbach",
+      "matchTime": "2026-12-20 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and structural matchup metrics favor an FC Schalke 04 win or draw alongside goals for both teams.",
+    "possibilityAssessment": [
+      "Home Win or Draw (1X) leans on Schalke's 1.89 expected-goal home projection against an opponent without an away clean sheet (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals aligns with a 3.39 combined lambda and Gladbach's all-over-2.5 away profile (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) reflects both defenses allowing over 2.25 xGA per game alongside a 66.4% baseline projection (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575263",
+      "league": "Bundesliga",
+      "homeTeam": "FC Schalke 04",
+      "awayTeam": "Borussia Mönchengladbach",
+      "match_time": "18:30",
+      "match_highlight": "Schalke seek first home goal against leak-prone Gladbach backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575263,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 2:1 home breakthrough against Gladbach's porous road defense and a 1:1 draw if Schalke's home finishing stalls, as a single win call leaves too much exposure to their goalless home record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Driven by a 3.39 combined lambda, both teams surrendering over 2.25 xGA per match, and a 65.8% Over 2.5 baseline projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by Gladbach's 1.63 xG and zero away clean sheets alongside Schalke's 84.9% home scoring projection and 2.37 xGA conceded."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects the leading Home Win and Over 2.5 trajectory, while 1:1 captures the highest single-cell Poisson density at 10.0%."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (21.9%) leads the total-goals distribution on open transitions, with two goals (19.8%) covering a tighter 1:1 share of the points."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "A level first half fits Schalke's zero home interval leads and Gladbach's high away HT draw rate before either a second-half home breakthrough or a deadlock."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-20 06:38:08 UTC"
+}
