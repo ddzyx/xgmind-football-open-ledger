@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557521,
+    "matchup": "Chelsea vs Aston Villa",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-21 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261221-chelsea-vs-aston-villa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Chelsea vs Aston Villa Prediction & Match Analysis: xG Gap & Absences Test Blues — Scoreline Preview",
+    "meta": {
+      "matchId": "1557521",
+      "league": "Premier League",
+      "matchup": "Chelsea vs Aston Villa",
+      "matchTime": "2026-12-21 20:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Aston Villa are projected to avoid defeat at Stamford Bridge in an open, multi-goal contest where both teams find the net.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Aston Villa's 57.2% combined unbeaten model probability and +4.18% away edge (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and Both Teams To Score (Yes) backed by a 3.50 combined goal expectancy and >67% model probabilities (Confidence: High, Value: Moderate)",
+      "High-scoring transition scripts converging on 1:2 away victory or 2:2 draw across three to four total goals (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557521",
+      "league": "Premier League",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
+      "match_time": "20:00",
+      "match_highlight": "Villa's transition attack targets Chelsea's depleted right flank at Stamford Bridge.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557521,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both Aston Villa's 1:2 transition win and a 2:2 high-scoring stalemate, as a single away call would ignore Chelsea's 87.5% home scoring rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Driven by a 3.50 lambda total, 1.60/1.55 xGA defenses, and 75.0% home / 71.4% away Over 2.5 trends."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks hold ~80%+ model scoring probabilities against backlines keeping clean sheets in only 20.0% and 26.7% of league games."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "Balances Villa's attacking OTI advantage against Chelsea's home scoring consistency and depleted defensive rotations."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Follows the leading 21.6% three-goal and 18.9% four-goal Poisson bands aligned with open second-half play."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Covers a level half-time before Villa pull away late alongside Villa's 57.1% away half-time lead rate being pegged back."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-21 08:08:36 UTC"
+}
