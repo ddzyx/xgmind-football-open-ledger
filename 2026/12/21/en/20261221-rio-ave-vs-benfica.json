@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575578,
+    "matchup": "Rio Ave vs Benfica",
+    "home_team": "Rio Ave",
+    "away_team": "Benfica",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-21 18:45:00",
+    "source_url": "https://xgmind.com/matches/20261221-rio-ave-vs-benfica/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rio Ave vs Benfica Prediction & Match Analysis: Can Eagles Sustain Away Scoring Blitz? — xG Preview",
+    "meta": {
+      "matchId": "1575578",
+      "league": "Primeira Liga",
+      "matchup": "Rio Ave vs Benfica",
+      "matchTime": "2026-12-21 18:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Benfica's intact 2.39 xG attacking core is projected to overwhelm Rio Ave's clean-sheetless home defense for an ordinary full-time away victory.",
+    "possibilityAssessment": [
+      "Benfica Away Win driven by 2.88 expected goals and four three-goal road victories (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and Benfica Shutout anchored by 100% away Over 2.5 rate and Rio Ave's 57.1% failed-to-score frequency (Confidence: Moderate, Value: High)",
+      "Benfica Win with Both Teams Scoring if 94-hour turnaround allows Jalen Blesa or Tamble Monteiro a late transition goal (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:4"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575578",
+      "league": "Primeira Liga",
+      "homeTeam": "Rio Ave",
+      "awayTeam": "Benfica",
+      "match_time": "18:45",
+      "match_highlight": "Can Benfica's 2.39 xG attack overwhelm Rio Ave's porous home defense?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575578,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Benfica's 2.39 xG per match and 6-0-1 away league record dominate Rio Ave's 1.72 xGA home defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.50 combined goal lambda and Benfica's seven-for-seven away Over 2.5 streak."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Rio Ave failed to score in four of seven home matches against Benfica's 0.79 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:4"
+        ],
+        "comment": "Benfica won four of seven away games by three or more goals while Rio Ave hold zero home shutouts."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Poisson totals peak at three (21.6%) and four (18.9%) goals, driven almost exclusively by Benfica's scoring volume."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Benfica led at half-time in five of seven away matches, while second-half fatigue also keeps Draw-Loss active."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-21 07:07:52 UTC"
+}
