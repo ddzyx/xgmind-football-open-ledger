@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570074,
+    "matchup": "Celta de Vigo II vs Eldense",
+    "home_team": "Celta de Vigo II",
+    "away_team": "Eldense",
+    "league": "Segunda División",
+    "kickoff_utc": "2026-12-21 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261221-celta-de-vigo-ii-vs-eldense/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Celta de Vigo II vs Eldense Tactical Breakdown & Probabilistic Modeling: Home Edge vs Road Frailty",
+    "meta": {
+      "matchId": "1570074",
+      "league": "Segunda División",
+      "matchup": "Celta de Vigo II vs Eldense",
+      "matchTime": "2026-12-21 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Celta de Vigo II are projected to avoid defeat (Home Win / Draw) in an open Segunda División matchup expected to produce goals for both sides (Over 2.5, BTTS: Yes).",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw — Celta de Vigo II lead the Dixon-Coles baseline at 45.8% with Draw retained at 26.0% (Confidence: Moderate, Value: Moderate)",
+      "Totals & BTTS Angle: Over 2.5 Goals and BTTS Yes — supported by a 2.79 combined lambda, 52.8% Over 2.5 baseline, and Celta II's zero home clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Stalemate Contingency: 1:1 Draw-Draw script if Eldense's 53.6% midfield possession slows tempo and Celta II's senior-squad overlap limits finishing sharpness (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570074",
+      "league": "Segunda División",
+      "homeTeam": "Celta de Vigo II",
+      "awayTeam": "Eldense",
+      "match_time": "19:30",
+      "match_highlight": "Celta II's home resilience tests injury-hit Eldense's away scoring drought.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570074,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Home Win (45.8%) as the leading outcome from the 2:1 primary script alongside Draw (26.0%) for the 1:1 branch because Celta II have zero home clean sheets and three draws in their last five matches."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.79 combined lambda (1.59 home vs 1.20 away), 52.8% baseline Over 2.5 probability, and Celta II seeing five of nine home matches clear 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Celta II have scored in seven of nine home games with zero home clean sheets, while Eldense have kept just one away clean sheet and carry 53.5 MF-OTI progression despite road finishing waste."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Celta II's superior home attacking floor against an injury-depleted Eldense defense, while 1:1 covers the top-density 12.3% baseline stalemate script."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 2:1 primary script and 2.79 lambda, while two goals (24.5% modal Poisson count) covers a tighter 1:1 exchange."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Celta II have reached half-time level in five of nine home fixtures while scoring 60.9% of their goals after the break, pointing to Draw-Win first and Draw-Draw as the alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-21 07:38:30 UTC"
+}
