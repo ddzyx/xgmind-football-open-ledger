@@ -1,39 +1,59 @@
-# XG Mind AI — Open Football Forecast & Verification Ledger
+# XG Mind — Open Football Forecast Ledger & Audit
 
-![Settled Matches](https://img.shields.io/badge/Settled%20Matches-5286-059669?style=flat-square) ![All-Time 1X2](https://img.shields.io/badge/All--Time%201X2-68.2%25-059669?style=flat-square) ![30-Day 1X2](https://img.shields.io/badge/30D%201X2-71.0%25-0284C7?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026-12-21%2007%3A00%20UTC-slate?style=flat-square)
+[![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
+[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,878-blue)](https://xgmind.com/performance/)
+[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
+[![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
 
-Non-retrospective, pre-match timestamped football match intelligence archive powered by Poisson expected goals (xG) modeling and multivariable player ratings.
-Every fixture is published before kickoff and settled automatically against official full-time results—losses are never deleted or edited.
+> **Compiled from pre-match timestamped briefings and post-match official results by [XG Mind](https://xgmind.com/).**
 
-## Live Verified Performance Summary
+This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
 
-| Window | Settled Matches | 1X2 Direction | Over/Under 2.5 | BTTS (Tracked) | Exact Score |
-|---|---:|---:|---:|---:|---:|
-| **All-Time Public Ledger** | 5,286 | **68.2%** (3,603/5,286) | 54.7% | 56.0% (1,577) | 19.9% |
-| **Rolling 30 Days** | 1,353 | **71.0%** (961/1,353) | 57.5% | 56.5% (1,348) | 21.5% |
+- **Last Updated (UTC)**: 2026-12-21 22:30 UTC
+- **Total Settled Matches**: **4,878**
+- **Cumulative 1X2 Hit Rate**: **68.6%**
+- **Cumulative Over/Under 2.5 Hit Rate**: **54.7%**
+- **Cumulative Exact Score Hit Rate**: **20.2%**
 
-## Recent Settled Fixtures (Audit Sample)
+## Monthly Verification Breakdown
 
-| Date (UTC) | Fixture | Competition | FT Score | 1X2 | O/U 2.5 | Exact Score | Report |
-|---|---|---|---|---|---|---|---|
-| 2026-12-20 | Santa Clara vs Guimaraes | Primeira Liga | `1-1` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261220-santa-clara-vs-guimaraes/) |
-| 2026-12-20 | Lens vs Reipertswiller | Coupe de France | `2-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261220-lens-vs-reipertswiller/) |
-| 2026-12-20 | Castellón vs Granada CF | Segunda División | `1-0` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261220-castellón-vs-granada-cf/) |
-| 2026-12-20 | Deportivo La Coruna vs Real Madrid | La Liga | `0-3` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261220-deportivo-la-coruna-vs-real-madrid/) |
-| 2026-12-20 | Atalanta vs Napoli | Serie A | `2-2` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261220-atalanta-vs-napoli/) |
-| 2026-12-20 | PSV Eindhoven vs PEC Zwolle | Eredivisie | `1-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261220-psv-eindhoven-vs-pec-zwolle/) |
-| 2026-12-20 | FC Schalke 04 vs Borussia Mönchengladbach | Bundesliga | `2-1` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261220-fc-schalke-04-vs-borussia-m-nchengladbach/) |
-| 2026-12-20 | KVC Westerlo vs Gent | Jupiler Pro League | `3-2` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261220-kvc-westerlo-vs-gent/) |
-| 2026-12-20 | Estrela vs Maritimo | Primeira Liga | `1-1` | HIT | MISS | HIT | [Audit](https://xgmind.com/matches/20261220-estrela-vs-maritimo/) |
-| 2026-12-20 | Sporting Gijon vs Leganes | Segunda División | `3-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261220-sporting-gijon-vs-leganes/) |
+| Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
+| :--- | ---: | ---: | ---: | ---: |
+| 2026-12 | 742 | 71.6% | 60.6% | 21.6% |
+| 2026-11 | 2,058 | 69.6% | 53.5% | 20.6% |
+| 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
+| 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
 
-## Terminal & Open Research Links
+## Latest 15 Settled Fixtures
 
-- **Full Public Track Record**: [https://xgmind.com/performance/](https://xgmind.com/performance/)
-- **Live Pre-Match Screener**: [https://xgmind.com/screener/](https://xgmind.com/screener/)
-- **Empirical Methodology & Audits**: [https://xgmind.com/blog/](https://xgmind.com/blog/)
-- **Open Datasets (Zenodo / Figshare / CSV)**: [https://xgmind.com/data/](https://xgmind.com/data/)
-- **Daily Top 3 Briefings (Telegram)**: [https://t.me/xgmind_ai](https://t.me/xgmind_ai)
+| Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| 2026-12-21 | La Liga | Athletic Club vs Real Betis | `2-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261221-athletic-club-vs-real-betis/) |
+| 2026-12-21 | Premier League | Chelsea vs Aston Villa | `0-2` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261221-chelsea-vs-aston-villa/) |
+| 2026-12-21 | Segunda División | Celta de Vigo II vs Eldense | `1-3` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261221-celta-de-vigo-ii-vs-eldense/) |
+| 2026-12-21 | Primeira Liga | Rio Ave vs Benfica | `2-5` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261221-rio-ave-vs-benfica/) |
+| 2026-12-21 | Eliteserien | Ham-Kam vs Kongsvinger | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261221-ham-kam-vs-kongsvinger/) |
+| 2026-12-21 | Pro League | Al-Ittihad FC vs Al Shabab | `4-4` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261016-al-ittihad-fc-vs-al-shabab/) |
+| 2026-12-21 | Pro League | Al Riyadh vs Al-Hilal Saudi FC | `0-4` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261016-al-riyadh-vs-al-hilal-saudi-fc/) |
+| 2026-12-21 | A-League | Macarthur vs Central Coast Mariners | `2-3` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261221-macarthur-vs-central-coast-mariners/) |
+| 2026-12-20 | Primeira Liga | Santa Clara vs Guimaraes | `1-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261220-santa-clara-vs-guimaraes/) |
+| 2026-12-20 | Coupe de France | Lens vs Reipertswiller | `2-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261220-lens-vs-reipertswiller/) |
+| 2026-12-20 | Segunda División | Castellón vs Granada CF | `1-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261220-castellón-vs-granada-cf/) |
+| 2026-12-20 | La Liga | Deportivo La Coruna vs Real Madrid | `0-3` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261220-deportivo-la-coruna-vs-real-madrid/) |
+| 2026-12-20 | Serie A | Atalanta vs Napoli | `2-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261220-atalanta-vs-napoli/) |
+| 2026-12-20 | Eredivisie | PSV Eindhoven vs PEC Zwolle | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261220-psv-eindhoven-vs-pec-zwolle/) |
+| 2026-12-20 | Bundesliga | FC Schalke 04 vs Borussia Mönchengladbach | `2-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261220-fc-schalke-04-vs-borussia-m-nchengladbach/) |
 
----
-*Disclaimer: All reports and datasets are statistical research outputs for analytical purposes only, never financial or betting advice.*
+## Repository Files
+
+- [`ledger/settled_predictions.csv`](ledger/settled_predictions.csv) — Full settled verification ledger in UTF-8 CSV format.
+- [`ledger/summary.json`](ledger/summary.json) — Machine-readable summary metrics.
+- `YYYY/MM/DD/en/*.json` & `*.md` — Individual pre-match briefings and post-match settlements synced in real time.
+
+## Official Resources
+
+- **Live Terminal**: https://xgmind.com/
+- **Interactive Public Performance Ledger**: https://xgmind.com/performance/
+- **Quantitative Methodology & Poisson Modeling**: https://xgmind.com/methodology/
+- **Empirical Research Blog**: https://xgmind.com/blog/
+- **Public Read-Only MCP Endpoint**: `https://xgmind.com/mcp`
