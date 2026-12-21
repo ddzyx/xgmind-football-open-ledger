@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1657302,
+    "matchup": "Ham-Kam vs Kongsvinger",
+    "home_team": "Ham-Kam",
+    "away_team": "Kongsvinger",
+    "league": "Eliteserien",
+    "kickoff_utc": "2026-12-21 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261221-ham-kam-vs-kongsvinger/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Ham-Kam vs Kongsvinger Prediction & Match Analysis: Home Edge vs Playoff Tension — Scoreline Preview",
+    "meta": {
+      "matchId": "1657302",
+      "league": "Eliteserien",
+      "matchup": "Ham-Kam vs Kongsvinger",
+      "matchTime": "2026-12-21 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Ham-Kam hold the Briskeby home edge to avoid 90-minute defeat via Home Win / Draw, led by a 2:1 victory alongside Over 2.5 goals and both teams scoring.",
+    "possibilityAssessment": [
+      "Ham-Kam Win or Draw in 90 minutes (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals & Both Teams To Score: Yes (Confidence: Moderate, Value: High)",
+      "1:1 Regulation Stalemate Forcing Extra Time (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1657302",
+      "league": "Eliteserien",
+      "homeTeam": "Ham-Kam",
+      "awayTeam": "Kongsvinger",
+      "match_time": "17:00",
+      "match_highlight": "Winner-takes-all Briskeby decider hinges on Ham-Kam finishing against Kongsvinger transitions.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1657302,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Ham-Kam's 2:1 Briskeby home-edge script and the 1:1 draw script, as Ham-Kam's five-match winless run and finishing waste make a single home call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Ham-Kam saw Over 2.5 in 70.0% of 2026 Eliteserien games (2.03 conceded/match) while Kongsvinger scored 84 OBOS-ligaen goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Ham-Kam scored in 80.0% of home league matches while keeping clean sheets in just 20.0% overall against a full-strength Kongsvinger attack."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Ham-Kam's home and set-piece edge over Kongsvinger's porous defense, while 1:1 captures finishing waste forcing extra time."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the 2:1 primary projection and 70% home/league Over 2.5 trend, with two goals covering the 1:1 playoff deadlock branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Ham-Kam generate only 30.4% of home goals before half-time and convert 40% of home half-time draws into wins and 40% into draws."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-21 05:08:22 UTC"
+}
