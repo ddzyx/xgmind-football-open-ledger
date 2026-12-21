@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570494,
+    "matchup": "Athletic Club vs Real Betis",
+    "home_team": "Athletic Club",
+    "away_team": "Real Betis",
+    "league": "La Liga",
+    "kickoff_utc": "2026-12-21 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261221-athletic-club-vs-real-betis/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Athletic Club vs Real Betis Tactical Breakdown & Probabilistic Modeling: Depleted Midfield at San Mamés",
+    "meta": {
+      "matchId": "1570494",
+      "league": "La Liga",
+      "matchup": "Athletic Club vs Real Betis",
+      "matchTime": "2026-12-21 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Athletic Club's wing pressure and 1.14 xGA prevention hold the edge over an injury-depleted Real Betis midfield, pointing toward a 2:1 home win with a 1:1 draw retained as the secondary branch.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Athletic Club's San Mamés territorial edge against Betis's five confirmed absentees (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes backed by 3.11 combined goal expectancy and Betis's 1.81 xGA/game (Confidence: Moderate, Value: Moderate)",
+      "Draw-Draw 1:1 contingency if Álvaro Vallés's +8.6 goals prevented exploits Athletic's 57.1% big-chance waste rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570494",
+      "league": "La Liga",
+      "homeTeam": "Athletic Club",
+      "awayTeam": "Real Betis",
+      "match_time": "20:00",
+      "match_highlight": "Athletic wings target Betis's depleted midfield and 1.81 xGA defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570494,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 script driven by Betis's five-player midfield/wing injury crisis and the 1:1 branch reflecting Betis's 87.5% away unbeaten record and Athletic's 57.1% big-chance miss rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.11 goal expectancy, Betis's 1.81 xGA/game, and 60.1% Poisson probability support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Betis have scored in 7 of 8 away league games with Isco active, while Athletic keep clean sheets in just 37.5% of home outings."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Athletic breaking down Betis's thinned midfield late, while 1:1 matches the top Poisson density if Vallés excels."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three and two goals lead the Poisson distribution at 22.4% and 22.1%, directly mirroring the 2:1 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw 62.5% of halves in tonight's venue roles before Athletic's bench depth tilts the second half or Betis hold 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-21 08:11:22 UTC"
+}
