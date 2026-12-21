@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575576,
+    "matchup": "Famalicao vs FC Porto",
+    "home_team": "Famalicao",
+    "away_team": "FC Porto",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-21 20:45:00",
+    "source_url": "https://xgmind.com/matches/20261221-famalicao-vs-fc-porto/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Famalicao vs FC Porto Tactical Breakdown & Probabilistic Modeling: Goalkeeping & xG Asymmetry",
+    "meta": {
+      "matchId": "1575576",
+      "league": "Primeira Liga",
+      "matchup": "Famalicao vs FC Porto",
+      "matchTime": "2026-12-21 20:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "FC Porto are projected to claim an ordinary regulation-time away victory backed by superior chance creation, midfield progression, and defensive containment.",
+    "possibilityAssessment": [
+      "Primary Thesis: Away Win driven by FC Porto's 2.17 xG/match and Gabri Veiga-led progression against a 1.46 xGA defense (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 goals and BTTS No via an asymmetric 0:3 or 0:2 Porto shutout trajectory (Confidence: Moderate, Value: High)",
+      "Contingency Angle: Controlled 0:2 tempo management if Famalicao stay level until half-time and Porto preserve energy late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "0:3",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575576",
+      "league": "Primeira Liga",
+      "homeTeam": "Famalicao",
+      "awayTeam": "FC Porto",
+      "match_time": "20:45",
+      "match_highlight": "Porto's 2.17 xG press tests Carević's 58.0% save rate.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575576,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "FC Porto's 2.17 xG per game, unbeaten 13-1-0 league form, and intact creative core support a clean away win over Famalicao's 1.46 xGA defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.00 combined lambda and Porto's 71.4% away Over 2.5 rate align with the 57.7% model probability for three or more goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Famalicao's 0.79 matchup lambda and blanks against top-three opposition meet Porto's 50.0% league clean-sheet rate and 0.83 xGA."
+      },
+      "score": {
+        "selection": [
+          "0:3",
+          "0:2"
+        ],
+        "comment": "Aggregating Over 2.5 and BTTS No points to 0:3 as the primary shutout margin, with 0:2 capturing the modal Poisson branch if Porto manage tempo late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three and two goals represent the two highest-density buckets (22.4% and 22.8%) around the 3.00 total-goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Famalicao drew five of six home first halves while Porto won three of four away games after level intervals, with Loss-Loss covering an early Porto breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-21 09:08:25 UTC"
+}
