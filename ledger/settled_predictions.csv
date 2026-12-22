@@ -1,4 +1,7 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-22,Super Cup,Inter,Lazio,1-2,0-1,A,0,2.5,OVER,1,0,1,0,0,1,2026-12-22 08:07:46,https://xgmind.com/matches/20261222-inter-vs-lazio/
+2026-12-22,Primeira Liga,SC Braga,Academico Viseu,3-2,1-0,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-22 07:08:41,https://xgmind.com/matches/20261222-sc-braga-vs-academico-viseu/
+2026-12-21,Primeira Liga,Famalicao,FC Porto,3-4,1-3,A,1,2.5,OVER,1,0,0,1,0,0,2026-12-21 09:08:25,https://xgmind.com/matches/20261221-famalicao-vs-fc-porto/
 2026-12-21,La Liga,Athletic Club,Real Betis,2-1,0-1,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-21 08:11:22,https://xgmind.com/matches/20261221-athletic-club-vs-real-betis/
 2026-12-21,Premier League,Chelsea,Aston Villa,0-2,0-2,A,1,2.5,UNDER,0,0,0,0,0,0,2026-12-21 08:08:36,https://xgmind.com/matches/20261221-chelsea-vs-aston-villa/
 2026-12-21,Segunda División,Celta de Vigo II,Eldense,1-3,1-2,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-21 07:38:29,https://xgmind.com/matches/20261221-celta-de-vigo-ii-vs-eldense/
