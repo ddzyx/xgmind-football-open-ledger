@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575574,
+    "matchup": "SC Braga vs Academico Viseu",
+    "home_team": "SC Braga",
+    "away_team": "Academico Viseu",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-22 18:45:00",
+    "source_url": "https://xgmind.com/matches/20261222-sc-braga-vs-academico-viseu/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "SC Braga vs Academico Viseu Prediction: Can Depleted Defenses Unlock Goals? — xG & Scoreline Analysis",
+    "meta": {
+      "matchId": "1575574",
+      "league": "Primeira Liga",
+      "matchup": "SC Braga vs Academico Viseu",
+      "matchTime": "2026-12-22 18:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "SC Braga's superior territorial chance creation and home scoring record favor a narrow home victory against a weakened Academico Viseu spine, with the Draw retained for Braga's central defensive absences.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: High)",
+      "Contingency Angle: Early Viseu transition strike testing Braga's makeshift backline (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575574",
+      "league": "Primeira Liga",
+      "homeTeam": "SC Braga",
+      "awayTeam": "Academico Viseu",
+      "match_time": "18:45",
+      "match_highlight": "Braga's xG superiority meets Viseu's road resilience amid dual defensive absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575574,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Braga's 1.54 xG creation and Viseu's missing spine drive the 2:1 home-win lead, while Braga's center-back injuries and Viseu's 83.3% away unbeaten mark justify covering the 1:1 draw."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.72 combined lambda, 66.7% venue Over 2.5 rates for both teams, and confirmed defensive absentees support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides have scored in 100% of their respective home and away league matches while fielding depleted central defenses."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Braga's narrow home dominance and 1.74 Viseu xGA, while 1:1 captures Ewerton's shot-stopping against Braga's high chance waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Defensive absences lift expectancy toward 3 goals, with 2 goals remaining the highest raw statistical baseline bucket at 25.0%."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Braga convert 100% of home half-time draws into wins, while their 66.7% lead-surrender rate makes Win-Draw the key risk fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-22 07:08:42 UTC"
+}
