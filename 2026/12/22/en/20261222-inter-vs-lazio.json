@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1643514,
+    "matchup": "Inter vs Lazio",
+    "home_team": "Inter",
+    "away_team": "Lazio",
+    "league": "Super Cup",
+    "kickoff_utc": "2026-12-22 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261222-inter-vs-lazio/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Inter vs Lazio Prediction & Match Analysis: Can Unbeaten Lazio Hold at San Siro? — Scoreline Preview",
+    "meta": {
+      "matchId": "1643514",
+      "league": "Super Cup",
+      "matchup": "Inter vs Lazio",
+      "matchTime": "2026-12-22 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Inter hold the San Siro and head-to-head edge to win an open Super Cup Final, while Lazio's unbeaten league form warrants Draw coverage.",
+    "possibilityAssessment": [
+      "Inter's home Elo advantage, Dimarco-Lautaro creation, and Lazio's absence of Josip Šutalo support an Inter victory or 90-minute stalemate (Confidence: Moderate, Value: Moderate)",
+      "Combined Serie A scoring output and recent five-match goal trends strongly favor Over 2.5 total goals (Confidence: High, Value: Moderate)",
+      "Both sides' 31.3% Serie A clean-sheet rates and red-hot attacks support Both Teams To Score: Yes (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1643514",
+      "league": "Super Cup",
+      "homeTeam": "Inter",
+      "awayTeam": "Lazio",
+      "match_time": "20:00",
+      "match_highlight": "Inter's firepower tests unbeaten Lazio's backline without Çalhanoğlu starting.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1643514,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Inter edging an open 2:1 final at San Siro while retaining the 2:2 draw given Inter's defensive leaks and Lazio's unbeaten Serie A pace, as excluding either script risks missing the primary variance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 4.56 and 3.44 Serie A total-goal match averages and nine of both teams' last ten combined fixtures clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Inter average 3.00 goals scored and 1.56 conceded per Serie A game, while Lazio have scored twice or more in five straight league matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Inter's superior home chance creation against a Šutalo-less Lazio defense, while 2:2 captures Lazio punishing Inter's transition concessions."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Balances Lazio's solid seasonal defensive record against both teams' recent three-to-eight-goal match tempo."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Inter have led at half-time in seven straight meetings with Lazio, making an early home lead followed by either control or late Lazio recovery the primary fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-22 08:07:46 UTC"
+}
