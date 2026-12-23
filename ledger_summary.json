@@ -1,32 +1,65 @@
 {
-  "updated_at_utc": "2026-12-22 07:00 UTC",
+  "updated_at_utc": "2026-12-23 07:05 UTC",
   "terminal_url": "https://xgmind.com",
   "telegram_url": "https://t.me/xgmind_ai",
   "all_time": {
-    "total": 5295,
-    "hits_1x2": 3610,
+    "total": 5298,
+    "hits_1x2": 3612,
     "rate_1x2": 68.2,
-    "hits_ou": 2898,
-    "rate_ou": 54.7,
+    "hits_ou": 2901,
+    "rate_ou": 54.8,
     "hits_score": 1055,
     "rate_score": 19.9,
-    "hits_btts": 886,
-    "btts_total": 1584,
-    "rate_btts": 55.9
+    "hits_btts": 889,
+    "btts_total": 1587,
+    "rate_btts": 56.0
   },
   "rolling_30d": {
-    "total": 1244,
-    "hits_1x2": 884,
-    "rate_1x2": 71.1,
-    "hits_ou": 716,
-    "rate_ou": 57.6,
-    "hits_score": 258,
-    "rate_score": 20.7,
-    "hits_btts": 696,
-    "btts_total": 1238,
-    "rate_btts": 56.2
+    "total": 1128,
+    "hits_1x2": 800,
+    "rate_1x2": 70.9,
+    "hits_ou": 658,
+    "rate_ou": 58.3,
+    "hits_score": 238,
+    "rate_score": 21.1,
+    "hits_btts": 642,
+    "btts_total": 1124,
+    "rate_btts": 57.1
   },
   "recent_settled": [
+    {
+      "match_date": "2026-12-22",
+      "home_name": "Sporting CP",
+      "away_name": "Estoril",
+      "league_name": "Primeira Liga",
+      "full_score": "3-1",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261222-sporting-cp-vs-estoril/"
+    },
+    {
+      "match_date": "2026-12-22",
+      "home_name": "Inter",
+      "away_name": "Lazio",
+      "league_name": "Super Cup",
+      "full_score": "1-2",
+      "hit_1x2": false,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261222-inter-vs-lazio/"
+    },
+    {
+      "match_date": "2026-12-22",
+      "home_name": "SC Braga",
+      "away_name": "Academico Viseu",
+      "league_name": "Primeira Liga",
+      "full_score": "3-2",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261222-sc-braga-vs-academico-viseu/"
+    },
     {
       "match_date": "2026-12-21",
       "home_name": "Famalicao",
@@ -103,39 +136,6 @@
       "hit_ou": true,
       "hit_score": false,
       "url": "https://xgmind.com/matches/20261016-al-ittihad-fc-vs-al-shabab/"
-    },
-    {
-      "match_date": "2026-12-21",
-      "home_name": "Al Riyadh",
-      "away_name": "Al-Hilal Saudi FC",
-      "league_name": "Pro League",
-      "full_score": "0-4",
-      "hit_1x2": true,
-      "hit_ou": true,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261016-al-riyadh-vs-al-hilal-saudi-fc/"
-    },
-    {
-      "match_date": "2026-12-21",
-      "home_name": "Macarthur",
-      "away_name": "Central Coast Mariners",
-      "league_name": "A-League",
-      "full_score": "2-3",
-      "hit_1x2": false,
-      "hit_ou": true,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261221-macarthur-vs-central-coast-mariners/"
-    },
-    {
-      "match_date": "2026-12-20",
-      "home_name": "Santa Clara",
-      "away_name": "Guimaraes",
-      "league_name": "Primeira Liga",
-      "full_score": "1-1",
-      "hit_1x2": true,
-      "hit_ou": true,
-      "hit_score": true,
-      "url": "https://xgmind.com/matches/20261220-santa-clara-vs-guimaraes/"
     }
   ]
 }
