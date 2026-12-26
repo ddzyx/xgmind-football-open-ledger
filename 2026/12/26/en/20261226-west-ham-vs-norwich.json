@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563357,
+    "matchup": "West Ham vs Norwich",
+    "home_team": "West Ham",
+    "away_team": "Norwich",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-west-ham-vs-norwich/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "West Ham vs Norwich Prediction & Match Analysis: Can Depleted Canaries Hold? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1563357",
+      "league": "Championship",
+      "matchup": "West Ham vs Norwich",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "West Ham are projected to secure a narrow Boxing Day home victory via a 2:1 regulation-time trajectory over a depleted Norwich side.",
+    "possibilityAssessment": [
+      "Home Win — West Ham hold superior season xG balance and intact midfield progression (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes — Combined lambda 3.34 and Norwich's 9.1% clean-sheet rate point to three or more goals with both teams scoring (Confidence: Moderate, Value: Moderate)",
+      "2:0 Home Win Shutout Branch — West Ham's back-to-back 2-0 wins frame a lower-scoring alternative if Norwich's attack stalls (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563357",
+      "league": "Championship",
+      "homeTeam": "West Ham",
+      "awayTeam": "Norwich",
+      "match_time": "15:00",
+      "match_highlight": "Suspended Norwich spine faces West Ham set-piece dominance",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563357,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "West Ham's superior xG prevention, set-piece efficiency, and intact progressive midfield support a single Home Win anchored at 2:1 against Norwich's heavily depleted core."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda of 3.34, 64.9% model Over probability, and Norwich's 81.8% away Over 2.5 rate support three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model BTTS probability stands at 63.1%, with Norwich's counter-pressing threat meeting a West Ham defense holding just 4 home clean sheets in 11."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 balances West Ham's attacking edge with Norwich's transition threat, while 2:0 captures West Ham's consecutive recent clean-sheet victories."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three (22.0%) and two (20.2%) represent the two highest-density total-goal buckets in the statistical distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Draw-Win reflects West Ham generating 68.2% of their goals after half-time; Win-Win captures their 27.3% home Win-Win frequency if they strike early."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 04:11:37 UTC"
+}
