@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601680,
+    "matchup": "Modena vs Palermo",
+    "home_team": "Modena",
+    "away_team": "Palermo",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 11:30:00",
+    "source_url": "https://xgmind.com/matches/20261227-modena-vs-palermo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Modena vs Palermo Tactical Breakdown & Prediction: Palermo's Back-Line Crisis Meets Braglia Control",
+    "meta": {
+      "matchId": "1601680",
+      "league": "Serie B",
+      "matchup": "Modena vs Palermo",
+      "matchTime": "2026-12-27 11:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Modena are positioned to avoid defeat at the Stadio Alberto Braglia with a home win leading an active, both-teams-to-score contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: Moderate)",
+      "Palermo late equalizer / 1:1 draw branch (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601680",
+      "league": "Serie B",
+      "homeTeam": "Modena",
+      "awayTeam": "Palermo",
+      "match_time": "11:30",
+      "match_highlight": "Serie B summit clash: Modena home steel vs Palermo's depleted defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601680,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Modena's home-control victory (45.1% blended, 54.1% Dixon-Coles) and a 1:1 draw (25.6%), since Palermo's unbeaten road scoring run makes a single Home Win too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.00 combined lambda, 57.7% Over 2.5 baseline probability, Palermo's 72.2% season Over 2.5 rate, and three confirmed visiting defensive omissions."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Palermo have scored in all 18 Serie B matches while keeping only two away clean sheets, aligning with the 57.8% BTTS Yes baseline and Modena's 84.6% scoring probability."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 is the top Home Win scoreline (9.8% density) aligning with Over 2.5 and BTTS Yes, while 1:1 (11.0%) covers the modal draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 script and depleted visiting back line, while 2 goals mirrors the virtually tied baseline density (22.9%) and 1:1 draw scenario."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Palermo's 55.6% away half-time draw rate and 16.7% first-half goal share anchor a level interval before Modena push for a second-half breakthrough or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 23:37:47 UTC"
+}
