@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557536,
+    "matchup": "Tottenham vs Bournemouth",
+    "home_team": "Tottenham",
+    "away_team": "Bournemouth",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-tottenham-vs-bournemouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Tottenham vs Bournemouth Prediction & Match Analysis: Injuries & High Press Shift Edge — xG Preview",
+    "meta": {
+      "matchId": "1557536",
+      "league": "Premier League",
+      "matchup": "Tottenham vs Bournemouth",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Bournemouth are well placed to avoid defeat in North London (Draw / Away Win) with both teams likely on the scoresheet in a tightly contested Boxing Day fixture.",
+    "possibilityAssessment": [
+      "Draw / Away Win holds the highest risk-adjusted support across blended modeling and verified squad availability (Confidence: Moderate, Value: High)",
+      "Both Teams To Score (Yes) reflects Bournemouth's unblemished away scoring record alongside weak road clean-sheet protection (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals edges a tight totals call anchored by 2 goals as the modal baseline and 3 goals as the live away-trend branch (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Loss-Draw",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557536",
+      "league": "Premier League",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Bournemouth",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Spurs face Bournemouth's high press and fast first-half starts.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557536,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the 1:1 late-equalizer stalemate and the 1:2 away-victory script because Bournemouth's porous road defense prevents backing a single Away Win while Tottenham's wing injuries weaken the Home Win case."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Aligns with the 2.57 combined lambda, 52.6% Poisson Under 2.5 baseline, and Tottenham's 75% home Under 2.5 rate despite Bournemouth's open away matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Bournemouth scored in all seven away league games with just one clean sheet, matching Tottenham's 75.3% baseline scoring probability and 1.62 market BTTS Yes expectation."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 is the modal baseline scoreline (13.2%) reflecting Tottenham's home recovery, while 1:2 captures Bournemouth's superior xG output and intact attacking spine."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.9%) and 3 goals (21.7%) are the top two exact totals in the Dixon-Coles distribution, cleanly matching 1:1 and 1:2."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Draw",
+          "Loss-Loss"
+        ],
+        "comment": "Bournemouth lead at half-time in 57.1% of away league games (66.7% 1H goal share) but surrender half of those leads, splitting full-time outcomes between Loss-Draw and Loss-Loss."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:16:36 UTC"
+}
