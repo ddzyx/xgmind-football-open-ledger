@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556743,
+    "matchup": "Dundee vs ST Mirren",
+    "home_team": "Dundee",
+    "away_team": "ST Mirren",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-dundee-vs-st-mirren/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Dundee vs ST Mirren Prediction & Match Analysis: Set-Piece Edge vs Defensive Chaos — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1556743",
+      "league": "Premiership",
+      "matchup": "Dundee vs ST Mirren",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dundee's home resilience, goalkeeping edge, and set-piece output support a Home Win / Draw projection alongside an open Over 2.5 and BTTS: Yes game script.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by 2:1 and 1:1 scorelines (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes supported by 3.25 combined lambda and twin 2.00+ xGA defenses (Confidence: Moderate, Value: High)",
+      "ST Mirren fast-start threat driven by 63.6% first-half goal share (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556743",
+      "league": "Premiership",
+      "homeTeam": "Dundee",
+      "awayTeam": "ST Mirren",
+      "match_time": "15:00",
+      "match_highlight": "Set-piece heavy Dundee test leaky ST Mirren under strict Nick Walsh.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556743,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the 2:1 home-edge script and modal 1:1 draw, as blended probabilities (38.3% / 25.9% / 35.9%) make a single call overly fragile amid interim-manager uncertainty."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.25 combined lambda, 63.0% Dixon-Coles Over 2.5 probability, and aligned 2.03 vs 2.00 xGA defensive profiles."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 65.0% BTTS probability, 79.4% and 81.2% single-side scoring chances, and clean-sheet rates below 22% for both clubs."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 converges Over 2.5, BTTS: Yes, and Dundee's set-piece/GK edge; 1:1 reflects the highest-density exact scoreline (10.7%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.0%) are the top two exact-total buckets in the Dixon-Coles distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Balances Dundee's 4-of-9 home interval draws and second-half scoring push against ST Mirren's 63.6% first-half goal share and 37.5% dropped-lead rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:22:52 UTC"
+}
