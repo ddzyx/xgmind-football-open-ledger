@@ -1,4 +1,35 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-26,Premier League,Newcastle,Manchester City,1-2,1-2,A,1,2.5,OVER,1,1,1,0,0,1,2026-12-26 08:07:19,https://xgmind.com/matches/20261226-newcastle-vs-manchester-city/
+2026-12-26,Jupiler Pro League,Standard Liege,Union St. Gilloise,0-3,0-0,A,1,2.5,OVER,1,0,1,1,0,0,2026-12-26 08:12:54,https://xgmind.com/matches/20261226-standard-liege-vs-union-st-gilloise/
+2026-12-26,Jupiler Pro League,RAAL La Louvière,SK Beveren,0-1,0-0,A,0,2.5,UNDER,0,0,0,0,0,0,2026-12-26 08:10:14,https://xgmind.com/matches/20261226-raal-la-louviere-vs-sk-beveren/
+2026-12-26,Premiership,Kilmarnock,Rangers,1-4,0-2,A,1,2.5,OVER,1,0,0,1,0,1,2026-12-26 06:07:47,https://xgmind.com/matches/20261226-kilmarnock-vs-rangers/
+2026-12-26,Premier League,Hull City,Liverpool,1-1,0-1,D,1,2.5,UNDER,0,1,1,0,0,1,2026-12-26 05:37:23,https://xgmind.com/matches/20261226-hull-city-vs-liverpool/
+2026-12-26,Jupiler Pro League,OH Leuven,KVC Westerlo,0-0,0-0,D,1,2.5,UNDER,0,0,0,0,0,0,2026-12-26 05:40:40,https://xgmind.com/matches/20261226-oh-leuven-vs-kvc-westerlo/
+2026-12-26,Serie B,Avellino,Juve Stabia,6-0,3-0,H,1,2.5,OVER,1,0,0,1,0,0,2026-12-26 04:38:33,https://xgmind.com/matches/20261226-avellino-vs-juve-stabia/
+2026-12-26,Championship,Wolves,Swansea,2-2,1-0,D,0,2.5,OVER,1,0,0,0,0,1,2026-12-26 04:14:44,https://xgmind.com/matches/20261226-wolves-vs-swansea/
+2026-12-26,Championship,West Ham,Norwich,1-1,1-1,D,0,2.5,UNDER,0,0,1,0,0,1,2026-12-26 04:11:36,https://xgmind.com/matches/20261226-west-ham-vs-norwich/
+2026-12-26,Championship,Stoke City,Wrexham,1-2,0-2,A,0,2.5,OVER,0,0,0,0,0,0,2026-12-26 04:08:08,https://xgmind.com/matches/20261226-stoke-city-vs-wrexham/
+2026-12-26,Championship,QPR,Bristol City,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-26 04:01:48,https://xgmind.com/matches/20261226-qpr-vs-bristol-city/
+2026-12-26,Championship,Preston,Derby,1-1,0-0,D,1,2.5,UNDER,0,1,1,1,0,1,2026-12-26 03:58:56,https://xgmind.com/matches/20261226-preston-vs-derby/
+2026-12-26,Championship,Portsmouth,Watford,4-4,3-1,D,1,2.5,OVER,0,0,0,1,0,0,2026-12-26 03:55:41,https://xgmind.com/matches/20261226-portsmouth-vs-watford/
+2026-12-26,Championship,Lincoln,West Brom,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-12-26 03:52:47,https://xgmind.com/matches/20261226-lincoln-vs-west-brom/
+2026-12-26,Championship,Charlton,Southampton,2-1,1-1,H,0,2.5,OVER,1,0,1,0,0,1,2026-12-26 03:49:48,https://xgmind.com/matches/20261226-charlton-vs-southampton/
+2026-12-26,Championship,Cardiff,Millwall,0-1,0-1,A,0,2.5,UNDER,0,0,0,0,0,0,2026-12-26 03:46:42,https://xgmind.com/matches/20261226-cardiff-vs-millwall/
+2026-12-26,Championship,Blackburn,Birmingham,0-2,0-1,A,1,2.5,UNDER,0,0,1,0,0,0,2026-12-26 03:43:36,https://xgmind.com/matches/20261226-blackburn-vs-birmingham/
+2026-12-26,Jupiler Pro League,Kortrijk,Cercle Brugge,0-1,0-0,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-26 03:40:24,https://xgmind.com/matches/20261226-kortrijk-vs-cercle-brugge/
+2026-12-26,Premiership,ST Johnstone,Aberdeen,2-3,2-1,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-26 03:30:11,https://xgmind.com/matches/20261226-st-johnstone-vs-aberdeen/
+2026-12-26,Premiership,Falkirk,Dundee Utd,0-1,0-1,A,1,2.5,UNDER,0,0,0,1,0,0,2026-12-26 03:26:47,https://xgmind.com/matches/20261226-falkirk-vs-dundee-utd/
+2026-12-26,Premiership,Dundee,ST Mirren,3-2,1-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-26 03:22:52,https://xgmind.com/matches/20261226-dundee-vs-st-mirren/
+2026-12-26,Premiership,Celtic,Motherwell,1-1,0-0,D,0,2.5,UNDER,0,0,0,0,0,1,2026-12-26 03:19:55,https://xgmind.com/matches/20261226-celtic-vs-motherwell/
+2026-12-26,Premier League,Tottenham,Bournemouth,1-0,1-0,H,0,2.5,UNDER,1,0,0,0,0,0,2026-12-26 03:16:36,https://xgmind.com/matches/20261226-tottenham-vs-bournemouth/
+2026-12-26,Premier League,Ipswich,Brentford,0-0,0-0,D,1,2.5,UNDER,0,0,0,1,0,0,2026-12-26 03:13:49,https://xgmind.com/matches/20261226-ipswich-vs-brentford/
+2026-12-26,Premier League,Fulham,Brighton,0-4,0-1,A,1,2.5,OVER,1,0,0,0,0,0,2026-12-26 03:10:52,https://xgmind.com/matches/20261226-fulham-vs-brighton/
+2026-12-26,Premier League,Everton,Sunderland,0-2,0-1,A,0,2.5,UNDER,1,0,1,0,0,1,2026-12-26 03:07:46,https://xgmind.com/matches/20261226-everton-vs-sunderland/
+2026-12-26,Championship,Sheffield Utd,Middlesbrough,1-0,1-0,H,1,2.5,UNDER,1,0,0,0,0,0,2026-12-26 00:46:29,https://xgmind.com/matches/20261226-sheffield-utd-vs-middlesbrough/
+2026-12-26,Championship,Bolton,Burnley,2-1,0-0,H,1,2.5,OVER,1,1,1,0,0,1,2026-12-26 00:43:37,https://xgmind.com/matches/20261226-bolton-vs-burnley/
+2026-12-26,Jupiler Pro League,Club Brugge KV,Charleroi,2-2,1-0,D,0,2.5,OVER,1,0,1,0,0,1,2026-12-26 00:40:41,https://xgmind.com/matches/20261226-club-brugge-kv-vs-charleroi/
+2026-12-26,Premier League,Aston Villa,Leeds,2-0,2-0,H,1,2.5,UNDER,0,0,1,0,0,0,2026-12-26 00:37:45,https://xgmind.com/matches/20261226-aston-villa-vs-leeds/
+2026-12-26,A-League,Western Sydney Wanderers,Newcastle Jets,4-2,2-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-25 21:07:56,https://xgmind.com/matches/20261226-western-sydney-wanderers-vs-newcastle-jets/
 2026-12-22,Primeira Liga,Sporting CP,Estoril,3-1,0-1,H,1,2.5,OVER,1,0,1,0,0,1,2026-12-22 09:07:40,https://xgmind.com/matches/20261222-sporting-cp-vs-estoril/
 2026-12-22,Super Cup,Inter,Lazio,1-2,0-1,A,0,2.5,OVER,1,0,1,0,0,1,2026-12-22 08:07:46,https://xgmind.com/matches/20261222-inter-vs-lazio/
 2026-12-22,Primeira Liga,SC Braga,Academico Viseu,3-2,1-0,H,1,2.5,OVER,1,0,0,0,0,1,2026-12-22 07:08:41,https://xgmind.com/matches/20261222-sc-braga-vs-academico-viseu/
