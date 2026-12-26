@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563350,
+    "matchup": "Charlton vs Southampton",
+    "home_team": "Charlton",
+    "away_team": "Southampton",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-charlton-vs-southampton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Charlton vs Southampton Prediction & Match Analysis: Can Home Grit Stall Saints' xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1563350",
+      "league": "Championship",
+      "matchup": "Charlton vs Southampton",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win offers the most resilient full-time framework, led by Southampton's attacking edge with formal draw protection.",
+    "possibilityAssessment": [
+      "Draw / Away Win captures both Southampton's quality advantage and the primary draw cover (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes supported by bilateral defensive absences and away conceding trends (Confidence: Moderate, Value: High)",
+      "1:1 Draw / Loss-Draw reflects Southampton's recurring failure to hold away half-time leads (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563350",
+      "league": "Championship",
+      "homeTeam": "Charlton",
+      "awayTeam": "Southampton",
+      "match_time": "15:00",
+      "match_highlight": "Saints' firepower faces Charlton's home resilience and depleted away backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563350,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading Southampton 1:2 win script driven by 1.76 xG/g against a reshuffled home defense and the 1:1 draw script reflecting Southampton's 2-4-5 away record and Downes/Welington absences, where a standalone call would ignore concrete bilateral vulnerabilities."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda_total of 2.79, 52.8% baseline Over probability, and defensive absences for both sides push the cumulative scoring distribution above 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 56.8% baseline probability, Southampton's 81.8% away BTTS rate (1 clean sheet in 11), and intact attacking cores facing patched-up backlines."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns directly with Away Win, Over 2.5, and BTTS Yes, while 1:1 holds the highest raw single-score density (12.4%) and covers the draw branch."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Top two baseline discrete buckets (24.5% for 2 goals, 22.2% for 3 goals), matching the 1:1 and 1:2 core scoreline projections."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Loss captures Charlton's 63.6% home HT draw rate and Southampton's 62.5% second-half scoring share; Loss-Draw covers Southampton's 75.0% away HT lead-draw rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:49:48 UTC"
+}
