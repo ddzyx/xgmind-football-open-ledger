@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557535,
+    "matchup": "Newcastle vs Manchester City",
+    "home_team": "Newcastle",
+    "away_team": "Manchester City",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-26 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-newcastle-vs-manchester-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Newcastle vs Manchester City Prediction & Match Analysis: Can Horníček Hold Off Haaland's xG?",
+    "meta": {
+      "matchId": "1557535",
+      "league": "Premier League",
+      "matchup": "Newcastle vs Manchester City",
+      "matchTime": "2026-12-26 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads the probabilistic profile as Manchester City's attacking superiority faces Newcastle's home resilience, with Over 2.5 goals and BTTS: Yes aligned around a 1:2 primary scoreline.",
+    "possibilityAssessment": [
+      "Draw / Away Win with Away Win leading via City's 1.97 xG/game and Newcastle's 0/8 home clean sheets (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS: Yes supported by 3.11 combined lambda and 62.4% model BTTS probability (Confidence: Moderate, Value: High)",
+      "1:1 draw contingency driven by Horníček's shot-stopping and City's 62.3% big-chance waste rate (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557535",
+      "league": "Premier League",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Manchester City",
+      "match_time": "20:00",
+      "match_highlight": "Horníček's shot-stopping faces Haaland's threat as City chase second-half breakthrough.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557535,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading late City victory (1:2) and the peak-density stalemate (1:1), as City's 28.6% away clean-sheet rate and tight 0.27 lambda gap weaken a standalone away-win call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.11 lambda, 60.1% model probability, and City's 71.4% away Over 2.5 rate strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Newcastle have zero home clean sheets (0/8) while City have scored in all seven away league fixtures (0.0% FTS) and conceded in five, matching a 62.4% BTTS projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns City's away win edge with Over 2.5 and BTTS: Yes, while 1:1 captures the single highest-density Dixon-Coles outcome (11.2%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.1%) represent the top two probability bins around the 3.11 lambda anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "With 76.9% of goals in City's away league games arriving after halftime, a level interval tilting late to City (Draw-Loss) or remaining square (Draw-Draw) best mirrors both scripts."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 08:07:19 UTC"
+}
