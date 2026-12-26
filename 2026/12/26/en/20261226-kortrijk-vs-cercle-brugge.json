@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558720,
+    "matchup": "Kortrijk vs Cercle Brugge",
+    "home_team": "Kortrijk",
+    "away_team": "Cercle Brugge",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-kortrijk-vs-cercle-brugge/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Kortrijk vs Cercle Brugge: Expected Goals (xG), Squad Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1558720",
+      "league": "Jupiler Pro League",
+      "matchup": "Kortrijk vs Cercle Brugge",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cercle Brugge carry the stronger attacking and Elo baseline to avoid defeat in a high-variance basement contest where both defenses remain vulnerable.",
+    "possibilityAssessment": [
+      "Draw / Away Win covers 68.37% of the Elo-blended distribution led by a narrow Cercle Brugge victory (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and BTTS Yes align with a 2.93 total lambda and dual defensive fragility (Confidence: Moderate, Value: Moderate)",
+      "Correct-score hedge around 1:1 captures Cercle's away fragility and Coucke's concussion absence (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558720",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Kortrijk",
+      "awayTeam": "Cercle Brugge",
+      "match_time": "15:00",
+      "match_highlight": "Ambrose dropped, Coucke concussed; leaky defenses meet under high press.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558720,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Cercle Brugge lead at 41.8% on superior attack and Elo, while Draw (26.6%) covers their 1W-2D-4L away form and Coucke's absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Total lambda of 2.93 (56.1% Over 2.5) reflects Cercle's 66.7% league Over rate and both defenses conceding ~2 goals per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "59.5% modeled BTTS probability pairs Kortrijk's 6.7% clean-sheet rate with Cercle's 13.3% mark and backup keeper Yann Liénard."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns Cercle's attacking edge with Over 2.5 and BTTS Yes; 1:1 represents the single highest Poisson cell (12.0%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) matches the 1:2 Over 2.5 core script alongside two goals (23.5%), the peak individual Poisson total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Kortrijk were level at HT in 5 of 7 home games (4 Draw-Loss); Draw-Draw covers the risk Cercle fail to break through late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:40:24 UTC"
+}
