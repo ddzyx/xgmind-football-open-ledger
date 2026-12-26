@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601674,
+    "matchup": "Avellino vs Juve Stabia",
+    "home_team": "Avellino",
+    "away_team": "Juve Stabia",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-26 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261226-avellino-vs-juve-stabia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Avellino vs Juve Stabia Prediction & Tactical Breakdown: Derby xG Edge vs Castori Set-Piece Threat",
+    "meta": {
+      "matchId": "1601674",
+      "league": "Serie B",
+      "matchup": "Avellino vs Juve Stabia",
+      "matchTime": "2026-12-26 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Avellino are projected to edge or share the spoils at the Partenio-Adriano Lombardi inside a two-way derby where both attacks hold reliable scoring routes.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Avellino's superior home attacking volume, 1.75 lambda, and intact Cheddira-Russo spine underpin a controlled non-defeat baseline (Confidence: Moderate, Value: High)",
+      "Secondary Angle: Over 2.5 Goals & BTTS Yes — Combined 2.79 lambda, low clean-sheet rates, and Juve Stabia's five straight Over 2.5 matches support mutual scoring (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: Late Set-Piece Equalizer (1:1) — Mario Perri's high foul threshold elevates dead-ball exposure for Di Nardo and Bellich against Avellino's flank depth (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601674",
+      "league": "Serie B",
+      "homeTeam": "Avellino",
+      "awayTeam": "Juve Stabia",
+      "match_time": "16:15",
+      "match_highlight": "Avellino's home firepower tests Castori's resilient set-piece Juve Stabia side.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601674,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Avellino's leading home victory script (48.65% blended probability) alongside the high-density 1:1 draw branch (26.06%), as a single win call leaves the thin Elo gap and Juve Stabia's 6-of-9 away unbeaten record uncovered."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.79 combined lambda (52.8% Over 2.5 probability), 5-of-9 home Overs for Avellino, and five consecutive Over 2.5 fixtures for Juve Stabia favor at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams project strong scoring floors (82.6% Avellino, 64.7% Juve Stabia) against defenses holding just 22.2% and 16.7% clean-sheet rates, driving a 54.0% BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reconciles the leading Home Win trajectory with Over 2.5 and BTTS Yes, while 1:1 captures the highest single-cell Dixon-Coles baseline density (11.7%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) aligns with the primary 2:1 script and Juve Stabia's recent high-scoring run, while 2 goals (24.5%) represents the modal baseline total behind a tight 1:1 draw."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Avellino lead at half-time in 5 of 9 home matches (55.0% first-half goal share) making Win-Win the primary path, while Win-Draw captures Juve Stabia's 66.7% away recovery rate from half-time deficits."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 04:38:33 UTC"
+}
