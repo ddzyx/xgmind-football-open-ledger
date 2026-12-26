@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563356,
+    "matchup": "Stoke City vs Wrexham",
+    "home_team": "Stoke City",
+    "away_team": "Wrexham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-stoke-city-vs-wrexham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Stoke City vs Wrexham: Expected Goals (xG), Injury Risks & Match Analysis",
+    "meta": {
+      "matchId": "1563356",
+      "league": "Championship",
+      "matchup": "Stoke City vs Wrexham",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Expect a low-scoring Championship battle at the bet365 Stadium where Stoke City avoid defeat via a narrow home shutout or a tight stalemate.",
+    "possibilityAssessment": [
+      "Primary direction Home Win / Draw leaning toward a narrow Stoke City home victory (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals backed by 2.06 lambda_total and Wrexham's 81.8% away Under 2.5 rate (Confidence: High, Value: Moderate)",
+      "Low-event Wrexham dead-ball steal scenario if Stoke's festive illness reshuffles defensive cohesion (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "0:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563356",
+      "league": "Championship",
+      "homeTeam": "Stoke City",
+      "awayTeam": "Wrexham",
+      "match_time": "15:00",
+      "match_highlight": "Tight Boxing Day battle: Stoke home shutouts test Wrexham's low block.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563356,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Stoke's leading 1:0 home-win script alongside the 0:0 draw script because Stoke's confirmed absences, negative xG balance, and camp illness prevent isolating a single home win against Wrexham's 1.09 xGA defense."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by lambda_total of 2.06, 66.0% model probability, muted xG averages (1.10 vs 1.07), and Wrexham's 81.8% away Under 2.5 record."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Driven by Stoke's 63.6% home clean-sheet rate, Wrexham's 45.5% away blank rate, confirmed attacking absences (Cissé and Windass), and a 58.3% model probability."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "0:0"
+        ],
+        "comment": "1:0 mirrors Stoke's recent back-to-back home shutout wins and 2025 home H2H, while 0:0 captures the stalemate branch if both depleted attacks cancel out."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Targets the top two exact-goal outcomes in the Dixon-Coles distribution (27.7% for 2 goals, 24.9% for 1 goal), accounting for 52.6% combined density."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win captures Stoke's 6-for-6 home half-time lead conversion and 64.7% H1 goal share; Draw-Draw covers the primary fork where Wrexham hold level through halftime into a 0:0 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 04:08:09 UTC"
+}
