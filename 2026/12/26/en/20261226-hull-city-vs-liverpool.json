@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557532,
+    "matchup": "Hull City vs Liverpool",
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-26 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261226-hull-city-vs-liverpool/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Hull City vs Liverpool Prediction & Match Analysis: Defensive Crises Test xG Model — Scoreline Preview",
+    "meta": {
+      "matchId": "1557532",
+      "league": "Premier League",
+      "matchup": "Hull City vs Liverpool",
+      "matchTime": "2026-12-26 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Liverpool hold the clear attacking edge against a depleted Hull City backline, yet simultaneous visiting absences at centre-back and midfield make retaining the draw alongside an away win the most balanced trajectory.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals with Both Teams To Score: Yes (Confidence: Moderate, Value: Moderate)",
+      "1:1 draw scenario driven by goalkeeping resilience and finishing variance (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557532",
+      "league": "Premier League",
+      "homeTeam": "Hull City",
+      "awayTeam": "Liverpool",
+      "match_time": "17:30",
+      "match_highlight": "Double defensive crisis collides with Tzolakis shot-stopping at MKM Stadium",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557532,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Liverpool's wide creation targets Hull's missing full-backs (1:2), while Hull's unbeaten home run and Liverpool's absent centre-backs keep the draw (1:1) formally live; a single call would ignore strong verified disruption on one side."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Although raw season lambda totals 2.61 with a marginal 51.6% Under 2.5 baseline, simultaneous defensive crises at both ends elevate expected scoring toward three goals, aligning with market pricing at 1.57."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by both the 53.5% model baseline and 1.70 market price as van Dijk and Araujo's absences weaken Liverpool's 28.6% away clean-sheet rate while Hull's four missing full-backs expose them to Wirtz and Gakpo."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Liverpool's attacking superiority prevailing narrowly over Hull's home resistance, while 1:1 reflects the highest-density baseline outcome (13.1%) if Tzolakis frustrates Liverpool's finishing."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align directly with the primary 1:2 lineup-adjusted thesis, with two goals (25.7% baseline peak) covering the compact 1:1 alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "From Hull's perspective, level half-time states feature in 50.0% of home games while Liverpool score 63.6% of away goals after the break, producing a core Draw-Loss versus Draw-Draw second-half fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 05:37:23 UTC"
+}
