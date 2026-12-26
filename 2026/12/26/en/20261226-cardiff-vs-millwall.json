@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563349,
+    "matchup": "Cardiff vs Millwall",
+    "home_team": "Cardiff",
+    "away_team": "Millwall",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-cardiff-vs-millwall/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cardiff vs Millwall Prediction & Match Analysis: Can Bluebirds Outscore Defensive Woes? — xG Preview",
+    "meta": {
+      "matchId": "1563349",
+      "league": "Championship",
+      "matchup": "Cardiff vs Millwall",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Cardiff carry the stronger overall win trajectory at home, paired with draw coverage in an open, high-expectancy Championship matchup.",
+    "possibilityAssessment": [
+      "Cardiff Home Win / Draw leads as the core full-time direction (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals with both teams scoring backed by 3.92 lambda expectancy (Confidence: High, Value: Moderate)",
+      "High-variance 2:2 draw or set-piece reversal if away dead balls break through early (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563349",
+      "league": "Championship",
+      "homeTeam": "Cardiff",
+      "awayTeam": "Millwall",
+      "match_time": "15:00",
+      "match_highlight": "Cardiff's surging attack faces Millwall set pieces despite backline absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563349,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Cardiff's dominant home attacking edge (2:1) alongside Millwall's draw-forcing resilience (2:2), as confirmed home defensive absences make a single win call overly exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.92 combined lambda, 75.0% model Over 2.5 probability, and both sides exceeding 72% Over 2.5 in relevant venue splits."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cardiff hold just a 4.5% clean-sheet rate with three defenders out, while Millwall concede regularly away (18.2% clean sheets), aligning with a 73.2% BTTS Yes projection."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 tops baseline density (8.3%) matching home attacking control, while 2:2 (7.1%) captures Millwall's set-piece equalizer route inside the Home Win / Draw range."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Exact goal probabilities peak virtually level at 3 goals (19.9%) and 4 goals (19.5%), reflecting elevated open-play chance creation on both sides."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Cardiff lead at half-time in 5 of 11 home games and Millwall trail in 5 of 11 away, while both teams carry a 42.9% rate of failing to win from half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:46:43 UTC"
+}
