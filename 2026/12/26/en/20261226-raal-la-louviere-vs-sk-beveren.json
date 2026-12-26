@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558723,
+    "matchup": "RAAL La Louvière vs SK Beveren",
+    "home_team": "RAAL La Louvière",
+    "away_team": "SK Beveren",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-26 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261226-raal-la-louviere-vs-sk-beveren/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "RAAL La Louvière vs SK Beveren Prediction & Match Analysis: Can Beveren End Away Drought? — xG Preview",
+    "meta": {
+      "matchId": "1558723",
+      "league": "Jupiler Pro League",
+      "matchup": "RAAL La Louvière vs SK Beveren",
+      "matchTime": "2026-12-26 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "RAAL La Louvière avoiding defeat (Home Win / Draw) represents the primary quantitative baseline projection for this Round 16 Jupiler Pro League fixture.",
+    "possibilityAssessment": [
+      "RAAL La Louvière Home Win / Draw driven by home xG volume (Confidence: Moderate, Value: High)",
+      "Over 2.5 total goals and BTTS Yes anchored by 3.02 combined lambda (Confidence: Moderate, Value: High)",
+      "1:1 draw contingency covering late lead erosion and finishing waste (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558723",
+      "league": "Jupiler Pro League",
+      "homeTeam": "RAAL La Louvière",
+      "awayTeam": "SK Beveren",
+      "match_time": "19:45",
+      "match_highlight": "Winless away Beveren face fast-starting RAAL at Easi Arena.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558723,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home victory led by superior home xG alongside a 1:1 draw reflecting RAAL's repeated lead erosion and Beveren's five-match unbeaten run."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.02 combined lambda, 58.1% baseline Over 2.5 density, and Over 2.5 landing in six of seven RAAL home and five of seven Beveren away league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Anchored by 60.3% baseline BTTS Yes probability as both teams concede around two xGA per tracked game while retaining their primary attackers."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 integrates home expected-goal dominance with mutual defensive vulnerability, while 1:1 captures the top single Dixon-Coles exact-score density (11.5%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Reflects the twin modal peaks around 3 goals (2:1, Over 2.5) and 2 goals (1:1) inside the Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "RAAL led at half-time in four of seven home league games while failing to win half of those leads, pairing a home wire-to-wire win with a second-half equalizer risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 08:10:14 UTC"
+}
