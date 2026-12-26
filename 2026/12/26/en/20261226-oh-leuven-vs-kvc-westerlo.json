@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558722,
+    "matchup": "OH Leuven vs KVC Westerlo",
+    "home_team": "OH Leuven",
+    "away_team": "KVC Westerlo",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-26 17:15:00",
+    "source_url": "https://xgmind.com/matches/20261226-oh-leuven-vs-kvc-westerlo/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "OH Leuven vs KVC Westerlo Prediction & Match Analysis: Can Hosts Offset Key Absences? — xG Preview",
+    "meta": {
+      "matchId": "1558722",
+      "league": "Jupiler Pro League",
+      "matchup": "OH Leuven vs KVC Westerlo",
+      "matchTime": "2026-12-26 17:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win stands as the balanced full-time thesis after adjusting the baseline matrix for OH Leuven's confirmed double attacking absence against an open Westerlo side.",
+    "possibilityAssessment": [
+      "Draw / Away Win full-time trajectory favoring 1:2 narrowly over 1:1 (Confidence: Moderate, Value: High)",
+      "Over 2.5 total goals and BTTS Yes anchored by 3.75 combined xGA per match (Confidence: Moderate, Value: Moderate)",
+      "Correct score 1:1 stalemate branch driven by Den Dreef resilience and van den Heuvel shot-stopping (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558722",
+      "league": "Jupiler Pro League",
+      "homeTeam": "OH Leuven",
+      "awayTeam": "KVC Westerlo",
+      "match_time": "17:15",
+      "match_highlight": "Absences of Schrijvers and Mirisola reshape Leuven versus leaky Westerlo.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558722,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Westerlo winning narrowly (1:2) against depleted Leuven or a 1:1 draw, as road defensive flaws rule out a single Away Win while missing core starters undercut a Home Win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.40 unadjusted total lambda, 3.75 combined xGA per match, and Westerlo hitting Over 2.5 in 80.0% of league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses post poor clean-sheet rates (20.0% home, 13.3% away), aligning with 65.7% baseline BTTS Yes and Leuven scoring in 6 of 7 home games."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Personnel-adjusted convergence centers on 1:2 with intact Westerlo forwards, while 1:1 remains the highest-density unadjusted baseline stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the two highest-probability bars in the Dixon-Coles total-goals distribution (21.9% for 3 goals, 19.8% for 2 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Pairs Leuven's 46.7% league HT draw rate yielding to a second-half Westerlo strike (Draw-Loss) with Leuven's 75.0% lead-not-won erosion rate (Win-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 05:40:41 UTC"
+}
