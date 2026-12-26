@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557533,
+    "matchup": "Ipswich vs Brentford",
+    "home_team": "Ipswich",
+    "away_team": "Brentford",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-ipswich-vs-brentford/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Ipswich vs Brentford Prediction & Match Analysis: Can Kelleher's Ban Aid Hosts? — xG Preview",
+    "meta": {
+      "matchId": "1557533",
+      "league": "Premier League",
+      "matchup": "Ipswich vs Brentford",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the optimal probabilistic direction for Ipswich vs Brentford, paired with Over 2.5 goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: High, Value: High)",
+      "High-Scoring Draw 1:1 / 2:2 (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557533",
+      "league": "Premier League",
+      "homeTeam": "Ipswich",
+      "awayTeam": "Brentford",
+      "match_time": "15:00",
+      "match_highlight": "Brentford's intact attack faces Ipswich without Kelleher and key defenders.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557533,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Brentford's leading 1:2 away win trajectory and the high-density 1:1 draw branch created by Kelleher's ban and Brentford's 4-of-7 away draw record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.34 lambda, 64.9% baseline Over probability, Ipswich's 0.0% clean-sheet rate, and Brentford's 1.65 xGA without Kelleher point past two goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Brentford score in 15 of 16 games while defensive injuries and Kelleher's suspension elevate Ipswich's 75.1% model scoring probability at home."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Brentford's attacking edge and 3-goal peak; 1:1 captures the top baseline scoreline density (10.1%) and road draw risk."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.0%) and 2 goals (20.2%) represent the top two exact totals in the independent Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Home-perspective Loss-Loss captures Brentford's fast road starts against Ipswich's 57.1% home HT-behind rate; Draw-Draw covers the 1:1 parity fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:13:50 UTC"
+}
