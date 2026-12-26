@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557530,
+    "matchup": "Everton vs Sunderland",
+    "home_team": "Everton",
+    "away_team": "Sunderland",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-everton-vs-sunderland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Everton vs Sunderland Prediction & Match Analysis: Can Toffees Punish Injury-Hit Black Cats? — xG Preview",
+    "meta": {
+      "matchId": "1557530",
+      "league": "Premier League",
+      "matchup": "Everton vs Sunderland",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Everton's home territorial platform and Sunderland's depleted midfield and forward spine support a controlled, lower-scoring Everton Win or Draw trajectory.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Everton Win (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals & BTTS: No (Confidence: Moderate, Value: High)",
+      "Late Sunderland transition counter if Wilson Isidor returns (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557530",
+      "league": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Sunderland",
+      "match_time": "15:00",
+      "match_highlight": "Sunderland lose Xhaka and Brobbey as Everton absorb Garner's suspension.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557530,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both Everton's dominant home matchup against an injury-ravaged Sunderland spine (2:0) and the draw risk tied to Garner's suspension and Everton's finishing waste (1:1)."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Although unadjusted season Poisson lambdas total 2.82, Sunderland's confirmed attacking absences pull real scoring expectancy downward, matching Under 2.5 market consensus (1.73)."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "With Xhaka, Brobbey, Talbi, and Mundle confirmed out and Le Fée doubtful, Sunderland's away scoring floor drops sharply against Everton's home setup, aligning with BTTS No pricing (1.80)."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:1"
+        ],
+        "comment": "Primary 2:0 captures Everton's late territorial and dead-ball superiority with a clean sheet; secondary 1:1 mirrors their home draw rate and recent H2H stalemates."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals tops the unadjusted distribution (24.3%) and absorbs both 2:0 and 1:1, while one goal captures the narrow-margin branch created by depleted attacks."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Everton drew at half-time in 5 of 7 home league matches before pressing late; Draw-Win tracks the second-half breakthrough while Draw-Draw covers persistent waste."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:07:47 UTC"
+}
