@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563351,
+    "matchup": "Lincoln vs West Brom",
+    "home_team": "Lincoln",
+    "away_team": "West Brom",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-lincoln-vs-west-brom/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Lincoln vs West Brom: Expected Goals, Midfield Absences & Championship Match Intelligence",
+    "meta": {
+      "matchId": "1563351",
+      "league": "Championship",
+      "matchup": "Lincoln vs West Brom",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative projection favors Draw / Away Win led by West Bromwich Albion, paired with Over 2.5 goals and Both Teams To Score: Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by West Brom's xG and goalkeeping superiority alongside draw cover (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes supported by 2.77 combined lambda and venue-specific scoring floors (Confidence: Moderate, Value: High)",
+      "Compact 1:1 stalemate if depleted visiting midfield stalls inside home block (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563351",
+      "league": "Championship",
+      "homeTeam": "Lincoln",
+      "awayTeam": "West Brom",
+      "match_time": "15:00",
+      "match_highlight": "Visiting goalkeeping edge meets Lincoln dead-ball threat amid midfield absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563351,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers West Brom's primary second-half 1:2 away victory alongside the modal 1:1 draw branch, as confirmed midfield absences and a 50/50 Price check make a single away call less resilient."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.77 lambda and 52.3% cumulative Dixon-Coles density—plus 6 of 11 venue-specific Over 2.5 games for both teams—outweigh recent low-scoring snapshots."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 55.3% model probability, Lincoln's 45.5% set-piece scoring share, and West Brom conceding in 9 of 11 away league matches."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns West Brom's attacking and shot-stopping superiority with Over 2.5 and BTTS Yes, while 1:1 captures the highest raw Poisson cell (12.2%)."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (24.6%) and 3 goals (22.2%) form the two highest-density individual buckets inside the 2.77-lambda distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "West Brom have been level at half-time in 7 of 11 away games before accelerating strongly after the break, making Draw-Loss primary and Draw-Draw the main second-half stalemate branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:52:48 UTC"
+}
