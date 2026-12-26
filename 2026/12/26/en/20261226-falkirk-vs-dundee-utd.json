@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556744,
+    "matchup": "Falkirk vs Dundee Utd",
+    "home_team": "Falkirk",
+    "away_team": "Dundee Utd",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-falkirk-vs-dundee-utd/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Falkirk vs Dundee Utd: Expected Goals, Defensive Fragility & Boxing Day Match Intelligence",
+    "meta": {
+      "matchId": "1556744",
+      "league": "Premiership",
+      "matchup": "Falkirk vs Dundee Utd",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dundee Utd hold the stronger repeatable route to avoid defeat in an open Boxing Day contest anchored around 1:2 and 1:1.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Dundee Utd's away win script via superior xG balance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals and BTTS Yes supported by 3.03 combined lambda and Dundee Utd's 8-of-9 road Over 2.5 run (Confidence: Moderate, Value: High)",
+      "HT/FT Win-Loss reversal risk if early Falkirk pressure gives way to second-half fatigue and dead-ball exposure (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556744",
+      "league": "Premiership",
+      "homeTeam": "Falkirk",
+      "awayTeam": "Dundee Utd",
+      "match_time": "15:00",
+      "match_highlight": "Bain's shot-stopping wall faces Dundee Utd's set-piece threat amid injury blows.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556744,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Dundee Utd's primary 1:2 edge against Falkirk's depleted back line and the 1:1 draw script if Cameron's absence and Bain's saves compress finishing."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.03 combined lambda, porous xGA profiles (1.94 home, 1.67 away), and Dundee Utd's 8-of-9 away Over 2.5 rate favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides exceed 76% scoring probability with weak clean-sheet baselines (20.4% and 23.7%), yielding a 61.3% BTTS model projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Dundee Utd's attacking and set-piece edge over Falkirk's injured flanks; 1:1 retains the modal Dixon-Coles stalemate if Bain excels."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Model goal density concentrates tightly on 3 and 2 total goals (around 45% combined baseline), matching the 1:2 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Both teams score over 61% of goals pre-break and Dundee Utd have 0 away HT draws; Loss-Loss captures a protected away lead while Win-Draw covers a Falkirk opener pegged back."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:26:47 UTC"
+}
