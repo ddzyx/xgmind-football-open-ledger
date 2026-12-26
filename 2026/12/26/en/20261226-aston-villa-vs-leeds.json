@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557527,
+    "matchup": "Aston Villa vs Leeds",
+    "home_team": "Aston Villa",
+    "away_team": "Leeds",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-26 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261226-aston-villa-vs-leeds/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Aston Villa vs Leeds: Expected Goals, Midfield Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1557527",
+      "league": "Premier League",
+      "matchup": "Aston Villa vs Leeds",
+      "matchTime": "2026-12-26 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Aston Villa's intact progressive front four against an Ampadu-less Leeds midfield tilts the balance toward Home Win / Draw in a high-probability BTTS contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Aston Villa's home attacking output and Leeds' midfield suspension (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes fueled by Villa's 12.5% home clean-sheet rate and depleted central shields (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency if James Trafford's +5.4 goals-prevented form blunts Villa's finishing efficiency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557527",
+      "league": "Premier League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds",
+      "match_time": "12:30",
+      "match_highlight": "Intact Villa attack targets Ampadu-less Leeds amid mutual midfield absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557527,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Villa breakthrough led by Manzambi and Jackson alongside a 1:1 stalemate reflecting Villa's 50% home draw rate; a single win call underweights Villa's three missing central midfielders."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.76 lambda (52.1% Over 2.5), Villa's 62.5% home Over 2.5 rate, and dual midfield suspensions point past two goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Villa's 12.5% home clean-sheet rate (1.55 xGA) and Leeds' 40.2% set-piece reliance support both attacks scoring."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Villa's 1.60 xG against an Ampadu-less pivot; 1:1 captures the top Poisson density (12.6%) if Trafford excels."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 home breakthrough while 2 goals covers the tight 1:1 road-resistance script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Sub-30% venue first-half goal shares point to a level interval before Villa break through late or settle at 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 00:37:45 UTC"
+}
