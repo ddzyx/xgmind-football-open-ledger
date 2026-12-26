@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556747,
+    "matchup": "ST Johnstone vs Aberdeen",
+    "home_team": "ST Johnstone",
+    "away_team": "Aberdeen",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-st-johnstone-vs-aberdeen/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling ST Johnstone vs Aberdeen: Expected Goals (xG), Defensive Fragility & Match Analysis",
+    "meta": {
+      "matchId": "1556747",
+      "league": "Premiership",
+      "matchup": "ST Johnstone vs Aberdeen",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "ST Johnstone to win or draw in an open, two-way Premiership contest featuring goals at both ends represents the most balanced analytical projection for Round 20 at McDiarmid Park.",
+    "possibilityAssessment": [
+      "Primary 1X2 thesis covering Home Win / Draw with Home Win leading on model weight (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals supported by a 3.26 combined lambda and Both Teams To Score Yes at 65.2% (Confidence: Moderate, Value: High)",
+      "Aberdeen half-time lead fading into a second-half draw or home turnaround based on 50% HT-lead drop rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556747",
+      "league": "Premiership",
+      "homeTeam": "ST Johnstone",
+      "awayTeam": "Aberdeen",
+      "match_time": "15:00",
+      "match_highlight": "Identical 1.37 xG attacks meet zero home clean sheets at McDiarmid Park.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556747,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers ST Johnstone edging a tight home battle (2:1) while guarding against a high-probability 1:1 draw, as zero home clean sheets and 1.97 xGA weaken a standalone home call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.26 combined lambda (63.2% Over 2.5 probability) and two porous defences conceding 1.97 and 1.80 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 65.2% BTTS Yes probability, ST Johnstone keeping zero home clean sheets in eight games, and both sides posting 1.37 xG per match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects ST Johnstone's cleaner finishing and one-goal home winning pattern, while 1:1 captures the Poisson matrix's modal 10.7% draw cell."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.2%) and two goals (20.9%) form the two highest-density exact-total outcomes in the Dixon-Coles distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Win-Win captures ST Johnstone exploiting Aberdeen's four-for-four away collapse when trailing at half-time, while Loss-Draw reflects Aberdeen surrendering half of their half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:30:11 UTC"
+}
