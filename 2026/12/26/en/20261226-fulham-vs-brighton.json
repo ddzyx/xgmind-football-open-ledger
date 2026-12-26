@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557531,
+    "matchup": "Fulham vs Brighton",
+    "home_team": "Fulham",
+    "away_team": "Brighton",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-fulham-vs-brighton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Fulham vs Brighton: Expected Goals (xG), Injury Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1557531",
+      "league": "Premier League",
+      "matchup": "Fulham vs Brighton",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win captures Brighton's commanding midfield and personnel advantage while accounting for a live 1:1 stalemate branch in West London.",
+    "possibilityAssessment": [
+      "Draw / Away Win via Brighton's 65.7 MF-OTI, 9 set-piece goals, and Fulham's six confirmed absences alongside road-draw coverage (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes aligned with a 3.00 combined lambda, ~1.46-1.48 dual tracked xGA, and Bart Verbruggen's +7.6 goals-prevented variance (Confidence: Moderate, Value: Moderate)",
+      "HT/FT Reversal Win-Loss capturing Fulham's 75.0% lead-not-won rate against Brighton's 72.7% second-half away scoring share (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557531",
+      "league": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Fulham face possession-dominant Brighton without captain Lewis Dunk.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557531,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Brighton win leads due to midfield dominance and Fulham's suspensions/injuries, while Draw covers Brighton's 3W-2D-3L away record and 1:1 modal Poisson scoreline."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda of 3.00, dual ~1.46-1.48 xGA, and missing defensive organizers push probabilities to 57.7% Over 2.5 despite lower historical surface totals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Fulham score in 6 of 7 home games (72.7% model floor) facing a Dunk-less backline, while Brighton project an 81.7% scoring probability (60.0% BTTS Yes)."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Primary 1:2 reflects Brighton's second-half edge over depleted Fulham; 1:1 captures the 11.6% modal Poisson draw scenario."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (23.0%) hold the top two exact-total buckets, bridging the primary 1:2 edge and secondary 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Brighton score just 27.3% of away goals before half-time while Fulham stand level at HT in 56.2% of games, setting up a decisive second-half fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:10:52 UTC"
+}
