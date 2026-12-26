@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593728,
+    "matchup": "Adelaide United vs Central Coast Mariners",
+    "home_team": "Adelaide United",
+    "away_team": "Central Coast Mariners",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-27 09:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-adelaide-united-vs-central-coast-mariners/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Adelaide United vs Central Coast Mariners Prediction: xG Gulf & Caretaker Reset — Model Analysis",
+    "meta": {
+      "matchId": "1593728",
+      "league": "A-League",
+      "matchup": "Adelaide United vs Central Coast Mariners",
+      "matchTime": "2026-12-27 09:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Central Coast Mariners are projected to avoid defeat against Adelaide United in a high-scoring encounter featuring goals from both sides.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by superior visitor xG difference and dual managerial shake-up dynamics (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes aligned with lambda_total 3.42 and compromised defensive units (Confidence: High, Value: Moderate)",
+      "HT/FT Win-Loss reversal risk if fast-starting Adelaide surrender another half-time advantage (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593728",
+      "league": "A-League",
+      "homeTeam": "Adelaide United",
+      "awayTeam": "Central Coast Mariners",
+      "match_time": "09:00",
+      "match_highlight": "Dual caretakers meet as Mariners' superior xG targets leaky Adelaide.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1593728,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Central Coast lead the matchup on aligned xG (+0.87 xGD/game) and recent interim stability, while Trent Sainsbury's absence leaves an open draw live alongside an away victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined expectancy of 3.42 goals (66.4% Over 2.5) and consensus 1.44 totals pricing align cleanly around porous defensive profiles."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Adelaide have zero league clean sheets in 8 games while Central Coast miss Trent Sainsbury, driving 67.1% BTTS Yes expectancy."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 mirrors the 1.55 vs 1.87 lambda ratio and Over 2.5/BTTS Yes thesis, while 2:2 captures the open-draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals is the modal Poisson outcome (21.8%), with four goals (18.6%) capturing defensive collapse upside."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss follows Central Coast's low away first-half goal share (20%) and second-half punch, while Win-Draw covers Adelaide blowing another early lead."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 21:07:35 UTC"
+}
