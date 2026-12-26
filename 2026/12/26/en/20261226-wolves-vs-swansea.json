@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563358,
+    "matchup": "Wolves vs Swansea",
+    "home_team": "Wolves",
+    "away_team": "Swansea",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-wolves-vs-swansea/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Wolves vs Swansea: Expected Goals, Midfield Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1563358",
+      "league": "Championship",
+      "matchup": "Wolves vs Swansea",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wolves project as the strongest full-time winner against a depleted Swansea side in a contest expected to surpass 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Home Win — Wolves control territory and convert superior chance volume at Molineux (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes — 3.01 total lambda and both sides' strong home/away scoring floors support multi-goal exchange (Confidence: Moderate, Value: High)",
+      "Vigouroux shot-stopping resistance — peak goalkeeping compresses margin toward a narrow win or 1:1 draw (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563358",
+      "league": "Championship",
+      "homeTeam": "Wolves",
+      "awayTeam": "Swansea",
+      "match_time": "15:00",
+      "match_highlight": "Intact Wolves progression targets Swansea's injury-hit central midfield screen.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563358,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Wolves pair a 1.81 vs 0.92 xG/xGA profile and 7W-3D-1L home record with Swansea's severe midfield absence list, anchoring a single Home Win around 2:1."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.01 lambda, 57.9% baseline Over 2.5 probability, and 81.8% away Over rate for Swansea strongly favor 3+ goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wolves scored in all 11 home matches while Swansea scored in 10 of 11 away and face a Djiga-less back line, matching the 55.7% BTTS baseline."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "Both winning margins reflect Wolves' midfield edge converting 2-3 goals while active finishers Eom Ji-Sung and Vipotnik breach once."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals captures the favored 2:1 baseline under midfield depletion, while two goals retains the unadjusted 22.8% Poisson peak."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Wolves won 5 of 5 home matches when leading at HT and Swansea trailed HT in 6 of 11 away; Draw-Win covers second-half fatigue breakout."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 04:14:45 UTC"
+}
