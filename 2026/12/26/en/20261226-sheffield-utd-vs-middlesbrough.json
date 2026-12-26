@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563355,
+    "matchup": "Sheffield Utd vs Middlesbrough",
+    "home_team": "Sheffield Utd",
+    "away_team": "Middlesbrough",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261226-sheffield-utd-vs-middlesbrough/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sheffield Utd vs Middlesbrough Prediction & Match Analysis: Can Leaders Cope Without Lankshear?",
+    "meta": {
+      "matchId": "1563355",
+      "league": "Championship",
+      "matchup": "Sheffield Utd vs Middlesbrough",
+      "matchTime": "2026-12-26 12:30 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Sheffield Utd are projected to avoid defeat against league leaders Middlesbrough at Bramall Lane in a tight, goal-exchanging contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Backed by Elo parity and strong Bramall Lane metrics against a market-favoured visitor (Confidence: Moderate, Value: High)",
+      "Both Teams To Score - Yes: Aligned with 59.1% season BTTS frequencies for both clubs and 1.67 market pricing (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals: Supported by 52.9% baseline probability and identical 54.5% venue Under 2.5 rates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563355",
+      "league": "Championship",
+      "homeTeam": "Sheffield Utd",
+      "awayTeam": "Middlesbrough",
+      "match_time": "12:30",
+      "match_highlight": "Lankshear absence tests Boro attack at resilient Bramall Lane.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1563355,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both the primary 1:1 stalemate and secondary 2:1 home win because Lankshear's absence narrows Boro's away edge while Blades' own right-flank absences cap single-outcome certainty."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by 52.9% baseline Under 2.5 probability, 54.5% venue Under 2.5 rates for both teams, and Boro losing 15.1 xGOT striker Lankshear."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 59.1% season BTTS rates for both sides, Boro's 27.3% away clean-sheet rate, and 2.00 vs 1.32 xG/match attacking output."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Poisson matrix at 13.2% under balanced Elo expectations, while 2:1 captures Sheffield Utd's set-piece edge."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.0%) and three goals (21.6%) represent the top two baseline outcomes around a 2.56 lambda total."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Tight first-half pressing favors an interval deadlock, splitting into a 1:1 stalemate or a second-half home set-piece breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 00:46:29 UTC"
+}
