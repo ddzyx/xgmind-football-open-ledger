@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563354,
+    "matchup": "QPR vs Bristol City",
+    "home_team": "QPR",
+    "away_team": "Bristol City",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-qpr-vs-bristol-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "QPR vs Bristol City Tactical Breakdown & Probabilistic Modeling: Defensive Crisis Meets Relegation Slide",
+    "meta": {
+      "matchId": "1563354",
+      "league": "Championship",
+      "matchup": "QPR vs Bristol City",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "QPR's clear home expected-goals edge favors a Home Win / Draw projection in a competitive, high-chance contest where both teams are positioned to score.",
+    "possibilityAssessment": [
+      "QPR Home Win / Draw covering both a home victory and a draw branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and Both Teams To Score: Yes aligned with mutual clean-sheet fragility (Confidence: Moderate, Value: Moderate)",
+      "Late QPR breakthrough yielding 2:1, with 1:1 serving as the primary stalemate alternative (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563354",
+      "league": "Championship",
+      "homeTeam": "QPR",
+      "awayTeam": "Bristol City",
+      "match_time": "15:00",
+      "match_highlight": "Depleted QPR backline faces set-piece danger against winless, managerless Robins.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563354,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers QPR's superior attacking process (2:1 primary) alongside a 1:1 stalemate branch driven by QPR's four unavailable defenders and home draw rate, rather than forcing a single call with elevated defensive variance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.81 goal expectancy, Bristol City's 1.55 xGA (14 conceded in their last five), and QPR's depleted backline align with 53.3% model and ~54.8% market-implied Over 2.5 expectations."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Neither defense protects clean sheets reliably (18.2% QPR, 9.1% Bristol City), and Jimmy Dunne's absence leaves QPR exposed to Bristol City's 40.4% set-piece threat despite Scott Twine's injury."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Adjusting the tight Dixon-Coles matrix for QPR's depleted central defense shifts mass off 2:0/1:0 shutouts onto 2:1 as the primary convergence point and 1:1 as the key draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the Poisson total-goal peak across 2 goals (24.3%) and 3 goals (22.3%), edging 3 goals first to reflect defensive absences and recent 3+ goal fixtures."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Bristol City have drawn seven of 11 away first halves (33.3% first-half goal share), setting up a cagey opening before QPR push for a second-half breakthrough or settle for a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 04:01:48 UTC"
+}
