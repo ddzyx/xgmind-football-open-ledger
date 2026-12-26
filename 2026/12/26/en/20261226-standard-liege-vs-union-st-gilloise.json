@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558724,
+    "matchup": "Standard Liege vs Union St. Gilloise",
+    "home_team": "Standard Liege",
+    "away_team": "Union St. Gilloise",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-26 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261226-standard-liege-vs-union-st-gilloise/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Standard Liege vs Union St. Gilloise Prediction & Match Analysis: Key Absences & xG Preview",
+    "meta": {
+      "matchId": "1558724",
+      "league": "Jupiler Pro League",
+      "matchup": "Standard Liege vs Union St. Gilloise",
+      "matchTime": "2026-12-26 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Union St. Gilloise are projected to avoid defeat in Liege, with a narrow second-half 1:2 away win leading ahead of a 1:1 draw branch.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes (Confidence: Moderate, Value: Moderate)",
+      "Exact 1:1 Draw hedge scenario (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558724",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Standard Liege",
+      "awayTeam": "Union St. Gilloise",
+      "match_time": "19:45",
+      "match_highlight": "Unbeaten leaders test depleted hosts after level first halves.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558724,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:2 Union St. Gilloise win (50.7%) and the 1:1 draw script (23.3%), as Mac Allister's absence and Standard's home resilience make a single call too narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda of 3.23 and 62.6% Over 2.5 model probability align with both teams surpassing 2.5 in 10 of 15 league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks project strong scoring floors (Standard 73.3%, Union 85.2%) with 62.9% modeled BTTS probability and confirmed absences in both backlines."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Over 2.5, BTTS Yes, and Union's away winning profile, while 1:1 covers the top individual Dixon-Coles density (10.5%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.2%) and two goals (21.1%) are the two highest-probability buckets in the exact-total distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams skew heavily toward level half-times at tonight's venues, with Union winning all four away HT draws and Draw-Draw covering the stalemate fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 08:12:54 UTC"
+}
