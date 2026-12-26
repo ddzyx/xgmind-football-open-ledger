@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563348,
+    "matchup": "Bolton vs Burnley",
+    "home_team": "Bolton",
+    "away_team": "Burnley",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261226-bolton-vs-burnley/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Bolton vs Burnley: Expected Goals (xG), Injury Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1563348",
+      "league": "Championship",
+      "matchup": "Bolton vs Burnley",
+      "matchTime": "2026-12-26 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bolton's central playmaking edge against an injury-depleted Burnley backline favors a home win with draw protection in a high-scoring exchange.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Bolton's four-wins-in-five surge and Burnley's 1.92 xGA fragility (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes supported by 3.54 combined lambda and 72.7% venue BTTS rates (Confidence: Moderate, Value: Moderate)",
+      "1:1 Score Draw Hedge reflecting Bolton's 54.5% home loss rate, Larrazabal's suspension, and Burnley's 11-draw resilience (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563348",
+      "league": "Championship",
+      "homeTeam": "Bolton",
+      "awayTeam": "Burnley",
+      "match_time": "12:30",
+      "match_highlight": "Bolton creators target Burnley's depleted defense amid right-flank suspension",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563348,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Bolton's primary attacking edge (2:1) alongside a 1:1 draw script because Larrazabal's suspension, Dalby's fitness doubt, and Burnley's 11-draw profile make a single win call overly narrow."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.54 combined lambda, 68.6% Poisson Over 2.5 expectancy, and both defenses conceding above 1.75 xGA per game."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both Bolton at home and Burnley away have scored in 10 of 11 league matches while posting 72.7% venue BTTS rates."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 captures Bolton's central creation against Burnley's porous backline, while 1:1 covers a lower-efficiency branch if Dalby misses out."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "The top two Poisson goal counts (21.5% and 19.0%) reflect open transitional play between two leaky defenses."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Bolton's 73.3% home first-half goal share backs Win-Win, while Draw-Draw covers a tighter opening half without Larrazabal."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 00:43:37 UTC"
+}
