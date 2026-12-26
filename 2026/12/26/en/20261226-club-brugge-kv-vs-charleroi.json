@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558717,
+    "matchup": "Club Brugge KV vs Charleroi",
+    "home_team": "Club Brugge KV",
+    "away_team": "Charleroi",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-26 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261226-club-brugge-kv-vs-charleroi/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Club Brugge KV vs Charleroi Prediction & Match Analysis: Midfield Edge vs Defensive Fragility — xG Preview",
+    "meta": {
+      "matchId": "1558717",
+      "league": "Jupiler Pro League",
+      "matchup": "Club Brugge KV vs Charleroi",
+      "matchTime": "2026-12-26 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Club Brugge KV's unbeaten home league dominance and superior midfield progression point to an open home victory over Charleroi with three or more total goals.",
+    "possibilityAssessment": [
+      "Club Brugge KV Home Win backed by 61.6% model probability and 66.9 vs 51.8 MF-OTI edge (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals driven by 3.52 combined lambda and 80.0% home league Over 2.5 frequency (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: Yes supported by 63.6% model expectancy and Charleroi's second-half transition threat (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558717",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Club Brugge KV",
+      "awayTeam": "Charleroi",
+      "match_time": "12:30",
+      "match_highlight": "Vanaken and Forbs test Charleroi's depleted left flank at Jan Breydel.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558717,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Club Brugge KV's 6W-1D-0L home league record, intact creative core, and 2.47 xG per match outweigh Charleroi's transition threat in a projected 2:1 or 3:1 victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.52 combined goal lambda, 68.3% model Over 2.5 projection, and Brugge's 80.0% league Over 2.5 rate strongly point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Club Brugge KV have scored in all 15 league games while keeping clean sheets in just 33.3%, matching a 63.6% BTTS model expectation against Charleroi's 1.75 xG attack."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 leads the Dixon-Coles matrix at 9.6% density and reflects Brugge's narrow home control, while 3:1 (7.4%) captures Charleroi's recent three-goal defensive concessions."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Total goal probabilities peak at 3 goals (21.5%) and 4 goals (18.9%), aligning directly with Brugge's high shot volume and Charleroi's 1.37 xGA per game."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Club Brugge KV have led at half-time in 85.7% of home league matches (Win-Win), while Charleroi's 71.4% away half-time draw rate makes a second-half home breakthrough (Draw-Win) the primary alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 00:40:41 UTC"
+}
