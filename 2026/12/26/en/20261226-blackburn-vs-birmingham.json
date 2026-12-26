@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563347,
+    "matchup": "Blackburn vs Birmingham",
+    "home_team": "Blackburn",
+    "away_team": "Birmingham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-blackburn-vs-birmingham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Blackburn vs Birmingham Prediction & Match Analysis: Depleted Rovers vs Blues xG — Scoreline Preview",
+    "meta": {
+      "matchId": "1563347",
+      "league": "Championship",
+      "matchup": "Blackburn vs Birmingham",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Birmingham City's superior chance creation, goalkeeping edge, and set-piece threat face a resilient Blackburn home scoring record, supporting a Draw / Away Win outcome alongside Over 2.5 and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on Birmingham's 1.76 xG/match and Blackburn's defensive absences with draw coverage for Ewood Park parity (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 combined with BTTS Yes backed by 2.99 combined lambda, 72.7% Blackburn home Over/BTTS rates, and depleted home backline (Confidence: Moderate, Value: High)",
+      "1:1 draw or HT/FT Loss-Draw second-half Blackburn rally reflecting Rovers' 50.0% home half-time-deficit recovery rate and Blues' recent concession spike (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563347",
+      "league": "Championship",
+      "homeTeam": "Blackburn",
+      "awayTeam": "Birmingham",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Rovers backline tests Blues left flank and set pieces.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563347,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Birmingham's superior xG, set-piece edge, and goalkeeping against a weakened host (1:2) plus a resilient home draw (1:1), as nearly balanced Elo-adjusted probabilities make a single away call fragile."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.99 lambda, 57.5% model Over probability, Blackburn's 8-of-11 home Over 2.5 record, and key home defensive absences favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model projects 60.6% BTTS Yes as Blackburn score in 10 of 11 home games while Birmingham carry 1.76 xG/match against a reshuffled Rovers backline without Balázs Tóth."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns Birmingham's creation and set-piece edge with Blackburn's home scoring floor; 1:1 captures the 11.8% modal baseline draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4% baseline, boosted by defensive absences) leads alongside 2 goals (23.0% modal baseline) across the primary 1:2 and secondary 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Six straight competitive meetings reached half-time at 0:0 and Blackburn score just 29.4% of home goals before the break, framing a second-half fork between a Blues winner and a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:43:36 UTC"
+}
