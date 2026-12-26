@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593727,
+    "matchup": "Melbourne City vs Auckland",
+    "home_team": "Melbourne City",
+    "away_team": "Auckland",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-27 07:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-melbourne-city-vs-auckland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Melbourne City vs Auckland Prediction & Match Analysis: Nabbout Out Tests City's High Press — xG Preview",
+    "meta": {
+      "matchId": "1593727",
+      "league": "A-League",
+      "matchup": "Melbourne City vs Auckland",
+      "matchTime": "2026-12-27 07:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "With the market overrating Melbourne City's home edge at 1.95 against a near-level expected-goal baseline, projecting Auckland to avoid defeat via Draw / Away Win captures the strongest probabilistic balance.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by a tight stalemate script as both sides trade goals inside a controlled total (Confidence: Moderate, Value: High)",
+      "Under 2.5 total goals paired with BTTS: Yes reflecting 2.38 combined lambda alongside defensive gaps at both ends (Confidence: Moderate, Value: Moderate)",
+      "Narrow Melbourne City set-piece comeback win (2:1) if aerial dominance overwhelms a reshuffled visiting defense (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593727",
+      "league": "A-League",
+      "homeTeam": "Melbourne City",
+      "awayTeam": "Auckland",
+      "match_time": "07:00",
+      "match_highlight": "Nabbout out, Pijnaker sidelined; City high press meets Auckland counters.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1593727,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the modal 1:1 draw and the live 1:2 away counter-attack win, because Nabbout's confirmed absence weakens City's ceiling while Pijnaker's absence makes a single away-win call fragile."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.38 lambda, a 57.5% Dixon-Coles Under 2.5 baseline, high big-chance waste on both sides, and Nabbout's absence pull total scoring below 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Auckland have conceded in every away game and lose Nando Pijnaker, while Bayliss and Brook maintain Auckland's 100% away and H2H scoring floor against City."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "Primary 1:1 sits atop the Dixon-Coles matrix (13.7%), while 1:2 captures Auckland's vertical transition upside without conceding a clean-sheet assumption."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.9%) leads the baseline goal distribution, with three goals (20.8%) capturing the open transition branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Loss-Loss"
+        ],
+        "comment": "Both clubs draw more than 57% of first halves overall for Draw-Draw, while Auckland's 66.7% away first-half goal share drives the Loss-Loss alternate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 19:07:55 UTC"
+}
