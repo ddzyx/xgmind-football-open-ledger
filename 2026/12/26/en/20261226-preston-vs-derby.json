@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563353,
+    "matchup": "Preston vs Derby",
+    "home_team": "Preston",
+    "away_team": "Derby",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-preston-vs-derby/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Preston vs Derby Prediction & Match Analysis: Can Decimated Hosts Break Derby? — xG & Scoreline",
+    "meta": {
+      "matchId": "1563353",
+      "league": "Championship",
+      "matchup": "Preston vs Derby",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Model consensus favors Preston to take at least a point in a competitive Boxing Day relegation clash, combining 72.16% Home Win / Draw coverage with an expectation for both depleted defenses to concede.",
+    "possibilityAssessment": [
+      "Preston Home Win or Draw behind 46.3% win and 25.86% draw model probabilities (Confidence: Moderate, Value: High)",
+      "Over 2.5 total goals supported by a 2.94 combined lambda and 56.3% cumulative probability despite Under 2.5 market shading (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score Yes aligned with 57.2% model baseline and Derby road scoring threats against a 9.1% home clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563353",
+      "league": "Championship",
+      "homeTeam": "Preston",
+      "awayTeam": "Derby",
+      "match_time": "15:00",
+      "match_highlight": "Injury-ravaged defenses meet as Zetterström shields Derby's 2.07 xGA.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563353,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 2:1 Preston breakthrough driven by superior xG and set pieces and the 1:1 draw branch necessitated by Preston's injury crisis and poor home record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.94 lambda, 56.3% Over 2.5 probability, and key center-back absences on both sides outweigh cagey historical head-to-heads."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Matches the 57.2% model projection and 1.80 market pricing, with Preston keeping only a 9.1% clean-sheet rate and Derby surrendering 2.07 xGA per game."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Anchors on the two highest-probability Poisson outcomes aligning with Home Win / Draw and BTTS Yes."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Captures the 45.8% combined Dixon-Coles mass across the 3-goal (22.4%) and 2-goal (23.4%) scoring bands."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects Preston's 45.5% home half-time draw rate and Derby's late road fragility, leading to either a second-half home breakthrough or a level finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:58:57 UTC"
+}
