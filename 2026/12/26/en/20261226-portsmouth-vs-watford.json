@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563352,
+    "matchup": "Portsmouth vs Watford",
+    "home_team": "Portsmouth",
+    "away_team": "Watford",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-26 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261226-portsmouth-vs-watford/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Portsmouth vs Watford Prediction & Match Analysis: Injury-Hit Attack vs Leaky Away Defense — xG Preview",
+    "meta": {
+      "matchId": "1563352",
+      "league": "Championship",
+      "matchup": "Portsmouth vs Watford",
+      "matchTime": "2026-12-26 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Portsmouth hold the stronger baseline platform at Fratton Park against winless-away Watford, though missing attackers warrant retaining the draw alongside a home win.",
+    "possibilityAssessment": [
+      "Home Win / Draw leads as the core 1X2 range backed by a 77.6% combined model share (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals aligns with lambda_total 2.41 and Portsmouth's five-match low-scoring sequence (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No holds a modest quantitative edge at 54.0% over even market pricing on Watford's away blank rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563352",
+      "league": "Championship",
+      "homeTeam": "Portsmouth",
+      "awayTeam": "Watford",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Portsmouth attack tests Watford's winless road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563352,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both modal scripts (1:0 home win and 1:1 draw) because Watford's away defensive collapse favors Portsmouth while Pompey's confirmed frontline injuries make a single win call too narrow."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.41 combined lambda, 56.7% model probability, market lean at 1.73, and Portsmouth's depleted attacking unit."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Backed by 54.0% model probability, Watford's 0.86 lambda and 54.5% away failed-to-score rate, and Portsmouth's five consecutive BTTS No league games."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "The top two Dixon-Coles matrix outcomes (13.3% and 12.6%), balancing Portsmouth's narrow home edge against their recent finishing drought."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Reflects the two highest-density bins in the Poisson goal distribution (26.7% and 21.0%), keeping Under 2.5 primary with an upside branch for Watford's open recent tempo."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Portsmouth lead at halftime in 45.5% of home games while Watford trail at the break in 72.7% of away trips; Win-Draw captures the key second-half stall risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-26 03:55:42 UTC"
+}
