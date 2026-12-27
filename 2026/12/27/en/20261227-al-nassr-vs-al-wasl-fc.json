@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1629946,
+    "matchup": "Al-Nassr vs Al-Wasl FC",
+    "home_team": "Al-Nassr",
+    "away_team": "Al-Wasl FC",
+    "league": "AFC Champions League Elite",
+    "kickoff_utc": "2026-12-27 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-al-nassr-vs-al-wasl-fc/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Nassr vs Al-Wasl FC Prediction & Match Analysis: Mass Rotation Shifts the Balance — Scoreline Preview",
+    "meta": {
+      "matchId": "1629946",
+      "league": "AFC Champions League Elite",
+      "matchup": "Al-Nassr vs Al-Wasl FC",
+      "matchTime": "2026-12-27 16:00 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "An away-leaning Draw / Away Win trajectory anchors the personnel-adjusted outlook for Al-Wasl FC at Al-Awwal Park.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Al-Wasl FC winning on the road (Confidence: Moderate, Value: High)",
+      "Over 2.5 Total Goals with Both Teams To Score: Yes (Confidence: High, Value: High)",
+      "Secondary 2:2 draw branch covering Al-Nassr home resistance (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1629946",
+      "league": "AFC Champions League Elite",
+      "homeTeam": "Al-Nassr",
+      "awayTeam": "Al-Wasl FC",
+      "match_time": "16:00",
+      "match_highlight": "Al-Nassr rotate eight top regulars against full-strength Al-Wasl FC.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1629946,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Al-Wasl FC lead on full-strength squad continuity against Al-Nassr's heavily rotated XI, while Draw covers home scoring grit against a visiting defense with zero continental clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "All 10 combined league-phase matches for both sides cleared 2.5 goals, and Al-Nassr's improvised backline elevates defensive vulnerability even after downward attacking recalibration."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs hold 0% clean-sheet rates in the AFC Champions League Elite, pairing Al-Wasl's 3.00 goals per match with Kingsley Coman's threat at Al-Awwal Park."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 reflects full-strength Al-Wasl FC outscoring depleted Al-Nassr, while 2:2 covers Al-Wasl's defensive lapses and recent domestic draw pattern."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Removing Al-Nassr's elite foreign finishers moderates the 5.28 baseline lambda into a high-probability 3-to-4-goal window."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "A cautious opening half from Al-Nassr's rotated side sets up level half-time parity before either Al-Wasl's experience secures victory or late lapses yield a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 04:17:05 UTC"
+}
