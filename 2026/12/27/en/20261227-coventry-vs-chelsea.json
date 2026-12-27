@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557528,
+    "matchup": "Coventry vs Chelsea",
+    "home_team": "Coventry",
+    "away_team": "Chelsea",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-27 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-coventry-vs-chelsea/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Coventry vs Chelsea Prediction & Match Analysis: Can Chelsea's Patchwork Backline Hold? — xG Preview",
+    "meta": {
+      "matchId": "1557528",
+      "league": "Premier League",
+      "matchup": "Coventry vs Chelsea",
+      "matchTime": "2026-12-27 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Chelsea lead as the stronger attacking side inside a Draw / Away Win framework, paired with Over 2.5 goals and BTTS: Yes expectations.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes supported by 3.21 combined lambda and aligned market pricing (Confidence: Moderate, Value: High)",
+      "1:1 draw or Loss-Draw half-time lead surrender as the key variance script (Confidence: Low, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557528",
+      "league": "Premier League",
+      "homeTeam": "Coventry",
+      "awayTeam": "Chelsea",
+      "match_time": "14:00",
+      "match_highlight": "Lampard faces Alonso as depleted Chelsea visit vulnerable Coventry",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557528,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Chelsea's leading win script (1:2) via superior firepower alongside the 1:1 draw branch driven by their reshaped backline and 2W-1D-4L road record, where a single away call carries too much variance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by combined lambda 3.21, 62.2% model probability, aligned market pricing (1.53), and both teams exceeding 2.5 goals in over 62% of league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defences concede heavily (1.75 and 1.60 xGA/match) with 3 or fewer clean sheets each across 16 matches, yielding 64.0% BTTS probability."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 anchors Chelsea's attacking and Elo advantage over Coventry's missing forwards, while 1:1 reflects the highest single raw matrix density (10.8%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the top two buckets in the Dixon-Coles distribution (3 goals at 22.2%, 2 goals at 21.3%)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Draw-Loss captures Chelsea's second-half quality skew from frequent level halves, while Loss-Draw covers their away habit of surrendering half-time leads."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 02:07:44 UTC"
+}
