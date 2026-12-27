@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601673,
+    "matchup": "Arezzo vs Vicenza Virtus",
+    "home_team": "Arezzo",
+    "away_team": "Vicenza Virtus",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-arezzo-vs-lr-vicenza/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arezzo vs Vicenza Virtus Prediction & Match Analysis: Can Depleted Visitors Hold? — xG Preview",
+    "meta": {
+      "matchId": "1601673",
+      "league": "Serie B",
+      "matchup": "Arezzo vs Vicenza Virtus",
+      "matchTime": "2026-12-27 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arezzo project as the justified home-win selection against an injury-depleted Vicenza Virtus side, anchored by a primary 2:1 scoreline expectation.",
+    "possibilityAssessment": [
+      "Arezzo Home Win anchored by full-strength creative core vs depleted visitors (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals supported by combined 3.20 lambda and porous defensive baselines (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score Yes with Win-Draw second-half risk contingency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601673",
+      "league": "Serie B",
+      "homeTeam": "Arezzo",
+      "awayTeam": "Vicenza Virtus",
+      "match_time": "14:00",
+      "match_highlight": "Depleted Vicenza backline faces surging Arezzo attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601673,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Arezzo's full-strength core and strong home form align decisively against a Vicenza side missing seven regulars including Cuomo, Merkaj, and suspended Valoti."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.20 expected-goal baseline and Vicenza's 2.35 xGA per match support Over 2.5 goals, converging on the 2:1 primary projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Vicenza's 72.2% league BTTS rate, set-piece efficiency, and Arezzo's 1.61 xGA per match keep a visiting reply live despite attacking absences."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 matches Arezzo's pattern of one-goal wins against leaky defenses, while 2:0 covers a clean-sheet outcome if Vicenza's depleted frontline blanks."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) and two goals (21.4%) lead the Dixon-Coles distribution and reflect adjusted scoring expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Win reflects both clubs' 50% half-time draw rates and Arezzo's second-half surge, while Win-Draw captures Arezzo's 66.7% lead-not-won risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 02:10:44 UTC"
+}
