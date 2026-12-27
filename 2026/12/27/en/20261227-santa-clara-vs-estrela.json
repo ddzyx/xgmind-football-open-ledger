@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575588,
+    "matchup": "Santa Clara vs Estrela",
+    "home_team": "Santa Clara",
+    "away_team": "Estrela",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-27 15:30:00",
+    "source_url": "https://xgmind.com/matches/20261227-santa-clara-vs-estrela/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Santa Clara vs Estrela: Expected Goals (xG), Injury Risks & Match Analysis",
+    "meta": {
+      "matchId": "1575588",
+      "league": "Primeira Liga",
+      "matchup": "Santa Clara vs Estrela",
+      "matchTime": "2026-12-27 15:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lean toward Home Win / Draw alongside Under 2.5 total goals in a tightly contested Primeira Liga fixture projected around 1:1 or 1:0.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction: Home Win / Draw, led by Santa Clara's 47.98% blended win share with the Draw formally retained (Confidence: Moderate, Value: Moderate)",
+      "Totals angle: Under 2.5 total goals supported by combined lambda 2.45 and 55.7% model share (Confidence: Moderate, Value: High)",
+      "BTTS decoupling angle: BTTS Yes centered on a tight 1:1 script reflecting venue scoring splits (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575588",
+      "league": "Primeira Liga",
+      "homeTeam": "Santa Clara",
+      "awayTeam": "Estrela",
+      "match_time": "15:30",
+      "match_highlight": "Azores defensive discipline meets Estrela's leaky road back line.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575588,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Santa Clara's leading win share (47.98%) and the Draw (27.22%) because 1:1 edges 1:0 in exact density and Paciência's absence softens single-win security."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined lambda 2.45, 55.7% model probability, market Under 1.75 pricing, and four straight Under 2.5 H2Hs anchor a low-scoring profile."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Baseline BTTS is near even (49.5% Yes), but 85.7% away BTTS for Estrela and 62.5% home BTTS for Santa Clara tilt the primary 1:1 script to Yes."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:0"
+        ],
+        "comment": "1:1 (13.3%) leads the matrix on venue BTTS and home draw frequency, while 1:0 (11.5%) captures Santa Clara's defensive edge."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (26.5%) and 3 goals (21.2%) represent the top two exact-total buckets while 0-2 goals aggregate to 55.7% Under 2.5."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Estrela's 85.7% away HT-draw rate anchors a level break, splitting into a home second-half breakthrough or a persistent stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 03:37:29 UTC"
+}
