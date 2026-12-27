@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557529,
+    "matchup": "Crystal Palace vs Arsenal",
+    "home_team": "Crystal Palace",
+    "away_team": "Arsenal",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-27 19:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-crystal-palace-vs-arsenal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Crystal Palace vs Arsenal Prediction & Match Analysis: Injury-Hit Eagles vs League Leaders — xG Preview",
+    "meta": {
+      "matchId": "1557529",
+      "league": "Premier League",
+      "matchup": "Crystal Palace vs Arsenal",
+      "matchTime": "2026-12-27 19:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling and aligned Premier League expected-goals baselines project a controlled Arsenal away win (1:2 primary, 0:2 secondary) built on a second-half surge against an injury-depleted Crystal Palace squad.",
+    "possibilityAssessment": [
+      "Arsenal Away Win anchored by 1.81 xG vs 2.12 xGA defensive gap and 2.23 away lambda (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes supported by 3.37 combined lambda and Palace's 6/7 home trend (Confidence: Moderate, Value: Moderate)",
+      "Arsenal 0:2 shutout branch if Palace's missing strikers blunt Nketiah's box threat (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557529",
+      "league": "Premier League",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Arsenal",
+      "match_time": "19:00",
+      "match_highlight": "Depleted Palace attack meets Arsenal's second-half midfield control.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557529,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Arsenal's superior midfield progression, set-piece edge, freshness advantage, and Palace's eight confirmed injuries justify a single Away Win centered on 1:2 and 0:2."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.37 lambda, 65.4% baseline Over 2.5 probability, and Palace's 2.12 xGA home fragility support three or more total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Palace scored in 6/7 home league games and Arsenal conceded in all five December fixtures, keeping BTTS Yes slightly favored despite Palace's striker injuries."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 tops the Dixon-Coles matrix (9.7%) and matches Arsenal's one-goal win tendency, while 0:2 (8.6%) covers the injury-driven shutout branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three (21.9%) and two (20.0%) represent the two highest-density total-goal buckets across the combined Poisson scoring distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Arsenal won 7/8 league games level at half-time (3/3 away) while scoring 66.7% of away goals after the break, making Draw-Loss lead Loss-Loss."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 07:07:30 UTC"
+}
