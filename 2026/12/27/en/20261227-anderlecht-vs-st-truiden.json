@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558716,
+    "matchup": "Anderlecht vs St. Truiden",
+    "home_team": "Anderlecht",
+    "away_team": "St. Truiden",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-27 12:30:00",
+    "source_url": "https://xgmind.com/matches/20261227-anderlecht-vs-st-truiden/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Anderlecht vs St. Truiden Tactical Breakdown & Preview: Can Lotto Park's Defense Contain 2.05 xG?",
+    "meta": {
+      "matchId": "1558716",
+      "league": "Jupiler Pro League",
+      "matchup": "Anderlecht vs St. Truiden",
+      "matchTime": "2026-12-27 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling favors Anderlecht Win or Draw (Home Win / Draw), leaning toward a 2:1 home victory with Over 2.5 goals and Both Teams To Score.",
+    "possibilityAssessment": [
+      "Primary 1X2 call Home Win / Draw led by Anderlecht at Lotto Park (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS Yes driven by 3.18 combined lambda (Confidence: Moderate, Value: High)",
+      "HT/FT Loss-Draw reversal risk if St. Truiden strike first before tiring (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558716",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Anderlecht",
+      "awayTeam": "St. Truiden",
+      "match_time": "12:30",
+      "match_highlight": "Home clean-sheet strength clashes with St. Truiden's high-event away attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558716,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the leading 2:1 home win driven by Lotto Park stability and the 1:1 modal draw branch supported by St. Truiden's 2.05 xG/match attack; a single call underweights Anderlecht's 65.2% big-chance waste."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda of 3.18 (61.6% Over 2.5 probability) aligns with St. Truiden hitting Over 2.5 in 6 of 7 away league matches and 12 of 15 overall."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "BTTS Yes carries 60.4% model probability as St. Truiden score 2.27 goals per game (0/7 away clean sheets) while Anderlecht average 1.80 xG/match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Anchored by 2.00 vs 1.18 team lambdas: 2:1 (9.8%) captures the primary home win over a leaky road defense, while 1:1 (10.3%) hedges the top modal draw."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Exact totals of 3 goals (22.3%) and 2 goals (21.5%) represent the two highest-density bins in the Dixon-Coles distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams score under 38% of their goals before half-time and Anderlecht went level at HT in 4 of 7 home matches, converting 3 into second-half wins."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 00:37:53 UTC"
+}
