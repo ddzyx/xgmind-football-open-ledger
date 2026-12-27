@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558719,
+    "matchup": "Gent vs Antwerp",
+    "home_team": "Gent",
+    "away_team": "Antwerp",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-27 17:30:00",
+    "source_url": "https://xgmind.com/matches/20261227-gent-vs-antwerp/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Gent vs Antwerp: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1558719",
+      "league": "Jupiler Pro League",
+      "matchup": "Gent vs Antwerp",
+      "matchTime": "2026-12-27 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Model projections center on Gent avoiding defeat at Planet Group Arena in an open, both-teams-scoring contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Gent's 80.2% blended model coverage (Confidence: Moderate, Value: High)",
+      "Over 2.5 total goals supported by a 3.06 combined lambda (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes with a 54.9% baseline probability (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558719",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Gent",
+      "awayTeam": "Antwerp",
+      "match_time": "17:30",
+      "match_highlight": "Depleted Gent defense meets Antwerp's leaky 2.17 xGA backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558719,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Gent win leads on home strength and Antwerp's 2.17 xGA, while draw covers Gent's missing center-backs and Antwerp's road scoring floor where a single call would be riskier."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.06 lambda, Antwerp's 85.7% away Over 2.5 rate, and depleted Gent center-backs favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Antwerp generate 1.52 xG per match against a weakened Gent backline while holding only a 14.3% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 balances Gent's home win edge with defensive losses; 1:1 captures the Poisson-backed stalemate branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Both 3 and 2 goals tie atop the modeled Poisson goal distribution at 22.4% probability each."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Gent convert 100% of home HT draws to wins while Antwerp lose 100% of away HT draws; Draw-Draw covers the stalemate fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 05:37:51 UTC"
+}
