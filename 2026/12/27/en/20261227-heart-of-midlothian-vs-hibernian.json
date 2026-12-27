@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556745,
+    "matchup": "Heart Of Midlothian vs Hibernian",
+    "home_team": "Heart Of Midlothian",
+    "away_team": "Hibernian",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-27 12:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-heart-of-midlothian-vs-hibernian/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Heart Of Midlothian vs Hibernian Prediction & Match Analysis: Can Hearts' xG Exploit Hibs' Defense?",
+    "meta": {
+      "matchId": "1556745",
+      "league": "Premiership",
+      "matchup": "Heart Of Midlothian vs Hibernian",
+      "matchTime": "2026-12-27 12:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Heart Of Midlothian project to win a high-tempo Premiership derby at Tynecastle Park with both teams getting on the scoresheet.",
+    "possibilityAssessment": [
+      "Home Win supported by 7-1-1 home league record, 2.13 xG/gm output, and 54.92% blended model probability (Confidence: Moderate, Value: High)",
+      "Over 2.5 goals and BTTS Yes anchored by 3.53 combined lambda and 9/9 Hearts home league games exceeding 2.5 (Confidence: High, Value: Moderate)",
+      "HT/FT Loss-Win reversal risk if Hibernian score first before Hearts mount a second-half home comeback (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556745",
+      "league": "Premiership",
+      "homeTeam": "Heart Of Midlothian",
+      "awayTeam": "Hibernian",
+      "match_time": "12:00",
+      "match_highlight": "Hearts' clinical home attack tests Hibs' one-clean-sheet defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556745,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Anchored by the 2:1 and 3:1 core scorelines, Heart Of Midlothian's home strength and +12.0 midfield playmaking edge outweigh Hibernian's away resilience."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.53 total xG lambda, 68.5% model probability, and 9/9 Tynecastle Park league games over 2.5 strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hearts score in every league game (88.7% modeled) while Hibs clear a 74.1% scoring probability against a 1.35 xGA home defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 is the #1 Dixon-Coles outcome (9.4%), with 3:1 (6.8%) reflecting Hearts' five multi-goal home league wins."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (21.5%) and four (19.0%) goals represent the top two probability buckets under a 3.53 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Hearts converted all five home half-time leads into wins, while Hibs' 25% away first-half goal share makes Draw-Win the main fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 00:07:36 UTC"
+}
