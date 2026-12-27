@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601679,
+    "matchup": "Mantova vs Padova",
+    "home_team": "Mantova",
+    "away_team": "Padova",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-mantova-vs-padova/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Mantova vs Padova Prediction & Match Analysis: Can Sorrentino Hold Off Modesto's Attack? — xG Preview",
+    "meta": {
+      "matchId": "1601679",
+      "league": "Serie B",
+      "matchup": "Mantova vs Padova",
+      "matchTime": "2026-12-27 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Mantova project as the stronger regulation-time side in Serie B Round 19, supported by a 2:1 primary scoreline, Over 2.5 goals, and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Mantova Home Win backed by 57.29% blended probability and 1.66 vs 1.04 xG gap (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by 3.07 combined lambda and Padova's 8-of-9 road scoring record (Confidence: Moderate, Value: Moderate)",
+      "2:0 clean-sheet win or Draw-Draw stalemate if depleted Padova attack fails to convert transitions (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601679",
+      "league": "Serie B",
+      "homeTeam": "Mantova",
+      "awayTeam": "Padova",
+      "match_time": "14:00",
+      "match_highlight": "Mantova's shot-heavy attack tests Padova's depleted back three.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601679,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Mantova's healthy creative spine and 1.66 xG output overpower a Padova defense missing Dellavalle, Pastina, and Carissoni, anchoring the 2:1 and 2:0 home-win projections."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.07 combined lambda and 59.2% baseline probability favor at least three goals given Mantova's attacking volume and Padova's 1.75 xGA away vulnerability."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams project strongly to score (Mantova 88.0%, Padova 61.3%; BTTS Yes 54.4%) as Padova scored in 8 of 9 away matches against Mantova's 1.42 xGA defense."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 (9.9%) reconciles Home Win, Over 2.5, and BTTS: Yes, while 2:0 (10.4%) captures Mantova's clean-sheet home-win pattern if Padova's missing forwards stall."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (22.3%) sit virtually tied atop the Dixon-Coles exact-total distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Mantova stood level at half-time in 7 of 9 home games and Padova lost 3 of 4 away ties after the break, making Draw-Win primary and Draw-Draw the main second-half stalemate fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 02:23:12 UTC"
+}
