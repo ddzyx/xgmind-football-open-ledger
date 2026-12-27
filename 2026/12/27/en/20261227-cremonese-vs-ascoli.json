@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601677,
+    "matchup": "Cremonese vs Ascoli",
+    "home_team": "Cremonese",
+    "away_team": "Ascoli",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-cremonese-vs-ascoli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cremonese vs Ascoli Prediction & Match Analysis: Rizzo's Ban vs Bonazzoli Return — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1601677",
+      "league": "Serie B",
+      "matchup": "Cremonese vs Ascoli",
+      "matchTime": "2026-12-27 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Quantitative modeling favors Cremonese to avoid defeat at the Stadio Giovanni Zini in an open Serie B contest projecting over 2.5 total goals with both sides scoring.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Cremonese's 72.07% blended probability to avoid defeat (Confidence: Moderate, Value: High)",
+      "Over 2.5 total goals and BTTS Yes aligned with the 2.95 lambda total and weak opposing xGA profiles (Confidence: Moderate, Value: Moderate)",
+      "1:1 draw contingency covering both clubs' high seasonal stalemate frequency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601677",
+      "league": "Serie B",
+      "homeTeam": "Cremonese",
+      "awayTeam": "Ascoli",
+      "match_time": "14:00",
+      "match_highlight": "Rizzo's suspension tests Ascoli as Bonazzoli returns for Cremonese.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601677,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Derived from the 2:1 primary and 1:1 secondary scripts, pairing the leading home win (46.06%) with the draw (26.01%) because five home absences and both teams' heavy draw records weaken a single-result call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.95 lambda expectation, 56.6% model probability, and porous xGA metrics (1.40 vs 1.58) with Rizzo suspended tilt the full distribution above 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 59.6% baseline probability, high single-side scoring rates (80.0% home, 73.8% away), low clean-sheet shares (22.2% vs 27.8%), and key defensive absences on both sides."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 unifies the home-edge, Over 2.5, and BTTS Yes conclusions, while 1:1 captures the modal exact scoreline (11.9%) within the high-frequency draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) and 2 goals (23.3%) cover 45.7% of the goal distribution and match the 2:1 and 1:1 tactical trajectories."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Ascoli's 61.1% half-time draw rate points toward a level interval before either Cremonese push through late (Draw-Win) or another stalemate holds (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 02:16:45 UTC"
+}
