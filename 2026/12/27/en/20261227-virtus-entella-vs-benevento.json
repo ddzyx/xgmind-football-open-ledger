@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601678,
+    "matchup": "Virtus Entella vs Benevento",
+    "home_team": "Virtus Entella",
+    "away_team": "Benevento",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-virtus-entella-vs-benevento/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Virtus Entella vs Benevento: Expected Goals, Maita Ban & Match Intelligence",
+    "meta": {
+      "matchId": "1601678",
+      "league": "Serie B",
+      "matchup": "Virtus Entella vs Benevento",
+      "matchTime": "2026-12-27 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Benevento hold the stronger overall attacking baseline and Elo advantage against winless-in-five Virtus Entella, supporting a Draw / Away Win direction within a low-scoring Under 2.5 match script.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals via tight 0:1 or 1:1 progression (Confidence: Moderate, Value: High)",
+      "Cagey 0:0 or narrow home containment if Prisco struggles to break Entella's 3-5-2 (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601678",
+      "league": "Serie B",
+      "homeTeam": "Virtus Entella",
+      "awayTeam": "Benevento",
+      "match_time": "14:00",
+      "match_highlight": "Maita's suspension meets Entella's zero-clean-sheet home defense in Chiavari.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601678,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Benevento's leading away-win probability (0:1) and the high-density stalemate branch (1:1); a single Away Win would ignore Maita's ban and Benevento's 2W-1D-5L road record."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Aligned with the 2.31 combined lambda (59.3% Under 2.5 model probability), Entella's 66.7% home Under 2.5 rate, and slower central progression without Maita."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Matches the 0:1 primary scoreline and 52.8% baseline BTTS No lean, anchored by Entella's 50.0% season failed-to-score rate and Benevento's 37.5% road blank rate."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 leads on aggregate away-win expectancy and Entella's recent scoring drought, while 1:1 captures the top unadjusted model density (13.8%) and Entella's home draw resilience."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Top two cells of the total-goal distribution (2 goals at 27.1%, 1 goal at 21.6%), fully consistent with a 2.31 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams go into half-time level frequently (55.6% Entella home, 62.5% Benevento away; 0/8 Benevento away HT leads), splitting in the second half toward Benevento's 40% HT-draw conversion or Entella's 60% home persistence."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 02:19:57 UTC"
+}
