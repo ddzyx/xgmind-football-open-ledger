@@ -1,39 +1,59 @@
-# XG Mind AI — Open Football Forecast & Verification Ledger
+# XG Mind — Open Football Forecast Ledger & Audit
 
-![Settled Matches](https://img.shields.io/badge/Settled%20Matches-5329-059669?style=flat-square) ![All-Time 1X2](https://img.shields.io/badge/All--Time%201X2-68.2%25-059669?style=flat-square) ![30-Day 1X2](https://img.shields.io/badge/30D%201X2-70.8%25-0284C7?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026-12-27%2007%3A06%20UTC-slate?style=flat-square)
+[![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
+[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,934-blue)](https://xgmind.com/performance/)
+[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
+[![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
 
-Non-retrospective, pre-match timestamped football match intelligence archive powered by Poisson expected goals (xG) modeling and multivariable player ratings.
-Every fixture is published before kickoff and settled automatically against official full-time results—losses are never deleted or edited.
+> **Compiled from pre-match timestamped briefings and post-match official results by [XG Mind](https://xgmind.com/).**
 
-## Live Verified Performance Summary
+This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
 
-| Window | Settled Matches | 1X2 Direction | Over/Under 2.5 | BTTS (Tracked) | Exact Score |
-|---|---:|---:|---:|---:|---:|
-| **All-Time Public Ledger** | 5,329 | **68.2%** (3,632/5,329) | 54.7% | 55.9% (1,618) | 19.9% |
-| **Rolling 30 Days** | 1,015 | **70.8%** (719/1,015) | 59.5% | 57.4% (1,012) | 20.7% |
+- **Last Updated (UTC)**: 2026-12-27 22:30 UTC
+- **Total Settled Matches**: **4,934**
+- **Cumulative 1X2 Hit Rate**: **68.5%**
+- **Cumulative Over/Under 2.5 Hit Rate**: **54.6%**
+- **Cumulative Exact Score Hit Rate**: **20.1%**
 
-## Recent Settled Fixtures (Audit Sample)
+## Monthly Verification Breakdown
 
-| Date (UTC) | Fixture | Competition | FT Score | 1X2 | O/U 2.5 | Exact Score | Report |
-|---|---|---|---|---|---|---|---|
-| 2026-12-26 | Newcastle vs Manchester City | Premier League | `1-2` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261226-newcastle-vs-manchester-city/) |
-| 2026-12-26 | Standard Liege vs Union St. Gilloise | Jupiler Pro League | `0-3` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261226-standard-liege-vs-union-st-gilloise/) |
-| 2026-12-26 | RAAL La Louvière vs SK Beveren | Jupiler Pro League | `0-1` | MISS | MISS | MISS | [Audit](https://xgmind.com/matches/20261226-raal-la-louviere-vs-sk-beveren/) |
-| 2026-12-26 | Kilmarnock vs Rangers | Premiership | `1-4` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261226-kilmarnock-vs-rangers/) |
-| 2026-12-26 | Hull City vs Liverpool | Premier League | `1-1` | HIT | MISS | HIT | [Audit](https://xgmind.com/matches/20261226-hull-city-vs-liverpool/) |
-| 2026-12-26 | OH Leuven vs KVC Westerlo | Jupiler Pro League | `0-0` | HIT | MISS | MISS | [Audit](https://xgmind.com/matches/20261226-oh-leuven-vs-kvc-westerlo/) |
-| 2026-12-26 | Avellino vs Juve Stabia | Serie B | `6-0` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261226-avellino-vs-juve-stabia/) |
-| 2026-12-26 | Wolves vs Swansea | Championship | `2-2` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261226-wolves-vs-swansea/) |
-| 2026-12-26 | West Ham vs Norwich | Championship | `1-1` | MISS | MISS | MISS | [Audit](https://xgmind.com/matches/20261226-west-ham-vs-norwich/) |
-| 2026-12-26 | Stoke City vs Wrexham | Championship | `1-2` | MISS | MISS | MISS | [Audit](https://xgmind.com/matches/20261226-stoke-city-vs-wrexham/) |
+| Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
+| :--- | ---: | ---: | ---: | ---: |
+| 2026-12 | 798 | 71.1% | 59.9% | 21.1% |
+| 2026-11 | 2,058 | 69.6% | 53.5% | 20.6% |
+| 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
+| 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
 
-## Terminal & Open Research Links
+## Latest 15 Settled Fixtures
 
-- **Full Public Track Record**: [https://xgmind.com/performance/](https://xgmind.com/performance/)
-- **Live Pre-Match Screener**: [https://xgmind.com/screener/](https://xgmind.com/screener/)
-- **Empirical Methodology & Audits**: [https://xgmind.com/blog/](https://xgmind.com/blog/)
-- **Open Datasets (Zenodo / Figshare / CSV)**: [https://xgmind.com/data/](https://xgmind.com/data/)
-- **Daily Top 3 Briefings (Telegram)**: [https://t.me/xgmind_ai](https://t.me/xgmind_ai)
+| Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| 2026-12-27 | Premier League | Crystal Palace vs Arsenal | `1-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261227-crystal-palace-vs-arsenal/) |
+| 2026-12-27 | Serie B | Sampdoria vs Hellas Verona | `2-3` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261227-sampdoria-vs-hellas-verona/) |
+| 2026-12-27 | Jupiler Pro League | KV Mechelen vs Zulte Waregem | `2-1` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261227-kv-mechelen-vs-zulte-waregem/) |
+| 2026-12-27 | Jupiler Pro League | Gent vs Antwerp | `3-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261227-gent-vs-antwerp/) |
+| 2026-12-27 | Premier League | Manchester United vs Nottingham Forest | `2-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261227-manchester-united-vs-nottingham-forest/) |
+| 2026-12-27 | Serie B | Cesena vs Pisa | `2-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261227-cesena-vs-pisa/) |
+| 2026-12-27 | AFC Champions League Elite | Al-Nassr vs Al-Wasl FC | `1-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261227-al-nassr-vs-al-wasl-fc/) |
+| 2026-12-27 | Primeira Liga | Santa Clara vs Estrela | `4-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261227-santa-clara-vs-estrela/) |
+| 2026-12-27 | Jupiler Pro League | Genk vs Lommel United | `0-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261227-genk-vs-lommel-united/) |
+| 2026-12-27 | Serie B | Sudtirol vs Carrarese | `0-3` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261227-sudtirol-vs-carrarese/) |
+| 2026-12-27 | Serie B | Mantova vs Padova | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261227-mantova-vs-padova/) |
+| 2026-12-27 | Serie B | Virtus Entella vs Benevento | `1-0` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261227-virtus-entella-vs-benevento/) |
+| 2026-12-27 | Serie B | Cremonese vs Ascoli | `1-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261227-cremonese-vs-ascoli/) |
+| 2026-12-27 | Serie B | Catanzaro vs Empoli | `0-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261227-catanzaro-vs-empoli/) |
+| 2026-12-27 | Serie B | Arezzo vs Vicenza Virtus | `1-1` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261227-arezzo-vs-lr-vicenza/) |
 
----
-*Disclaimer: All reports and datasets are statistical research outputs for analytical purposes only, never financial or betting advice.*
+## Repository Files
+
+- [`ledger/settled_predictions.csv`](ledger/settled_predictions.csv) — Full settled verification ledger in UTF-8 CSV format.
+- [`ledger/summary.json`](ledger/summary.json) — Machine-readable summary metrics.
+- `YYYY/MM/DD/en/*.json` & `*.md` — Individual pre-match briefings and post-match settlements synced in real time.
+
+## Official Resources
+
+- **Live Terminal**: https://xgmind.com/
+- **Interactive Public Performance Ledger**: https://xgmind.com/performance/
+- **Quantitative Methodology & Poisson Modeling**: https://xgmind.com/methodology/
+- **Empirical Research Blog**: https://xgmind.com/blog/
+- **Public Read-Only MCP Endpoint**: `https://xgmind.com/mcp`
