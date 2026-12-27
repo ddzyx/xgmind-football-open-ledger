@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601676,
+    "matchup": "Cesena vs Pisa",
+    "home_team": "Cesena",
+    "away_team": "Pisa",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 16:15:00",
+    "source_url": "https://xgmind.com/matches/20261227-cesena-vs-pisa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Cesena vs Pisa Prediction & Match Analysis: Can Scuffet's Injury Offset Cesena's Slump? — xG Preview",
+    "meta": {
+      "matchId": "1601676",
+      "league": "Serie B",
+      "matchup": "Cesena vs Pisa",
+      "matchTime": "2026-12-27 16:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "XG Mind AI projects Cesena to avoid defeat at Dino Manuzzi in a tightly balanced Serie B Round 19 encounter where both defenses appear likely to concede.",
+    "possibilityAssessment": [
+      "Full-Time 1X2: Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes (Confidence: Moderate, Value: High)",
+      "Total Goals Line: Under 2.5 (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601676",
+      "league": "Serie B",
+      "homeTeam": "Cesena",
+      "awayTeam": "Pisa",
+      "match_time": "16:15",
+      "match_highlight": "Backup keeper Confente faces Cesena's high press without Mangraviti.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601676,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the modal 1:1 stalemate and a 2:1 home breakthrough; a single call would understate Cesena's draw frequency alongside Pisa's attacking xG floor."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Despite a 2.83 raw lambda total, acute big-chance waste (73.2% Cesena, 69.5% Pisa), Siano's +5.3 goals prevented, and Tramoni's fitness doubt favour a tighter goal ceiling."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sub-25% clean-sheet projections and confirmed defensive losses of Scuffet and Mangraviti support both sides scoring (model BTTS Yes: 57.9%)."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix (12.4%), while 2:1 (8.3%) captures Cesena breaking through late against Pisa's depleted back line."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (24.2%) and three goals (22.3%) represent the two highest-density outcomes in the projected goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Win-Draw reflects Cesena's 50% lead-not-won rate across half-time leads, while Draw-Win captures a cagey opening half yielding a late home breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 04:40:55 UTC"
+}
