@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601675,
+    "matchup": "Catanzaro vs Empoli",
+    "home_team": "Catanzaro",
+    "away_team": "Empoli",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-catanzaro-vs-empoli/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Catanzaro vs Empoli Prediction & Match Analysis: Midfield Absences vs 1.81 xGA — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1601675",
+      "league": "Serie B",
+      "matchup": "Catanzaro vs Empoli",
+      "matchTime": "2026-12-27 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Catanzaro carry a clear home territorial and squad-availability edge against injury-hit Empoli, while mutual 1.70+ xGA exposure supports goals at both ends with 2:1 edging 1:1.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Catanzaro's unbeaten home scoring floor and Empoli's three confirmed midfield/flank injuries (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by a 3.03 combined lambda and both defenses conceding over 1.70 xGA per game (Confidence: Moderate, Value: High)",
+      "1:1 Score Draw contingency if elevated big-chance waste suppresses a second-half Catanzaro breakthrough (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601675",
+      "league": "Serie B",
+      "homeTeam": "Catanzaro",
+      "awayTeam": "Empoli",
+      "match_time": "14:00",
+      "match_highlight": "Depleted Empoli midfield visits Catanzaro's leaky home attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601675,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Catanzaro lead the script (2:1) via home solidity and Empoli's three confirmed absences, yet a 1.81 xGA defense makes retaining the 1:1 draw safer than a single home-win call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda of 3.03, 58.3% Over 2.5 simulation probability, and strong venue-split Over rates (62.5% home, 66.7% away) back three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Catanzaro scored in 8/8 home games while keeping just 1/18 clean sheets overall, and Empoli scored in 8/9 away trips (59.6% model BTTS probability)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Personnel-adjusted projection prioritizes 2:1 (9.6% baseline) as Empoli's midfield attrition tells late, while 1:1 (11.2% baseline) covers finishing-waste friction."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "The goal distribution peaks tightly across 2 goals (22.7%) and 3 goals (22.4%), with Empoli's defensive absences tipping primary preference toward 3."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both clubs generate under 39% of venue goals before half-time; Catanzaro are 3-for-3 winning level home intervals, with Draw-Draw covering stalled finishing."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 02:13:43 UTC"
+}
