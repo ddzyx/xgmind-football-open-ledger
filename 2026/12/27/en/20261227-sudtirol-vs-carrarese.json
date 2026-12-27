@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601682,
+    "matchup": "Sudtirol vs Carrarese",
+    "home_team": "Sudtirol",
+    "away_team": "Carrarese",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 14:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-sudtirol-vs-carrarese/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sudtirol vs Carrarese Prediction & Match Analysis: xG Clash vs Plizzari's Save Streak — Scoreline Preview",
+    "meta": {
+      "matchId": "1601682",
+      "league": "Serie B",
+      "matchup": "Sudtirol vs Carrarese",
+      "matchTime": "2026-12-27 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Carrarese's superior 1.46 xG / 1.12 xGA open-play profile supports Draw / Away Win alongside Under 2.5 goals and BTTS: No in a tight Serie B contest at Stadio Druso.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Carrarese's +0.67 net xG/match differential vs Sudtirol's 1.44 xGA exposure (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals and BTTS: No aligned with 9/9 Sudtirol home Under 2.5 fixtures and a 2.27 combined lambda (Confidence: Moderate, Value: High)",
+      "Goalless Lock 0:0 contingency mirroring February's prior-season meeting if Plizzari extends peak shot-stopping (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601682",
+      "league": "Serie B",
+      "homeTeam": "Sudtirol",
+      "awayTeam": "Carrarese",
+      "match_time": "14:00",
+      "match_highlight": "Carrarese's xG dominance collides with Plizzari's shot-stopping wall.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601682,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Carrarese's 0:1 structural xG breakthrough and the 1:1 stalemate, as Plizzari's +5.6 goals prevented and Carrarese's finishing waste make a single call weaker."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined 2.27 lambda, 60.4% independent model lean, and 9 of 9 Sudtirol home Serie B matches under 2.5 point to tight scoring containment."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Both clubs recorded BTTS in only 8 of 18 league games (3/9 home for Sudtirol, 3/8 away for Carrarese), supporting the 53.4% model lean and 0:1 primary scoreline."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Carrarese's +0.67 net xG/match edge and 1.12 xGA defense; 1:1 covers the modal matrix cell if set plays unlock a draw."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.3%) and one goal (22.1%) lead the exact-goal probability distribution around a 2.27 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams score 67–70% of season goals after half-time and went 0:0 at the break in both 2025–26 meetings, framing a level half before late separation or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 02:26:43 UTC"
+}
