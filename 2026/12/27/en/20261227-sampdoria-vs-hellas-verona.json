@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1601681,
+    "matchup": "Sampdoria vs Hellas Verona",
+    "home_team": "Sampdoria",
+    "away_team": "Hellas Verona",
+    "league": "Serie B",
+    "kickoff_utc": "2026-12-27 18:30:00",
+    "source_url": "https://xgmind.com/matches/20261227-sampdoria-vs-hellas-verona/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sampdoria vs Hellas Verona: Expected Goals, Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1601681",
+      "league": "Serie B",
+      "matchup": "Sampdoria vs Hellas Verona",
+      "matchTime": "2026-12-27 18:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Statistical parity meets key defensive depletion at Luigi Ferraris, positioning Hellas Verona to avoid defeat and marginally favor a narrow 1:2 away win while both teams clear the scoring threshold.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Draw / Away Win, prioritizing an Away Win led by Daniel Mosquera with Draw retained as stalemate cover (Confidence: Moderate, Value: Moderate)",
+      "Scoring & BTTS Thesis: Over 2.5 Goals paired with BTTS: Yes across a 2.75 combined lambda and depleted back lines (Confidence: Moderate, Value: Moderate)",
+      "Contingency Reversal Thesis: HT/FT Loss-Win if Sampdoria's returning bench catalysts overturn a Verona half-time lead (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1601681",
+      "league": "Serie B",
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Hellas Verona",
+      "match_time": "18:30",
+      "match_highlight": "Gartenmann's suspension leaves Sampdoria exposed against clinical striker Daniel Mosquera.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1601681,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both Verona's 1:2 edge over a Gartenmann-less Sampdoria defense and the 12.7% modal 1:1 stalemate, as neither side's injury profile justifies a single-outcome call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.75 lambda (51.9% Over 2.5), Sampdoria's 6-of-8 home Over 2.5 trend, and both teams' defensive casualties favor a 3-goal encounter."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "56.4% Poisson BTTS probability backed by Sampdoria scoring in all 8 home games, 16.7% home season clean sheets, and Verona's 1.71 xG attack."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects Mosquera exploiting central absences against a scoring host, while 1:1 captures the highest baseline Poisson density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with Over 2.5 and defensive absences, while 2 goals covers the 24.8% baseline Poisson peak under tighter early tempo."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Verona were level at half-time in 5 of 8 away matches, making a level break before a decisive away breakthrough (1:2) or stalemate (1:1) the core fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 06:44:09 UTC"
+}
