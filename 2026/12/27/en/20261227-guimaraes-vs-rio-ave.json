@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575589,
+    "matchup": "Guimaraes vs Rio Ave",
+    "home_team": "Guimaraes",
+    "away_team": "Rio Ave",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-27 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-guimaraes-vs-rio-ave/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Guimaraes vs Rio Ave Prediction & Match Analysis: Samu Ban Tests Home xG Edge — Scoreline Preview",
+    "meta": {
+      "matchId": "1575589",
+      "league": "Primeira Liga",
+      "matchup": "Guimaraes vs Rio Ave",
+      "matchTime": "2026-12-27 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backing Guimaraes to avoid defeat (`Home Win / Draw`) in a tight, low-scoring contest anchored at Under 2.5 goals and BTTS: No best reconciles superior home metrics with verified key absences.",
+    "possibilityAssessment": [
+      "Primary direction: Home Win / Draw — leading with a narrow home victory backed by high pressing and xG superiority, while retaining draw coverage for lineup disruption (Confidence: Moderate, Value: High)",
+      "Secondary angle: Under 2.5 total goals with BTTS: No — aligned with the 2.41 combined lambda and Rio Ave's 57.1% away failed-to-score rate (Confidence: Moderate, Value: Moderate)",
+      "Contingency angle: HT/FT reversal branch (Loss-Draw or Loss-Win) if Rio Ave strike early before fading against late home pressure (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575589",
+      "league": "Primeira Liga",
+      "homeTeam": "Guimaraes",
+      "awayTeam": "Rio Ave",
+      "match_time": "16:00",
+      "match_highlight": "Samu suspended and Mendes out test Guimaraes' xG dominance",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575589,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both a narrow 1:0 home win driven by superior xG/xGA control and a 1:1 stalemate script because Samu's suspension and João Mendes' ACL tear weaken a single-win call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined lambda of 2.41 (56.7% Under 2.5), Guimaraes' 66.7% league Under 2.5 rate, and Samu's absence support a restrained goal total."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Rio Ave generate just 0.73 xG per match and failed to score in 57.1% of away league outings against a Guimaraes defense permitting 0.92 xGA."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 is the Poisson modal outcome (14.5%) matching BTTS: No and Under 2.5; 1:1 (11.6%) covers the transition-threat draw branch."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals tops the baseline distribution at 26.6%, while one goal is elevated alongside Samu's suspension and tight away scoring floors."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Guimaraes reached half-time level in 60.0% of league matches (33.3% 1H goal share), pointing to a late breakthrough (Draw-Win) or persistent stalemate (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 04:11:10 UTC"
+}
