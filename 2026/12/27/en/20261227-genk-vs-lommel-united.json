@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558718,
+    "matchup": "Genk vs Lommel United",
+    "home_team": "Genk",
+    "away_team": "Lommel United",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-27 15:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-genk-vs-lommel-united/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Genk vs Lommel United Prediction & Match Analysis: Fast Starts vs Road Resilience — Scoreline Preview",
+    "meta": {
+      "matchId": "1558718",
+      "league": "Jupiler Pro League",
+      "matchup": "Genk vs Lommel United",
+      "matchTime": "2026-12-27 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Genk Home Win is the primary quantitative direction for this Matchday 16 derby, anchored by a projected 2:1 full-time scoreline.",
+    "possibilityAssessment": [
+      "Genk Home Win driven by 5W-1D-1L Cegeka Arena form, progressive midfield control, and blended 54.21% model probability (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes reflecting a 2.86 combined goal lambda and fragile clean-sheet floors for both clubs (Confidence: Moderate, Value: Moderate)",
+      "Loss-Draw HT/FT contingency tracking Lommel's habit of surrendering away halftime leads into draws (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558718",
+      "league": "Jupiler Pro League",
+      "homeTeam": "Genk",
+      "awayTeam": "Lommel United",
+      "match_time": "15:00",
+      "match_highlight": "Fast-starting Genk test an injury-hit Lommel defense before winter break.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558718,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Genk hold a 54.21% blended win probability backed by 5W-1D-1L home form and a depleted visiting defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined goal lambda of 2.86 and Genk's 5-in-7 home Over 2.5 trend support a 54.5% Over 2.5 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Lommel scored in 6 of 7 away league matches while Genk kept clean sheets in only 4 of 15 overall (56.4% model BTTS Yes)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 is the peak Home Win baseline scoreline (9.7%) matching Over 2.5 and BTTS Yes; 2:0 (8.5%) covers a Genk clean-sheet win."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals reflect open recent form and Lommel defensive absences; two goals cover the tight baseline alternative (24.0%)."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Loss-Draw"
+        ],
+        "comment": "Genk converted all 4 home halftime leads into wins, while Lommel turned 3 of 7 away halftime leads into draws."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 03:07:36 UTC"
+}
