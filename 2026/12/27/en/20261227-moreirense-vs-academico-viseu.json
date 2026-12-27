@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575587,
+    "matchup": "Moreirense vs Academico Viseu",
+    "home_team": "Moreirense",
+    "away_team": "Academico Viseu",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-27 16:00:00",
+    "source_url": "https://xgmind.com/matches/20261227-moreirense-vs-academico-viseu/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Moreirense vs Academico Viseu: Expected Goals, Goalkeeper Divergence & Match Intelligence",
+    "meta": {
+      "matchId": "1575587",
+      "league": "Primeira Liga",
+      "matchup": "Moreirense vs Academico Viseu",
+      "matchTime": "2026-12-27 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Academico Viseu project to avoid defeat against Moreirense in a competitive, goal-trading fixture anchored by a Draw / Away Win direction.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes (Confidence: Moderate, Value: High)",
+      "HT/FT Reversal Win-Loss contingency (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575587",
+      "league": "Primeira Liga",
+      "homeTeam": "Moreirense",
+      "awayTeam": "Academico Viseu",
+      "match_time": "16:00",
+      "match_highlight": "Goalkeeping swing meets two fragile Primeira Liga defenses.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575587,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the leading 1:2 visiting win script and the high-density 1:1 stalemate, as a single away call underprices Moreirense's rest and Elo resistance while a home lean ignores their goalkeeping deficit."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.76 combined lambda, 52.1% baseline Over 2.5 density, and 71.4% Over 2.5 frequency across both teams' venue splits."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Academico Viseu have scored in all 7 away league trips against zero Moreirense home clean sheets, while the visitors concede 1.74 xGA per game."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Primary 1:2 captures Academico Viseu's shot-stopping and midfield edge; secondary 1:1 reflects the modal baseline density and narrow away winning margins."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals slightly leads two goals once André Ferreira's negative goals-prevented rate and both sides' recent 3.0+ goal averages are factored in."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Win-Draw"
+        ],
+        "comment": "Draw-Loss captures Academico Viseu's strong second-half scoring output; Win-Draw covers Moreirense's fast starts paired with recurring lead erosion."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 04:07:41 UTC"
+}
