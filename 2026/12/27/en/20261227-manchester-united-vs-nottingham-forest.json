@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557534,
+    "matchup": "Manchester United vs Nottingham Forest",
+    "home_team": "Manchester United",
+    "away_team": "Nottingham Forest",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-27 16:30:00",
+    "source_url": "https://xgmind.com/matches/20261227-manchester-united-vs-nottingham-forest/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Manchester United vs Nottingham Forest Prediction: Defensive Crisis Meets Unbeaten Visitors — xG Preview",
+    "meta": {
+      "matchId": "1557534",
+      "league": "Premier League",
+      "matchup": "Manchester United vs Nottingham Forest",
+      "matchTime": "2026-12-27 16:30 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Nottingham Forest hold a strong structural edge to leave Old Trafford unbeaten in a lively, high-scoring Premier League encounter.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by an Away Win trajectory with Draw retained as a credible stalemate branch (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes anchored by a 3.47 combined lambda and zero venue-split clean sheets (Confidence: High, Value: Moderate)",
+      "Late home outscoring reversal contingent on early finishing from Fernandes and Mbeumo (Confidence: Low, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557534",
+      "league": "Premier League",
+      "homeTeam": "Manchester United",
+      "awayTeam": "Nottingham Forest",
+      "match_time": "16:30",
+      "match_highlight": "Depleted United back line faces creative Gibbs-White and returning Murillo.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1557534,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:2 away win and modal 1:1 draw scripts, since neither Forest's 0% away clean sheets nor Wood's absence supports excluding the draw."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.47 combined lambda, 67.4% Over 2.5 model projection, and United's 71.4% home Over 2.5 rate strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 68.3% Poisson BTTS likelihood and 0.0% clean-sheet rates for United overall (0/16) and Forest away (0/8)."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Forest exploiting United's CB crisis in transition, while modal 1:1 reflects both sides' elevated big-chance wastefulness."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three (21.7%) and two (19.2%) total goals represent the top two discrete density peaks in the independent Poisson distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams average 50% or more half-time draws in tonight's venue split, setting up a decisive second-half fork toward Forest or a stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 04:37:37 UTC"
+}
