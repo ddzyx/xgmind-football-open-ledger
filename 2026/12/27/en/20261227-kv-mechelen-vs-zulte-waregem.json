@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1558721,
+    "matchup": "KV Mechelen vs Zulte Waregem",
+    "home_team": "KV Mechelen",
+    "away_team": "Zulte Waregem",
+    "league": "Jupiler Pro League",
+    "kickoff_utc": "2026-12-27 18:15:00",
+    "source_url": "https://xgmind.com/matches/20261227-kv-mechelen-vs-zulte-waregem/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "KV Mechelen vs Zulte Waregem Tactical Breakdown & Probabilistic Modeling: Pressing vs Fragility",
+    "meta": {
+      "matchId": "1558721",
+      "league": "Jupiler Pro League",
+      "matchup": "KV Mechelen vs Zulte Waregem",
+      "matchTime": "2026-12-27 18:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Double chance on Draw / Away Win best reconciles Zulte Waregem's intact attacking edge with their road stalemate tendency.",
+    "possibilityAssessment": [
+      "Draw / Away Win covering Zulte Waregem's second-half push and the high-density stalemate branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals supported by a 2.89 combined lambda and porous full-season defenses (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) driven by elevated xGA on both sides and single-side scoring floors above 74% (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1558721",
+      "league": "Jupiler Pro League",
+      "homeTeam": "KV Mechelen",
+      "awayTeam": "Zulte Waregem",
+      "match_time": "18:15",
+      "match_highlight": "Zulte Waregem's surging attack tests injury-hit KV Mechelen's leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1558721,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both Zulte Waregem's 1:2 away win script and the 1:1 draw branch because the visitors hold a wide attacking edge yet have won only two of eight league road games."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Lambda total of 2.89 (55.2% Over 2.5 probability) aligns with high full-season conceded rates and Over 2.5 landing in five of KV Mechelen's seven home league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses surrender over 1.54 xGA per aligned match and keep few clean sheets, supporting a 58.8% model probability for both sides to score."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 elevates the visitors' personnel and FW-OTI advantage over KV Mechelen's depleted attack, while 1:1 preserves the top raw Dixon-Coles density (12.1%)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4% baseline) serves as the primary total reflecting full-season concession rates, with two goals (23.8% baseline) covering the tighter draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Zulte Waregem has been level at half-time in five of eight away league matches with zero half-time leads, pointing to a level interval splitting into either Draw-Loss or Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-27 06:37:38 UTC"
+}
