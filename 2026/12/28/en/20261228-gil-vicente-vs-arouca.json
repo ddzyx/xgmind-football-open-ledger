@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575585,
+    "matchup": "GIL Vicente vs Arouca",
+    "home_team": "GIL Vicente",
+    "away_team": "Arouca",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-28 18:45:00",
+    "source_url": "https://xgmind.com/matches/20261228-gil-vicente-vs-arouca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "GIL Vicente vs Arouca Prediction & Match Analysis: Can Injury-Hit Hosts Contain Barbero?",
+    "meta": {
+      "matchId": "1575585",
+      "league": "Primeira Liga",
+      "matchup": "GIL Vicente vs Arouca",
+      "matchTime": "2026-12-28 18:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Probabilistic modeling and clean-sheet asymmetry point to a tight, low-scoring contest where Arouca avoids defeat in Barcelos.",
+    "possibilityAssessment": [
+      "Draw / Away Win — Tightly matched Primeira Liga rivals with near-identical expected-goal baselines favor Arouca to claim at least a point (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals — Combined 2.02 expected-goal lambda and 75.0% venue Under 2.5 rates point toward a two-goal ceiling (Confidence: High, Value: Moderate)",
+      "Both Teams To Score: No — One-sided shutout potential backed by a 58.9% model No probability versus even market pricing (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575585",
+      "league": "Primeira Liga",
+      "homeTeam": "GIL Vicente",
+      "awayTeam": "Arouca",
+      "match_time": "18:45",
+      "match_highlight": "Depleted GIL Vicente center-backs face Arouca's high-preventing goalkeeper and Barbero.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575585,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a narrow 0:1 Arouca breakthrough driven by home center-back absences alongside a 1:1 stalemate, as an unhedged single call overlooks high draw density."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.02 combined lambda and 75.0% Under 2.5 rates across both sides' venue splits strongly suppress scoring."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "GIL Vicente's 50.0% home failed-to-score rate against Arruabarrena's 78.7% save rate aligns with the 58.9% model No probability."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "Prioritizes a solitary Arouca strike exploiting improvised home center-backs while retaining the 14.2% modal 1:1 draw."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Targets the top two Poisson goal counts (27.7% and 25.4%) in a low-tempo tactical battle."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw half-time in over half their matches before Arouca either steals a late winner or shares the spoils."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-28 07:07:47 UTC"
+}
