@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593730,
+    "matchup": "Melbourne Victory vs Wellington Phoenix",
+    "home_team": "Melbourne Victory",
+    "away_team": "Wellington Phoenix",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-29 08:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-melbourne-victory-vs-wellington-phoenix/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Melbourne Victory vs Wellington Phoenix Tactical Breakdown: Grimaldi Absence & Expected Goals (xG)",
+    "meta": {
+      "matchId": "1593730",
+      "league": "A-League",
+      "matchup": "Melbourne Victory vs Wellington Phoenix",
+      "matchTime": "2026-12-29 08:45 UTC"
+    },
+    "recommendationLevel": "Value Upset",
+    "coreRecommendation": "Wellington Phoenix are projected to avoid defeat at AAMI Park on the strength of superior xG creation and Melbourne Victory's confirmed attacking absence.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Under 2.5 Total Goals (Confidence: Moderate, Value: High)",
+      "Both Teams To Score: No (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593730",
+      "league": "A-League",
+      "homeTeam": "Melbourne Victory",
+      "awayTeam": "Wellington Phoenix",
+      "match_time": "08:45",
+      "match_highlight": "Grimaldi's absence tests Victory's low xG against Phoenix's crisp counter-attacks.",
+      "ai_confidence": "Value Upset",
+      "fixtureId": 1593730,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Wellington Phoenix's 0:1 xG-driven away breakthrough and Victory's 1:1 home stalemate tendency, as a single away call underweights Victory's six league draws and Lockyer's return."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 2.47 combined lambda, Victory's 0.91 xG output without Matthew Grimaldi, and Phoenix's 1.03 xGA defensive structure."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Phoenix's 37.5% clean-sheet rate and two away shutouts meet a Victory offense averaging 0.91 xG without its leading box threat Grimaldi."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Phoenix's second-half quality against depleted hosts, while 1:1 covers Victory's persistent league draw pattern."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals anchors the baseline Poisson peak, while one goal captures Grimaldi's injury drag on Victory's scoring floor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Tight first-half pacing yields a level interval before Phoenix either break through late (64.7% second-half goal share) or share points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-28 21:08:03 UTC"
+}
