@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575584,
+    "matchup": "FC Porto vs Nacional",
+    "home_team": "FC Porto",
+    "away_team": "Nacional",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-28 20:45:00",
+    "source_url": "https://xgmind.com/matches/20261228-fc-porto-vs-nacional/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "FC Porto vs Nacional Prediction & Match Analysis: Can Nacional Breach Dragão? — xG Preview",
+    "meta": {
+      "matchId": "1575584",
+      "league": "Primeira Liga",
+      "matchup": "FC Porto vs Nacional",
+      "matchTime": "2026-12-28 20:45 UTC"
+    },
+    "recommendationLevel": "High",
+    "coreRecommendation": "FC Porto's unbeaten home dominance, 2.21 xG output, and creative depth point decisively toward a comfortable full-time Home Win over Nacional.",
+    "possibilityAssessment": [
+      "Primary Thesis: FC Porto Home Win driven by 7-0-0 home form and +362 Elo edge (Confidence: High, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals backed by 3.07 combined lambda and 1.33 market alignment (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: Both Teams To Score No supported by Nacional's 42.9% away blank rate and 0.67 lambda (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575584",
+      "league": "Primeira Liga",
+      "homeTeam": "FC Porto",
+      "awayTeam": "Nacional",
+      "match_time": "20:45",
+      "match_highlight": "Unbeaten Porto host Nacional seeking another clean-sheet victory at Estádio do Dragão.",
+      "ai_confidence": "High",
+      "fixtureId": 1575584,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "FC Porto's 71.4% home multi-goal win rate and 2.40 vs 0.67 goal expectancy anchor a clean 3:0 or 2:0 home victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.07 combined lambda, Porto's 2.53 goals per match, and 59.2% model Over probability support three or more total goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Porto's 57.1% home clean-sheet rate and Nacional's 42.9% away failed-to-score rate align with a 55.2% model No projection."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "3:0 reflects Porto's 2.53 scoring rate against Nacional's 1.55 xGA defense, while 2:0 covers a controlled shutout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Total-goal probabilities peak tightly at 3 goals (22.4%) and 2 goals (22.2%) around Porto's expected two-to-three goal output."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Porto converted 100% of home half-time leads and 100% of home half-time draws into wins, never trailing at the break."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-28 09:07:42 UTC"
+}
