@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575586,
+    "matchup": "Maritimo vs SC Braga",
+    "home_team": "Maritimo",
+    "away_team": "SC Braga",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-28 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261228-maritimo-vs-sc-braga/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Maritimo vs SC Braga Prediction & Match Analysis: Can Depleted Braga Hold Firm? — xG & Scoreline",
+    "meta": {
+      "matchId": "1575586",
+      "league": "Primeira Liga",
+      "matchup": "Maritimo vs SC Braga",
+      "matchTime": "2026-12-28 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back SC Braga to secure an Away Win in Funchal as their superior ball progression and 1.54 xG output overwhelm Maritimo's 2.07 goals-conceded-per-game defense.",
+    "possibilityAssessment": [
+      "SC Braga Away Win driven by Pau Victor, Ricardo Horta, and 56.9% possession control against 17th-placed Maritimo (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes supported by Maritimo's 71.4% Over 2.5 rate and Braga's centre-back absences (Confidence: Moderate, Value: High)",
+      "SC Braga 0:2 clean-sheet control branch if Maritimo's 70.4% big-chance waste rate persists (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575586",
+      "league": "Primeira Liga",
+      "homeTeam": "Maritimo",
+      "awayTeam": "SC Braga",
+      "match_time": "18:00",
+      "match_highlight": "Braga's elite attack tests Maritimo's leaky backline despite away defensive absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575586,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "SC Braga's 56.41% model probability and decisive attacking edge project a 1:2 visiting victory over a host that has lost five of seven home league matches."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Maritimo's 71.4% Over 2.5 season rate, Braga's recent 2+ goal concessions, and market support at 1.85 point toward three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Braga's depleted centre-back axis and 25.0% away clean-sheet rate give Maritimo (78.6% scoring rate) a clear route onto the scoresheet."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 mirrors Braga's dominant one-goal winning margin and Maritimo's recent home defeats, while 0:2 covers the clean-sheet control scenario."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 1:2 two-way scoring script, with 2 goals covering the tight 0:2 clean-sheet alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Braga's zero away half-time leads and 77.8% away second-half goal share favor Draw-Loss, with Loss-Loss covering an early breakthrough against Maritimo's 71.4% home half-time deficit rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-28 06:08:15 UTC"
+}
