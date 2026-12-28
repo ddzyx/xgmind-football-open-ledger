@@ -1,4 +1,7 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-28,Primeira Liga,GIL Vicente,Arouca,1-1,1-1,D,1,2.5,UNDER,1,1,1,1,1,0,2026-12-28 07:07:47,https://xgmind.com/matches/20261228-gil-vicente-vs-arouca/
+2026-12-28,Primeira Liga,Maritimo,SC Braga,0-2,0-0,A,1,2.5,UNDER,0,1,1,1,0,0,2026-12-28 06:08:15,https://xgmind.com/matches/20261228-maritimo-vs-sc-braga/
+2026-12-28,A-League,Sydney,Macarthur,1-1,0-1,D,1,2.5,UNDER,1,1,1,0,0,0,2026-12-27 20:07:50,https://xgmind.com/matches/20261228-sydney-vs-macarthur/
 2026-12-27,Premier League,Crystal Palace,Arsenal,1-1,0-0,D,0,2.5,UNDER,0,0,1,0,0,1,2026-12-27 07:07:29,https://xgmind.com/matches/20261227-crystal-palace-vs-arsenal/
 2026-12-27,Serie B,Sampdoria,Hellas Verona,2-3,1-0,A,1,2.5,OVER,1,0,0,0,0,1,2026-12-27 06:44:08,https://xgmind.com/matches/20261227-sampdoria-vs-hellas-verona/
 2026-12-27,Jupiler Pro League,KV Mechelen,Zulte Waregem,2-1,0-0,H,0,2.5,OVER,1,0,1,0,0,1,2026-12-27 06:37:37,https://xgmind.com/matches/20261227-kv-mechelen-vs-zulte-waregem/
