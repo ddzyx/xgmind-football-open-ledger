@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563370,
+    "matchup": "Wrexham vs Blackburn",
+    "home_team": "Wrexham",
+    "away_team": "Blackburn",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 18:00:00",
+    "source_url": "https://xgmind.com/matches/20261229-wrexham-vs-blackburn/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Wrexham vs Blackburn Prediction & Match Analysis: Can Rovers Cope Without Cantwell? — xG Preview",
+    "meta": {
+      "matchId": "1563370",
+      "league": "Championship",
+      "matchup": "Wrexham vs Blackburn",
+      "matchTime": "2026-12-29 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wrexham are projected to win a controlled Round 24 contest at the Racecourse Ground under Moderate confidence due to Max Cleworth's fitness doubt.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win driven by Wrexham's 100% home scoring consistency and set-piece edge (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Under 2.5 Goals anchored by a 2.34 combined lambda and aligned market pricing (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: Defensive variance if Cleworth misses out and Guðjohnsen exploits transition space (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563370",
+      "league": "Championship",
+      "homeTeam": "Wrexham",
+      "awayTeam": "Blackburn",
+      "match_time": "18:00",
+      "match_highlight": "Cantwell suspension weakens Blackburn against Wrexham's undefeated home scoring floor.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563370,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Wrexham's 1.07 xGA defensive structure and Racecourse Ground scoring record project to overcome a Cantwell-less Blackburn side conceding 1.65 xGA per match."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.34 combined lambda, 58.5% model Under projection, and Blackburn's creative deficit support fewer than three goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Blackburn's 0.88 away lambda minus suspended Todd Cantwell faces Wrexham's 89.6th-percentile xGA prevention and A. Patterson's +1.2 goals prevented."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "Wrexham's recent two-goal home outputs meet Blackburn's 2.17 decayed goals conceded, with 1:0 covering a deeper away block."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Total-goal probability peaks at 2 goals (27.0%) and 1 goal (21.3%) within a low-scoring home-control script."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Both sides draw 54.5% of venue-specific first halves before Wrexham's second-half surge, with Win-Win covering an early set-piece strike."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 06:07:32 UTC"
+}
