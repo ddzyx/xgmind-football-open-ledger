@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563362,
+    "matchup": "Derby vs Sheffield Utd",
+    "home_team": "Derby",
+    "away_team": "Sheffield Utd",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-derby-vs-sheffield-utd/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Derby vs Sheffield Utd Prediction & Match Analysis: Can Blades Exploit 2.02 xGA? — xG & Scoreline Preview",
+    "meta": {
+      "matchId": "1563362",
+      "league": "Championship",
+      "matchup": "Derby vs Sheffield Utd",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sheffield Utd hold the fundamental and tactical edge to avoid defeat in a restrained Championship encounter under 2.5 goals.",
+    "possibilityAssessment": [
+      "Draw / Away Win direction anchored by Sheffield Utd's superior xG balance and pressing intensity (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Total Goals supported by 53.4% model expectation and 1.80 market pricing (Confidence: Moderate, Value: Moderate)",
+      "Away Win & BTTS: No 0:1 shutout contingency if Derby's home scoring drought resurfaces (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563362",
+      "league": "Championship",
+      "homeTeam": "Derby",
+      "awayTeam": "Sheffield Utd",
+      "match_time": "19:45",
+      "match_highlight": "Sheffield Utd's set-piece edge tests Derby's depleted defense without Matt Clarke.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563362,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the modal 1:1 stalemate and 0:1 away breakthrough because Sheffield Utd's 3W-4D-4L away record and spine doubts weaken a single away-win call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 53.4% model Under probability, Derby's 45.5% home blank rate without Agyemang, and restrained away shot volume from Sheffield Utd."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Narrow 50.3% model edge and Bet365 1.80 pricing reflect Sheffield Utd's 78.6% scoring probability meeting an 18.2% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 leads individual matrix density at 12.8% via Derby's home resilience, while 0:1 at 11.5% captures Sheffield Utd's single-goal road win profile."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals holds the top 26.0% model share across 1:1 and 0:2 scripts, with three goals at 21.5% covering a 1:2 away-win branch."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Sheffield Utd score 66.7% of away goals before half-time and won all three road games from HT leads, while Draw-Draw covers a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:13:39 UTC"
+}
