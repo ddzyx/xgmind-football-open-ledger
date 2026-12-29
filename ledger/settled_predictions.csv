@@ -1,4 +1,22 @@
 match_date,league,home_team,away_team,final_score,half_score,outcome,hit_1x2,ou_line,ou_result,hit_ou,hit_score,hit_goals,hit_htft,hit_perfect,hit_btts,published_utc,report_url
+2026-12-29,Championship,Southampton,West Ham,0-3,0-0,A,0,2.5,OVER,1,0,1,0,0,0,2026-12-29 08:45:52,https://xgmind.com/matches/20261229-southampton-vs-west-ham/
+2026-12-29,Premier League,Everton,Manchester City,0-0,0-0,D,0,2.5,UNDER,0,0,0,0,0,0,2026-12-29 08:37:18,https://xgmind.com/matches/20261229-everton-vs-manchester-city/
+2026-12-29,Championship,Birmingham,Cardiff,3-4,1-2,A,0,2.5,OVER,1,0,0,0,0,1,2026-12-29 08:42:33,https://xgmind.com/matches/20261229-birmingham-vs-cardiff/
+2026-12-29,Championship,West Brom,Preston,0-6,0-4,A,0,2.5,OVER,1,0,0,0,0,0,2026-12-29 08:39:55,https://xgmind.com/matches/20261229-west-brom-vs-preston/
+2026-12-29,Championship,Watford,Wolves,0-0,0-0,D,0,2.5,UNDER,0,0,0,1,0,0,2026-12-29 08:31:43,https://xgmind.com/matches/20261229-watford-vs-wolves/
+2026-12-29,Championship,Swansea,QPR,2-2,1-1,D,1,2.5,OVER,1,0,0,1,0,1,2026-12-29 08:28:19,https://xgmind.com/matches/20261229-swansea-vs-qpr/
+2026-12-29,Championship,Norwich,Charlton,1-0,1-0,H,1,2.5,UNDER,0,0,0,0,0,0,2026-12-29 08:22:31,https://xgmind.com/matches/20261229-norwich-vs-charlton/
+2026-12-29,Championship,Millwall,Portsmouth,4-2,1-1,H,1,2.5,OVER,0,0,0,0,0,0,2026-12-29 08:19:46,https://xgmind.com/matches/20261229-millwall-vs-portsmouth/
+2026-12-29,Championship,Middlesbrough,Bolton,3-2,1-1,H,1,2.5,OVER,1,0,0,1,0,1,2026-12-29 08:16:44,https://xgmind.com/matches/20261229-middlesbrough-vs-bolton/
+2026-12-29,Championship,Derby,Sheffield Utd,2-2,2-0,D,1,2.5,OVER,0,0,0,0,0,1,2026-12-29 08:13:38,https://xgmind.com/matches/20261229-derby-vs-sheffield-utd/
+2026-12-29,Championship,Burnley,Lincoln,1-0,0-0,H,0,2.5,UNDER,0,0,0,0,0,0,2026-12-29 08:10:38,https://xgmind.com/matches/20261229-burnley-vs-lincoln/
+2026-12-29,Championship,Bristol City,Stoke City,0-3,0-0,A,1,2.5,OVER,0,0,1,1,0,0,2026-12-29 08:07:48,https://xgmind.com/matches/20261229-bristol-city-vs-stoke-city/
+2026-12-29,Premier League,Tottenham,Brighton,1-1,1-1,D,1,2.5,UNDER,1,1,1,1,1,1,2026-12-29 07:40:26,https://xgmind.com/matches/20261229-tottenham-vs-brighton/
+2026-12-29,Premier League,Hull City,Leeds,0-5,0-3,A,1,2.5,OVER,0,0,0,0,0,1,2026-12-29 07:37:36,https://xgmind.com/matches/20261229-hull-city-vs-leeds/
+2026-12-29,Primeira Liga,Casa Pia,Famalicao,2-2,1-1,D,1,2.5,OVER,0,0,0,1,0,1,2026-12-29 07:07:45,https://xgmind.com/matches/20261229-casa-pia-vs-famalicao/
+2026-12-29,Championship,Wrexham,Blackburn,0-1,0-0,A,0,2.5,UNDER,1,0,1,0,0,1,2026-12-29 06:07:32,https://xgmind.com/matches/20261229-wrexham-vs-blackburn/
+2026-12-29,A-League,Melbourne Victory,Wellington Phoenix,1-2,0-2,A,1,2.5,OVER,0,0,0,0,0,0,2026-12-28 21:08:03,https://xgmind.com/matches/20261229-melbourne-victory-vs-wellington-phoenix/
+2026-12-28,Primeira Liga,FC Porto,Nacional,3-1,2-1,H,1,2.5,OVER,1,0,0,1,0,0,2026-12-28 09:07:41,https://xgmind.com/matches/20261228-fc-porto-vs-nacional/
 2026-12-28,Primeira Liga,GIL Vicente,Arouca,1-1,1-1,D,1,2.5,UNDER,1,1,1,1,1,0,2026-12-28 07:07:47,https://xgmind.com/matches/20261228-gil-vicente-vs-arouca/
 2026-12-28,Primeira Liga,Maritimo,SC Braga,0-2,0-0,A,1,2.5,UNDER,0,1,1,1,0,0,2026-12-28 06:08:15,https://xgmind.com/matches/20261228-maritimo-vs-sc-braga/
 2026-12-28,A-League,Sydney,Macarthur,1-1,0-1,D,1,2.5,UNDER,1,1,1,0,0,0,2026-12-27 20:07:50,https://xgmind.com/matches/20261228-sydney-vs-macarthur/
