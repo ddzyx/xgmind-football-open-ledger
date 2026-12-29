@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563367,
+    "matchup": "Swansea vs QPR",
+    "home_team": "Swansea",
+    "away_team": "QPR",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-swansea-vs-qpr/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Swansea vs QPR Prediction & Match Analysis: Can Depleted QPR Stop Eom & Vipotnik? — xG Preview",
+    "meta": {
+      "matchId": "1563367",
+      "league": "Championship",
+      "matchup": "Swansea vs QPR",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Swansea are projected to avoid defeat in a high-tempo contest where QPR's four defensive absences tilt a tight matchup toward Home Win / Draw, Over 2.5 goals, and both teams scoring.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Swansea's 5W-4D-2L home record and QPR's four-defender absence crisis (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by 3.15 combined xG per match and QPR's 17.4% clean-sheet rate (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency if Swansea's missing central midfielders slow progression against QPR's 1.18 season xGA structure (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563367",
+      "league": "Championship",
+      "homeTeam": "Swansea",
+      "awayTeam": "QPR",
+      "match_time": "19:45",
+      "match_highlight": "QPR's depleted backline faces Swansea's high press and home firepower.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563367,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Swansea's home strength against a four-defender-depleted QPR backs a 2:1 home edge, while Swansea's midfield absences and three straight draws warrant covering the 1:1 stalemate rather than taking a single home win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.84 lambda_total, 3.15 combined xG per game, and QPR's missing defenders support clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams average ~1.58 xG per game while QPR keep clean sheets in 17.4% of matches and Swansea allow 1.51 xGA."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Swansea's attacking edge over QPR's patched-up defense, while 1:1 matches the top Poisson matrix branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals align with the primary 2:1 script and QPR defensive injuries, with two goals covering the 1:1 baseline."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Swansea score 61.1% of home goals before half-time while QPR have lost all three away HT deficits; Draw-Draw covers a locked 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:28:20 UTC"
+}
