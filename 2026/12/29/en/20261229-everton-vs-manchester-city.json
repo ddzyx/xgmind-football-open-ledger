@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557540,
+    "matchup": "Everton vs Manchester City",
+    "home_team": "Everton",
+    "away_team": "Manchester City",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-29 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261229-everton-vs-manchester-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Everton vs Manchester City Prediction & Match Analysis: Can Moyes Contain Haaland? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1557540",
+      "league": "Premier League",
+      "matchup": "Everton vs Manchester City",
+      "matchTime": "2026-12-29 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Manchester City's 1.99 xG attacking edge and 100% away scoring record support an ordinary Away Win over depleted Everton.",
+    "possibilityAssessment": [
+      "Away Win backed by City's 1.99 xG/match and Everton's 1.61 xGA/match without Grealish (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 3.16 combined lambda and City's 75.0% away Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes leveraging City's 25.0% away clean-sheet rate and Everton's 37.4% set-piece scoring share (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557540",
+      "league": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Manchester City",
+      "match_time": "20:15",
+      "match_highlight": "City's 1.99 xG engine meets Grealish-less Everton's leaky home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557540,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "A 1:2 primary projection reflects City's superior chance creation and finishing efficiency overcoming Everton's set-piece resistance."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.16 lambda, 61.2% Over 2.5 model probability, and City's 75.0% away Over 2.5 rate favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "City have scored in all 8 away league games but kept only 25.0% away clean sheets against Everton's 1.31 xG/match attack."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 captures City's road scoring edge and defensive lapses, while 0:2 covers Everton's 77.6% big-chance waste without Grealish."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.7%) lead the quantitative total-goals probability distribution around the 3.16 lambda anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Everton's 62.5% home HT draw rate meets City's second-half road acceleration, with early City control as the secondary script."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:37:19 UTC"
+}
