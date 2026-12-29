@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563364,
+    "matchup": "Millwall vs Portsmouth",
+    "home_team": "Millwall",
+    "away_team": "Portsmouth",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-millwall-vs-portsmouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Millwall vs Portsmouth Prediction & Match Analysis: Depleted Pompey Test Millwall xG — Scoreline Preview",
+    "meta": {
+      "matchId": "1563364",
+      "league": "Championship",
+      "matchup": "Millwall vs Portsmouth",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Millwall's superior 1.68 xG chance creation and Portsmouth's severe attacking depletion anchor a Home Win / Draw projection in a tight, low-scoring Championship fixture.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw, led by Millwall's home xG and set-piece edge while covering the draw for Caleb Taylor's defensive absence (Confidence: Moderate, Value: High)",
+      "Total Goals & BTTS Direction: Under 2.5 and BTTS: No driven by Portsmouth's 81.8% away Under 2.5 rate and 45.5% away failed-to-score record (Confidence: Moderate, Value: High)",
+      "Alternative Stalemate Branch: 1:1 draw if Millwall's 65.1% big-chance miss rate persists against Portsmouth's compact road block (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563364",
+      "league": "Championship",
+      "homeTeam": "Millwall",
+      "awayTeam": "Portsmouth",
+      "match_time": "19:45",
+      "match_highlight": "Millwall's 1.68 xG tests depleted Portsmouth despite Caleb Taylor's injury.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563364,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Millwall lead via a 1.68 xG attack facing a depleted Portsmouth side, while Draw covers Millwall's 3W-4D-4L home record and Caleb Taylor's confirmed absence better than a single call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Portsmouth's 81.8% away Under 2.5 rate, 1.06 xG per game, and severe attacking injuries align with Millwall's 0.85 recent goals-against average."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Portsmouth failed to score in 45.5% of away games and lose Murphy, Waddingham, and likely Bishop against a tightened Millwall backline."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects Millwall's set-piece edge against an injury-hit attack, while 1:1 covers high home chance waste and Taylor's absence."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Poisson totals peak at 2 goals while Portsmouth's away attacking depletion compresses realistic scoring into the 1–2 goal band."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "All three Millwall home wins followed Win-Win, while Draw-Draw matches Portsmouth's 63.6% away half-time draw containment."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:19:47 UTC"
+}
