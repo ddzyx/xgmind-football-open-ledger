@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563360,
+    "matchup": "Bristol City vs Stoke City",
+    "home_team": "Bristol City",
+    "away_team": "Stoke City",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-bristol-city-vs-stoke-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bristol City vs Stoke City Tactical Breakdown & Probabilistic Modeling: xG Parity vs Table Gap",
+    "meta": {
+      "matchId": "1563360",
+      "league": "Championship",
+      "matchup": "Bristol City vs Stoke City",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Retaining Draw / Away Win captures both Stoke City's superior midfield progression and the high-probability 1:1 stalemate created by identical 9.1% venue clean-sheet rates.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored on 1:1 stalemate and 1:2 away edge (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 and Both Teams To Score (Yes) driven by Twine's absence and 90.9% venue concession rates (Confidence: Moderate, Value: Moderate)",
+      "Stoke City single-goal away win via second-half midfield quality (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Loss-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563360",
+      "league": "Championship",
+      "homeTeam": "Bristol City",
+      "awayTeam": "Stoke City",
+      "match_time": "19:45",
+      "match_highlight": "Stoke's midfield craft tests Bristol City's leaky Ashton Gate defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563360,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:1 modal draw script caused by Stoke's 9.1% away clean-sheet rate and the 1:2 away-win script driven by Bristol City's 72.7% home loss rate, as neither single direction captures both strong tendencies."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Aligns with the 2.58 combined lambda, 52.3% Under 2.5 model lean, and Scott Twine's confirmed absence capping home finishing efficiency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both Bristol City at home and Stoke City away hold 9.1% clean-sheet rates across 11 venue matches, supporting the 53.1% BTTS Yes baseline."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 13.2% under balanced xG, while 1:2 reflects Stoke's pattern of winning all five away victories by a single goal."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 Goals (25.8%) and 3 Goals (21.7%) represent the two highest-probability outcomes in the Poisson total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Loss-Draw pairs Bristol City's 54.5% home HT-behind rate with Stoke's 40.0% away lead-not-won rate, while Draw-Loss covers a level interval broken late by Stoke."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:07:48 UTC"
+}
