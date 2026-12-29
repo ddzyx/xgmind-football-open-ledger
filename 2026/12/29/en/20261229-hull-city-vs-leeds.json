@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557542,
+    "matchup": "Hull City vs Leeds",
+    "home_team": "Hull City",
+    "away_team": "Leeds",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-29 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261229-hull-city-vs-leeds/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Hull City vs Leeds: Expected Goals (xG), Squad Crisis & Match Analysis",
+    "meta": {
+      "matchId": "1557542",
+      "league": "Premier League",
+      "matchup": "Hull City vs Leeds",
+      "matchTime": "2026-12-29 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads this fixture as Leeds's superior xG process and returning captain Ethan Ampadu target Hull City's depleted full-back flanks, with the draw retained for Leeds's away finishing waste.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Leeds's +0.44 xG/game edge and Hull's 10 Confirmed Out absences alongside Leeds's 55.6% away blank rate (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 supported by 2.36 combined lambda and 77.8% venue Under 2.5 rates for both teams (Confidence: High, Value: Moderate)",
+      "BTTS: No supported by Oli McBurnie's confirmed absence and Leeds's 41.2% clean-sheet rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557542",
+      "league": "Premier League",
+      "homeTeam": "Hull City",
+      "awayTeam": "Leeds",
+      "match_time": "19:30",
+      "match_highlight": "Leeds press and set pieces test Hull City's injury-hit full-back flanks.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557542,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a narrow 0:1 Leeds breakthrough against Hull's depleted defense while retaining the 1:1 draw script given Leeds's 68.0% big-chance waste and Hull's unbeaten home record, as a single away call would ignore Leeds's five away blanks."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined lambda of 2.36 and 77.8% Under 2.5 rates in both teams' home/away splits align against an open high-scoring match."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Oli McBurnie's confirmed absence lowers Hull's 1.10 xG/game scoring floor against Leeds's 41.2% clean-sheet rate and James Trafford's shot-stopping."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Leeds exploiting Hull's stretched backline via a set piece or late pressure, while 1:1 covers Hull's resilient MKM Stadium draw pattern."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Total-goal distribution peaks at two goals (26.9%) and one goal (21.0%), mirroring tight 0:1 and 1:1 trajectories."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Leeds have drawn at half-time in 55.6% of away matches before their superior second-half depth either breaks through (Draw-Loss) or settles level (Draw-Draw)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 07:37:36 UTC"
+}
