@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563359,
+    "matchup": "Birmingham vs Cardiff",
+    "home_team": "Birmingham",
+    "away_team": "Cardiff",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 20:00:00",
+    "source_url": "https://xgmind.com/matches/20261229-birmingham-vs-cardiff/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Birmingham vs Cardiff Prediction & Match Analysis: Can Blues Exploit Leaky Road Defense? — xG Preview",
+    "meta": {
+      "matchId": "1563359",
+      "league": "Championship",
+      "matchup": "Birmingham vs Cardiff",
+      "matchTime": "2026-12-29 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Birmingham hold the primary tactical edge at St. Andrew's against Cardiff's winless-clean-sheet away defense, though covering the draw alongside Over 2.5 and BTTS Yes accounts for Cardiff's 1.99 xG/match attacking output.",
+    "possibilityAssessment": [
+      "Home Win / Draw: Birmingham's intact creative spine meets Cardiff's porous road backline while retaining the high-scoring draw branch (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals: Supported by 3.96 combined goal expectancy and high Over 2.5 venue frequencies for both clubs (Confidence: High, Value: Moderate)",
+      "Both Teams To Score (Yes): Cardiff's 1.99 xG offense confronts a 1.48 xGA home defense while Cardiff hold 0% away clean sheets (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563359",
+      "league": "Championship",
+      "homeTeam": "Birmingham",
+      "awayTeam": "Cardiff",
+      "match_time": "20:00",
+      "match_highlight": "Cardiff's 1.99 xG attack faces Birmingham against zero away clean sheets.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563359,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Birmingham victory over Cardiff's depleted away defense and a 2:2 stalemate given Birmingham's 45.5% home draw rate, where a single call would ignore Cardiff's 1.99 xG threat."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.96 combined goal expectancy, 75.6% modeled Over 2.5 probability, and 81.8% home / 72.7% away Over 2.5 frequencies."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 72.6% modeled BTTS probability, Cardiff's 0.0% away clean-sheet rate, and both attacks clearing 1.75 xG per match."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 leads the Poisson matrix at 8.5% on Birmingham's home edge, while 2:2 (6.8%) captures Cardiff's high-volume chance creation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (19.7%) and four (19.5%) goals are the top two distribution buckets matching the 3.96 combined expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Birmingham lead 45.5% of home halves while Cardiff trail 54.5% away, leaving Win-Win primary and Win-Draw as the second-half recovery fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:42:33 UTC"
+}
