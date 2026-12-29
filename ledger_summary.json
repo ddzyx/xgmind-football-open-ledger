@@ -1,32 +1,76 @@
 {
-  "updated_at_utc": "2026-12-28 07:05 UTC",
+  "updated_at_utc": "2026-12-29 07:06 UTC",
   "terminal_url": "https://xgmind.com",
   "telegram_url": "https://t.me/xgmind_ai",
   "all_time": {
-    "total": 5350,
-    "hits_1x2": 3645,
-    "rate_1x2": 68.1,
-    "hits_ou": 2925,
+    "total": 5354,
+    "hits_1x2": 3649,
+    "rate_1x2": 68.2,
+    "hits_ou": 2928,
     "rate_ou": 54.7,
-    "hits_score": 1063,
+    "hits_score": 1066,
     "rate_score": 19.9,
     "hits_btts": 915,
-    "btts_total": 1639,
-    "rate_btts": 55.8
+    "btts_total": 1643,
+    "rate_btts": 55.7
   },
   "rolling_30d": {
-    "total": 1014,
-    "hits_1x2": 720,
+    "total": 902,
+    "hits_1x2": 640,
     "rate_1x2": 71.0,
-    "hits_ou": 602,
-    "rate_ou": 59.4,
-    "hits_score": 211,
+    "hits_ou": 538,
+    "rate_ou": 59.6,
+    "hits_score": 188,
     "rate_score": 20.8,
-    "hits_btts": 580,
-    "btts_total": 1011,
-    "rate_btts": 57.4
+    "hits_btts": 514,
+    "btts_total": 899,
+    "rate_btts": 57.2
   },
   "recent_settled": [
+    {
+      "match_date": "2026-12-28",
+      "home_name": "FC Porto",
+      "away_name": "Nacional",
+      "league_name": "Primeira Liga",
+      "full_score": "3-1",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261228-fc-porto-vs-nacional/"
+    },
+    {
+      "match_date": "2026-12-28",
+      "home_name": "GIL Vicente",
+      "away_name": "Arouca",
+      "league_name": "Primeira Liga",
+      "full_score": "1-1",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261228-gil-vicente-vs-arouca/"
+    },
+    {
+      "match_date": "2026-12-28",
+      "home_name": "Maritimo",
+      "away_name": "SC Braga",
+      "league_name": "Primeira Liga",
+      "full_score": "0-2",
+      "hit_1x2": true,
+      "hit_ou": false,
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261228-maritimo-vs-sc-braga/"
+    },
+    {
+      "match_date": "2026-12-28",
+      "home_name": "Sydney",
+      "away_name": "Macarthur",
+      "league_name": "A-League",
+      "full_score": "1-1",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261228-sydney-vs-macarthur/"
+    },
     {
       "match_date": "2026-12-27",
       "home_name": "Crystal Palace",
@@ -92,50 +136,6 @@
       "hit_ou": true,
       "hit_score": false,
       "url": "https://xgmind.com/matches/20261227-cesena-vs-pisa/"
-    },
-    {
-      "match_date": "2026-12-27",
-      "home_name": "Al-Nassr",
-      "away_name": "Al-Wasl FC",
-      "league_name": "AFC Champions League Elite",
-      "full_score": "1-2",
-      "hit_1x2": true,
-      "hit_ou": true,
-      "hit_score": true,
-      "url": "https://xgmind.com/matches/20261227-al-nassr-vs-al-wasl-fc/"
-    },
-    {
-      "match_date": "2026-12-27",
-      "home_name": "Santa Clara",
-      "away_name": "Estrela",
-      "league_name": "Primeira Liga",
-      "full_score": "4-0",
-      "hit_1x2": true,
-      "hit_ou": false,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261227-santa-clara-vs-estrela/"
-    },
-    {
-      "match_date": "2026-12-27",
-      "home_name": "Genk",
-      "away_name": "Lommel United",
-      "league_name": "Jupiler Pro League",
-      "full_score": "0-1",
-      "hit_1x2": false,
-      "hit_ou": false,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261227-genk-vs-lommel-united/"
-    },
-    {
-      "match_date": "2026-12-27",
-      "home_name": "Sudtirol",
-      "away_name": "Carrarese",
-      "league_name": "Serie B",
-      "full_score": "0-3",
-      "hit_1x2": true,
-      "hit_ou": false,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261227-sudtirol-vs-carrarese/"
     }
   ]
 }
