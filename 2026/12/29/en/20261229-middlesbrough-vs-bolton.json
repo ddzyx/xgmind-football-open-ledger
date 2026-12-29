@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563363,
+    "matchup": "Middlesbrough vs Bolton",
+    "home_team": "Middlesbrough",
+    "away_team": "Bolton",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-middlesbrough-vs-bolton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Middlesbrough vs Bolton Prediction & Match Analysis: Can Boro's xG Edge Overcome Lankshear's Absence?",
+    "meta": {
+      "matchId": "1563363",
+      "league": "Championship",
+      "matchup": "Middlesbrough vs Bolton",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Middlesbrough are projected to claim a hard-fought home victory driven by superior midfield progression and set-piece pressure.",
+    "possibilityAssessment": [
+      "Middlesbrough Home Win anchored by 60.2% possession and 1.91 xG against Bolton's 1.79 xGA defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 3.47 lambda total and Bolton's 8-of-11 away Over 2.5 record (Confidence: Moderate, Value: High)",
+      "HT/FT Loss-Draw contingency covering Bolton's early away scoring threat against Boro's second-half home recovery pattern (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563363",
+      "league": "Championship",
+      "homeTeam": "Middlesbrough",
+      "awayTeam": "Bolton",
+      "match_time": "19:45",
+      "match_highlight": "League leaders Middlesbrough host in-form Bolton despite Will Lankshear's absence.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563363,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Middlesbrough's unbeaten home platform (8W-3D-0L) and 0.93 xGA/match prevention support a 2:1 or 2:0 victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.47 lambda total and Bolton's 1.79 xGA/match defensive vulnerability point above 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Middlesbrough's 92.0% home scoring projection meets an in-form Bolton attack buoyed by returning outlets."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Boro's softened finishing without Lankshear against Bolton's attack, with 2:0 covering a home shutout."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three and two goals represent the top two Poisson density outcomes (21.7% and 19.1%)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Middlesbrough score 69.6% of home match goals after half-time and have converted all four home HT draws."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:16:44 UTC"
+}
