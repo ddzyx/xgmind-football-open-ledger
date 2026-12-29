@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575581,
+    "matchup": "Benfica vs Sporting CP",
+    "home_team": "Benfica",
+    "away_team": "Sporting CP",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-29 20:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-benfica-vs-sporting-cp/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Benfica vs Sporting CP Prediction & Match Analysis: Can Eagles' xG Break Derby Parity? — Scoreline Preview",
+    "meta": {
+      "matchId": "1575581",
+      "league": "Primeira Liga",
+      "matchup": "Benfica vs Sporting CP",
+      "matchTime": "2026-12-29 20:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Benfica hold a clear expected-goal and home-record edge over Sporting CP, making Home Win / Draw alongside Over 2.5 goals and BTTS Yes the primary analytical projection.",
+    "possibilityAssessment": [
+      "Benfica Win leads behind +1.70 net xG differential and 6W-1D-0L Estádio da Luz form, while Draw covers Elo parity and Sporting's 85.7% away unbeaten rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes align with 3.19 combined lambda, 61.8% Over 2.5 probability, and both sides scoring in at least 14 of 15 league matches (Confidence: High, Value: Moderate)",
+      "Second-half scoring concentration (over 65% of goals after the interval for both sides in tonight's venues) creates late-game variance around a tight 2:1 or 1:1 finish (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575581",
+      "league": "Primeira Liga",
+      "homeTeam": "Benfica",
+      "awayTeam": "Sporting CP",
+      "match_time": "20:45",
+      "match_highlight": "Benfica's 2.47 xG attack meets Sporting's unbeaten-in-six-of-seven away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575581,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Benfica's 2:1 home-win script led by superior xG and Estádio da Luz form alongside the 1:1 draw script supported by Elo parity and Sporting's away resilience, because isolating a single outcome overlooks Sporting's single away loss."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.19 combined lambda, 61.8% Over 2.5 model probability, and 13 of 15 Benfica league games clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 61.7% model probability, Benfica scoring in all 15 league games, and Sporting scoring in 14 of 15 while keeping clean sheets in just 33.3%."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Benfica's superior chance creation and finishing against a scoring Sporting side, while 1:1 captures the top Poisson modal cell and derby draw history."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.4%) represent the two highest probability clusters around the 3.19 combined expected-goal anchor."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Win-Win tracks Benfica's 71.4% home half-time lead rate into a 2:1 victory, while Draw-Draw captures Sporting's 66.7% away half-time draw conversion into a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 09:07:43 UTC"
+}
