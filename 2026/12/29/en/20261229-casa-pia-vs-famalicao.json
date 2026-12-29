@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575582,
+    "matchup": "Casa Pia vs Famalicao",
+    "home_team": "Casa Pia",
+    "away_team": "Famalicao",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-29 18:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-casa-pia-vs-famalicao/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Casa Pia vs Famalicao Tactical Breakdown & Probabilistic Modeling: Finishing Divergence vs Defensive Gaps",
+    "meta": {
+      "matchId": "1575582",
+      "league": "Primeira Liga",
+      "matchup": "Casa Pia vs Famalicao",
+      "matchTime": "2026-12-29 18:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Famalicao's superior finishing quality and Casa Pia's winless home form favor Draw / Away Win in a tight, two-way scoring contest.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Draw / Away Win with Away Win leading (Confidence: Moderate, Value: Moderate)",
+      "Totals & Scoring Floor: Under 2.5 & BTTS Yes anchored around 2 goals (Confidence: Moderate, Value: Moderate)",
+      "Chronological Transition: Draw-Loss second-half visitor breakthrough (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575582",
+      "league": "Primeira Liga",
+      "homeTeam": "Casa Pia",
+      "awayTeam": "Famalicao",
+      "match_time": "18:45",
+      "match_highlight": "Winless hosts Casa Pia test Famalicao's depleted backline at Rio Maior.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575582,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:1 modal draw against a depleted visiting defense and the 1:2 away win, avoiding overcommitting to a single result in a tight matchup."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 2.49 combined lambda, 54.6% model Under probability, Bet365's 1.73 Under price, and Casa Pia's 73.3% season Under 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Casa Pia's 1.08 xG/match meets a Famalicao defense missing Finn van Breemen, while Casa Pia hold zero home clean sheets against a 1.53 goals/match attack."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads model density at 13.4% with both sides scoring, while 1:2 captures Famalicao's superior finishing edge if they break clear late."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (26.3%) and three goals (21.3%) represent the two highest probabilities in the Poisson total-goals distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams frequently enter halftime level before Famalicao's 56.5% second-half scoring share decides whether the visitors edge it or settle for a draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 07:07:45 UTC"
+}
