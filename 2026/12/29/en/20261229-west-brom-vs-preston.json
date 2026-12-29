@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563369,
+    "matchup": "West Brom vs Preston",
+    "home_team": "West Brom",
+    "away_team": "Preston",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-west-brom-vs-preston/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling West Brom vs Preston: Expected Goals (xG), Lineup Absences & Match Analysis",
+    "meta": {
+      "matchId": "1563369",
+      "league": "Championship",
+      "matchup": "West Brom vs Preston",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "West Bromwich Albion are projected to secure a regulation-time Home Win in a three-goal contest driven by superior chance creation against Preston's depleted defense.",
+    "possibilityAssessment": [
+      "Home Win behind West Brom's 1.86 xG per match and 90.9% home unbeaten rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals anchored by a 3.14 combined lambda and Preston's 1.73 xGA away fragility (Confidence: Moderate, Value: High)",
+      "2:0 clean-sheet control if Max O'Leary and West Brom's recent defensive tightness nullify a fatigued visiting attack (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563369",
+      "league": "Championship",
+      "homeTeam": "West Brom",
+      "awayTeam": "Preston",
+      "match_time": "19:45",
+      "match_highlight": "West Brom's 1.86 xG attack targets Preston's injury-depleted away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563369,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "West Brom's superior home chance creation and Preston's patched-up backline concentrate expectations on a 2:1 or 2:0 home victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.14 lambda and Preston's 1.73 xGA defensive concession rate support a three-goal threshold."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Preston's 63.6% away BTTS rate and West Brom's missing central-midfield ball-winners keep a visiting goal plausible."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects home dominance paired with midfield screening gaps, while 2:0 captures O'Leary's clean-sheet protection."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals leads the Poisson distribution (22.3%), closely followed by a two-goal home shutout branch (21.8%)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "West Brom's 56.5% half-time draw rate favors a second-half breakthrough, while Preston's 54.5% away half-time deficit rate supports Win-Win."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:39:55 UTC"
+}
