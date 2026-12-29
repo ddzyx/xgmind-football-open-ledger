@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563366,
+    "matchup": "Southampton vs West Ham",
+    "home_team": "Southampton",
+    "away_team": "West Ham",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261229-southampton-vs-west-ham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Southampton vs West Ham Prediction & Match Analysis: St. Mary's Fortress Meets Road Resilience — xG Preview",
+    "meta": {
+      "matchId": "1563366",
+      "league": "Championship",
+      "matchup": "Southampton vs West Ham",
+      "matchTime": "2026-12-29 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Home Win / Draw led by Southampton's unbeaten home scoring power alongside West Ham's away resilience, pairing Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Secondary Goals & BTTS Angle: Over 2.5 and BTTS Yes backed by 3.42 combined goal expectancy and 91.3% scoring floors (Confidence: Moderate, Value: High)",
+      "Contingency Script: 1:1 Draw and 2 Total Goals if West Ham's compact December defense offsets wide absences (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563366",
+      "league": "Championship",
+      "homeTeam": "Southampton",
+      "awayTeam": "West Ham",
+      "match_time": "20:15",
+      "match_highlight": "Unbeaten home hosts test tight December visitors in balanced clash",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563366,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains both Southampton's 9W-2D-0L home win script and West Ham's away draw script because neither side separates cleanly enough to warrant a single-direction call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.42 combined lambda, 1.83 vs 1.93 xG output, and porous home defensive metrics."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both clubs have scored in 21 of 23 league matches against sub-31% clean-sheet rates."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Reflects Southampton's home scoring edge in 2:1 alongside the 10.0% modal 1:1 draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Matches the top two Poisson goal buckets at 21.8% and 19.6% across open and compact scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Captures both sides' ~32% first-half goal shares before either a second-half home winner or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:45:53 UTC"
+}
