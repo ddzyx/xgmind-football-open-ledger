@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557546,
+    "matchup": "Tottenham vs Brighton",
+    "home_team": "Tottenham",
+    "away_team": "Brighton",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-29 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261229-tottenham-vs-brighton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Tottenham vs Brighton Prediction & Match Analysis: Can Spurs Slow Brighton's Surge? — xG Preview",
+    "meta": {
+      "matchId": "1557546",
+      "league": "Premier League",
+      "matchup": "Tottenham vs Brighton",
+      "matchTime": "2026-12-29 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Brighton's superior midfield creation and final-third pressing give them the 1X2 edge against injury-hit Tottenham, while North London home resilience justifies retaining the Draw in a Draw / Away Win call.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Brighton's attacking edge (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals anchored by Spurs' 77.8% home Under rate and Brighton's 66.7% away Under rate (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes via a tight 1:1 modal script or 1:2 late away breakthrough (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557546",
+      "league": "Premier League",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Brighton",
+      "match_time": "19:30",
+      "match_highlight": "Brighton midfield creation tests Dunk-less backline against depleted Tottenham's home resilience.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557546,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Brighton hold the strongest win share (39.46%) via Groß and Gómez, while Spurs' 77.8% home unbeaten record and Dunk's absence merit retaining the Draw alongside a 1:1 modal scoreline."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Statistical modeling leans 50.1% Under at 2.67 total lambda, backed by Spurs' 77.8% home Under 2.5 rate, Brighton's 66.7% away Under 2.5 rate, and Verbruggen's +7.6 goals prevented."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by a 54.7% model probability as Spurs score in 77.8% of home games against a Dunk-less Brighton defence (1.46 xGA), while Brighton's 65.7 MF-OTI threatens Spurs' 23.9% clean-sheet projection."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 is the 12.9% modal scoreline reflecting Spurs' home draws and Dunk's absence, while 1:2 (8.8%) captures Brighton's second-half midfield and bench superiority."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.3%) and 3 goals (22.0%) lead the Poisson total-goals distribution across the 1:1 and 1:2 scenarios."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Brighton's away matches produce 44.4% half-time draws and 73.3% second-half goals, pointing to an even first half before either a 1:2 Brighton win or 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 07:40:26 UTC"
+}
