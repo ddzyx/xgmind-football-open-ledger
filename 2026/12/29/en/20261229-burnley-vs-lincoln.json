@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563361,
+    "matchup": "Burnley vs Lincoln",
+    "home_team": "Burnley",
+    "away_team": "Lincoln",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-burnley-vs-lincoln/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Burnley vs Lincoln Prediction & Match Analysis: Can Winless Clarets Halt Imps' Surge? — xG Preview",
+    "meta": {
+      "matchId": "1563361",
+      "league": "Championship",
+      "matchup": "Burnley vs Lincoln",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win paired with Over 2.5 Goals and BTTS: Yes captures the convergence of a 2.95 combined expected-goal projection and contrasting defensive trajectories.",
+    "possibilityAssessment": [
+      "Draw / Away Win aligns with pure Dixon-Coles outcome probability of 58.1% across stagnant home form and high-press road resilience (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals holds 56.6% model probability against even benchmark totals pricing (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes reaches 59.8% model expectancy on 79.4% home and 74.6% away scoring probabilities (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563361",
+      "league": "Championship",
+      "homeTeam": "Burnley",
+      "awayTeam": "Lincoln",
+      "match_time": "19:45",
+      "match_highlight": "Winless home side Burnley face high-pressing Lincoln amid mounting Turf Moor absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563361,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the modal 1:1 Turf Moor stalemate and a 1:2 Lincoln transition win, whereas backing Burnley alone ignores their 0W-8D-3L home record and 1.97 xGA."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.95 combined lambda and 56.6% model Over 2.5 probability reflect Burnley's 1.97 xGA and Lincoln's 1.50 xGA."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 59.8% model probability, Burnley's 9.1% home clean-sheet rate, and Lincoln scoring in 8 of 11 away games."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the Dixon-Coles matrix at 11.9% density while 1:2 (7.8%) reflects Lincoln's single-goal away winning pattern."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals (23.3%) and three goals (22.4%) lead individual goal counts while cumulative 3+ probability reaches 56.6%."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Reflects both sides' low first-half venue goal shares and Lincoln's 50% away conversion from level halftimes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:10:38 UTC"
+}
