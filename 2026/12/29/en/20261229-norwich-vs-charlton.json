@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563365,
+    "matchup": "Norwich vs Charlton",
+    "home_team": "Norwich",
+    "away_team": "Charlton",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-norwich-vs-charlton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Norwich vs Charlton Prediction & Match Analysis: Can Addicks Exploit McLean's Absence? — xG Preview",
+    "meta": {
+      "matchId": "1563365",
+      "league": "Championship",
+      "matchup": "Norwich vs Charlton",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Backed by 1.55 xG per game, Mathias Kvistgaarden's return, and Charlton's 0.0% away clean-sheet record, Norwich hold the upper hand in a high-scoring encounter projected at Home Win / Draw with Over 2.5 goals and BTTS Yes.",
+    "possibilityAssessment": [
+      "Norwich's superior expected-goal creation (1.55 vs 1.07 xG/match) and returning striker Mathias Kvistgaarden target a Charlton road defense with 7 losses and 0 clean sheets in 11 away games (Confidence: Moderate, Value: Moderate)",
+      "Combined goal expectancy (lambda_total 2.94) and zero venue clean sheets for either side support Over 2.5 goals and BTTS Yes (Confidence: Moderate, Value: Moderate)",
+      "Charlton's set-piece threat (26.1% goal share) and recent 5-game resilience (WDDLW) preserve a 1:1 draw contingency if Norwich waste big chances (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563365",
+      "league": "Championship",
+      "homeTeam": "Norwich",
+      "awayTeam": "Charlton",
+      "match_time": "19:45",
+      "match_highlight": "Can McLean-less Norwich break Charlton while patching home leaks?",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563365,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Norwich's 2:1 attacking-superiority script alongside a 1:1 draw branch driven by McLean's suspension and 0/11 home clean sheets, as a single Home Win call understates Norwich's four draws in five."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.94 combined goal expectancy, Norwich's 69.6% Over 2.5 season rate, and zero clean sheets across both clubs' respective home and away splits."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Norwich have conceded in all 11 home league games (81.8% home BTTS) while Charlton have zero away clean sheets against a 1.55 xG host attack."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Norwich's attacking edge tempered by home defensive leaks; 1:1 captures the primary draw risk if Charlton's compact block frustrates the hosts."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the 2:1 primary projection and 2.94 lambda_total, while 2 goals covers the 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Norwich draw 63.6% of home first halves and Charlton lose 4 of 6 away half-time draws, making Draw-Win primary with Draw-Draw as the second-half stalemate fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:22:32 UTC"
+}
