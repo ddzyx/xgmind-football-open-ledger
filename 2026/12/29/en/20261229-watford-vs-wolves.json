@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563368,
+    "matchup": "Watford vs Wolves",
+    "home_team": "Watford",
+    "away_team": "Wolves",
+    "league": "Championship",
+    "kickoff_utc": "2026-12-29 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261229-watford-vs-wolves/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Watford vs Wolves Prediction & Match Analysis: Can Porous Hornets Halt Wolves? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1563368",
+      "league": "Championship",
+      "matchup": "Watford vs Wolves",
+      "matchTime": "2026-12-29 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wolves hold the decisive attacking quality to secure an away victory at Vicarage Road in a multi-goal contest where both teams are expected to score.",
+    "possibilityAssessment": [
+      "Away Win driven by Wolves' 1.84 xG per game and intact attacking quartet against Watford's 1.77 xGA defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes backed by a 2.93 combined lambda and Watford's recent 27-goal five-match run (Confidence: Moderate, Value: High)",
+      "Draw-Draw 1:1 contingency if Wolves' 72.7% away half-time draw tendency persists alongside defensive absences (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563368",
+      "league": "Championship",
+      "homeTeam": "Watford",
+      "awayTeam": "Wolves",
+      "match_time": "19:45",
+      "match_highlight": "Wolves' elite progressive attack targets Watford's leaky, injury-hit backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563368,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Wolves' intact creative core and +1.44 net xG differential per game outweigh their defensive absences against a Watford side conceding 14 goals in five matches."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.93 combined lambda and Watford's five-match streak of Over 2.5 fixtures support at least three total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wolves' 91.3% scoring rate meets Watford's 72.7% home scoring consistency against a Wolves defense missing Nasser Djiga."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "1:2 captures Wolves' frequent one-goal away winning margin with both sides scoring, while 1:3 reflects late second-half separation if Watford chase."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals anchors the 1:2 primary projection around the 2.93 lambda total, with four goals covering the open 1:3 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Wolves have been level at half-time in 72.7% of away league games, favoring a second-half Wolves breakthrough with a level full-time stalemate as the main risk."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-29 08:31:43 UTC"
+}
