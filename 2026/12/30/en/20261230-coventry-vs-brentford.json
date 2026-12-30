@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557538,
+    "matchup": "Coventry vs Brentford",
+    "home_team": "Coventry",
+    "away_team": "Brentford",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-30 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261230-coventry-vs-brentford/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Coventry vs Brentford Prediction & Match Analysis: Can Sky Blues Contain Bees' xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1557538",
+      "league": "Premier League",
+      "matchup": "Coventry vs Brentford",
+      "matchTime": "2026-12-30 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Brentford hold superior attacking creation and defensive structure against Coventry's injury-hit squad, making Draw / Away Win led by an away victory alongside Over 2.5 goals and BTTS Yes the optimal projection.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Brentford's 1.61 xG attack and Kelleher's return while hedging their 5-of-8 away draw rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals backed by a 3.19 combined lambda and Coventry's 66.7% home Over 2.5 rate (Confidence: High, Value: Moderate)",
+      "1:1 Draw contingency driven by the top 10.2% single matrix cell if Brentford's midfield rotation stalls on the road (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557538",
+      "league": "Premier League",
+      "homeTeam": "Coventry",
+      "awayTeam": "Brentford",
+      "match_time": "19:30",
+      "match_highlight": "Kelleher returns for Brentford against Awoniyi-less Coventry's leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557538,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Brentford's leading 1:2 win trajectory via 1.61 xG creation while retaining the 1:1 draw script given Brentford's five draws in eight away games; a single away call would ignore their 25% away win rate and fresh midfield absence."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.19 lambda, Coventry's 2.18 goals conceded per game, and Brentford's 1.61 xG align with a 61.8% Over 2.5 projection."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Coventry's 11.8% clean-sheet rate meets Brentford's 85.3% scoring projection, while Brentford's 1.62 xGA without Nathan Collins leaves room for a home goal."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 anchors Brentford's superior quality against a porous host, while 1:1 reflects the modal 10.2% cell and Brentford's road draw trend."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.1%) represent the top two probability clusters around the 3.19 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Brentford score 58.3% of away goals before half-time against a Coventry side trailing at the break in 52.9% of matches, with Draw-Draw covering a tight opening 45 minutes."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 07:37:15 UTC"
+}
