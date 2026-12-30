@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556748,
+    "matchup": "Aberdeen vs Motherwell",
+    "home_team": "Aberdeen",
+    "away_team": "Motherwell",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-30 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261230-aberdeen-vs-motherwell/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Aberdeen vs Motherwell: Expected Goals (xG), Defensive Gaps & Match Analysis",
+    "meta": {
+      "matchId": "1556748",
+      "league": "Premiership",
+      "matchup": "Aberdeen vs Motherwell",
+      "matchTime": "2026-12-30 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Motherwell's superior chance creation, Elo baseline, and midfield progression support Draw / Away Win alongside Over 2.5 Goals and BTTS Yes against Aberdeen's leaky home defense.",
+    "possibilityAssessment": [
+      "Draw / Away Win — Motherwell leads on blended win probability (39.79%) against Aberdeen's 1.82 xGA structure, with Draw (27.03%) covering Ibrahim Said's absence and Motherwell's 50% away draw rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes — Backed by a 2.87 combined goal expectancy, 57.9% BTTS model probability, and Motherwell's 80.0% away BTTS record (Confidence: Moderate, Value: Moderate)",
+      "High Set-Piece Resistance — Aberdeen's 30.8% set-piece dependency creates an early-goal threat, yet Motherwell's road resilience keeps 1:1 live (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556748",
+      "league": "Premiership",
+      "homeTeam": "Aberdeen",
+      "awayTeam": "Motherwell",
+      "match_time": "19:45",
+      "match_highlight": "Motherwell's progressive midfield tests Aberdeen's 1.82 xGA home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556748,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "This pair covers both the 1:2 away win driven by Motherwell's xG and Elo edge and the 1:1 draw branch, whereas a single call would ignore Ibrahim Said's absence and Motherwell's 0% away clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.87 combined lambda (54.7% model probability), Aberdeen's 1.82 xGA per match, and 60.0% Over 2.5 rates for Aberdeen overall and Motherwell away support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Motherwell has scored in 80.0% of away league matches while keeping zero away clean sheets, aligning with a 57.9% BTTS model projection against Aberdeen's 20.0% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Motherwell's 1.56 vs 1.31 lambda advantage without an away shutout, while 1:1 (11.8% modal Poisson density) covers Motherwell's 50.0% away draw rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the 54.6% Over 2.5 Poisson mass and 1:2 primary script, while two goals (23.6% top single bin) covers a tighter 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides have reached half-time level in 50.0% of their respective venue matches, after which Aberdeen's 60.0% home Draw-Loss collapse and Motherwell's 80.0% away Draw-Draw hold define the second-half fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 08:07:23 UTC"
+}
