@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557541,
+    "matchup": "Fulham vs Arsenal",
+    "home_team": "Fulham",
+    "away_team": "Arsenal",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-30 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261230-fulham-vs-arsenal/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fulham vs Arsenal Prediction & Match Analysis: Can Depleted Fulham Halt Arsenal? — xG & Scoreline",
+    "meta": {
+      "matchId": "1557541",
+      "league": "Premier League",
+      "matchup": "Fulham vs Arsenal",
+      "matchTime": "2026-12-30 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arsenal's superior midfield progression and defensive prevention position the league leaders for a controlled away victory over injury-depleted Fulham.",
+    "possibilityAssessment": [
+      "Arsenal win through patient territorial control (Confidence: Moderate, Value: Moderate)",
+      "Low-scoring contest under 2.5 goals with an Arsenal clean sheet (Confidence: Moderate, Value: High)",
+      "Narrow single-goal away victory if Fulham's returning defenders hold compact spacing (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:2",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557541",
+      "league": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "match_time": "19:30",
+      "match_highlight": "Arsenal's midfield progression faces injury-depleted Fulham without Saka.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557541,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Arsenal's 1.74 xG and 1.08 xGA structural advantage overwhelms a Fulham side missing Oscar Bobb and Joshua King after three consecutive scoreless defeats."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Arsenal's 77.8% away Under 2.5 record, Saka's absence on 72-hour rest, and Fulham's 270-minute scoring drought favor a controlled two-goal ceiling."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Fulham's 80.0% big-chance missed ratio and injuries to Bobb and King leave them ill-equipped to breach Arsenal's 1.08 xGA defense."
+      },
+      "score": {
+        "selection": [
+          "0:2",
+          "0:1"
+        ],
+        "comment": "0:2 captures the dominant second-half away script, while 0:1 covers a tighter defensive stand aided by Robinson and Charles returning."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two total goals holds the highest Poisson density (23.9%) for a controlled 0:2 finish, with three goals covering late defensive breakdown."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Arsenal converted seven of nine half-time draws into wins and score 70% of away goals after the break, with Loss-Loss covering an early breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 07:42:08 UTC"
+}
