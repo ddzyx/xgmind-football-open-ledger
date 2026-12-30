@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556751,
+    "matchup": "Kilmarnock vs Falkirk",
+    "home_team": "Kilmarnock",
+    "away_team": "Falkirk",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-30 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261230-kilmarnock-vs-falkirk/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Kilmarnock vs Falkirk: Expected Goals, Lineup Vulnerabilities & Match Intelligence",
+    "meta": {
+      "matchId": "1556751",
+      "league": "Premiership",
+      "matchup": "Kilmarnock vs Falkirk",
+      "matchTime": "2026-12-30 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Falkirk's away resilience and first-half press position them to take at least a point in an open, multi-goal contest against Kilmarnock's winless home defense.",
+    "possibilityAssessment": [
+      "Draw / Away Win supported by Falkirk's 70% away unbeaten rate and higher Elo rating against Kilmarnock's zero home clean sheets (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS: Yes backed by 3.22 combined lambda and mutual 1.85-1.96 xGA exposure (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw or 1:2 Away Victory reflecting Bain's shot-stopping floor versus Kiltie's home chance creation (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556751",
+      "league": "Premiership",
+      "homeTeam": "Kilmarnock",
+      "awayTeam": "Falkirk",
+      "match_time": "19:45",
+      "match_highlight": "Kilmarnock's zero home clean sheets tested by Falkirk's depleted high-press attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556751,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:2 away win driven by Kilmarnock's 2.10 goals conceded per game and a 1:1 draw branch given Falkirk's recent scoring dip and injury absences, where either single call alone would leave clear risk unaddressed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.22 combined lambda, 62.4% model Over 2.5 probability, and Kilmarnock's 80% home Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 64.2% model BTTS probability, Kilmarnock's 0% home clean-sheet rate, and Falkirk's 1.96 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Primary 1:2 reflects the Over 2.5 and Away Win convergence, while modal 1:1 captures goalkeeper resistance and Falkirk's recent draw tendency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns directly with the top two exact-total peaks in the probability distribution (22.2% for 3 goals, 20.9% for 2 goals)."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Reflects Falkirk's 61.5% first-half goal share against Kilmarnock's 60% home half-time deficit rate, with Loss-Draw covering Falkirk's 50% away lead-dropped rate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 08:15:19 UTC"
+}
