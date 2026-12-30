@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557544,
+    "matchup": "Manchester United vs Sunderland",
+    "home_team": "Manchester United",
+    "away_team": "Sunderland",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-30 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261230-manchester-united-vs-sunderland/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Manchester United vs Sunderland: Expected Goals (xG), Injury Crisis & Match Intelligence",
+    "meta": {
+      "matchId": "1557544",
+      "league": "Premier League",
+      "matchup": "Manchester United vs Sunderland",
+      "matchTime": "2026-12-30 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Manchester United's intact creative hub favors a 2:1 home win over a Xhaka-less Sunderland, though depleted home defense requires retaining the 1:1 draw branch.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: Moderate)",
+      "2 Goals / 1:1 Draw Contingency (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557544",
+      "league": "Premier League",
+      "homeTeam": "Manchester United",
+      "awayTeam": "Sunderland",
+      "match_time": "19:30",
+      "match_highlight": "Fernandes and Rashford face Xhaka-less Sunderland at Old Trafford.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557544,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers the primary 2:1 home win driven by United's creative edge over a depleted visitor and the 1:1 draw branch forced by United's 5.9% clean-sheet rate and 61.4% big-chance waste, where a single win call leaves home defensive fragility uncovered."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.47 combined lambda (67.4% model probability) as United's 1.79 xG attack meets two defenses conceding 1.88 and 1.60 xGA per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 67.1% model probability as United hold an 85.9% scoring projection while Sunderland's 77.8% away scoring rate meets United's 5.9% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Converges on United's superior home xG breaking a fatigued backline (2:1) alongside the 9.4% modal stalemate (1:1) if home chance waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Captures the top two Poisson total-goal densities at 21.7% (3 goals) and 18.9% (2 goals) across the primary 2:1 and secondary 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects United's 62.5% home half-time draw rate and 34.8% first-half goal share before second-half pressure either delivers a win or stalls at 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 07:44:26 UTC"
+}
