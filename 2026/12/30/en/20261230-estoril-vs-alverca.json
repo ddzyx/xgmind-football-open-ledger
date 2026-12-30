@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575583,
+    "matchup": "Estoril vs Alverca",
+    "home_team": "Estoril",
+    "away_team": "Alverca",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2026-12-30 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261230-estoril-vs-alverca/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Estoril vs Alverca Prediction & Match Analysis: Ferro Absence Meets Counter Threat — xG Preview",
+    "meta": {
+      "matchId": "1575583",
+      "league": "Primeira Liga",
+      "matchup": "Estoril vs Alverca",
+      "matchTime": "2026-12-30 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Alverca's superior expected-goal creation (1.39 vs 1.06) and counter-attacking efficiency against a reshuffled Estoril defense favour Draw / Away Win alongside Over 2.5 goals and Both Teams To Score (Yes).",
+    "possibilityAssessment": [
+      "Draw / Away Win — Alverca's 1.39 xG/match and +75h rest edge lead the projection, with the Draw retained due to Alverca's 0% away clean-sheet rate (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals — Dual central defensive suspensions and a 2.70 lambda total favour three or more goals (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score (Yes) — Alverca's winless clean-sheet road record meets Estoril's 1.71 xGA/match (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575583",
+      "league": "Primeira Liga",
+      "homeTeam": "Estoril",
+      "awayTeam": "Alverca",
+      "match_time": "20:15",
+      "match_highlight": "Suspended Ferro and Davy Gui open central transition lanes for both attacks.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575583,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Alverca's 1:2 counter-attacking victory against Ferro-less Estoril and the 1:1 draw script driven by Alverca's missing D. Gui and zero away clean sheets, where a single outcome would ignore real reciprocal scoring risk."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Anchored by a 2.70 lambda total, Alverca's 71.4% away Over 2.5 rate, and key defensive suspensions on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Alverca have zero clean sheets in seven away matches while Estoril concede 1.71 xGA/match without suspended Ferro."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Alverca's clinical transition edge without keeping a road shutout, while 1:1 reflects Estoril's home unbeaten resilience."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals fits the suspension-adjusted 1:2 baseline, with two goals covering a tighter 1:1 home stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Alverca's 45.5% first-half away goal share against Estoril's 50% HT-behind rate, while Draw-Draw covers a level home opening."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 08:42:43 UTC"
+}
