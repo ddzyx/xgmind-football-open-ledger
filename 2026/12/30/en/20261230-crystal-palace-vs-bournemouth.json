@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557539,
+    "matchup": "Crystal Palace vs Bournemouth",
+    "home_team": "Crystal Palace",
+    "away_team": "Bournemouth",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-30 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261230-crystal-palace-vs-bournemouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Crystal Palace vs Bournemouth Prediction: Can Injuries Halt Palace's Revival? — XG Mind AI Preview",
+    "meta": {
+      "matchId": "1557539",
+      "league": "Premier League",
+      "matchup": "Crystal Palace vs Bournemouth",
+      "matchTime": "2026-12-30 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win represents the most balanced direction as Bournemouth's superior expected-goal creation meets their own away clean-sheet fragility against a resilient Crystal Palace side.",
+    "possibilityAssessment": [
+      "Draw / Away Win backed by Bournemouth's 1.77 xG and +28h rest edge alongside their 12.5% away clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 3.49 combined lambda and high home/away Over 2.5 frequencies (Confidence: High, Value: Moderate)",
+      "Both Teams To Score: Yes anchored by Palace scoring in 7 of 8 home matches and zero home shutouts (Confidence: High, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557539",
+      "league": "Premier League",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Bournemouth",
+      "match_time": "19:30",
+      "match_highlight": "Bournemouth's high-xG attack meets Palace's depleted, win-hungry home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557539,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Bournemouth's 1:2 xG-driven breakthrough and a 1:1 draw script given the visitors' 44.4% half-time lead-erosion rate, making a single away call too exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.49 combined lambda, 67.7% model probability, Palace conceding 2.02 xGA per game, and 7 of 8 Bournemouth away games clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks clear their scoring floors as Palace have scored in 7 of 8 home matches with 0 shutouts while Bournemouth conceded in 7 of 8 away."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reflects the top Poisson expectation from Bournemouth's attacking gap, while 1:1 captures the alternative draw branch if Bournemouth's finishing underperformance persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.6%) and 4 goals (18.9%) represent the top two exact totals in the 3.49-lambda goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Bournemouth's 52.9% half-time lead rate favors an interval advantage, splitting between closing out the away win or surrendering it to Palace's second-half recovery."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 07:39:41 UTC"
+}
