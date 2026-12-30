@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556752,
+    "matchup": "Rangers vs Dundee",
+    "home_team": "Rangers",
+    "away_team": "Dundee",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-30 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261230-rangers-vs-dundee/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rangers vs Dundee Prediction & Match Analysis: Can Dundee Survive Ibrox xG Dominance? — Preview",
+    "meta": {
+      "matchId": "1556752",
+      "league": "Premiership",
+      "matchup": "Rangers vs Dundee",
+      "matchTime": "2026-12-30 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rangers' 2.58 expected-goals attack and 88.9% Ibrox win rate project a comfortable regulation victory over an injury-depleted Dundee side conceding 1.99 xGA per match.",
+    "possibilityAssessment": [
+      "Primary Thesis (Core): Home Win — Rangers' intact front four and central progression overpower Dundee's depleted 5-3-2 block (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle (Value): Over 2.5 Goals via 3:0 or 3:1 — 3.70 combined goal expectancy and 77.8% Ibrox Over 2.5 rate support at least three goals (Confidence: High, Value: Moderate)",
+      "Contingency Angle (Hedge / Upset): Dundee Set-Piece Consolation (3:1) — Half of Dundee's league goals arrive from dead balls while Rangers lack Daniel Neil (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556752",
+      "league": "Premiership",
+      "homeTeam": "Rangers",
+      "awayTeam": "Dundee",
+      "match_time": "19:45",
+      "match_highlight": "Ibrox xG leaders Rangers target clinical shutout against injury-hit Dundee.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556752,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Rangers' 2.58 xG/match and 8-0-1 Ibrox record cleanly overwhelm a Dundee side with eight losses in ten away games."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.70 combined lambda and Rangers' five-game streak of 3+ total goals support clearing the 2.5 line."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Dundee's 30% away blank rate and Simon Murray's absence favor Rangers' 44.4% Ibrox clean-sheet profile."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "3:1"
+        ],
+        "comment": "3:0 reflects Rangers' 2.85 home lambda and clean-sheet edge, while 3:1 covers a Dundee set-piece reply."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "The top two Poisson goal buckets (20.9% for 3 goals, 19.3% for 4) align with recent Rangers scoring."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Rangers lead at half-time in 55.6% of home games, with Draw-Win covering early 5-3-2 resistance before second-half acceleration."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 08:17:58 UTC"
+}
