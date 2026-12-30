@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557543,
+    "matchup": "Ipswich vs Chelsea",
+    "home_team": "Ipswich",
+    "away_team": "Chelsea",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-30 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261230-ipswich-vs-chelsea/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Ipswich Town vs Chelsea Prediction & Match Analysis: Can Blues Break Portman Road? — xG Preview",
+    "meta": {
+      "matchId": "1557543",
+      "league": "Premier League",
+      "matchup": "Ipswich vs Chelsea",
+      "matchTime": "2026-12-30 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Chelsea's superior chance creation and set-piece output lead a Draw / Away Win projection, with Over 2.5 goals and BTTS Yes anchored by both teams' defensive fragility.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Chelsea victory (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes (Confidence: Moderate, Value: High)",
+      "1:1 draw contingency if Chelsea's turnaround blunts finishing (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557543",
+      "league": "Premier League",
+      "homeTeam": "Ipswich",
+      "awayTeam": "Chelsea",
+      "match_time": "20:15",
+      "match_highlight": "Chelsea's 1.94 goals/game attacks Ipswich's 1.94 xGA defense amid João Pedro doubts.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557543,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Chelsea's primary 1:2 away win path driven by superior firepower while retaining the 1:1 draw script given Chelsea's 37.5% away win rate and João Pedro uncertainty."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by 3.43 combined lambda, 66.6% Over 2.5 model probability, and both sides clearing 2.5 goals in over 64% of their Premier League matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Chelsea's 86.2% scoring probability meets Ipswich's 5.9% clean-sheet rate, while Chelsea's single away clean sheet in eight matches leaves room for a home goal."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 reconciles Chelsea's attacking edge with their away defensive concessions, while 1:1 covers the top raw Poisson density if Ipswich maintain compact Boxing Day structure."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals is the modal 21.8% Poisson outcome matching 1:2, with two goals (19.2%) capturing the tighter 1:1 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Chelsea score 64.3% of away goals after half-time against an Ipswich side drawing 50% of home first halves, while Loss-Loss reflects Ipswich trailing at the break in 58.8% of league matches."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 08:40:03 UTC"
+}
