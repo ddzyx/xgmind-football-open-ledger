@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557545,
+    "matchup": "Newcastle vs Nottingham Forest",
+    "home_team": "Newcastle",
+    "away_team": "Nottingham Forest",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-30 19:30:00",
+    "source_url": "https://xgmind.com/matches/20261230-newcastle-vs-nottingham-forest/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Newcastle vs Nottingham Forest: Expected Goals (xG), Defensive Absences & Match Preview",
+    "meta": {
+      "matchId": "1557545",
+      "league": "Premier League",
+      "matchup": "Newcastle vs Nottingham Forest",
+      "matchTime": "2026-12-30 19:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Newcastle United to win or draw against an injury-hit Nottingham Forest side in a contest projected for over 2.5 goals and both teams scoring.",
+    "possibilityAssessment": [
+      "Home Win / Draw (Newcastle leaning): Returning forward Yoane Wissa, a 20-hour rest edge, and set-piece superiority meet a Nottingham Forest backline missing Jair Cunha and Nicolò Savona (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes: A 2.79 combined expected-goal baseline and 0% venue clean-sheet records across 18 combined home/away league games support a 2:1 or 1:1 exchange (Confidence: Moderate, Value: High)",
+      "1:1 Draw Contingency: Nottingham Forest's 1.62 xG creation and Newcastle's 0-for-9 home clean-sheet record keep a shared-points script live if Forest finish at an average clip (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557545",
+      "league": "Premier League",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Nottingham Forest",
+      "match_time": "19:30",
+      "match_highlight": "Winless home clean-sheet record meets depleted Forest backline on 75h rest.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557545,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Newcastle breakthrough against Forest's depleted defense and short rest alongside the 1:1 draw script driven by zero home clean sheets and Forest's 1.62 xG creation; a single home-win call would ignore Newcastle's 22.2% home win rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.79 combined goal expectancy, 66.7% home Over 2.5 rate for Newcastle, and 0% venue clean-sheet rates for both teams support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Neither side has kept a clean sheet in nine league matches in tonight's venue role, while both retain high-volume creators in Harvey Barnes and Morgan Gibbs-White."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 captures Newcastle's superior rest and set-piece edge over a makeshift Forest backline, while 1:1 reflects the top baseline outcome if Forest's finishing remains wasteful."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three total goals align with the 2:1 primary projection and 52.8% Over 2.5 probability, while two goals cover the 24.1% baseline modal bucket and 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Forest have drawn at half-time in 58.8% of league matches and Newcastle score 57.7% of their goals after the interval, framing a level break before a late home push or 1:1 share."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 07:47:01 UTC"
+}
