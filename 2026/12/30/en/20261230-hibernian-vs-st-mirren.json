@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556750,
+    "matchup": "Hibernian vs ST Mirren",
+    "home_team": "Hibernian",
+    "away_team": "ST Mirren",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-30 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261230-hibernian-vs-st-mirren/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Hibernian vs St Mirren: Expected Goals (xG), Key Absences & Match Analysis",
+    "meta": {
+      "matchId": "1556750",
+      "league": "Premiership",
+      "matchup": "Hibernian vs ST Mirren",
+      "matchTime": "2026-12-30 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back Hibernian to Win or Draw (Home Win / Draw) with Over 2.5 goals and BTTS Yes, anchored by a 2:1 primary projection.",
+    "possibilityAssessment": [
+      "Primary 1X2 Thesis: Home Win / Draw led by Hibernian's 1.53 xG vs St Mirren's 2.00 xGA without Killian Phillips, with Draw covering Hibs' 1W-2D-7L home record (Confidence: Moderate, Value: Moderate)",
+      "Secondary Scoring Thesis: Over 2.5 goals & BTTS Yes driven by 3.20 combined lambda and 0% home clean sheets for Hibs (Confidence: High, Value: Moderate)",
+      "Contingency Variance: Early St Mirren transition strike forcing a 1:1 stalemate if Hibernian's 56.8% big-chance waste persists (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556750",
+      "league": "Premiership",
+      "homeTeam": "Hibernian",
+      "awayTeam": "ST Mirren",
+      "match_time": "19:45",
+      "match_highlight": "Hibernian's 1.53 xG attacks St Mirren's 2.00 xGA without Killian Phillips.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556750,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 Hibernian breakthrough against St Mirren's 2.00 xGA without Killian Phillips and a 1:1 stalemate given Hibs' 1W-2D-7L home record, where a single win call leaves finishing variance exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.20 combined lambda, 62.0% model Over 2.5 probability, and 80.0% Over 2.5 frequency across Hibernian's 10 home league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hibernian have kept zero clean sheets in 10 home matches while St Mirren allow 2.00 xGA per game with a 60.0% save-rate goalkeeper."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Hibernian's xG and Elo edge over a leaky visitor without Phillips, while 1:1 covers Hibs' 56.8% big-chance waste and top Poisson score density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) and 2 goals (21.1%) are the top two exact-total densities, matching the 2:1 primary and 1:1 secondary scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "St Mirren's caution without Phillips points to a level half-time before Hibs' second-half push decides it or settles at 1:1."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 08:12:32 UTC"
+}
