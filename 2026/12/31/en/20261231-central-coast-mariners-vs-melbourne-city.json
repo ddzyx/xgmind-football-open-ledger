@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593732,
+    "matchup": "Central Coast Mariners vs Melbourne City",
+    "home_team": "Central Coast Mariners",
+    "away_team": "Melbourne City",
+    "league": "A-League",
+    "kickoff_utc": "2026-12-31 08:00:00",
+    "source_url": "https://xgmind.com/matches/20261231-central-coast-mariners-vs-melbourne-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Central Coast Mariners vs Melbourne City Prediction & Match Analysis: Can Mariners Breach City's Wall?",
+    "meta": {
+      "matchId": "1593732",
+      "league": "A-League",
+      "matchup": "Central Coast Mariners vs Melbourne City",
+      "matchTime": "2026-12-31 08:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win leads the Round 11 projection, balancing Melbourne City's set-piece and defensive edge against their modest away scoring output.",
+    "possibilityAssessment": [
+      "Draw / Away Win as the primary 1X2 trajectory with Melbourne City favored (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and Both Teams To Score (Yes) driven by Mariners' 1.63 xG/game and 2.00 GA/game (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw contingency if Andrew Nabbout's absence blunts Melbourne City's open-play finishing (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593732",
+      "league": "A-League",
+      "homeTeam": "Central Coast Mariners",
+      "awayTeam": "Melbourne City",
+      "match_time": "08:00",
+      "match_highlight": "City's set-piece power and high press test Mariners' weakened backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593732,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Melbourne City's 1:2 winning script via superior defense and set pieces alongside the 1:1 draw branch given Nabbout's absence and City's 1.16 xG/game."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 2.64 total lambda and Mariners' 1.70 xGA/game without Trent Sainsbury."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Mariners create 1.63 xG/game against City's 25% away clean-sheet rate, while conceding 2.00 goals per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Reflects City's second-half set-piece edge over a Sainsbury-less defense alongside the modal 1:1 stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Centers on a three-goal 1:2 outcome with a tight two-goal 1:1 alternative."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw half-times frequently, with City scoring 70% of their goals after the interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 20:07:15 UTC"
+}
