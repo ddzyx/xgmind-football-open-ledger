@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556753,
+    "matchup": "ST Johnstone vs Heart Of Midlothian",
+    "home_team": "ST Johnstone",
+    "away_team": "Heart Of Midlothian",
+    "league": "Premiership",
+    "kickoff_utc": "2026-12-30 19:45:00",
+    "source_url": "https://xgmind.com/matches/20261230-st-johnstone-vs-heart-of-midlothian/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "ST Johnstone vs Heart Of Midlothian Prediction & Match Analysis: Can Saints Contain Hearts' xG?",
+    "meta": {
+      "matchId": "1556753",
+      "league": "Premiership",
+      "matchup": "ST Johnstone vs Heart Of Midlothian",
+      "matchTime": "2026-12-30 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Heart Of Midlothian's 2.06 xG-per-match attack and ten-game head-to-head winning streak project to overcome ST Johnstone's zero-clean-sheet home defense in an open, high-scoring away victory.",
+    "possibilityAssessment": [
+      "Heart Of Midlothian Away Win driven by elite chance creation against ST Johnstone's 1.95 xGA defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes anchored by a 3.99 combined lambda and high scoring floors on both sides (Confidence: High, Value: Moderate)",
+      "First-half home resistance or late fatigue variance testing Hearts' 79-hour post-derby turnaround (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556753",
+      "league": "Premiership",
+      "homeTeam": "ST Johnstone",
+      "awayTeam": "Heart Of Midlothian",
+      "match_time": "19:45",
+      "match_highlight": "Hearts' 2.06 xG attack tests ST Johnstone's zero-clean-sheet home defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556753,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Heart Of Midlothian's superior attacking metrics and available front quartet project to outscore a ST Johnstone side conceding 2.00 goals per league game."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.99 combined lambda and 16 of 19 Hearts league matches clearing 2.5 goals strongly support Over 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Hearts have scored in all 19 league games while ST Johnstone have scored in 8 of 9 home matches with zero home clean sheets."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:3"
+        ],
+        "comment": "1:2 mirrors the last five head-to-head meetings and top matrix density (8.7%), while 1:3 captures the 3.99 combined lambda if Saints open up late."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (19.6%) and 4 goals (19.5%) lead the modeled goal distribution and align directly with 1:2 and 1:3 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Hearts have led at half-time in 55.6% of away league games (Loss-Loss), while ST Johnstone's early home resilience makes Draw-Loss the primary alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 08:22:43 UTC"
+}
