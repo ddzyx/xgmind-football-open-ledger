@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557537,
+    "matchup": "Aston Villa vs Liverpool",
+    "home_team": "Aston Villa",
+    "away_team": "Liverpool",
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-30 20:15:00",
+    "source_url": "https://xgmind.com/matches/20261230-aston-villa-vs-liverpool/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Aston Villa vs Liverpool: Expected Goals (xG), Midfield Gaps & Defensive Doubts",
+    "meta": {
+      "matchId": "1557537",
+      "league": "Premier League",
+      "matchup": "Aston Villa vs Liverpool",
+      "matchTime": "2026-12-30 20:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Aston Villa to win or draw in an open, multi-goal Premier League contest backed by superior recent finishing efficiency and home momentum against a full-back-depleted, illness-hit Liverpool side.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Aston Villa's clinical front line and unbeaten home H2H run (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & Both Teams To Score Yes driven by 3.17 combined lambda and weak venue clean-sheet rates (Confidence: High, Value: Moderate)",
+      "Late Liverpool second-half recovery (Win-Loss HT/FT Reversal) targeting Villa's depleted central midfield (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557537",
+      "league": "Premier League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Liverpool",
+      "match_time": "20:15",
+      "match_highlight": "Villa's intact attack tests Liverpool's depleted flanks and midfield gaps.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557537,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home win built on Villa's 3-game PL winning streak and Liverpool's full-back/illness absences alongside a 2:2 draw given high league draw rates and Villa's own midfield absences."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.17 combined lambda, 61.4% model Over 2.5 probability, and sub-26% venue clean-sheet rates for both teams."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both attacks top 79% modeled scoring probability (63.4% BTTS Yes) while both defenses carry confirmed structural absences and low venue shutout rates."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 reflects Villa's finishing edge against Liverpool's 69.6% big-chance waste rate, while 2:2 captures Liverpool's midfield quality against Villa's depleted pivot."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals is the highest-probability exact total (22.3%) near the 3.17 lambda anchor, with 4 goals (17.7%) covering an open transition shootout."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Villa lead at half-time in 47.1% of league games and have never won from a HT draw, making Win-Win the primary path and Win-Draw the key second-half erosion branch."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-30 08:37:25 UTC"
+}
