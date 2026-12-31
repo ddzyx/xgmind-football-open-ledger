@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603120,
+    "matchup": "Al-Ittihad FC vs Al Taawon",
+    "home_team": "Al-Ittihad FC",
+    "away_team": "Al Taawon",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-31 17:00:00",
+    "source_url": "https://xgmind.com/matches/20261231-al-ittihad-fc-vs-al-taawon/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Ittihad FC vs Al Taawon Prediction & Match Analysis: Can Al Taawon Hold 2.09 xG? — Scoreline Preview",
+    "meta": {
+      "matchId": "1603120",
+      "league": "Pro League",
+      "matchup": "Al-Ittihad FC vs Al Taawon",
+      "matchTime": "2026-12-31 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Ittihad FC is projected to secure a home league victory over Al Taawon in an open contest exceeding 2.5 total goals.",
+    "possibilityAssessment": [
+      "Home Win — Al-Ittihad's unbeaten home scoring consistency and multi-creator core exploit Al Taawon's porous road defense. (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals — Combined expected-goal output of 3.30 aligns with both teams' high away and home match totals. (Confidence: Moderate, Value: High)",
+      "2:0 Home Clean-Sheet Hedge — Al Taawon's 74.2% big-chance waste rate could allow Predrag Rajković to anchor a shutout win. (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603120",
+      "league": "Pro League",
+      "homeTeam": "Al-Ittihad FC",
+      "awayTeam": "Al Taawon",
+      "match_time": "17:00",
+      "match_highlight": "Home 2.09 xG firepower meets Al Taawon's 1.97 xGA away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603120,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by Al-Ittihad's 2:1 primary scoreline, unbeaten 5W-3D-0L home record, and Al Taawon's 0W-2D-6L road record conceding 1.97 xGA per match."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.30 lambda expectancy and 64.1% model probability reflect Al-Ittihad's 2.09 xG attack meeting an open 1.97 xGA away defense."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Ittihad scores in 100% of home games while keeping just a 25.0% home clean-sheet rate against an Al Taawon side posting 62.5% away BTTS."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 tops the Dixon-Coles matrix (9.8%) behind home attacking volume and a 25.0% home clean-sheet rate, with 2:0 (9.6%) covering visitor finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.1%) and 2 goals (20.3%) represent the two highest-density outcomes in the 3.30-lambda Poisson total-goal distribution."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Al-Ittihad leads at half-time in 50% of home games while Al Taawon trailed at half-time in 50% of away trips; Draw-Win covers early visitor resistance."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-31 05:07:04 UTC"
+}
