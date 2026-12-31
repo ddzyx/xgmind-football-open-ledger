@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593733,
+    "matchup": "Auckland vs Adelaide United",
+    "home_team": "Auckland",
+    "away_team": "Adelaide United",
+    "league": "A-League",
+    "kickoff_utc": "2027-01-01 04:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-auckland-vs-adelaide-united/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Auckland vs Adelaide United Prediction & Match Analysis: Defensive Absences Test Home Control — xG Preview",
+    "meta": {
+      "matchId": "1593733",
+      "league": "A-League",
+      "matchup": "Auckland vs Adelaide United",
+      "matchTime": "2027-01-01 04:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Auckland are projected to take at least a point against a defensively porous Adelaide United side in an open, multi-goal contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by Adelaide United's 0-0-4 away record and 2.16 xGA per match against Auckland's home creation (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals supported by a 3.22 combined expected-goal lambda and 11.1% clean-sheet rates on both sides (Confidence: Moderate, Value: High)",
+      "BTTS: Yes driven by Adelaide's 1.46 xG per game and set-piece threat facing a depleted home backline (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593733",
+      "league": "A-League",
+      "homeTeam": "Auckland",
+      "awayTeam": "Adelaide United",
+      "match_time": "04:00",
+      "match_highlight": "Reshuffled Auckland defense faces Juan Muniz against Adelaide's leaky road backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593733,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Auckland winning 2:1 against Adelaide's 2.16 xGA road defense and a 1:1 draw if home defensive absences and missed chances persist; a single win call is weakened by Auckland's 25% home win rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.22 lambda and Adelaide's four-for-four away Over 2.5 record support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both sides hold 11.1% clean-sheet rates while generating 1.27 and 1.46 xG per match respectively."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Auckland's second-half edge over Adelaide's fragile road defense, while 1:1 covers home finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (20.9%) form the top two probability bands around the 3.22 lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Auckland have drawn at half-time in three of four home games before accelerating late, with Draw-Draw capturing a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-31 19:37:37 UTC"
+}
