@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603121,
+    "matchup": "Al Kholood vs Al-Hazm",
+    "home_team": "Al Kholood",
+    "away_team": "Al-Hazm",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-31 15:10:00",
+    "source_url": "https://xgmind.com/matches/20261231-al-kholood-vs-al-hazm/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al Kholood vs Al-Hazm Prediction & Match Analysis: Can Sayoud Breach a Leaky Host? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1603121",
+      "league": "Pro League",
+      "matchup": "Al Kholood vs Al-Hazm",
+      "matchTime": "2026-12-31 15:10 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al Kholood's 1.91 xG attack led by Julien Domingues is projected to outscore Al-Hazm's 2.15 xGA defense in a high-scoring regulation-time Home Win.",
+    "possibilityAssessment": [
+      "Home Win behind Al Kholood's midfield progression and superior forward threat index (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals and BTTS Yes driven by 3.84 combined lambda and zero home league clean sheets (Confidence: High, Value: High)",
+      "HT/FT Win-Draw contingency if Edgaras Utkus misses out and Al-Hazm exploit late defensive spaces (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603121",
+      "league": "Pro League",
+      "homeTeam": "Al Kholood",
+      "awayTeam": "Al-Hazm",
+      "match_time": "15:10",
+      "match_highlight": "Domingues leads Al Kholood's 1.91 xG attack against Al-Hazm's leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603121,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Supported by a 2:1 primary projection as Al Kholood's 1.91 xG offense exploits Al-Hazm's 2.15 xGA road defense and zero half-time deficit recoveries."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Anchored by a 3.84 combined lambda, 73.7% Over 2.5 model probability, and Al Kholood's 100% home Over 2.5 league record."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Driven by Al Kholood's 0.0% clean-sheet rate across 16 Pro League games and Al-Hazm's 12.5% shutout rate against 1.91 home xG."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "Aligns Al Kholood's 42.9% home one-goal victory tendency (2:1) with upside if finishing efficiency normalizes against Al-Hazm's open backline (3:1)."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Reflects the top two Poisson total-goal densities at 20.3% (3 goals) and 19.5% (4 goals) around a 3.84 goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Captures Al Kholood's 42.9% home half-time lead rate alongside their 100% conversion of level home intervals against Al-Hazm's zero draw-then-win record."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-31 03:37:19 UTC"
+}
