@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593734,
+    "matchup": "Western Sydney Wanderers vs Macarthur",
+    "home_team": "Western Sydney Wanderers",
+    "away_team": "Macarthur",
+    "league": "A-League",
+    "kickoff_utc": "2027-01-01 08:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-western-sydney-wanderers-vs-macarthur/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Western Sydney Wanderers vs Macarthur Prediction & Match Analysis: Can WSW Break the Bulls? — xG Preview",
+    "meta": {
+      "matchId": "1593734",
+      "league": "A-League",
+      "matchup": "Western Sydney Wanderers vs Macarthur",
+      "matchTime": "2027-01-01 08:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Western Sydney Wanderers are projected to secure a full-time Home Win in an open encounter exceeding 2.5 total goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Home Win — Western Sydney Wanderers' superior attacking output (2.03 xG/match), intact midfield core, and 4W-0D-1L home record outclass a depleted visitor (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes — Combined 3.02 goal expectancy, 80.0% WSW home BTTS rate, and Macarthur's set-piece efficiency point to goals at both ends (Confidence: High, Value: Moderate)",
+      "HT/FT Loss-Draw — Macarthur's 55.6% half-time lead rate paired with 40.0% lead-erosion risk keeps a 1:1 or 2:2 reversal draw as the key contingency (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Loss-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593734",
+      "league": "A-League",
+      "homeTeam": "Western Sydney Wanderers",
+      "awayTeam": "Macarthur",
+      "match_time": "08:00",
+      "match_highlight": "WSW's second-half surge targets six-absentee Macarthur in high-scoring derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593734,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Projected 2:1 and 3:1 scorelines back Western Sydney's 2.03 xG attack and 47-hour rest edge over a depleted Macarthur midfield."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.02 goal expectancy, 58.1% baseline Over 2.5 probability, and 80.0% WSW home Over 2.5 rate favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "WSW's 20.0% home clean-sheet rate and Macarthur's 42.7% set-piece scoring share support both teams finding the net."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 leads the Home Win Poisson matrix (9.8%), while 3:1 captures WSW's 60.0% home two-plus goal win rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "A 3.02 total lambda and WSW's high-tempo second halves concentrate scoring around 3 or 4 total goals."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Loss-Win"
+        ],
+        "comment": "WSW score 75.0% of their goals after half-time, making a level or trailing interval overturned late the primary trajectories."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-31 20:09:20 UTC"
+}
