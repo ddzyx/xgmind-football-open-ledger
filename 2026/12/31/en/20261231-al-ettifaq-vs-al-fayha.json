@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1603118,
+    "matchup": "Al-Ettifaq vs Al-Fayha",
+    "home_team": "Al-Ettifaq",
+    "away_team": "Al-Fayha",
+    "league": "Pro League",
+    "kickoff_utc": "2026-12-31 13:10:00",
+    "source_url": "https://xgmind.com/matches/20261231-al-ettifaq-vs-al-fayha/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Al-Ettifaq vs Al-Fayha Prediction & Match Analysis: Can Medrán Crack a 2.25 xGA Defense?",
+    "meta": {
+      "matchId": "1603118",
+      "league": "Pro League",
+      "matchup": "Al-Ettifaq vs Al-Fayha",
+      "matchTime": "2026-12-31 13:10 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Al-Ettifaq's midfield progression and Al-Fayha's winless road record support a Home Win / Draw call anchored by a 2:1 primary script.",
+    "possibilityAssessment": [
+      "Al-Ettifaq Home Win / Draw backed by 1.33 vs 0.91 xG edge and Al-Fayha's 0W-4D-4L away record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: Yes driven by 2.97 combined lambda and Al-Ettifaq's 75% home Over 2.5 / BTTS rate (Confidence: Moderate, Value: High)",
+      "Draw-Draw HT/FT contingency if Orlando Mosquera's shot-stopping holds Al-Ettifaq to a 1:1 stalemate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1603118",
+      "league": "Pro League",
+      "homeTeam": "Al-Ettifaq",
+      "awayTeam": "Al-Fayha",
+      "match_time": "13:10",
+      "match_highlight": "Medrán's creative progression tests Al-Fayha's 2.25 xGA road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1603118,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Al-Ettifaq's 2:1 second-half superiority and the 1:1 stalemate branch given Al-Fayha's 4 away draws and Al-Ettifaq's single home clean sheet."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.97 combined lambda expectancy, Al-Fayha's 2.25 xGA concession rate, and Over 2.5 landing in 6 of Al-Ettifaq's 8 home league games."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Al-Ettifaq have kept just 1 clean sheet in 8 home league games while Al-Fayha hold only 12.5% clean sheets overall, pointing to both attacks scoring."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Al-Ettifaq's second-half attacking edge minus a clean sheet, while 1:1 captures the top 11.0% Poisson modal draw."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns with the 2.97 total lambda expectancy and the peak Poisson goal bands at 2 goals (22.8%) and 3 goals (22.4%)."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Reflects 75.0% home and 87.5% away half-time draw rates before Al-Ettifaq's second-half acceleration either breaks or stalls against Al-Fayha's block."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2026-12-31 01:37:20 UTC"
+}
