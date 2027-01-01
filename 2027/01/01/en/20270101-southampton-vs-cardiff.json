@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563378,
+    "matchup": "Southampton vs Cardiff",
+    "home_team": "Southampton",
+    "away_team": "Cardiff",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-southampton-vs-cardiff/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Southampton vs Cardiff Prediction & Match Analysis: Can Saints Exploit Depleted Cardiff? — xG Preview",
+    "meta": {
+      "matchId": "1563378",
+      "league": "Championship",
+      "matchup": "Southampton vs Cardiff",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Southampton are projected to secure a home victory over depleted Cardiff in an open, multi-goal Championship encounter at St. Mary's Stadium.",
+    "possibilityAssessment": [
+      "Southampton Home Win driven by 9W-2D-1L home dominance and Cardiff's defensive and Salech absences (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes supported by 4.16 combined lambda and mutual defensive openness (Confidence: High, Value: Moderate)",
+      "Cardiff transition scoring via Jack Moylan exploiting Flynn Downes' midfield absence (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563378",
+      "league": "Championship",
+      "homeTeam": "Southampton",
+      "awayTeam": "Cardiff",
+      "match_time": "15:00",
+      "match_highlight": "Home stronghold meets Cardiff's Salech-less attack and leaky road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563378,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Southampton's 9W-2D-1L home record and intact creative core should overpower a Cardiff side without suspended striker Yousef Salech and holding zero away clean sheets."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 4.16 goal expectancy, 78.4% Over 2.5 model probability, and Cardiff's 75.0% away Over 2.5 rate strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Cardiff's 0.0% away clean-sheet rate and Southampton's 12 goals conceded in five matches without Flynn Downes favor both attacks scoring."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:1"
+        ],
+        "comment": "2:1 reflects Southampton's home superiority tempered by Jack Moylan's transition threat, while 3:1 captures their 58.3% home two-plus-goal win rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Adjusted downward slightly from the 4.16 lambda due to Salech's suspension, 3 and 4 goals align with the top Poisson mass and 2:1/3:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Southampton draw 58.3% of home first halves before pulling away late, while Cardiff trail at half-time in 50.0% of away trips."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:20:51 UTC"
+}
