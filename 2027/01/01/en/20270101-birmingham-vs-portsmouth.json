@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563371,
+    "matchup": "Birmingham vs Portsmouth",
+    "home_team": "Birmingham",
+    "away_team": "Portsmouth",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-birmingham-vs-portsmouth/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Birmingham vs Portsmouth Prediction & Match Analysis: Can Depleted Pompey Contain Blues' xG? — Preview",
+    "meta": {
+      "matchId": "1563371",
+      "league": "Championship",
+      "matchup": "Birmingham vs Portsmouth",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Birmingham's intact creative spine and 1.76 xG per game output project to overpower a Portsmouth squad severely weakened by key goalkeeping and attacking absences.",
+    "possibilityAssessment": [
+      "Birmingham ordinary full-time win backed by superior home xG creation and Portsmouth's depleted spine (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals driven by Birmingham's 10-of-12 home high-scoring trend and Portsmouth's backup goalkeeper exposure (Confidence: Moderate, Value: Moderate)",
+      "Both teams scoring via Portsmouth's 31.3% set-piece reliance against Birmingham's 25.0% home clean-sheet rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563371",
+      "league": "Championship",
+      "homeTeam": "Birmingham",
+      "awayTeam": "Portsmouth",
+      "match_time": "15:00",
+      "match_highlight": "Birmingham's 1.76 home xG targets Portsmouth's backup keeper and depleted attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563371,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Birmingham's superior chance creation through Millar, Cochrane, and Priske projects to prevail over a Portsmouth side missing Schmid, Bishop, and Murphy."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.77 combined lambda, Birmingham's 10-of-12 home Over 2.5 record, and Portsmouth's eight recent goals conceded support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Birmingham's 82.8% scoring expectancy meets their 25.0% home clean-sheet rate, giving Portsmouth's set-piece threat a live path onto the scoresheet."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Birmingham's two-goal home expectancy alongside a porous 1.48 xGA defense, while 2:0 covers a shutout against Portsmouth's blunted attack."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 2:1 Over 2.5 script against backup goalkeeping, while 2 goals captures the top raw Poisson density if Portsmouth blank."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Win-Win tracks Birmingham's 55.6% first-half home goal share and Portsmouth's 0-for-6 record when trailing at half-time, with Draw-Win covering early away containment."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:07:34 UTC"
+}
