@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563376,
+    "matchup": "Millwall vs Wolves",
+    "home_team": "Millwall",
+    "away_team": "Wolves",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 12:30:00",
+    "source_url": "https://xgmind.com/matches/20270101-millwall-vs-wolves/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Millwall vs Wolves Tactical Breakdown & Probabilistic Modeling: Striker Absences & Set-Piece Threat",
+    "meta": {
+      "matchId": "1563376",
+      "league": "Championship",
+      "matchup": "Millwall vs Wolves",
+      "matchTime": "2027-01-01 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Millwall are projected to avoid defeat at The Den under a Home Win / Draw direction led by a 1:1 draw and Under 2.5 / BTTS Yes profile.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by 1:1 draw with 2:1 home upside (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals driven by dual starting striker absences (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes backed by set-piece volume and home defensive gaps (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "2:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563376",
+      "league": "Championship",
+      "homeTeam": "Millwall",
+      "awayTeam": "Wolves",
+      "match_time": "12:30",
+      "match_highlight": "Depleted Wolves frontline faces Millwall set-piece pressure at The Den",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563376,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 1:1 draw against striker-depleted Wolves and a 2:1 home set-piece win, whereas either single call omits half of the supported scripts."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "With A. Armstrong, R. Jiménez, and J. Coburn all sidelined, expected finishing dips below 2.5 goals around the modal 2-goal bucket."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Millwall's 16.7% home clean-sheet rate and C. Taylor's absence invite a Wolves goal, while Millwall's 38.9% set-piece share threatens Wolves' 33.3% away shutout rate."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "2:1"
+        ],
+        "comment": "1:1 reflects mutual striker absences and recent parity; 2:1 captures Millwall's home set-piece edge if Wolves' winless slide persists."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals matches the leading 1:1 script, while 3 goals covers defensive flank vulnerabilities opening a 2:1 finish."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Win"
+        ],
+        "comment": "Wolves' 75% away half-time draw rate anchors a level interval before settling either 1:1 or 2:1 via late home pressure."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 00:39:15 UTC"
+}
