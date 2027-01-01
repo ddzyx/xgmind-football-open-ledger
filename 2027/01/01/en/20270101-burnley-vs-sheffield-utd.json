@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563373,
+    "matchup": "Burnley vs Sheffield Utd",
+    "home_team": "Burnley",
+    "away_team": "Sheffield Utd",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 17:30:00",
+    "source_url": "https://xgmind.com/matches/20270101-burnley-vs-sheffield-utd/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Burnley vs Sheffield Utd Prediction & Match Analysis: Can Turf Moor Hold Without Cullen? — xG Preview",
+    "meta": {
+      "matchId": "1563373",
+      "league": "Championship",
+      "matchup": "Burnley vs Sheffield Utd",
+      "matchTime": "2027-01-01 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sheffield Utd's superior defensive prevention and Burnley's confirmed midfield and right-flank absences support Draw / Away Win alongside Over 2.5 and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win leaning toward a narrow Sheffield Utd edge on xGA superiority and set-piece threat (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by a 2.81 combined lambda, Burnley's 1.97 xGA, and Sheffield Utd's 66.7% away Over 2.5 rate (Confidence: Moderate, Value: Moderate)",
+      "BTTS Yes supported by 75.0% venue-split BTTS frequencies and holding midfield absences for both sides (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563373",
+      "league": "Championship",
+      "homeTeam": "Burnley",
+      "awayTeam": "Sheffield Utd",
+      "match_time": "17:30",
+      "match_highlight": "Cullen suspension and Phillips absence open Turf Moor scoring lanes.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563373,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Sheffield Utd edging a 1:2 win on superior defensive metrics and Burnley absences alongside Turf Moor's 1:1 draw resistance, whereas a single away call carries excessive risk given Sheffield Utd's 25.0% away win rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.81 combined lambda, Burnley's 1.97 xGA per game, and Sheffield Utd's 66.7% away Over 2.5 frequency."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both Burnley at home and Sheffield Utd away carry 75.0% BTTS rates and just 16.7% clean-sheet rates while missing key holding midfielders."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Balances Sheffield Utd's 1.59 away lambda against Turf Moor's eight-draw home record and 11.9% modal 1:1 density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Targets the two highest-probability goal buckets (22.3% for three goals, 24.0% for two goals) around the 2.81 expected total."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Pairs Sheffield Utd's fast first-half scoring trend (eight of nine wins led at the break) with Burnley's 41.7% home half-time draw resilience."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 05:37:32 UTC"
+}
