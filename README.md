@@ -1,59 +1,39 @@
-# XG Mind — Open Football Forecast Ledger & Audit
+# XG Mind AI — Open Football Forecast & Verification Ledger
 
-[![Website](https://img.shields.io/badge/Terminal-xgmind.com-10b981)](https://xgmind.com/)
-[![Public Ledger](https://img.shields.io/badge/Settled%20Matches-4,975-blue)](https://xgmind.com/performance/)
-[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://xgmind.com/mcp)
-[![XG Mind MCP connector](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.xgmind/xg-mind-football-mcp)
+![Settled Matches](https://img.shields.io/badge/Settled%20Matches-5392-059669?style=flat-square) ![All-Time 1X2](https://img.shields.io/badge/All--Time%201X2-68.1%25-059669?style=flat-square) ![30-Day 1X2](https://img.shields.io/badge/30D%201X2-71.1%25-0284C7?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2027-01-01%2007%3A01%20UTC-slate?style=flat-square)
 
-> **Compiled from pre-match timestamped briefings and post-match official results by [XG Mind](https://xgmind.com/).**
+Non-retrospective, pre-match timestamped football match intelligence archive powered by Poisson expected goals (xG) modeling and multivariable player ratings.
+Every fixture is published before kickoff and settled automatically against official full-time results—losses are never deleted or edited.
 
-This repository is updated daily with XG Mind's public, non-retrospective match forecast verification ledger across 30+ football competitions. Pre-match reports are locked before kickoff and automatically settled after full-time without selective deletion.
+## Live Verified Performance Summary
 
-- **Last Updated (UTC)**: 2026-12-31 22:30 UTC
-- **Total Settled Matches**: **4,975**
-- **Cumulative 1X2 Hit Rate**: **68.5%**
-- **Cumulative Over/Under 2.5 Hit Rate**: **54.6%**
-- **Cumulative Exact Score Hit Rate**: **20.2%**
+| Window | Settled Matches | 1X2 Direction | Over/Under 2.5 | BTTS (Tracked) | Exact Score |
+|---|---:|---:|---:|---:|---:|
+| **All-Time Public Ledger** | 5,392 | **68.1%** (3,673/5,392) | 54.7% | 55.7% (1,681) | 19.9% |
+| **Rolling 30 Days** | 817 | **71.1%** (581/817) | 59.7% | 57.1% (814) | 21.3% |
 
-## Monthly Verification Breakdown
+## Recent Settled Fixtures (Audit Sample)
 
-| Month | Settled Matches | 1X2 Hit Rate | O/U 2.5 Hit Rate | Exact Score Rate |
-| :--- | ---: | ---: | ---: | ---: |
-| 2026-12 | 839 | 70.9% | 59.6% | 21.1% |
-| 2026-11 | 2,058 | 69.6% | 53.5% | 20.6% |
-| 2026-10 | 2,046 | 66.1% | 53.7% | 19.0% |
-| 2026-09 | 32 | 84.4% | 50.0% | 43.8% |
+| Date (UTC) | Fixture | Competition | FT Score | 1X2 | O/U 2.5 | Exact Score | Report |
+|---|---|---|---|---|---|---|---|
+| 2027-01-01 | Auckland vs Adelaide United | A-League | `1-2` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20270101-auckland-vs-adelaide-united/) |
+| 2026-12-31 | Al-Ittihad FC vs Al Taawon | Pro League | `2-2` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261231-al-ittihad-fc-vs-al-taawon/) |
+| 2026-12-31 | Al Kholood vs Al-Hazm | Pro League | `1-3` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261231-al-kholood-vs-al-hazm/) |
+| 2026-12-31 | Al-Ettifaq vs Al-Fayha | Pro League | `2-1` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261231-al-ettifaq-vs-al-fayha/) |
+| 2026-12-31 | Central Coast Mariners vs Melbourne City | A-League | `2-5` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261231-central-coast-mariners-vs-melbourne-city/) |
+| 2026-12-30 | Estoril vs Alverca | Primeira Liga | `1-1` | HIT | MISS | HIT | [Audit](https://xgmind.com/matches/20261230-estoril-vs-alverca/) |
+| 2026-12-30 | Ipswich vs Chelsea | Premier League | `0-4` | HIT | HIT | MISS | [Audit](https://xgmind.com/matches/20261230-ipswich-vs-chelsea/) |
+| 2026-12-30 | Aston Villa vs Liverpool | Premier League | `2-5` | MISS | HIT | MISS | [Audit](https://xgmind.com/matches/20261230-aston-villa-vs-liverpool/) |
+| 2026-12-30 | ST Johnstone vs Heart Of Midlothian | Premiership | `0-0` | MISS | MISS | MISS | [Audit](https://xgmind.com/matches/20261230-st-johnstone-vs-heart-of-midlothian/) |
+| 2026-12-30 | Rangers vs Dundee | Premiership | `3-0` | HIT | HIT | HIT | [Audit](https://xgmind.com/matches/20261230-rangers-vs-dundee/) |
 
-## Latest 15 Settled Fixtures
+## Terminal & Open Research Links
 
-| Date | Competition | Matchup | FT Score | 1X2 | O/U | Briefing |
-| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| 2026-12-31 | Pro League | Al-Ittihad FC vs Al Taawon | `2-2` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261231-al-ittihad-fc-vs-al-taawon/) |
-| 2026-12-31 | Pro League | Al Kholood vs Al-Hazm | `1-3` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261231-al-kholood-vs-al-hazm/) |
-| 2026-12-31 | Pro League | Al-Ettifaq vs Al-Fayha | `2-1` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261231-al-ettifaq-vs-al-fayha/) |
-| 2026-12-31 | A-League | Central Coast Mariners vs Melbourne City | `2-5` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261231-central-coast-mariners-vs-melbourne-city/) |
-| 2026-12-30 | Primeira Liga | Estoril vs Alverca | `1-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261230-estoril-vs-alverca/) |
-| 2026-12-30 | Premier League | Ipswich vs Chelsea | `0-4` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261230-ipswich-vs-chelsea/) |
-| 2026-12-30 | Premier League | Aston Villa vs Liverpool | `2-5` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261230-aston-villa-vs-liverpool/) |
-| 2026-12-30 | Premiership | ST Johnstone vs Heart Of Midlothian | `0-0` | ❌ | ❌ | [Audit](https://xgmind.com/matches/20261230-st-johnstone-vs-heart-of-midlothian/) |
-| 2026-12-30 | Premiership | Rangers vs Dundee | `3-0` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261230-rangers-vs-dundee/) |
-| 2026-12-30 | Premiership | Kilmarnock vs Falkirk | `2-1` | ❌ | ✅ | [Audit](https://xgmind.com/matches/20261230-kilmarnock-vs-falkirk/) |
-| 2026-12-30 | Premiership | Hibernian vs ST Mirren | `1-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261230-hibernian-vs-st-mirren/) |
-| 2026-12-30 | Premiership | Dundee Utd vs Celtic | `1-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261230-dundee-utd-vs-celtic/) |
-| 2026-12-30 | Premiership | Aberdeen vs Motherwell | `1-1` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261230-aberdeen-vs-motherwell/) |
-| 2026-12-30 | Premier League | Newcastle vs Nottingham Forest | `2-2` | ✅ | ✅ | [Audit](https://xgmind.com/matches/20261230-newcastle-vs-nottingham-forest/) |
-| 2026-12-30 | Premier League | Manchester United vs Sunderland | `2-0` | ✅ | ❌ | [Audit](https://xgmind.com/matches/20261230-manchester-united-vs-sunderland/) |
+- **Full Public Track Record**: [https://xgmind.com/performance/](https://xgmind.com/performance/)
+- **Live Pre-Match Screener**: [https://xgmind.com/screener/](https://xgmind.com/screener/)
+- **Empirical Methodology & Audits**: [https://xgmind.com/blog/](https://xgmind.com/blog/)
+- **Open Datasets (Zenodo / Figshare / CSV)**: [https://xgmind.com/data/](https://xgmind.com/data/)
+- **Daily Top 3 Briefings (Telegram)**: [https://t.me/xgmind_ai](https://t.me/xgmind_ai)
 
-## Repository Files
-
-- [`ledger/settled_predictions.csv`](ledger/settled_predictions.csv) — Full settled verification ledger in UTF-8 CSV format.
-- [`ledger/summary.json`](ledger/summary.json) — Machine-readable summary metrics.
-- `YYYY/MM/DD/en/*.json` & `*.md` — Individual pre-match briefings and post-match settlements synced in real time.
-
-## Official Resources
-
-- **Live Terminal**: https://xgmind.com/
-- **Interactive Public Performance Ledger**: https://xgmind.com/performance/
-- **Quantitative Methodology & Poisson Modeling**: https://xgmind.com/methodology/
-- **Empirical Research Blog**: https://xgmind.com/blog/
-- **Public Read-Only MCP Endpoint**: `https://xgmind.com/mcp`
+---
+*Disclaimer: All reports and datasets are statistical research outputs for analytical purposes only, never financial or betting advice.*
