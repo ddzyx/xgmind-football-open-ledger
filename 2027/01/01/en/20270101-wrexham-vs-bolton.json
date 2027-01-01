@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563382,
+    "matchup": "Wrexham vs Bolton",
+    "home_team": "Wrexham",
+    "away_team": "Bolton",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-wrexham-vs-bolton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Wrexham vs Bolton: Expected Goals (xG), Broadhead Suspension & Match Intelligence",
+    "meta": {
+      "matchId": "1563382",
+      "league": "Championship",
+      "matchup": "Wrexham vs Bolton",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wrexham's home defensive edge and set-piece threat support a Home Win / Draw projection alongside Both Teams To Score in a tight 2:1 or 1:1 contest.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Wrexham's 1.12 xGA prevention and 75% home unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes backed by both teams' 66.7% venue BTTS rates and Bolton's 1.46 xG output (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals driven by Bolton's 75.0% away Over 2.5 trend and 1.79 xGA allowance (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563382",
+      "league": "Championship",
+      "homeTeam": "Wrexham",
+      "awayTeam": "Bolton",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Wrexham attack tests Bolton's leaky defense on Parkinson's 1,000th game.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563382,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Wrexham's leading 2:1 home-win script via set-piece superiority while retaining the 1:1 draw branch forced by Nathan Broadhead's suspension."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Bolton's 1.46 xG and 1.79 xGA per match—with 75.0% of away fixtures clearing 2.5—tilt a balanced 2.67 total lambda toward three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Wrexham hold only a 25.0% home clean-sheet rate against Bolton's 1.58 goals per game, while Bolton keep clean sheets in just 20.8% of matches."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Wrexham's home control against Bolton's open road defense, while 1:1 captures the 12.1% modal draw risk with Broadhead suspended."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 2:1 script and Bolton's high-scoring away pattern, with 2 goals covering the 24.9% baseline peak if Wrexham's depleted attack stalls."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Wrexham draw 58.3% of home first halves and score 66.7% of home goals after half-time, making a level break followed by a home surge or 1:1 stalemate most likely."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:39:56 UTC"
+}
