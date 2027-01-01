@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563380,
+    "matchup": "Watford vs QPR",
+    "home_team": "Watford",
+    "away_team": "QPR",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-watford-vs-qpr/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Watford vs QPR Prediction & Match Analysis: Can Depleted Defenses Hold? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1563380",
+      "league": "Championship",
+      "matchup": "Watford vs QPR",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Back QPR to avoid defeat in a competitive, goal-trading Championship clash led by a narrow 1:2 away win with 1:1 covering road defensive fragility.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by QPR's +0.32 xG and -0.59 xGA per-match superiority and midfield playmaking edge (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by 2.79 combined lambda and severe defensive absences on both squads (Confidence: Moderate, Value: High)",
+      "1:1 Draw / Loss-Draw contingency covering QPR's 50% away half-time lead surrender rate without Jimmy Dunne (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563380",
+      "league": "Championship",
+      "homeTeam": "Watford",
+      "awayTeam": "QPR",
+      "match_time": "15:00",
+      "match_highlight": "QPR midfield creativity tests Watford while Dunne's absence leaves both backlines exposed.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563380,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers QPR's 1:2 edge from superior xG and midfield OTI alongside a 1:1 draw, as QPR's four defensive absentees and 25% away win rate make a single away call risky."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 2.79 combined lambda, 52.8% model Over probability, 8 of 10 H2H overs, and depleted defenses on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both defenses miss four defenders while QPR (16.7% away clean sheets) and Watford (20.8% clean sheets) face strong attacking creators."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Converges on QPR's attacking edge against a 1.77 xGA defense while accounting for QPR's 16.7% away clean-sheet rate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals reflects the primary 1:2 Over 2.5 script (22.2% Poisson), while 2 goals covers the 24.1% peak 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "Reflects Watford's 50% home half-time draw rate before QPR prevail late, or QPR striking early before surrendering a road lead."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:25:46 UTC"
+}
