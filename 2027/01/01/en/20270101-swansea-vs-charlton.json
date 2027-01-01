@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563379,
+    "matchup": "Swansea vs Charlton",
+    "home_team": "Swansea",
+    "away_team": "Charlton",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-swansea-vs-charlton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Swansea City vs Charlton Athletic: Expected Goals, Midfield Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1563379",
+      "league": "Championship",
+      "matchup": "Swansea vs Charlton",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Swansea are projected to control home territory and avoid defeat against win-shy Charlton in an open contest leaning toward a 2:1 home win with draw coverage.",
+    "possibilityAssessment": [
+      "Primary Direction: Home Win / Draw driven by Swansea's home territorial edge and Charlton's 1W-3D-8L away record alongside draw coverage for Swansea's four-match stalemate run (Confidence: Moderate, Value: Moderate)",
+      "Totals Direction: Over 2.5 Goals backed by a 2.83 expected-goal anchor and Swansea's 70.8% season Over 2.5 rate (Confidence: Moderate, Value: High)",
+      "Scoring Hedge: Both Teams To Score (Yes) and 1:1 secondary script covering Charlton's 25.0% set-piece threat against Swansea's depleted midfield (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563379",
+      "league": "Championship",
+      "homeTeam": "Swansea",
+      "awayTeam": "Charlton",
+      "match_time": "15:00",
+      "match_highlight": "Swansea high press tests win-shy Charlton away defense amid midfield absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563379,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both a 2:1 Swansea home victory built on superior xG and a 1:1 draw script triggered by Swansea's midfield absences and four-match drawing streak, whereas a single call leaves the Elo-blended draw risk exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.83 combined lambda, 53.8% model Over 2.5 probability, and Swansea's 17-of-24 Over 2.5 season profile."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Swansea have conceded in five straight league matches while Charlton hold zero away clean sheets in 12 trips and generate 25.0% of goals from set pieces."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Swansea's 1.84 home lambda overcoming Charlton's Sichenje-less defense, while 1:1 (11.0% modal baseline) captures Charlton holding a fatigued host."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) anchors the Over 2.5 expectation, while two goals (23.8%) captures the 1:1 draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Swansea score 60.0% of home goals in the first half (4 Win-Win at home), while four of four level half-time home fixtures finished Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:23:21 UTC"
+}
