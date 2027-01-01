@@ -1,32 +1,87 @@
 {
-  "updated_at_utc": "2026-12-31 07:01 UTC",
+  "updated_at_utc": "2027-01-01 07:01 UTC",
   "terminal_url": "https://xgmind.com",
   "telegram_url": "https://t.me/xgmind_ai",
   "all_time": {
-    "total": 5387,
-    "hits_1x2": 3671,
+    "total": 5392,
+    "hits_1x2": 3673,
     "rate_1x2": 68.1,
-    "hits_ou": 2943,
-    "rate_ou": 54.6,
-    "hits_score": 1071,
+    "hits_ou": 2948,
+    "rate_ou": 54.7,
+    "hits_score": 1072,
     "rate_score": 19.9,
-    "hits_btts": 932,
-    "btts_total": 1676,
-    "rate_btts": 55.6
+    "hits_btts": 937,
+    "btts_total": 1681,
+    "rate_btts": 55.7
   },
   "rolling_30d": {
-    "total": 835,
-    "hits_1x2": 593,
-    "rate_1x2": 71.0,
-    "hits_ou": 496,
-    "rate_ou": 59.4,
-    "hits_score": 176,
-    "rate_score": 21.1,
-    "hits_btts": 474,
-    "btts_total": 832,
-    "rate_btts": 57.0
+    "total": 817,
+    "hits_1x2": 581,
+    "rate_1x2": 71.1,
+    "hits_ou": 488,
+    "rate_ou": 59.7,
+    "hits_score": 174,
+    "rate_score": 21.3,
+    "hits_btts": 465,
+    "btts_total": 814,
+    "rate_btts": 57.1
   },
   "recent_settled": [
+    {
+      "match_date": "2027-01-01",
+      "home_name": "Auckland",
+      "away_name": "Adelaide United",
+      "league_name": "A-League",
+      "full_score": "1-2",
+      "hit_1x2": false,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20270101-auckland-vs-adelaide-united/"
+    },
+    {
+      "match_date": "2026-12-31",
+      "home_name": "Al-Ittihad FC",
+      "away_name": "Al Taawon",
+      "league_name": "Pro League",
+      "full_score": "2-2",
+      "hit_1x2": false,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261231-al-ittihad-fc-vs-al-taawon/"
+    },
+    {
+      "match_date": "2026-12-31",
+      "home_name": "Al Kholood",
+      "away_name": "Al-Hazm",
+      "league_name": "Pro League",
+      "full_score": "1-3",
+      "hit_1x2": false,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261231-al-kholood-vs-al-hazm/"
+    },
+    {
+      "match_date": "2026-12-31",
+      "home_name": "Al-Ettifaq",
+      "away_name": "Al-Fayha",
+      "league_name": "Pro League",
+      "full_score": "2-1",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": true,
+      "url": "https://xgmind.com/matches/20261231-al-ettifaq-vs-al-fayha/"
+    },
+    {
+      "match_date": "2026-12-31",
+      "home_name": "Central Coast Mariners",
+      "away_name": "Melbourne City",
+      "league_name": "A-League",
+      "full_score": "2-5",
+      "hit_1x2": true,
+      "hit_ou": true,
+      "hit_score": false,
+      "url": "https://xgmind.com/matches/20261231-central-coast-mariners-vs-melbourne-city/"
+    },
     {
       "match_date": "2026-12-30",
       "home_name": "Estoril",
@@ -81,61 +136,6 @@
       "hit_ou": true,
       "hit_score": true,
       "url": "https://xgmind.com/matches/20261230-rangers-vs-dundee/"
-    },
-    {
-      "match_date": "2026-12-30",
-      "home_name": "Kilmarnock",
-      "away_name": "Falkirk",
-      "league_name": "Premiership",
-      "full_score": "2-1",
-      "hit_1x2": false,
-      "hit_ou": true,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261230-kilmarnock-vs-falkirk/"
-    },
-    {
-      "match_date": "2026-12-30",
-      "home_name": "Hibernian",
-      "away_name": "ST Mirren",
-      "league_name": "Premiership",
-      "full_score": "1-0",
-      "hit_1x2": true,
-      "hit_ou": false,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261230-hibernian-vs-st-mirren/"
-    },
-    {
-      "match_date": "2026-12-30",
-      "home_name": "Dundee Utd",
-      "away_name": "Celtic",
-      "league_name": "Premiership",
-      "full_score": "1-2",
-      "hit_1x2": true,
-      "hit_ou": true,
-      "hit_score": true,
-      "url": "https://xgmind.com/matches/20261230-dundee-utd-vs-celtic/"
-    },
-    {
-      "match_date": "2026-12-30",
-      "home_name": "Aberdeen",
-      "away_name": "Motherwell",
-      "league_name": "Premiership",
-      "full_score": "1-1",
-      "hit_1x2": true,
-      "hit_ou": false,
-      "hit_score": true,
-      "url": "https://xgmind.com/matches/20261230-aberdeen-vs-motherwell/"
-    },
-    {
-      "match_date": "2026-12-30",
-      "home_name": "Newcastle",
-      "away_name": "Nottingham Forest",
-      "league_name": "Premier League",
-      "full_score": "2-2",
-      "hit_1x2": true,
-      "hit_ou": true,
-      "hit_score": false,
-      "url": "https://xgmind.com/matches/20261230-newcastle-vs-nottingham-forest/"
     }
   ]
 }
