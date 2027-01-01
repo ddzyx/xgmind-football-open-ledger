@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563377,
+    "matchup": "Norwich vs Lincoln",
+    "home_team": "Norwich",
+    "away_team": "Lincoln",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-norwich-vs-lincoln/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Norwich vs Lincoln Prediction & Match Analysis: Set-Piece Threat vs Carrow Road xG",
+    "meta": {
+      "matchId": "1563377",
+      "league": "Championship",
+      "matchup": "Norwich vs Lincoln",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Norwich hold the clearer open-play attacking edge at Carrow Road, though retaining Home Win / Draw accounts for midfield suspension risk and home defensive leakage.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Norwich's superior finishing metrics and Lincoln's away loss rate, with draw protection for midfield absences (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by a 2.97 combined expected-goal projection and Norwich's 8.3% home clean-sheet rate (Confidence: Moderate, Value: High)",
+      "2 Goals Total (1:1 Stalemate) contingency if Lincoln sustain compact recent defending and convert a dead-ball opportunity (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563377",
+      "league": "Championship",
+      "homeTeam": "Norwich",
+      "awayTeam": "Lincoln",
+      "match_time": "15:00",
+      "match_highlight": "McLean suspension tests Norwich control against Lincoln's set-piece threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563377,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a leading 2:1 home victory powered by Norwich's attack alongside a 1:1 draw script given McLean's suspension and Norwich's 8.3% home clean-sheet rate, as a single call leaves that realistic stalemate exposed."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.97 combined expected-goal lambda, Norwich's 66.7% Over 2.5 rate, and Lincoln's -4.6 goalkeeper prevention support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Norwich have kept just one clean sheet in 12 home games while Lincoln generate 46.3% of their goals from set pieces and face high home attacking volume."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Norwich's attacking superiority meeting a single Lincoln dead-ball strike, while 1:1 captures the top-density Poisson stalemate if fatigue slows tempo."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals aligns with the primary 2:1 Over 2.5 trajectory, while two goals covers the near-equal 22.8% Poisson bin if Lincoln enforce a low-scoring draw."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams stand level at half-time in 58.3% of their venue-split matches, leaving second-half depth to decide between a Norwich breakthrough and a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:18:32 UTC"
+}
