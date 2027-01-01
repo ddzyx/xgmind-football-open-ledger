@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557552,
+    "matchup": "Leeds vs Everton",
+    "home_team": "Leeds",
+    "away_team": "Everton",
+    "league": "Premier League",
+    "kickoff_utc": "2027-01-01 20:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-leeds-vs-everton/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Leeds vs Everton Prediction & Match Analysis: Can Elland Road Press Break Moyes' Block? — xG Preview",
+    "meta": {
+      "matchId": "1557552",
+      "league": "Premier League",
+      "matchup": "Leeds vs Everton",
+      "matchTime": "2027-01-01 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Leeds United are projected to claim a controlled Home Win at Elland Road while keeping Everton off the scoresheet.",
+    "possibilityAssessment": [
+      "Leeds Home Win driven by 1.59 xG creation, Ampadu's return, and Trafford's +5.4 goals prevented against Everton's 1.55 xGA (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals and BTTS No anchored by 2.60 total lambda and Everton's 78.0% big-chance waste rate (Confidence: Moderate, Value: High)",
+      "Set-piece pressure or late stalemate risk if Okafor misses out and Everton replicate their 0:0 Manchester City block (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557552",
+      "league": "Premier League",
+      "homeTeam": "Leeds",
+      "awayTeam": "Everton",
+      "match_time": "20:00",
+      "match_highlight": "Leeds' unbeaten home press tests Everton's leaky defense and blunt finishing.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557552,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Leeds' 5W-3D-0L home record, 1.74 home lambda, and goalkeeping edge support a 2:0 or 1:0 home victory."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "A 2.60 combined lambda, Leeds' 0.78 GA/g, and Everton's 1.00 GF/g support Under 2.5 goals."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Leeds' 50.0% home clean-sheet rate and Trafford's +5.4 goals prevented outweigh Everton's 0.86 away lambda."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "Both 2:0 and 1:0 capture Leeds' home control against Everton's 78.0% big-chance waste rate and Pickford's -3.1 goals prevented."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals is the modal 25.3% outcome, while three goals covers a late third strike if Everton chase."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Leeds convert 100% of home half-time leads and 66.7% of home half-time draws against Everton's 14.3% away first-half goal share."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 08:07:12 UTC"
+}
