@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563381,
+    "matchup": "West Brom vs Stoke City",
+    "home_team": "West Brom",
+    "away_team": "Stoke City",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-west-brom-vs-stoke-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "West Brom vs Stoke City Prediction & Match Analysis: Can Depleted Baggies Hold? — xG Preview",
+    "meta": {
+      "matchId": "1563381",
+      "league": "Championship",
+      "matchup": "West Brom vs Stoke City",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Second-placed Stoke City are well placed to avoid defeat against a midfield-depleted West Brom side in a tight clash projected to finish 1:1 or 1:2.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563381",
+      "league": "Championship",
+      "homeTeam": "West Brom",
+      "awayTeam": "Stoke City",
+      "match_time": "15:00",
+      "match_highlight": "Depleted West Brom midfield faces second-placed Stoke after 6-0 Preston shock.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563381,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers a 1:1 Hawthorns stalemate driven by West Brom's home scoring floor and a 1:2 away win if their depleted midfield folds late; a single call is weaker given Stoke's porous away defense and West Brom's severe absences."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by West Brom's 66.7% Under 2.5 home rate, four straight Under 2.5 H2H meetings, and creative doubts for both Isaac Price and Jack McGlynn."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams have scored in 10 of 12 respective home and away league games, while Stoke have kept just two away clean sheets and West Brom miss Ousmane Diakité and Conor Townsend."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads the matrix and mirrors three consecutive draws at The Hawthorns, while 1:2 captures Stoke's late set-piece and transition edge."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Two goals represent the highest probability bin at 24.7%, with three goals (22.1%) serving as the secondary branch if Stoke capitalize late."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "West Brom's cautious post-rout start and both teams' second-half goal bias support a level interval before either a traded draw or a late Stoke breakthrough."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:37:06 UTC"
+}
