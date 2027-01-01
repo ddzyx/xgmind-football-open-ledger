@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593736,
+    "matchup": "Sydney vs Brisbane Roar",
+    "home_team": "Sydney",
+    "away_team": "Brisbane Roar",
+    "league": "A-League",
+    "kickoff_utc": "2027-01-02 08:40:00",
+    "source_url": "https://xgmind.com/matches/20270102-sydney-vs-brisbane-roar/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sydney vs Brisbane Roar Prediction & Match Analysis: Can Sky Blues Crack Roar's xGA? — Scoreline Preview",
+    "meta": {
+      "matchId": "1593736",
+      "league": "A-League",
+      "matchup": "Sydney vs Brisbane Roar",
+      "matchTime": "2027-01-02 08:40 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sydney hold a clear physical and midfield progression edge to win or draw in a controlled, low-scoring Under 2.5 contest at Allianz Stadium.",
+    "possibilityAssessment": [
+      "Primary 1X2 direction: Home Win / Draw led by Sydney's home dominance and rest advantage (Confidence: Moderate, Value: Moderate)",
+      "Total goals angle: Under 2.5 supported by a 2.34 combined goal expectancy and Brisbane's 78.9% big-chance waste rate (Confidence: Moderate, Value: High)",
+      "Clean-sheet structure: BTTS No backed by a 52.4% Poisson baseline and Brisbane's 1.00 goal-per-game average on short rest (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593736",
+      "league": "A-League",
+      "homeTeam": "Sydney",
+      "awayTeam": "Brisbane Roar",
+      "match_time": "08:40",
+      "match_highlight": "Unbeaten Sydney test travel-weary Brisbane Roar's compact defense at Allianz Stadium.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593736,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Sydney's leading second-half breakthrough script (1:0) alongside the high-density 1:1 stalemate created by Sydney's 50% home draw rate and Brisbane's 1.05 xGA organization."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Combined goal expectancy of 2.34 (58.5% Under 2.5 baseline), three straight Under 2.5 league meetings, and Brisbane's 78.9% big-chance waste favor a tight scoreline."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Poisson modeling gives BTTS No a 52.4% edge as Sydney's 0.84 decayed GA and Devenish-Meares meet a fatigued Brisbane attack missing suspended Sabit Ngor."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 captures Sydney's rest-driven second-half edge over a compact block, while 1:1 represents the modal 13.4% Dixon-Coles stalemate if Brisbane breach Sydney's defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (26.6%) and one goal (22.0%) lead the Poisson total-goals distribution and align directly with tight 1:0 and 1:1 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Three straight 0:0 half-time league meetings and Sydney's 18.2% first-half home goal share point to a level break before Sydney's fitness edge tells or the stalemate holds."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 21:06:57 UTC"
+}
