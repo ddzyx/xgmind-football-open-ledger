@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563372,
+    "matchup": "Bristol City vs West Ham",
+    "home_team": "Bristol City",
+    "away_team": "West Ham",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-bristol-city-vs-west-ham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bristol City vs West Ham Prediction & Match Analysis: Can Ramsey Halt Parker? — Scoreline & xG Preview",
+    "meta": {
+      "matchId": "1563372",
+      "league": "Championship",
+      "matchup": "Bristol City vs West Ham",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "West Ham United's 1.93 xG per match, 58.9% possession control, and proven replacement depth project an ordinary Away Win at Ashton Gate.",
+    "possibilityAssessment": [
+      "Away Win via second-half territorial dominance (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals driven by 3.06 combined lambda and home defensive concessions (Confidence: Moderate, Value: High)",
+      "HT/FT Win-Draw if an early home set-piece strike is neutralized late (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563372",
+      "league": "Championship",
+      "homeTeam": "Bristol City",
+      "awayTeam": "West Ham",
+      "match_time": "15:00",
+      "match_highlight": "Ramsey's Bristol City debut faces Parker's possession machine at Ashton Gate.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563372,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "A 1:2 primary scoreline and West Ham's 83.3% away unbeaten record support a single Away Win against Bristol City's 75.0% home defeat rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.06 goal expectancy (59.0% Over 2.5) and Bristol City conceding 1.88 goals per game favour at least three total goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "West Ham's 33.3% away clean-sheet rate without Edson Álvarez gives Bristol City's 1.24 xG attack a viable scoring floor alongside the visitors' 86.3% scoring probability."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 captures West Ham's two-goal road standard plus a home set-piece reply, while 0:2 reflects the shutout branch if Bristol City's chance waste persists."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Exact-total modeling peaks at 3 goals (22.4%) and 2 goals (22.2%), matching the 1:2 and 0:2 scoreline projections."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "West Ham score 72.0% of away goals after half-time (Draw-Loss), while Bristol City have trailed at the break in half of their home games (Loss-Loss)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:10:20 UTC"
+}
