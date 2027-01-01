@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1563374,
+    "matchup": "Derby vs Blackburn",
+    "home_team": "Derby",
+    "away_team": "Blackburn",
+    "league": "Championship",
+    "kickoff_utc": "2027-01-01 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270101-derby-vs-blackburn/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Derby County vs Blackburn Rovers Prediction & Match Analysis: xG Gap & Absences Test Rams",
+    "meta": {
+      "matchId": "1563374",
+      "league": "Championship",
+      "matchup": "Derby vs Blackburn",
+      "matchTime": "2027-01-01 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Blackburn Rovers are backed to avoid defeat at Pride Park in an open contest featuring goals from both sides.",
+    "possibilityAssessment": [
+      "Blackburn's superior 1.24 xG/match and returning playmaker Todd Cantwell can exploit Derby's depleted midfield and 2.02 xGA/match exposure (Confidence: Moderate, Value: High)",
+      "Combined 2.83 lambda expectancy and defensive absences on both sides favor Over 2.5 goals and BTTS Yes across 1:2 or 1:1 game states (Confidence: Moderate, Value: Moderate)",
+      "Derby's five-match unbeaten run and Jacob Widell Zetterstrom's shot-stopping retain draw coverage as a realistic 1:1 fallback (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1563374",
+      "league": "Championship",
+      "homeTeam": "Derby",
+      "awayTeam": "Blackburn",
+      "match_time": "15:00",
+      "match_highlight": "Derby's depleted midfield faces Blackburn's returning creator Todd Cantwell.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1563374,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both Blackburn's 1:2 transition win against Derby's depleted midfield and a 1:1 stalemate, as Derby's 16.7% home win rate makes a single win call too fragile."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 2.83 lambda, 53.8% Poisson Over 2.5 expectancy, and 2.02 vs 1.67 xGA/match point to at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Blackburn fail to score in just 16.7% of away matches while missing Balazs Toth and Scott Wharton, matching Derby's 16.7% clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "A 1:2 away win reflects Blackburn's second-half midfield edge, while 1:1 mirrors Derby's recent draw streak and high Poisson modal density."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals anchors the primary 1:2 Over 2.5 script, with two goals covering the 23.9% Poisson peak via a 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Blackburn draw 58.3% of away first halves before accelerating late, creating a clean second-half fork between Draw-Loss and Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 03:13:09 UTC"
+}
