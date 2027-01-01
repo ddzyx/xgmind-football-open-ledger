@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1593735,
+    "matchup": "Wellington Phoenix vs Newcastle Jets",
+    "home_team": "Wellington Phoenix",
+    "away_team": "Newcastle Jets",
+    "league": "A-League",
+    "kickoff_utc": "2027-01-02 04:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-wellington-phoenix-vs-newcastle-jets/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Wellington Phoenix vs Newcastle Jets Prediction & Match Analysis: Nagasawa Ban & Jets Keeper Crisis — Preview",
+    "meta": {
+      "matchId": "1593735",
+      "league": "A-League",
+      "matchup": "Wellington Phoenix vs Newcastle Jets",
+      "matchTime": "2027-01-02 04:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Wellington Phoenix are projected to win or draw (Home Win / Draw) behind superior defensive prevention and a 2:1 primary scoreline against a winless Newcastle Jets side missing goalkeeper James Delianov.",
+    "possibilityAssessment": [
+      "Home Win / Draw backed by Wellington's 2.32 home lambda and Jets' 0W-3D-4L defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals supported by 3.56 combined lambda and 80% home/away venue trends (Confidence: High, Value: High)",
+      "BTTS: Yes supported by Newcastle's 100% away scoring rate and 0% clean-sheet record (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1593735",
+      "league": "A-League",
+      "homeTeam": "Wellington Phoenix",
+      "awayTeam": "Newcastle Jets",
+      "match_time": "04:00",
+      "match_highlight": "Phoenix transition speed tests keeper-depleted Jets after Nagasawa suspension.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1593735,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Wellington's 2:1 home transition edge against a keeper-depleted visitor while protecting against a 1:1 draw caused by Nagasawa's suspension and short rest, where a single call overlooks Phoenix's reduced creativity."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.56 lambda (69.0% Over 2.5) and 80% venue Over 2.5 trends for both teams point to at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Newcastle have scored in 5 of 5 away games with 0 clean sheets overall, while Wellington have 1 clean sheet in 5 home outings (64.2% BTTS)."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 (9.5%) captures Phoenix's finishing edge over a backup keeper; 1:1 (8.3%) reflects Nagasawa's absence dulling home control."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (21.4%) and 4 goals (19.0%) lead the total-goal distribution under an open 3.56 combined expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Wellington have drawn 60% of home first halves and won all of them late, making Draw-Win primary and Draw-Draw the main fatigue fork."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-01 16:07:27 UTC"
+}
