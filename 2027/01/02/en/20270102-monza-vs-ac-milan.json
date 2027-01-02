@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550253,
+    "matchup": "Monza vs AC Milan",
+    "home_team": "Monza",
+    "away_team": "AC Milan",
+    "league": "Serie A",
+    "kickoff_utc": "2027-01-02 19:45:00",
+    "source_url": "https://xgmind.com/matches/20270102-monza-vs-ac-milan/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Monza vs AC Milan Prediction & Match Analysis: Can Depleted Rossoneri Halt Varela? — xG Preview",
+    "meta": {
+      "matchId": "1550253",
+      "league": "Serie A",
+      "matchup": "Monza vs AC Milan",
+      "matchTime": "2027-01-02 19:45 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AC Milan's 1.63 xG attack and unbeaten away floor favor a Draw / Away Win trajectory led by a 1:2 road victory, with 1:1 retained due to Rossoneri spinal absences.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by Milan's 4W-4D-0L away record and Pulišić-Moreira creativity against Monza's 1.94 GA/g defense (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes driven by 2.94 combined lambda, Monza's 81.2% Over 2.5 rate, and Milan's 75.0% away BTTS frequency (Confidence: Moderate, Value: High)",
+      "HT/FT Reversal (Win-Draw) contingency if Monza convert an early home transition before Milan's second-half push restores parity (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550253",
+      "league": "Serie A",
+      "homeTeam": "Monza",
+      "awayTeam": "AC Milan",
+      "match_time": "19:45",
+      "match_highlight": "Depleted Milan midfield faces Varela's surging counter-attack at Stadio Brianteo.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550253,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Milan's leading 1:2 away win path and the 1:1 draw script created by Rabiot and Gila's absences, whereas a single call would ignore Milan's 50% away draw rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.94 combined lambda, 56.3% Over 2.5 model probability, and Monza's 81.2% season Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Milan have scored in all 16 Serie A matches while conceding in 75% of away games, meeting Varela's 10.4 xGOT home threat."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with Milan's superior xG and Over 2.5 expectancy, while 1:1 reflects the modal Poisson outcome amid Milan's defensive absences."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the primary 1:2 script and 56.3% Over 2.5 share, while 2 goals captures the 23.1% modal two-goal draw branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Both teams record under 36% first-half goal shares in tonight's venue roles, pointing to a level break before either Milan's 1:2 push or a 1:1 finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 08:07:05 UTC"
+}
