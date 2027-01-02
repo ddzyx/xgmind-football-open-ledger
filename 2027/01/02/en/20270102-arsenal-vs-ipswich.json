@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557547,
+    "matchup": "Arsenal vs Ipswich",
+    "home_team": "Arsenal",
+    "away_team": "Ipswich",
+    "league": "Premier League",
+    "kickoff_utc": "2027-01-02 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-arsenal-vs-ipswich/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Arsenal vs Ipswich Prediction & Match Analysis: Can Depleted Visitors Resist xG Surge?",
+    "meta": {
+      "matchId": "1557547",
+      "league": "Premier League",
+      "matchup": "Arsenal vs Ipswich",
+      "matchTime": "2027-01-02 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Arsenal hold decisive territorial, midfield progression, and defensive advantages to secure a regulation-time home win with a clean sheet.",
+    "possibilityAssessment": [
+      "Home Win behind superior midfield progression and high home scoring floor (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS: No driven by Arsenal's 2.48 expected-goal output and Ipswich's four-game scoring drought (Confidence: Moderate, Value: High)",
+      "Controlled 2:0 Home Win if Arsenal manage festive-period workloads after building an early cushion (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "No",
+      "scores": [
+        "3:0",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557547",
+      "league": "Premier League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Ipswich",
+      "match_time": "15:00",
+      "match_highlight": "Arsenal's progressive midfield targets Ipswich's depleted pivot and leaky road defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557547,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Arsenal's unbeaten home record, 2.48 offensive lambda, and Ipswich's midfield absences make a straight home victory the clear core projection."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.29 combined lambda and Ipswich's 1.94 xGA per game support at least three goals, led by Arsenal's home firepower."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Ipswich arrive on a four-match league scoring drought without Exequiel Palacios, supporting an Arsenal clean sheet despite slight home rotation."
+      },
+      "score": {
+        "selection": [
+          "3:0",
+          "2:0"
+        ],
+        "comment": "A 3:0 win captures Arsenal's attacking edge over a fragile defense, while 2:0 accounts for conservative late-game rotation."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.1%) and two goals (20.3%) represent the two highest Poisson probabilities under a one-sided Arsenal script."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Ipswich trail at half-time in 66.7% of away league games supporting Win-Win, while Draw-Win covers a tight first half before Arsenal pull clear."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 03:06:46 UTC"
+}
