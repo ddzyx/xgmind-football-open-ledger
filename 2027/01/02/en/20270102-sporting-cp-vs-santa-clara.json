@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1575598,
+    "matchup": "Sporting CP vs Santa Clara",
+    "home_team": "Sporting CP",
+    "away_team": "Santa Clara",
+    "league": "Primeira Liga",
+    "kickoff_utc": "2027-01-02 20:30:00",
+    "source_url": "https://xgmind.com/matches/20270102-sporting-cp-vs-santa-clara/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Sporting CP vs Santa Clara: Expected Goals, Key Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1575598",
+      "league": "Primeira Liga",
+      "matchup": "Sporting CP vs Santa Clara",
+      "matchTime": "2027-01-02 20:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sporting CP holds the home win edge on territorial volume and creative depth, while Santa Clara's away defensive record and Luis Suárez's suspension justify covering the Draw inside Home Win / Draw.",
+    "possibilityAssessment": [
+      "Sporting CP double chance (Home Win / Draw) balances Alvalade dominance against Suárez's ban and Santa Clara's compact 5-3-2 block (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 total goals with BTTS: Yes aligns with Sporting's 75.0% home Over 2.5 rate and 25.0% home clean-sheet rate in a projected 2:1 victory (Confidence: Moderate, Value: Moderate)",
+      "A 1:1 Draw retains significant tactical support given Santa Clara's 85.7% away Under 2.5 record and 83.3% conversion of half-time draws into full-time draws (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1575598",
+      "league": "Primeira Liga",
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Santa Clara",
+      "match_time": "20:30",
+      "match_highlight": "Suárez's suspension tests Sporting's attack against Santa Clara's away shell.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1575598,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Sporting's 2:1 home breakthrough leads on superior territory and midfield progression, while Luis Suárez's ban and Santa Clara's 0.81 GA/game warrant retaining the 1:1 draw script over a single-outcome call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Sporting's 1.90 xG and 1.15 xGA alongside 75.0% home Over 2.5 frequency and 1.67 market support edge the match past 2.5 goals despite Santa Clara's tighter away profile."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Sporting has scored in 100% of home league matches while keeping clean sheets in just 25.0%, facing a Santa Clara side that has netted in 85.7% of away trips."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Sporting's second-half home pressure breaching Santa Clara while conceding to transition or set-piece danger, with 1:1 covering the Poisson modal stalemate."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals matches the leading 2:1 Over 2.5 script, while 2 goals aligns with the 25.6% Poisson modal total and Santa Clara's compact 1:1 containment path."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Santa Clara has trailed at half-time in just 6.2% of league matches and Sporting scores 60.0% of its goals after the break, pointing to a level interval before either a home winner or a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 08:37:44 UTC"
+}
