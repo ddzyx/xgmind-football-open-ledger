@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552859,
+    "matchup": "Monaco vs Nice",
+    "home_team": "Monaco",
+    "away_team": "Nice",
+    "league": "Ligue 1",
+    "kickoff_utc": "2027-01-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-monaco-vs-nice/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Monaco vs Nice Prediction & Match Analysis: Nice's Injury Crisis vs Home Draw Trend — xG Preview",
+    "meta": {
+      "matchId": "1552859",
+      "league": "Ligue 1",
+      "matchup": "Monaco vs Nice",
+      "matchTime": "2027-01-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Monaco carry the stronger home profile against a depleted Nice spine, though mutual clean-sheet fragility supports covering the draw alongside Over 2.5 and BTTS: Yes.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Monaco Win leads on unbeaten home scoring and Nice's defensive absences, with the Draw retained for Monaco's home stalemate tendency (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Over 2.5 Goals — Supported by 2.88 total expected goals and Nice's 1.67 xGA per game (Confidence: Moderate, Value: Moderate)",
+      "Contingency Angle: Both Teams To Score: Yes — Reflects 14.3% clean-sheet rates on both sides across 2:1 and 1:1 scripts (Confidence: Moderate, Value: High)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552859",
+      "league": "Ligue 1",
+      "homeTeam": "Monaco",
+      "awayTeam": "Nice",
+      "match_time": "20:00",
+      "match_highlight": "Unbeaten home side Monaco test Nice's depleted defense in the Riviera derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552859,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers both the primary 2:1 Monaco home victory and the high-density 1:1 draw script, whereas a single home call ignores Monaco's 50% home draw rate and 16.7% home clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 2.88 combined lambda, 54.9% Poisson probability, and Nice's 1.67 xGA per match support clearing 2.5 goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Monaco's 83.3% home BTTS rate and Nice's 1.43 xG per game against two 14.3% clean-sheet defenses back mutual scoring."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Monaco's 50.46% blended win edge over a depleted Nice backline, while 1:1 captures the top Poisson cell and Monaco's home draw tendency."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals aligns with the primary 2:1 Over 2.5 projection, with 2 goals covering the 23.5% Poisson peak via a 1:1 stalemate."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Monaco lead at half-time in 50% of home league games, creating a direct second-half fork between closing out a win or conceding a 40% lead-not-won equalizer."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 08:12:46 UTC"
+}
