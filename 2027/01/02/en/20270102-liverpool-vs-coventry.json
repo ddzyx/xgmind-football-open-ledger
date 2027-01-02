@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557553,
+    "matchup": "Liverpool vs Coventry",
+    "home_team": "Liverpool",
+    "away_team": "Coventry",
+    "league": "Premier League",
+    "kickoff_utc": "2027-01-02 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-liverpool-vs-coventry/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Liverpool vs Coventry Prediction & Match Analysis: Can Coventry's Low Block Resist Wirtz? — xG Preview",
+    "meta": {
+      "matchId": "1557553",
+      "league": "Premier League",
+      "matchup": "Liverpool vs Coventry",
+      "matchTime": "2027-01-02 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Liverpool's midfield progression through Wirtz and Szoboszlai is projected to overpower an Onyeka-less Coventry defense in a high-scoring home victory.",
+    "possibilityAssessment": [
+      "Home Win: Liverpool's 1.89 xG/match and +239 Elo edge overwhelm Coventry's 2.22 goals conceded/match and 75.0% away loss rate (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS Yes: 3.38 combined expected goals, Coventry's leaky defense, and Van Dijk's absence point toward 3-4 goals with both teams scoring (Confidence: Moderate, Value: High)",
+      "3:0 Shutout Expansion: If Awoniyi and Wright's absences mute Coventry's break, Liverpool extend to a three-goal clean-sheet win (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "3:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557553",
+      "league": "Premier League",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Coventry",
+      "match_time": "15:00",
+      "match_highlight": "Wirtz and Szoboszlai target an Onyeka-less Coventry midfield at Anfield.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557553,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Liverpool's superior central chance creation and 84.5% Elo expected points rate clearly outweigh a depleted Coventry side that has lost six of eight away league fixtures."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.38 combined expected-goal total and Coventry's 16 goals conceded across their last five league games strongly support three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Virgil van Dijk's confirmed knee absence and Liverpool conceding in four of their last five matches leave room for Jack Rudoni to find one transition goal despite Coventry's striker injuries."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "3:0"
+        ],
+        "comment": "2:1 reflects Liverpool's home dominance paired with defensive vulnerability without Van Dijk, while 3:0 covers a clean-sheet margin if Coventry's depleted attack fails to convert."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals is the modal 21.9% Poisson outcome, with four goals (18.5%) capturing late defensive fatigue among Coventry's five High-fatigue starters."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Win-Win targets Coventry's 75.0% away half-time deficit rate and zero away first-half goals, while Draw-Win accounts for Liverpool's 44.4% home half-time draw rate against an initial low block."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 03:11:44 UTC"
+}
