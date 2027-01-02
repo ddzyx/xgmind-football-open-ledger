@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552564,
+    "matchup": "Montpellier vs Guingamp",
+    "home_team": "Montpellier",
+    "away_team": "Guingamp",
+    "league": "Ligue 2",
+    "kickoff_utc": "2027-01-02 18:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-montpellier-vs-guingamp/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Montpellier vs Guingamp Prediction & Match Analysis: Missing Attackers Tilt the xG Balance",
+    "meta": {
+      "matchId": "1552564",
+      "league": "Ligue 2",
+      "matchup": "Montpellier vs Guingamp",
+      "matchTime": "2027-01-02 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Montpellier's 0.73 goals-conceded containment and set-piece edge support a Home Win / Draw projection under a low-scoring ceiling.",
+    "possibilityAssessment": [
+      "Home Win / Draw anchored by Montpellier's 53.3% clean-sheet rate and Guingamp's 57.1% away loss rate alongside four confirmed visiting absences (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals driven by Montpellier's 71.4% home Under 2.5 trend and confirmed absences of key attackers N. Pays, Y. Benhattab, B. Bokangu, and A. Samoura (Confidence: Moderate, Value: High)",
+      "HT/FT Draw-Draw contingency reflecting Montpellier's 57.1% home half-time draw rate and recent sterile-possession Ligue 2 stalemates (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552564",
+      "league": "Ligue 2",
+      "homeTeam": "Montpellier",
+      "awayTeam": "Guingamp",
+      "match_time": "18:00",
+      "match_highlight": "Montpellier's elite shot-stopping tests depleted Guingamp without either side's leading creators.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552564,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Anchors on a narrow 1:0 Montpellier win via home containment and set pieces while covering a 1:1 stalemate given Pays's absence."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Confirmed forward absences on both wings compress scoring toward Montpellier's 71.4% home Under 2.5 profile despite 2.88 seasonal lambdas."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Montpellier's 53.3% clean-sheet rate and Ngapandouetnbu's +2.3 goals prevented counter a Guingamp side blanking in 42.9% of away games without Bokangu."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects single-goal venue margins and Guingamp's road scoring drop; 1:1 covers an early transition strike canceling a second-half equalizer."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals is the modal Poisson count (23.5%), while one goal captures mutual attacking absences and tight Ligue 2 tempo."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Montpellier scores 88.9% of home goals after half-time and Guingamp lost all away HT-draw games, pointing to Draw-Win over Draw-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 06:18:15 UTC"
+}
