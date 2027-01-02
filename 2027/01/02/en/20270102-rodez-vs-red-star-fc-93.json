@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552566,
+    "matchup": "Rodez vs RED Star FC 93",
+    "home_team": "Rodez",
+    "away_team": "RED Star FC 93",
+    "league": "Ligue 2",
+    "kickoff_utc": "2027-01-02 18:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-rodez-vs-red-star-fc-93/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rodez vs RED Star FC 93 Tactical Breakdown & Probabilistic Modeling: Press vs Counter Asymmetry",
+    "meta": {
+      "matchId": "1552566",
+      "league": "Ligue 2",
+      "matchup": "Rodez vs RED Star FC 93",
+      "matchTime": "2027-01-02 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "RED Star FC 93 is projected to avoid defeat at Stade Paul Lignon (Draw / Away Win) in a high-tempo contest clearing Over 2.5 goals with both teams scoring.",
+    "possibilityAssessment": [
+      "RED Star FC 93 avoids defeat via Draw / Away Win behind superior +0.44 net xG per game and 87.5% away scoring consistency (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 goals and BTTS Yes align on a 3.35 combined lambda and single-digit/low clean-sheet rates for both host and visitor (Confidence: High, Value: Moderate)",
+      "1:1 draw contingency accounts for RED Star FC 93 dropping half of its away half-time leads and Rodez's second-half counter surge (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Loss-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552566",
+      "league": "Ligue 2",
+      "homeTeam": "Rodez",
+      "awayTeam": "RED Star FC 93",
+      "match_time": "18:00",
+      "match_highlight": "Red Star's high press tests Rodez's counter-attacking transition and leaky backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552566,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both RED Star FC 93's superior xG edge (1:2) and the 1:1 draw risk driven by Elo parity and visiting away lead erosion, where a single Away Win call ignores a 12.5% road clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.35 combined lambda (65.1% model probability), Rodez's 1.84 xGA per game, and 62.5% Over 2.5 rate in RED Star FC 93's away league fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 64.9% Poisson BTTS projection as Rodez owns a 6.7% league clean-sheet rate while RED Star FC 93 conceded in 7 of 8 away league games."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 aligns with RED Star FC 93's 1.94 lambda and one-goal away win pattern, while 1:1 reflects the 9.8% modal matrix scoreline and three straight 1:1 Ligue 2 H2H draws."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.0%) and 2 goals (19.9%) represent the two highest-density totals in the Dixon-Coles distribution around a 3.35 lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Loss-Draw"
+        ],
+        "comment": "RED Star FC 93 leads at half-time in 50.0% of away games (Loss-Loss), while a 50.0% away lead-drop rate against Rodez's second-half attack supports Loss-Draw."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 06:21:06 UTC"
+}
