@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570082,
+    "matchup": "Eibar vs Real Sociedad II",
+    "home_team": "Eibar",
+    "away_team": "Real Sociedad II",
+    "league": "Segunda División",
+    "kickoff_utc": "2027-01-02 13:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-eibar-vs-real-sociedad-ii/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Eibar vs Real Sociedad II Prediction & Match Analysis: Sanse Suspensions Meet Ipurua Fortress",
+    "meta": {
+      "matchId": "1570082",
+      "league": "Segunda División",
+      "matchup": "Eibar vs Real Sociedad II",
+      "matchTime": "2027-01-02 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Eibar to secure a home victory in regulation time as their midfield progression exploits Real Sociedad II's goalkeeper and central midfield suspensions.",
+    "possibilityAssessment": [
+      "Home Win behind Ipurua territorial control and Iván Gil-led progression (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by 3.06 total lambda and Sanse's 77.8% road scoring openness (Confidence: Moderate, Value: High)",
+      "2:0 Home Shutout contingency if Eibar's 44.4% home clean-sheet rate holds without midfield lapses (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570082",
+      "league": "Segunda División",
+      "homeTeam": "Eibar",
+      "awayTeam": "Real Sociedad II",
+      "match_time": "13:00",
+      "match_highlight": "Sanse missing suspended keeper Fraga and Lebarbier at Ipurua.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570082,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Eibar's 2:1 primary projection capitalizes on Ipurua solidity against a Real Sociedad II side missing suspended starter Aitor Fraga and Alex Lebarbier."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.06 combined lambda and Real Sociedad II's 77.8% away Over 2.5 rate support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Eibar's 1.51 xG faces a depleted keeper while Real Sociedad II has scored in 7 of 9 away matches with a 30.7% set-piece share."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 reflects Eibar superiority paired with Sanse's away scoring threat, while 2:0 covers Eibar's 44.4% home clean-sheet branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three and two goals represent the two highest probabilities in the quantitative distribution at 22.4% and 22.1%."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Eibar converts 100% of half-time leads while Sanse trails at the break in 44.4% of away games, with Draw-Win covering a tighter opening half."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 01:09:56 UTC"
+}
