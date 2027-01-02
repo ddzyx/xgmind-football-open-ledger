@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570085,
+    "matchup": "Granada CF vs Almeria",
+    "home_team": "Granada CF",
+    "away_team": "Almeria",
+    "league": "Segunda División",
+    "kickoff_utc": "2027-01-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-granada-cf-vs-almeria/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Granada CF vs Almeria Prediction & Match Analysis: Can Home xG Break Drought? — Scoreline Preview",
+    "meta": {
+      "matchId": "1570085",
+      "league": "Segunda División",
+      "matchup": "Granada CF vs Almeria",
+      "matchTime": "2027-01-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Granada CF are projected to avoid defeat in a low-scoring Andalusian derby backed by home xG superiority and Almeria's away scoring friction.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Granada's 40.52% blended win probability and 77.8% home unbeaten record (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 goals supported by 66.7% home and 77.8% away venue under-2.5 rates (Confidence: Moderate, Value: High)",
+      "BTTS: No backed by Alberto Flores's +7.0 goals prevented and Almeria's 33.3% away failed-to-score rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570085",
+      "league": "Segunda División",
+      "homeTeam": "Granada CF",
+      "awayTeam": "Almeria",
+      "match_time": "20:00",
+      "match_highlight": "Granada's xG process meets Almeria's depleted spine in tight derby.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570085,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Granada's 1:0 home control script and the 1:1 draw, as Granada's five-match scoring drought prevents a single win call despite superior xG."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by 66.7% Granada home and 77.8% Almeria away under-2.5 rates alongside strong home goalkeeping."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Granada's 44.4% home clean-sheet rate and Flores's +7.0 goals prevented confront Almeria's 33.3% away failed-to-score rate."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects a tight second-half home breakthrough, while 1:1 covers Sergio Arribas finding a single reply."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals is the modal 24.7% Poisson outcome, with 1 goal capturing a narrow home shutout."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw around half of their venue first halves before Granada's 76.9% second-half home scoring tilt."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 08:22:21 UTC"
+}
