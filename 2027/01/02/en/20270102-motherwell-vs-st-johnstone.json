@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556757,
+    "matchup": "Motherwell vs ST Johnstone",
+    "home_team": "Motherwell",
+    "away_team": "ST Johnstone",
+    "league": "Premiership",
+    "kickoff_utc": "2027-01-02 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-motherwell-vs-st-johnstone/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Motherwell vs ST Johnstone Prediction & Match Analysis: Depleted Hosts Face Road Threat — xG Preview",
+    "meta": {
+      "matchId": "1556757",
+      "league": "Premiership",
+      "matchup": "Motherwell vs ST Johnstone",
+      "matchTime": "2027-01-02 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "ST Johnstone are well positioned to avoid defeat at Fir Park against a Motherwell side reshaped by verified attacking absences and midweek fatigue.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS Yes driven by ST Johnstone's 1.95 xGA and 80% away scoring rate (Confidence: Moderate, Value: Moderate)",
+      "Exact 1:1 Draw if Motherwell's home defensive structure holds while lacking clinical finishing (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556757",
+      "league": "Premiership",
+      "homeTeam": "Motherwell",
+      "awayTeam": "ST Johnstone",
+      "match_time": "15:00",
+      "match_highlight": "Depleted Motherwell attack faces ST Johnstone's open road transition threat.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556757,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers both the primary 1:2 away transition victory against a depleted host attack and the 1:1 modal draw script, as a single away call would ignore Motherwell's 50% home clean-sheet rate."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.10 baseline lambda total, ST Johnstone's 70% away Over 2.5 rate, and 1.95 xGA conceded per match."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "ST Johnstone score in 80% of away fixtures while keeping only 10% clean sheets against Motherwell's 14.4 shots per game."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "Reflects Motherwell's reduced finishing ceiling without Fadinger and Said against ST Johnstone's leaky backline and strong road scoring floor."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals is the modal Poisson count at 22.4%, with two goals representing the tighter 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Captures a cautious first half followed by ST Johnstone's 62.5% second-half away goal surge, with Draw-Draw covering the stalemate script."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 03:24:00 UTC"
+}
