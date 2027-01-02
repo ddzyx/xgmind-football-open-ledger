@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1556754,
+    "matchup": "Dundee vs Dundee Utd",
+    "home_team": "Dundee",
+    "away_team": "Dundee Utd",
+    "league": "Premiership",
+    "kickoff_utc": "2027-01-02 12:30:00",
+    "source_url": "https://xgmind.com/matches/20270102-dundee-vs-dundee-utd/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Dundee vs Dundee Utd Prediction & Match Analysis: Can Hosts Resist Without Goodman? — xG Preview",
+    "meta": {
+      "matchId": "1556754",
+      "league": "Premiership",
+      "matchup": "Dundee vs Dundee Utd",
+      "matchTime": "2027-01-02 12:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Dundee Utd's superior open-play xG and away scoring threat face a Dundee backline missing suspended keeper Owen Goodman, supporting a Draw / Away Win call led by the visitors alongside Over 2.5 and BTTS Yes.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Dundee Utd's open-play xG superiority (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 & BTTS: Yes driven by 3.11 combined lambda and 70%-80% venue Over rates (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw / Draw-Draw HT/FT if Dundee's home set-piece resilience stalls United's depleted midfield (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1556754",
+      "league": "Premiership",
+      "homeTeam": "Dundee",
+      "awayTeam": "Dundee Utd",
+      "match_time": "12:30",
+      "match_highlight": "Suspended Owen Goodman leaves Dundee exposed against Dundee Utd's away attack.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1556754,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Dundee Utd's 1:2 away win edge against backup keeper Kieran O'Hara alongside the 1:1 draw script given Dundee's 5-2-3 home record and Lyall Cameron's absence, where a single win call would understate midfield uncertainty."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by 3.11 combined lambda (60.1% Over 2.5 probability), 1.95 vs 1.69 xGA per match, and 70% home / 80% away Over 2.5 rates."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Anchored by 61.3% BTTS model probability, Dundee's 90% home scoring rate (51.6% set-piece share), and Dundee's 14.3% clean-sheet rate worsened by Owen Goodman's suspension."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Dundee Utd's finishing edge against a backup goalkeeper while 1:1 reflects the 10.7% modal Poisson draw if United's depleted midfield stalls."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Aligns directly with the two densest Poisson goal bins (22.4% for 3 goals, 21.8% for 2 goals) around 3.11 expected goals."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Dundee Utd's 50% away half-time lead rate and 64.7% first-half goal share; Draw-Draw covers Dundee's 50% home half-time draw rate leading to a 1:1 stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 00:40:06 UTC"
+}
