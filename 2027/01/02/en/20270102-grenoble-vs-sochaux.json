@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552562,
+    "matchup": "Grenoble vs Sochaux",
+    "home_team": "Grenoble",
+    "away_team": "Sochaux",
+    "league": "Ligue 2",
+    "kickoff_utc": "2027-01-02 18:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-grenoble-vs-sochaux/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Grenoble vs Sochaux Prediction & Match Analysis: Vidal's Ban Tests Winless Road Side",
+    "meta": {
+      "matchId": "1552562",
+      "league": "Ligue 2",
+      "matchup": "Grenoble vs Sochaux",
+      "matchTime": "2027-01-02 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sochaux's 40.0% league clean-sheet efficiency and Clément Vidal's defensive suspension point toward a Draw / Away Win outcome in a low-scoring Under 2.5 contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals (Confidence: High, Value: Moderate)",
+      "HT/FT Reversal Win-Draw (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552562",
+      "league": "Ligue 2",
+      "homeTeam": "Grenoble",
+      "awayTeam": "Sochaux",
+      "match_time": "18:00",
+      "match_highlight": "Suspended Vidal weakens Grenoble against winless away side Sochaux.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552562,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Sochaux's five-in-eight away draw resilience and a 0:1 away breakthrough against a Vidal-less Grenoble backline, as Sochaux's zero away wins preclude a solo Away Win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by a 2.24 combined lambda, 61.2% Under 2.5 model probability, and Sochaux finishing under 2.5 in seven of eight away matches."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Driven by a 54.4% BTTS No probability, Sochaux's 40.0% clean-sheet rate, and Grenoble's attacking absences after three blanks in four games."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 reflects Grenoble's missing forwards and Vidal's suspension against Sochaux's shutout defense, while 1:1 covers the top Poisson density and away draw trend."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Two goals (27.0%) and one goal (23.3%) represent over half of the modeled goal distribution given identical 1.01 xG per match averages."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Sochaux have zero first-half away goals while Grenoble lost five of six halftime-drawn matches, pointing to a level break before a late 0:1 or shared points."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 06:15:27 UTC"
+}
