@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552858,
+    "matchup": "Lorient vs Auxerre",
+    "home_team": "Lorient",
+    "away_team": "Auxerre",
+    "league": "Ligue 1",
+    "kickoff_utc": "2027-01-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-lorient-vs-auxerre/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Lorient vs Auxerre Prediction & Match Analysis: Can Lorient's Defense Hold? — xG Preview",
+    "meta": {
+      "matchId": "1552858",
+      "league": "Ligue 1",
+      "matchup": "Lorient vs Auxerre",
+      "matchTime": "2027-01-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Lorient's intact defensive structure and second-half midfield progression should overcome a depleted Auxerre backline for a controlled home clean-sheet victory.",
+    "possibilityAssessment": [
+      "Lorient Home Win backed by 0.79 goals conceded per game and Auxerre's 2.17 xGA per game (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 & BTTS: No anchored by Lorient's 57.1% clean-sheet rate and 78.6% Under 2.5 trend (Confidence: Moderate, Value: High)",
+      "Draw-Draw 1:1 variance if Lorient's 76.9% big-chance waste stalls second-half conversion (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "2:0",
+        "1:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552858",
+      "league": "Ligue 1",
+      "homeTeam": "Lorient",
+      "awayTeam": "Auxerre",
+      "match_time": "20:00",
+      "match_highlight": "Lorient's league-best defense faces Auxerre's 2.17 xGA road fragility.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552858,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Lorient's intact core, 57.1% clean-sheet rate, and second-half progression outmatch an Auxerre defense conceding 2.17 xGA/game without four confirmed absentees."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Lorient's 78.6% Under 2.5 league profile and 76.9% big-chance waste align with market pricing against a Namaso-less Auxerre attack."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Yvon Mvogo's +3.9 goals prevented and Lorient's eight league clean sheets weigh heavily against Auxerre without Danny Namaso."
+      },
+      "score": {
+        "selection": [
+          "2:0",
+          "1:0"
+        ],
+        "comment": "2:0 reflects Lorient's recent 2:0 wins over Auxerre's 2.17 xGA/game defense, while 1:0 covers home finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals is the modal 24.0% outcome matching 2:0, while 3 goals (22.2%) covers a 2:1 or 3:0 branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Lorient drew 71.4% of home first halves and won 60.0% after halftime, making Draw-Win primary and Draw-Draw the main risk path."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 08:10:12 UTC"
+}
