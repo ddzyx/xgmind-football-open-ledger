@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552855,
+    "matchup": "Stade Brestois 29 vs Marseille",
+    "home_team": "Stade Brestois 29",
+    "away_team": "Marseille",
+    "league": "Ligue 1",
+    "kickoff_utc": "2027-01-02 16:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-stade-brestois-29-vs-marseille/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Stade Brestois 29 vs Marseille: Expected Goals, Defensive Exposure & Match Intelligence",
+    "meta": {
+      "matchId": "1552855",
+      "league": "Ligue 1",
+      "matchup": "Stade Brestois 29 vs Marseille",
+      "matchTime": "2027-01-02 16:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Stade Brestois 29 are projected to avoid defeat in an open, high-scoring Ligue 1 contest led by a 2:1 home victory with a 2:2 stalemate retained as the secondary branch.",
+    "possibilityAssessment": [
+      "Home Win / Draw behind Brest's 2.45 expected-goal lambda and 41.47% blended win projection (Confidence: Moderate, Value: High)",
+      "Over 2.5 Goals & BTTS: Yes backed by a 3.96 combined lambda and 75.6% Over 2.5 model probability (Confidence: High, Value: Moderate)",
+      "2:2 Draw contingency driven by Marseille's 51.7% second-half goal share against Brest's 37.5% half-time lead-erosion rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:2"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552855",
+      "league": "Ligue 1",
+      "homeTeam": "Stade Brestois 29",
+      "awayTeam": "Marseille",
+      "match_time": "16:00",
+      "match_highlight": "Brest's 1.95 xG/game transition attack tests Marseille's leaky 2.17 xGA/game defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552855,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home victory driven by Brest's superior xG balance and a 2:2 draw reflecting Marseille's second-half scoring surge, avoiding a fragile solo call."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.96 combined lambda, 75.6% model probability, and both sides posting high combined xG+xGA averages."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Both teams hold identical 28.6% venue clean-sheet rates while carrying 91.4% (home) and 77.9% (away) model scoring probabilities."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:2"
+        ],
+        "comment": "2:1 is the top Poisson outcome (8.6%) favoring Brest's home xG edge, while 2:2 (6.5%) captures Marseille's late recovery capacity."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three (19.7%) and four (19.5%) goals sit virtually tied atop the Poisson total-goals distribution around a 3.96 lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Brest's 57.1% home half-time lead rate supports leading at the break, splitting full-time outcomes between holding on and surrendering a late equalizer."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 04:06:43 UTC"
+}
