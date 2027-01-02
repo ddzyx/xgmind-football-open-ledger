@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552861,
+    "matchup": "Toulouse vs Angers",
+    "home_team": "Toulouse",
+    "away_team": "Angers",
+    "league": "Ligue 1",
+    "kickoff_utc": "2027-01-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-toulouse-vs-angers/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Toulouse vs Angers Prediction & Match Analysis: Will Home xG Break Angers' Leaky Defense? — Scoreline Preview",
+    "meta": {
+      "matchId": "1552861",
+      "league": "Ligue 1",
+      "matchup": "Toulouse vs Angers",
+      "matchTime": "2027-01-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Toulouse are backed to secure a Home Win as their midfield progression exploits an Angers defense conceding 2.14 goals per match without Jordan Lefort.",
+    "possibilityAssessment": [
+      "Home Win — Toulouse midfield creation breaks down Lefort-less Angers across 90 minutes (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes — Combined 3.21 lambda and dual centre-back absences support a 2:1 script (Confidence: Moderate, Value: High)",
+      "Draw-Win HT/FT — Angers' 66.7% away HT draw rate precedes Toulouse's second-half acceleration (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "2:0"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Win-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552861",
+      "league": "Ligue 1",
+      "homeTeam": "Toulouse",
+      "awayTeam": "Angers",
+      "match_time": "20:00",
+      "match_highlight": "Toulouse's high xG creation tests Angers' leaky, injury-hit away defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552861,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Toulouse's 1.72 xG engine and intact midfield core should overwhelm an Angers defense conceding 2.14 goals per match without Jordan Lefort to secure a 2:1 or 2:0 victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.21 total goal expectancy (62.2% model Over 2.5) driven by Toulouse's 1.72 xG and Angers' 1.79 xGA points toward at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Toulouse's 14.3% clean-sheet rate without Rasmus Nicolaisen meets Angers' 39.7% set-piece goal dependency while Angers allow 2.14 goals per game."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "2:0"
+        ],
+        "comment": "2:1 (9.9% model density) reflects Toulouse superiority alongside Angers' dead-ball threat, while 2:0 (9.7%) covers an Angers road scoring blank."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.2%) and 2 goals (21.0%) lead the Poisson total-goals distribution and match the primary 2:1 and secondary 2:0 scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Win-Win"
+        ],
+        "comment": "Angers draw 66.7% of away first halves while Toulouse score 75% of their goals after half-time, making Draw-Win primary and early control Win-Win secondary."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 08:15:15 UTC"
+}
