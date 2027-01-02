@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570506,
+    "matchup": "Levante vs Valencia",
+    "home_team": "Levante",
+    "away_team": "Valencia",
+    "league": "La Liga",
+    "kickoff_utc": "2027-01-02 15:15:00",
+    "source_url": "https://xgmind.com/matches/20270102-levante-vs-valencia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Levante vs Valencia Prediction & Match Analysis: Full-Back Crisis Meets Danjuma-Less Attack — xG Preview",
+    "meta": {
+      "matchId": "1570506",
+      "league": "La Liga",
+      "matchup": "Levante vs Valencia",
+      "matchTime": "2027-01-02 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Valencia's 75.0% away unbeaten rate and Levante's full-back absences support a Draw / Away Win direction in a tight Under 2.5 derby.",
+    "possibilityAssessment": [
+      "Full-Time Direction: Draw / Away Win balances the 1:1 modal draw script against Valencia's 36.53% blended away-win share (Confidence: Moderate, Value: Moderate)",
+      "Total Goals Projection: Under 2.5 is backed by the 54.4% quantitative model probability, Danjuma's confirmed omission, and eight of the last 10 head-to-heads (Confidence: Moderate, Value: Moderate)",
+      "BTTS Assessment: Yes aligns with Levante's zero home clean sheets in eight matches and Valencia scoring in seven of eight road trips (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570506",
+      "league": "La Liga",
+      "homeTeam": "Levante",
+      "awayTeam": "Valencia",
+      "match_time": "15:15",
+      "match_highlight": "Depleted Levante flanks face road-resilient Valencia missing top attacker Arnaut Danjuma.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570506,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains both the 1:1 modal draw and Valencia's 0:1 road-win script because Levante's seven-of-eight home scoring streak and Danjuma's absence prevent a confident single away win while depleted home flanks rule out a sole home call."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Anchored by a 2.5 combined lambda, 54.4% Under 2.5 model probability, eight of 10 recent derbies staying low, and Danjuma's confirmed omission."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Levante have scored in seven of eight home games with zero clean sheets, while Valencia have scored in seven of eight away matches despite Danjuma's absence."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 leads the probability matrix at 13.1% via Levante's 87.5% home BTTS rate, while 0:1 (9.6%) reflects Valencia's 50.0% away clean-sheet efficiency."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "2 goals (25.9%) leads the Poisson distribution, while Danjuma's absence shifts secondary goal density toward a 1-goal stalemate or 0:1 away win."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Valencia have drawn 75.0% of away first halves before either sharing points (Draw-Draw) or winning late against tiring hosts (Draw-Loss)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 03:37:29 UTC"
+}
