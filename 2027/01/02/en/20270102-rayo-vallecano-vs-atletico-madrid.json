@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570509,
+    "matchup": "Rayo Vallecano vs Atletico Madrid",
+    "home_team": "Rayo Vallecano",
+    "away_team": "Atletico Madrid",
+    "league": "La Liga",
+    "kickoff_utc": "2027-01-02 13:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-rayo-vallecano-vs-atletico-madrid/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Rayo Vallecano vs Atletico Madrid Prediction & Match Analysis: Can Visitors Crack Vallecas? — xG Preview",
+    "meta": {
+      "matchId": "1570509",
+      "league": "La Liga",
+      "matchup": "Rayo Vallecano vs Atletico Madrid",
+      "matchTime": "2027-01-02 13:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Support Draw / Away Win alongside Over 2.5 and BTTS: Yes as Atletico Madrid's superior chance creation and away efficiency meet Rayo Vallecano's transition threat.",
+    "possibilityAssessment": [
+      "Draw / Away Win led by Atletico Madrid's attacking and road-efficiency edge (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals backed by a 3.04 combined lambda and 70%+ home/away Over rates (Confidence: Moderate, Value: Moderate)",
+      "Both Teams To Score: Yes driven by low home clean-sheet frequency and transition threat (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Loss-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570509",
+      "league": "La Liga",
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Atletico Madrid",
+      "match_time": "13:00",
+      "match_highlight": "Returning Julián Álvarez tests Rayo's backup keeper without Álex Baena.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570509,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Atletico Madrid's superior attacking output and 8-2 away record (1:2) alongside the 1:1 stalemate script caused by Álex Baena's creative absence, whereas a single call would ignore a 50.68% blended win ceiling."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.04 combined lambda, 58.6% Over 2.5 model probability, and 70%+ Over 2.5 rates in both Rayo's home and Atletico's away league fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Atletico have scored in 17 of 18 league games against a Batalla-less host with an 11.1% home clean-sheet rate, while Rayo carry 1.39 xG/match on transition."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "1:1"
+        ],
+        "comment": "1:2 captures Atletico's finishing superiority over Rayo's depleted defense, while 1:1 covers the top modal Poisson branch if Baena's absence slows visitor penetration."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.4%) and two goals (22.3%) sit virtually tied atop the Poisson distribution around the 3.04 combined lambda."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Loss-Loss"
+        ],
+        "comment": "Atletico have turned 75.0% of away half-time draws into full-time wins (Draw-Loss home perspective), while 50.0% of their away matches see them lead both halves (Loss-Loss)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 01:07:38 UTC"
+}
