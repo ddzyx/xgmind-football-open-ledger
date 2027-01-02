@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570090,
+    "matchup": "Valladolid vs Burgos",
+    "home_team": "Valladolid",
+    "away_team": "Burgos",
+    "league": "Segunda División",
+    "kickoff_utc": "2027-01-02 17:30:00",
+    "source_url": "https://xgmind.com/matches/20270102-valladolid-vs-burgos/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Valladolid vs Burgos Prediction & Match Analysis: Can Home Firepower Exploit Visitors' Midfield Crisis?",
+    "meta": {
+      "matchId": "1570090",
+      "league": "Segunda División",
+      "matchup": "Valladolid vs Burgos",
+      "matchTime": "2027-01-02 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Valladolid are projected to win or draw (led by Home Win) in an open Over 2.5 and BTTS: Yes encounter shaped by Burgos's three key suspensions and strong home first-half metrics.",
+    "possibilityAssessment": [
+      "Primary 1X2 Direction: Home Win / Draw (Confidence: Moderate, Value: High)",
+      "Secondary Scoring Projection: Over 2.5 Goals & BTTS: Yes (Confidence: Moderate, Value: High)",
+      "Contingency Script: 1:1 Draw via late Burgos set-piece or transition recovery (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570090",
+      "league": "Segunda División",
+      "homeTeam": "Valladolid",
+      "awayTeam": "Burgos",
+      "match_time": "17:30",
+      "match_highlight": "Suspended Burgos midfield faces fast-starting Valladolid at José Zorrilla.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570090,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a 2:1 home victory driven by Valladolid's 66.7% home win rate against a depleted Burgos midfield, alongside a 1:1 draw hedge given Valladolid's 10.5% clean-sheet rate and Iván Alejo's suspension."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 3.02 combined lambda, 58.1% model Over 2.5 probability, and 77.8% Over 2.5 frequency in Valladolid's home league fixtures."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by a 59.6% model BTTS rate, Valladolid's 10.5% overall clean-sheet rate without suspended Iván Alejo, and Burgos's 12.5% away clean-sheet rate."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Valladolid's home attacking edge over a suspended Burgos core, while 1:1 covers the top Poisson scoreline (11.1%) if Burgos capitalize on set pieces."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.4%) anchors the Over 2.5 and 2:1 primary script, with 2 goals (22.5%) covering the tight 1:1 secondary branch."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Win-Win aligns with Valladolid's 55.6% home HT lead rate and 5/5 HT-lead conversion, while Win-Draw covers Burgos's 60.7% second-half goal share erasing an early deficit."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 05:42:08 UTC"
+}
