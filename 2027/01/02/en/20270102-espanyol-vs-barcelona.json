@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570505,
+    "matchup": "Espanyol vs Barcelona",
+    "home_team": "Espanyol",
+    "away_team": "Barcelona",
+    "league": "La Liga",
+    "kickoff_utc": "2027-01-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-espanyol-vs-barcelona/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Espanyol vs Barcelona Prediction & Match Analysis: Can Hosts Contain Raphinha & Yamal? — xG Preview",
+    "meta": {
+      "matchId": "1570505",
+      "league": "La Liga",
+      "matchup": "Espanyol vs Barcelona",
+      "matchTime": "2027-01-02 20:00 UTC"
+    },
+    "recommendationLevel": "High",
+    "coreRecommendation": "Barcelona's 3.30 xG attack and unblemished eight-match away league record point decisively to an ordinary Away Win in a high-scoring derby against an Espanyol side missing injured midfielder Edu Expósito.",
+    "possibilityAssessment": [
+      "Barcelona Away Win driven by elite wide penetration and central progression (Confidence: High, Value: Moderate)",
+      "Over 2.5 Total Goals anchored by a 3.35 combined lambda and Barcelona's 100% away Over 2.5 streak (Confidence: High, Value: Moderate)",
+      "Barcelona 0:3 Clean-Sheet Branch if Espanyol's build-up stalls without Edu Expósito (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:3"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570505",
+      "league": "La Liga",
+      "homeTeam": "Espanyol",
+      "awayTeam": "Barcelona",
+      "match_time": "20:00",
+      "match_highlight": "Barcelona's 3.30 xG attack tests Espanyol without injured playmaker Edu Expósito.",
+      "ai_confidence": "High",
+      "fixtureId": 1570505,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Barcelona's 17-0-1 league dominance, 3.30 xG per game, and Edu Expósito's confirmed absence converge on a 1:2 or 0:3 away victory."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 3.35 combined lambda expectancy, 65.0% Over 2.5 model probability, and Barcelona's eight-of-eight away Over 2.5 streak strongly favor three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Barcelona's 33.3% clean-sheet rate and defensive absences leave transition space for Roberto Fernández alongside the visitors' 91.5% scoring projection."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:3"
+        ],
+        "comment": "1:2 balances Barcelona's road superiority with Espanyol's transition threat, while 0:3 covers the shutout branch if Expósito's absence blunts the hosts."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "Three goals peak at 22.0% in the Poisson distribution, while four goals reflect Barcelona's 3.94 goals-per-game finishing surge."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Barcelona led at half-time in six of eight away league games (Loss-Loss), while Espanyol's 62.5% home half-time draw rate supports Draw-Loss as the main alternative."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 08:19:59 UTC"
+}
