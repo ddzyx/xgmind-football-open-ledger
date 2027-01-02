@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557556,
+    "matchup": "Sunderland vs Hull City",
+    "home_team": "Sunderland",
+    "away_team": "Hull City",
+    "league": "Premier League",
+    "kickoff_utc": "2027-01-02 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-sunderland-vs-hull-city/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Sunderland vs Hull City Prediction & Match Analysis: Injury-Hit Attacks Point to Tight Clash — xG Preview",
+    "meta": {
+      "matchId": "1557556",
+      "league": "Premier League",
+      "matchup": "Sunderland vs Hull City",
+      "matchTime": "2027-01-02 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sunderland holds the edge to win or draw at home against a McBurnie-less Hull City in a tight contest leaning toward Under 2.5 goals and Both Teams To Score: No.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Sunderland's 1.34 xG baseline, Elo edge, and returning creators, with the Draw retained due to Xhaka and Brobbey's absences (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 Goals supported by Sunderland's 75.0% home Under rate, five straight 1:0 or 0:1 head-to-head results, and key striker injuries (Confidence: High, Value: Moderate)",
+      "BTTS: No reflecting Sunderland's 25.0% home BTTS rate and the confirmed absences of both Brian Brobbey and Oli McBurnie (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "1:0",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557556",
+      "league": "Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Hull City",
+      "match_time": "15:00",
+      "match_highlight": "Depleted attacks meet as Sunderland chases a narrow shutout win.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557556,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow Sunderland 1:0 breakthrough via superior xG and set pieces as well as a 1:1 stalemate if Xhaka's absence stalls home finishing; neither a single home win nor away-led call captures both teams' dual striker absences cleanly."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Sunderland's 75.0% home Under 2.5 rate, five consecutive 1:0 or 0:1 H2H meetings, and missing strikers Brobbey and McBurnie suppress total goal expectations below 2.5."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Sunderland has seen BTTS No in 75.0% of home league matches while Hull enters without top scorer Oli McBurnie against returning home defensive options."
+      },
+      "score": {
+        "selection": [
+          "1:0",
+          "1:1"
+        ],
+        "comment": "1:0 reflects a tight home set-piece or second-half breakthrough against McBurnie-less Hull, while 1:1 covers a counter-attacking response by Belloumi."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Poisson totals peak at 2 goals (25.4%) while confirmed striker absences elevate the 1-goal shutout band matching recent head-to-head history."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Sunderland draws 62.5% of home first halves with 33.3% first-half goal share, pointing to a level interval before a decisive second-half win or stalemate."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 03:16:41 UTC"
+}
