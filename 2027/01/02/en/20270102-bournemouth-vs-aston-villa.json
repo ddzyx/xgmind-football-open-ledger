@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557548,
+    "matchup": "Bournemouth vs Aston Villa",
+    "home_team": "Bournemouth",
+    "away_team": "Aston Villa",
+    "league": "Premier League",
+    "kickoff_utc": "2027-01-02 17:30:00",
+    "source_url": "https://xgmind.com/matches/20270102-bournemouth-vs-aston-villa/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Bournemouth vs Aston Villa Prediction & Match Analysis: Press vs Depleted Defense — xG Preview",
+    "meta": {
+      "matchId": "1557548",
+      "league": "Premier League",
+      "matchup": "Bournemouth vs Aston Villa",
+      "matchTime": "2027-01-02 17:30 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Bournemouth's high press and superior 1.77 xG output project a narrow home win or high-tempo draw against a Mings-less Aston Villa backline.",
+    "possibilityAssessment": [
+      "Home Win / Draw led by Bournemouth's 2:1 pressing edge and covered by Villa's 1:1 road resilience (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals and BTTS: Yes driven by 3.27 combined lambda and defensive absences on both sides (Confidence: Moderate, Value: High)",
+      "2:1 / 1:1 Exact Scoreline Corridor balancing home chance creation against big-chance wastefulness (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Win-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557548",
+      "league": "Premier League",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Aston Villa",
+      "match_time": "17:30",
+      "match_highlight": "Bournemouth high press tests Mings-less Villa defense at Vitality",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557548,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers Bournemouth's 2:1 home territorial edge against depleted Villa while retaining the 1:1 draw script given Bournemouth's high big-chance waste and Villa's 7-of-8 away unbeaten record."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined 3.27 expected goals, 63.5% Poisson Over 2.5 probability, and defensive absences on both sides support at least three goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Model projects 84.0% home and 76.3% away scoring probability (64.3% BTTS Yes) as both depleted backlines face clinical wide and central threats."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "Bournemouth's 1.83 lambda targets a Mings-less defense for 2:1, while their 67.2% big-chance miss rate keeps 1:1 highly live."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.1%) and two goals (20.5%) anchor the Poisson distribution across the 2:1 primary and 1:1 secondary scripts."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Win-Draw"
+        ],
+        "comment": "Bournemouth score 70% of home goals in the first half to project an interval lead, with the fork resting on holding 2:1 or conceding a 1:1 comeback."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 05:37:07 UTC"
+}
