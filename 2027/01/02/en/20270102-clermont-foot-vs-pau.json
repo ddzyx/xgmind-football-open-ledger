@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552559,
+    "matchup": "Clermont Foot vs PAU",
+    "home_team": "Clermont Foot",
+    "away_team": "PAU",
+    "league": "Ligue 2",
+    "kickoff_utc": "2027-01-02 18:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-clermont-foot-vs-pau/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Clermont Foot vs PAU Tactical Breakdown & Probabilistic Modeling: Set-Piece Edge vs Home Stalemate",
+    "meta": {
+      "matchId": "1552559",
+      "league": "Ligue 2",
+      "matchup": "Clermont Foot vs PAU",
+      "matchTime": "2027-01-02 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win (PAU Away Win leading) paired with Under 2.5 and BTTS: No best reflects PAU's 1.59 xG and set-piece advantage against Clermont Foot's home stalemate profile.",
+    "possibilityAssessment": [
+      "Draw / Away Win driven by PAU's +0.77 xG/match edge and 40.0% set-piece dependency versus Clermont's 60.0% draw rate (Confidence: Moderate, Value: High)",
+      "Under 2.5 supported by 51.3% Poisson mass and Clermont's 75.0% home Under 2.5 frequency (Confidence: Moderate, Value: Moderate)",
+      "BTTS: No marginally favored at 50.6% due to Clermont's 62.5% home failed-to-score rate (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "No",
+      "scores": [
+        "0:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552559",
+      "league": "Ligue 2",
+      "homeTeam": "Clermont Foot",
+      "awayTeam": "PAU",
+      "match_time": "18:00",
+      "match_highlight": "PAU's set-piece edge tests Clermont Foot's stubborn home stalemate defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552559,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "PAU's 0:1 winning script leads behind 1.59 xG/match and 40.0% set-piece scoring, while Clermont's nine league draws and PAU's 13.3% clean-sheet rate require retaining the 1:1 draw script rather than an isolated Away Win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Backed by 51.3% Poisson probability across 0-2 goals and Clermont's 75.0% home Under 2.5 rate with 0.82 xG/match."
+      },
+      "btts": {
+        "selection": "No",
+        "comment": "Clermont have failed to score in 62.5% of home league matches (0.82 xG/match), giving PAU's 1.24 xGA defense and B. Maubleu a 39.9% clean-sheet outlook."
+      },
+      "score": {
+        "selection": [
+          "0:1",
+          "1:1"
+        ],
+        "comment": "0:1 (12.1%) and 1:1 (11.6%) are the top two Poisson scorelines, capturing PAU's sterile-possession breakthrough versus Clermont's home draw resilience."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "2 goals (25.2%) leads the distribution across 0:2 and 1:1 scripts, with 3 goals (21.8%) representing the open 1:2 contingency if PAU concede."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Clermont have drawn 75.0% of home first halves without leading once, before PAU's 60.0% HT-draw-to-win rate or Clermont's 66.7% home Draw-Draw tendency decides the outcome."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 06:07:34 UTC"
+}
