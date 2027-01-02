@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1570084,
+    "matchup": "Girona vs Sabadell",
+    "home_team": "Girona",
+    "away_team": "Sabadell",
+    "league": "Segunda División",
+    "kickoff_utc": "2027-01-02 15:15:00",
+    "source_url": "https://xgmind.com/matches/20270102-girona-vs-sabadell/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Girona vs Sabadell: Expected Goals (xG), Goalkeeper Suspension & Match Intelligence",
+    "meta": {
+      "matchId": "1570084",
+      "league": "Segunda División",
+      "matchup": "Girona vs Sabadell",
+      "matchTime": "2027-01-02 15:15 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Sabadell are projected to avoid defeat at Estadi Montilivi in a low-scoring derby shaped by Girona's key defensive suspensions and Sabadell's compact pressing structure.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by a tight stalemate and road upset route (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals backed by low total expectancy and Sabadell's road containment (Confidence: Moderate, Value: Moderate)",
+      "Sabadell 0:1 Away Win via set-piece efficiency and goalkeeper shot-stopping (Confidence: Low, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1570084",
+      "league": "Segunda División",
+      "homeTeam": "Girona",
+      "awayTeam": "Sabadell",
+      "match_time": "15:15",
+      "match_highlight": "Gazzaniga's suspension exposes Girona's 1.48 xGA defense against pressing Sabadell.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1570084,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains the leading 1:1 draw script and 0:1 away upset route as Girona lose Gazzaniga and Beltrán behind a 1.48 xGA defense, making a single home call overly fragile."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Driven by a 2.43 total lambda, Sabadell's 1.17 xGA prevention, and 70.0% away Under 2.5 rate alongside missing strikers on both sides."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Girona's 80.0% home scoring floor meets a compromised clean-sheet defense without Gazzaniga (+6.0 goals prevented), giving Sabadell a viable set-piece or press route."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "1:1 reflects the top Dixon-Coles equilibrium with both defenses tested, while 0:1 captures Diego Fuoli holding Girona scoreless on a dead-ball winner."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Aligns with the 26.2% peak at two goals and 20.9% single-goal density under a 2.43 combined goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Sabadell draw 60.0% of away first halves and carry zero road half-time leads, pointing to a level opening 45 minutes before either sharing points or striking late."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 03:40:17 UTC"
+}
