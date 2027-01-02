@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552561,
+    "matchup": "Dunkerque vs Boulogne",
+    "home_team": "Dunkerque",
+    "away_team": "Boulogne",
+    "league": "Ligue 2",
+    "kickoff_utc": "2027-01-02 18:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-dunkerque-vs-boulogne/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Dunkerque vs Boulogne Tactical Breakdown & Probabilistic Modeling: xG Gap vs Finishing Streak",
+    "meta": {
+      "matchId": "1552561",
+      "league": "Ligue 2",
+      "matchup": "Dunkerque vs Boulogne",
+      "matchTime": "2027-01-02 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Boulogne's 1.15 xGA defensive structure and positive xG differential position them to avoid defeat against an overperforming Dunkerque side conceding 1.69 xGA per match.",
+    "possibilityAssessment": [
+      "Draw / Away Win anchored by 1:1 and 1:2 scripts (Confidence: Moderate, Value: High)",
+      "Under 2.5 Goals and BTTS: Yes built on Boulogne's 85.7% away Under 2.5 rate and Dunkerque's 6.7% clean-sheet rate (Confidence: Moderate, Value: Moderate)",
+      "Dunkerque Second-Half Breakthrough via Draw-Win if midfield progression cracks a tired block late (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "3"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "1:2"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552561",
+      "league": "Ligue 2",
+      "homeTeam": "Dunkerque",
+      "awayTeam": "Boulogne",
+      "match_time": "18:00",
+      "match_highlight": "Boulogne's 1.15 xGA road defense tests Dunkerque's 1.69 xGA back line.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552561,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers the modal 1:1 draw and 1:2 away upset because Dunkerque's 1.69 xGA vulnerability undermines backing a single home win."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Supported by a 51.1% model edge and Boulogne's six Under 2.5 results in seven away league matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by 53.6% model probability as Dunkerque's 6.7% clean-sheet rate meets two productive attacks."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "1:2"
+        ],
+        "comment": "1:1 leads model density at 12.7% while 1:2 captures Boulogne's counter-attacking edge against Dunkerque's leaky defense."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "3"
+        ],
+        "comment": "Exactly 2 goals leads the Poisson distribution at 25.2%, with 3 goals covering the open 1:2 second-half branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Both teams average under 26% first-half goals in tonight's venue roles, pointing to a level interval before either a stalemate or late away strike."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 06:12:55 UTC"
+}
