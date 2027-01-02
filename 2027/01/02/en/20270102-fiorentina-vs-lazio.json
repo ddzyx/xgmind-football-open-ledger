@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550251,
+    "matchup": "Fiorentina vs Lazio",
+    "home_team": "Fiorentina",
+    "away_team": "Lazio",
+    "league": "Serie A",
+    "kickoff_utc": "2027-01-02 14:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-fiorentina-vs-lazio/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Fiorentina vs Lazio Prediction & Match Analysis: Can Winless Defense Halt Leaders? — xG Preview",
+    "meta": {
+      "matchId": "1550251",
+      "league": "Serie A",
+      "matchup": "Fiorentina vs Lazio",
+      "matchTime": "2027-01-02 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Unbeaten Serie A leaders Lazio project to defeat Fiorentina at Stadio Artemio Franchi in an open match exceeding 2.5 total goals with both teams scoring.",
+    "possibilityAssessment": [
+      "Lazio Away Win driven by 87.5% road win rate and two-box conversion efficiency (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes anchored by 3.19 combined lambda and 87.5% home scoring rate (Confidence: Moderate, Value: Moderate)",
+      "Second-Half Lazio Breakthrough via Draw-Loss HT/FT transition following 100% HT-draw conversion (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "0:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550251",
+      "league": "Serie A",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Lazio",
+      "match_time": "14:00",
+      "match_highlight": "Unbeaten leaders Lazio test Fiorentina's zero-clean-sheet defense at Stadio Artemio Franchi.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550251,
+      "spf": {
+        "selection": "Away Win",
+        "comment": "Lazio's 7W-1D-0L away record, superior box execution, and Fiorentina's midfield suspension favor a 1:2 away win."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Combined lambda of 3.19, Fiorentina's 87.5% home Over 2.5 rate, and Lazio's 2.50 goals per game point clearly above 2.5."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Fiorentina's 1.69 xG and 87.5% home scoring rate meet Lazio's 100% scoring record and 1.37 xGA per match."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "0:2"
+        ],
+        "comment": "1:2 captures both sides' strong scoring floors with Lazio's quality edge, while 0:2 covers Christos Mandas shutting down missed home chances."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "Three goals (22.3%) leads the Poisson distribution in a 1:2 script, with two goals (21.2%) covering a 0:2 shutout."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Loss"
+        ],
+        "comment": "Lazio lead at half-time in 62.5% of away matches (Loss-Loss) and have won all six Serie A games level at the interval (Draw-Loss)."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 02:07:21 UTC"
+}
