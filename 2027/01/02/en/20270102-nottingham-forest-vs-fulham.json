@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1557555,
+    "matchup": "Nottingham Forest vs Fulham",
+    "home_team": "Nottingham Forest",
+    "away_team": "Fulham",
+    "league": "Premier League",
+    "kickoff_utc": "2027-01-02 15:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-nottingham-forest-vs-fulham/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Nottingham Forest vs Fulham Prediction & Match Analysis: Can Forest Punish Fulham's xGA?",
+    "meta": {
+      "matchId": "1557555",
+      "league": "Premier League",
+      "matchup": "Nottingham Forest vs Fulham",
+      "matchTime": "2027-01-02 15:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Nottingham Forest are projected to win or draw against a depleted Fulham defense, led by a 2:1 home victory with a 1:1 stalemate retained as the primary draw contingency.",
+    "possibilityAssessment": [
+      "Nottingham Forest Win or Draw (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Total Goals and Both Teams to Score: Yes (Confidence: Moderate, Value: Moderate)",
+      "1:1 Draw Scenario on Fulham Away Resilience (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1557555",
+      "league": "Premier League",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Fulham",
+      "match_time": "15:00",
+      "match_highlight": "Forest's 1.62 xG attacks Fulham's 1.74 xGA amid festive defensive absences.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1557555,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Retains Forest's home attacking advantage in a 2:1 script alongside the 1:1 draw branch given Forest's 62.5% home failed-to-score rate and Fulham's five away draws."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.88 combined lambda, 54.9% model Over 2.5 probability, and Fulham conceding 13 goals across their last five matches."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Forest's 1.62 xG should breach Fulham's 16.7% clean-sheet rate, while Forest's 11.1% clean-sheet record leaves a clear scoring path for Fulham."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects the 1.82 vs 1.06 lambda gap and mutual defensive vulnerability, while 1:1 covers the top Poisson matrix outcome (11.0%) if Forest waste chances."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals (22.3%) leads on Fulham's recent defensive collapse, while 2 goals (23.5%) captures the tighter 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides draw at half-time in over 62% of their respective venue splits before Forest's attacking depth tells late or finishes level."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 03:14:04 UTC"
+}
