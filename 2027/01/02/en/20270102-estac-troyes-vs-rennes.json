@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552862,
+    "matchup": "Estac Troyes vs Rennes",
+    "home_team": "Estac Troyes",
+    "away_team": "Rennes",
+    "league": "Ligue 1",
+    "kickoff_utc": "2027-01-02 20:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-estac-troyes-vs-rennes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Estac Troyes vs Rennes Prediction & Preview: Samba Absence & High-Press xG — Scoreline Analysis",
+    "meta": {
+      "matchId": "1552862",
+      "league": "Ligue 1",
+      "matchup": "Estac Troyes vs Rennes",
+      "matchTime": "2027-01-02 20:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Rennes' superior 2.03 xG attack holds the primary edge over depleted Estac Troyes, though Brice Samba's absence and zero away clean sheets require covering the Draw alongside an Away Win in a high-scoring contest.",
+    "possibilityAssessment": [
+      "Draw / Away Win (Away Win leading) backed by Rennes' 2.03 xG firepower against Troyes' five confirmed absences and 57.1% home loss rate, balanced by Rennes' 0% away clean-sheet record (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & Both Teams To Score: Yes supported by a 3.86 combined lambda, 74.1% Over 2.5 model probability, and 73.2% BTTS probability (Confidence: High, Value: Moderate)",
+      "High-Scoring Draw (2:2) contingency if Troyes convert their 1.37 xG baseline against backup goalkeeper Kilian Belazzoug (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "4"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:2",
+        "2:2"
+      ],
+      "htft": [
+        "Loss-Loss",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552862",
+      "league": "Ligue 1",
+      "homeTeam": "Estac Troyes",
+      "awayTeam": "Rennes",
+      "match_time": "20:00",
+      "match_highlight": "Rennes' high-press firepower faces Troyes without injured keeper Brice Samba.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552862,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Covers Rennes' superior attacking edge (1:2) alongside the open-game draw branch (2:2) created by zero away clean sheets and Brice Samba's absence, whereas a single call would ignore Rennes' 1-1-4 road fragility."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Backed by a 3.86 lambda total, 74.1% Poisson Over 2.5 probability, and Rennes' 85.7% Over 2.5 season rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Supported by 73.2% model BTTS probability, Troyes' 1.37 xG home creation, and Rennes' 0.0% away clean-sheet rate without Brice Samba."
+      },
+      "score": {
+        "selection": [
+          "1:2",
+          "2:2"
+        ],
+        "comment": "1:2 captures Rennes' attacking superiority with a home reply; 2:2 covers the high-scoring draw branch if Troyes punish Rennes' 2.02 xGA."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "4"
+        ],
+        "comment": "3 goals (20.2%) and 4 goals (19.5%) sit as the top two modal outcomes under a 3.86 total goal expectancy."
+      },
+      "bqc": {
+        "selection": [
+          "Loss-Loss",
+          "Draw-Draw"
+        ],
+        "comment": "Loss-Loss reflects Troyes' 50.0% half-time deficit rate against Rennes' 42.9% half-time lead rate; Draw-Draw covers a level break under Regragui's debut."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 08:17:43 UTC"
+}
