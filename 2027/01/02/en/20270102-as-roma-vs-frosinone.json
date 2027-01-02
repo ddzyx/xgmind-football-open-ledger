@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550247,
+    "matchup": "AS Roma vs Frosinone",
+    "home_team": "AS Roma",
+    "away_team": "Frosinone",
+    "league": "Serie A",
+    "kickoff_utc": "2027-01-02 17:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-as-roma-vs-frosinone/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "AS Roma vs Frosinone: Expected Goals (xG), Defensive Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1550247",
+      "league": "Serie A",
+      "matchup": "AS Roma vs Frosinone",
+      "matchTime": "2027-01-02 17:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "AS Roma's 2.49 xG attacking structure and returning wide options should overwhelm Frosinone's 1.98 xGA defense in an open, multi-goal home victory.",
+    "possibilityAssessment": [
+      "AS Roma Home Win driven by superior home xG creation against an exposed Frosinone right flank (Confidence: Moderate, Value: Moderate)",
+      "Over 2.5 Goals & BTTS Yes supported by 4.66 combined goal expectancy and defensive absences on both sides (Confidence: High, Value: High)",
+      "Tighter 2:1 Home Win contingency if Roma's 59.4% big-chance wastefulness limits the winning margin (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "4",
+        "3"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "3:1",
+        "2:1"
+      ],
+      "htft": [
+        "Win-Win",
+        "Draw-Win"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550247",
+      "league": "Serie A",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Frosinone",
+      "match_time": "17:00",
+      "match_highlight": "Roma's elite xG press meets Frosinone's clinical attack and leaky defense.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550247,
+      "spf": {
+        "selection": "Home Win",
+        "comment": "Roma's 2.49 xG home attack and rested core justify a single home victory over Frosinone's 1.98 xGA defense."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "A 4.66 combined lambda and 87.5% home Over 2.5 frequency strongly back three or more goals."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Frosinone's 2.31 goals per match against a Mancini-less Roma backline support both sides scoring."
+      },
+      "score": {
+        "selection": [
+          "3:1",
+          "2:1"
+        ],
+        "comment": "3:1 captures Roma's 62.5% two-goal home win tendency, while 2:1 hedges against lingering finishing waste."
+      },
+      "goals": {
+        "selection": [
+          "4",
+          "3"
+        ],
+        "comment": "Poisson density peaks at 4 goals (18.6%) and 3 goals (16.0%) amid sustained high-press shot volume."
+      },
+      "bqc": {
+        "selection": [
+          "Win-Win",
+          "Draw-Win"
+        ],
+        "comment": "Roma lead at half-time in 62.5% of home games while winning 100% of home matches level at the interval."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 05:07:13 UTC"
+}
