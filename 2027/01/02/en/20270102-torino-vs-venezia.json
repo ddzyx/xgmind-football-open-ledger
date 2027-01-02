@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1550255,
+    "matchup": "Torino vs Venezia",
+    "home_team": "Torino",
+    "away_team": "Venezia",
+    "league": "Serie A",
+    "kickoff_utc": "2027-01-02 14:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-torino-vs-venezia/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Decoupling Torino vs Venezia: Expected Goals (xG), Key Absences & Match Intelligence",
+    "meta": {
+      "matchId": "1550255",
+      "league": "Serie A",
+      "matchup": "Torino vs Venezia",
+      "matchTime": "2027-01-02 14:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Torino's home advantage and Ché Adams's clinical finishing favor Home Win / Draw, led by a narrow 2:1 home victory with the 1:1 stalemate retained.",
+    "possibilityAssessment": [
+      "Primary Thesis: Home Win / Draw — Torino's 45.57% win probability leads against 0-1-6 away Venezia, with the draw retained due to home defensive fragility (Confidence: Moderate, Value: Moderate)",
+      "Secondary Angle: Both Teams To Score (Yes) — Torino's 75.0% home BTTS rate meets Venezia's 1.48 xG per game without Mandragora shielding the backline (Confidence: Moderate, Value: High)",
+      "Contingency Angle: Over 2.5 Goals — Combined 2.71 expected-goal lambda and 3.33 combined xGA tilt marginally above 2.5 if Venezia convert at normal efficiency (Confidence: Moderate, Value: Moderate)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "3",
+        "2"
+      ],
+      "overUnder": "Over 2.5",
+      "btts": "Yes",
+      "scores": [
+        "2:1",
+        "1:1"
+      ],
+      "htft": [
+        "Draw-Win",
+        "Draw-Draw"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1550255",
+      "league": "Serie A",
+      "homeTeam": "Torino",
+      "awayTeam": "Venezia",
+      "match_time": "14:00",
+      "match_highlight": "Midfield-hit Torino test Venezia's winless away record and wasteful finishing.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1550255,
+      "spf": {
+        "selection": "Home Win / Draw",
+        "comment": "Covers a narrow 2:1 home win against winless-away Venezia alongside the 1:1 draw script created by Torino's midfield absences, as neither a single home win nor an away upset captures the injury-adjusted balance alone."
+      },
+      "over_under": {
+        "selection": "Over 2.5",
+        "comment": "Supported by a 2.71 combined lambda, 3.33 combined xGA per match, and Torino's 62.5% Over 2.5 rate."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Backed by Torino's 12.5% clean-sheet rate and Venezia's 1.48 xG per match facing a Mandragora-less midfield."
+      },
+      "score": {
+        "selection": [
+          "2:1",
+          "1:1"
+        ],
+        "comment": "2:1 reflects Torino's single-goal home winning trend, while 1:1 represents the modal Poisson draw branch."
+      },
+      "goals": {
+        "selection": [
+          "3",
+          "2"
+        ],
+        "comment": "3 goals captures the primary 2:1 projection while 2 goals covers the 1:1 stalemate branch."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Win",
+          "Draw-Draw"
+        ],
+        "comment": "Both sides score predominantly after half-time, projecting a level interval before either a Torino breakthrough or a shared 1:1 finish."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 02:09:48 UTC"
+}
