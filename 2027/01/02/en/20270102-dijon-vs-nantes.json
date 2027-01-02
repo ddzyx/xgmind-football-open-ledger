@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "fixture_id": 1552560,
+    "matchup": "Dijon vs Nantes",
+    "home_team": "Dijon",
+    "away_team": "Nantes",
+    "league": "Ligue 2",
+    "kickoff_utc": "2027-01-02 18:00:00",
+    "source_url": "https://xgmind.com/matches/20270102-dijon-vs-nantes/",
+    "terminal": "XG Mind AI"
+  },
+  "predictions": {
+    "articleTitle": "Dijon vs Nantes Tactical Breakdown & Probabilistic Modeling: High Press Meets Porous Home Defense",
+    "meta": {
+      "matchId": "1552560",
+      "league": "Ligue 2",
+      "matchup": "Dijon vs Nantes",
+      "matchTime": "2027-01-02 18:00 UTC"
+    },
+    "recommendationLevel": "Moderate",
+    "coreRecommendation": "Draw / Away Win (led by 1:1) with Under 2.5 and BTTS: Yes balances Nantes's 0.99 xGA structural defense against their away clean-sheet fragility and goalkeeper reshuffle.",
+    "possibilityAssessment": [
+      "Draw / Away Win full-time direction anchored by 1:1 draw and 0:1 road steal (Confidence: Moderate, Value: Moderate)",
+      "Under 2.5 total goals driven by both sides' >57% big-chance waste and Dijon's low-scoring recent league run (Confidence: Moderate, Value: Moderate)",
+      "BTTS: Yes backed by Dijon's 1.64 xGA/game and Nantes's 14.3% away clean-sheet rate (Confidence: Moderate, Value: Low)"
+    ],
+    "predictions": {
+      "totalGoals": [
+        "2",
+        "1"
+      ],
+      "overUnder": "Under 2.5",
+      "btts": "Yes",
+      "scores": [
+        "1:1",
+        "0:1"
+      ],
+      "htft": [
+        "Draw-Draw",
+        "Draw-Loss"
+      ]
+    },
+    "bet_recommendations": {
+      "matchId": "1552560",
+      "league": "Ligue 2",
+      "homeTeam": "Dijon",
+      "awayTeam": "Nantes",
+      "match_time": "18:00",
+      "match_highlight": "Nantes's 0.99 xGA high press tests Dijon's 1.64 xGA backline.",
+      "ai_confidence": "Moderate",
+      "fixtureId": 1552560,
+      "spf": {
+        "selection": "Draw / Away Win",
+        "comment": "Retains the modal 1:1 stalemate alongside a 0:1 away-win branch because Nantes's 0.99 xGA defense outweighs home points while goalkeeper and touchline disruptions cap away certainty."
+      },
+      "over_under": {
+        "selection": "Under 2.5",
+        "comment": "Nantes's 60.0% season Under 2.5 rate, Dijon's four straight low-scoring league games, and >57% big-chance waste pull real output below the 2.81 raw lambda."
+      },
+      "btts": {
+        "selection": "Yes",
+        "comment": "Dijon's 1.64 xGA/game meets Nantes's 14.3% away clean-sheet rate and omitted keeper Maxime Dupe, favoring a 1:1 exchange."
+      },
+      "score": {
+        "selection": [
+          "1:1",
+          "0:1"
+        ],
+        "comment": "Converges on the 12.1% modal 1:1 draw with 0:1 covering Nantes's 0.65 xGA/game defensive edge if Dijon's depleted attack stalls."
+      },
+      "goals": {
+        "selection": [
+          "2",
+          "1"
+        ],
+        "comment": "Targets the 24.0% peak 2-goal bucket with 1 goal as the secondary tight-margin branch after the winter break."
+      },
+      "bqc": {
+        "selection": [
+          "Draw-Draw",
+          "Draw-Loss"
+        ],
+        "comment": "Both sides draw around 60-71% of relevant half-times before either sharing points or seeing Dijon's 42.9% home Draw-Loss pattern resurface."
+      }
+    },
+    "highMultiplierAlert": {
+      "isTriggered": false,
+      "riskContent": null,
+      "specificOutcome": null
+    }
+  },
+  "synced_at": "2027-01-02 06:10:15 UTC"
+}
